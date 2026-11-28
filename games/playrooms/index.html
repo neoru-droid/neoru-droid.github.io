@@ -835,6 +835,8 @@ p, li, dd { text-wrap: pretty; }
   flex-wrap: wrap;
   align-items: center;
   gap: 6px 8px;
+  min-width: 0;
+  max-width: 100%;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 0.78rem;
   font-variant-numeric: tabular-nums;
@@ -844,13 +846,18 @@ p, li, dd { text-wrap: pretty; }
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 3px 9px;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 28px;
+  padding: 4px 10px;
   border-radius: 4px;
   border: 1px solid var(--color-border-subtle);
   background: var(--color-bg-surface);
   color: var(--color-text-secondary);
   text-decoration: none;
   line-height: 1.35;
+  overflow-wrap: anywhere;
+  -webkit-tap-highlight-color: transparent;
   transition: border-color 140ms ease-out, color 140ms ease-out, background-color 140ms ease-out;
 }
 .vt-dot {
@@ -863,40 +870,15 @@ p, li, dd { text-wrap: pretty; }
 .vt-ok .vt-dot { background: var(--color-ru-text); }
 .vt-warn { border-color: var(--color-accent-edge); }
 .vt-warn .vt-dot { background: var(--color-accent-solid); }
-.vt-why {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  font-size: 0.78rem;
-  color: var(--color-text-muted);
-}
-.vt-why[open] {
+.vt-note {
   flex: 1 0 100%;
-}
-.vt-why summary {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  cursor: pointer;
-  color: var(--color-text-muted);
-  text-decoration: underline;
-  text-decoration-style: dotted;
-  text-underline-offset: 3px;
-  list-style: none;
-}
-.vt-why summary::-webkit-details-marker { display: none; }
-.vt-why summary:focus-visible {
-  outline: 2px solid var(--color-accent-solid);
-  outline-offset: 2px;
-  border-radius: 3px;
-}
-.vt-why[open] summary { color: var(--color-text-secondary); }
-.vt-why p {
-  margin: 6px 0 0;
-  padding: 8px 10px;
-  border-radius: 6px;
-  background: var(--color-bg-surface);
-  border: 1px solid var(--color-border-subtle);
-  color: var(--color-text-secondary);
+  margin: 2px 0 0;
+  min-width: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.78125rem;
   line-height: 1.45;
+  color: var(--color-text-muted);
+  overflow-wrap: break-word;
 }
 .game-ext-links a + a::before {
   content: "·";
@@ -1587,11 +1569,11 @@ p, li, dd { text-wrap: pretty; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .btn, .ea-tg-remind, .chip, .card-cover, .mobile-cta-bar, .faq-item, .faq-q::after, .cmp-preview-cap, .shelf-note-link, .inline-jump-link, .demo-showcase, .demo-video, .demo-img { transition: none; }
+  .btn, .ea-tg-remind, .vt-link, .chip, .card-cover, .mobile-cta-bar, .faq-item, .faq-q::after, .cmp-preview-cap, .shelf-note-link, .inline-jump-link, .demo-showcase, .demo-video, .demo-img { transition: none; }
   .btn:active:not(:disabled), .ea-tg-remind:active:not(:disabled), .chip:active:not(:disabled), .tab-btn:active:not(:disabled) { transform: none; }
 }
 </style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Полка neoru-droid", "item": "https://neoru-droid.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Playrooms", "item": "https://neoru-droid.github.io/games/playrooms/"}]}, {"@type": "SoftwareApplication", "name": "Playrooms - русификатор, трейнер (мод-меню), таблица .CT скачать", "applicationCategory": "GameApplication", "operatingSystem": "Windows, Steam Deck", "softwareVersion": "1.0", "description": "Система Playrooms95, 177 реплик скрепки Балли, письма, телетекст и 4 шрифта игры плюс выносливость и фонарик.", "image": "https://neoru-droid.github.io/media/playrooms.jpg", "url": "https://neoru-droid.github.io/games/playrooms/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}, "author": {"@type": "Person", "name": "neoru-droid", "url": "https://neoru-droid.github.io/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как установить русификатор и трейнер (мод-меню) для Playrooms?", "acceptedAnswer": {"@type": "Answer", "text": "Скачайте архив со страницы игры на Boosty, распакуйте его и запустите установщик на Windows - он сам определит папку игры в Steam. На Steam Deck и Linux запустите скрипт install-steamdeck.sh из архива. Таблицу .CT откройте в Cheat Engine 7.5+ и подключите к процессу игры."}}, {"@type": "Question", "name": "Сохранится ли прогресс в Playrooms?", "acceptedAnswer": {"@type": "Answer", "text": "Да, игровой прогресс остаётся на месте, а опции можно включать и выключать в любой момент. Проверено на сборке Steam 1.0.2 (26787924 / 26705387) (Windows, Steam Deck)."}}, {"@type": "Question", "name": "Как удалить русификатор и трейнер (мод-меню) для Playrooms и вернуть оригинальные файлы?", "acceptedAnswer": {"@type": "Answer", "text": "Запустите тот же установщик (или скрипт удаления для Steam Deck) и выберите возврат резервной копии, либо выполните проверку целостности файлов игры в Steam."}}]}, {"@type": "VideoObject", "name": "Playrooms - видео-демо: Интерфейс Playrooms95, режимы и настройки на русском, вызов панели по F1: выносливость, фонарик и счёт", "description": "Система Playrooms95, 177 реплик скрепки Балли, письма, телетекст и 4 шрифта игры плюс выносливость и фонарик.", "thumbnailUrl": "https://neoru-droid.github.io/media/demos/playrooms-poster.webp", "contentUrl": "https://neoru-droid.github.io/media/demos/playrooms.mp4", "embedUrl": "https://neoru-droid.github.io/games/playrooms/", "uploadDate": "2026-11-28T18:16:32Z", "inLanguage": "ru"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Полка neoru-droid", "item": "https://neoru-droid.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Playrooms", "item": "https://neoru-droid.github.io/games/playrooms/"}]}, {"@type": "SoftwareApplication", "name": "Playrooms - русификатор, трейнер (мод-меню), таблица .CT скачать", "applicationCategory": "GameApplication", "operatingSystem": "Windows, Steam Deck", "softwareVersion": "1.0", "description": "Система Playrooms95, 177 реплик скрепки Балли, письма, телетекст и 4 шрифта игры плюс выносливость и фонарик.", "image": "https://neoru-droid.github.io/media/playrooms.jpg", "url": "https://neoru-droid.github.io/games/playrooms/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}, "author": {"@type": "Person", "name": "neoru-droid", "url": "https://neoru-droid.github.io/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как установить русификатор и трейнер (мод-меню) для Playrooms?", "acceptedAnswer": {"@type": "Answer", "text": "Скачайте архив со страницы игры на Boosty, распакуйте его и запустите установщик на Windows - он сам определит папку игры в Steam. На Steam Deck и Linux запустите скрипт install-steamdeck.sh из архива. Таблицу .CT откройте в Cheat Engine 7.5+ и подключите к процессу игры."}}, {"@type": "Question", "name": "Сохранится ли прогресс в Playrooms?", "acceptedAnswer": {"@type": "Answer", "text": "Да, игровой прогресс остаётся на месте, а опции можно включать и выключать в любой момент. Проверено на сборке Steam 1.0.2 (26787924 / 26705387) (Windows, Steam Deck)."}}, {"@type": "Question", "name": "Как удалить русификатор и трейнер (мод-меню) для Playrooms и вернуть оригинальные файлы?", "acceptedAnswer": {"@type": "Answer", "text": "Запустите тот же установщик (или скрипт удаления для Steam Deck) и выберите возврат резервной копии, либо выполните проверку целостности файлов игры в Steam."}}]}, {"@type": "VideoObject", "name": "Playrooms - видео-демо: Интерфейс Playrooms95, режимы и настройки на русском, вызов панели по F1: выносливость, фонарик и счёт", "description": "Система Playrooms95, 177 реплик скрепки Балли, письма, телетекст и 4 шрифта игры плюс выносливость и фонарик.", "thumbnailUrl": "https://neoru-droid.github.io/media/demos/playrooms-poster.webp", "contentUrl": "https://neoru-droid.github.io/media/demos/playrooms.mp4", "embedUrl": "https://neoru-droid.github.io/games/playrooms/", "uploadDate": "2026-11-28T18:34:42Z", "inLanguage": "ru"}]}</script>
 </head>
 <body class="has-mobile-bar">
   <header class="site-nav"><div class="container site-nav-inner"><a class="brand-link" href="../../"><img class="brand-avatar" src="https://images.boosty.to/image/143f3aac-acd2-4964-abe8-508c11c3589f" data-fallback="../../media/avatar.png" referrerpolicy="no-referrer" alt="neoru-droid" width="34" height="34"><span class="brand-text"><span class="brand-name">neoru-droid</span><span class="brand-tag">переводы, мод-меню и таблицы .CT</span></span></a><nav class="nav-links" aria-label="Навигация сайта"><a class="nav-link" href="../../">Полка игр</a><a class="nav-link" href="../../?type=translation">Русификаторы</a><a class="nav-link" href="#order-game">Заказать игру</a><a class="nav-link" data-track-goal="click_telegram" data-track-slug="playrooms" href="https://t.me/neoru_droid" target="_blank" rel="noopener">Telegram ↗</a><a class="nav-link nav-link-accent" data-track-goal="click_boosty" data-track-slug="playrooms" href="https://boosty.to/cd_tixo" target="_blank" rel="noopener">Boosty ↗</a></nav></div></header>
@@ -1619,7 +1601,7 @@ p, li, dd { text-wrap: pretty; }
         </div>
         <p class="game-lead">Система Playrooms95, 177 реплик скрепки Балли, письма, телетекст и 4 шрифта игры плюс выносливость и фонарик.</p>
         <div class="game-cta-box"><div class="game-cta-row"><a id="hero-boosty-cta" class="btn btn-primary btn-lg" data-track-goal="click_boosty" data-track-slug="playrooms" href="https://boosty.to/cd_tixo/posts/0008f686-0666-4398-a5c7-c8a5b6d26d69" target="_blank" rel="noopener">Скачать бесплатно на Boosty ↗</a><a class="btn btn-shelf btn-lg" data-track-goal="click_github" data-track-slug="playrooms" href="https://github.com/neoru-droid/playrooms-ru/releases/latest" target="_blank" rel="noopener">Релизы на GitHub ↗</a></div><a class="ea-tg-remind" data-open-tg-cta="1" data-track-goal="click_telegram" data-track-slug="playrooms" href="https://t.me/neoru_droid" target="_blank" rel="noopener"><svg class="tg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.2 4.3c.3-1.2-.8-2.2-2-1.7L2.8 9.1c-1.2.5-1.1 2.2.1 2.5l4.4 1.3 1.7 5.2c.3 1 1.6 1.3 2.3.5l2.4-2.5 4.4 3.2c.9.7 2.2.2 2.4-.9l2.7-14.1zm-3.9 3.4-7.6 6.8-.5 2.7-1.1-3.5 9.2-6z"/></svg><span class="tg-pill-label">Патчи и новые игры в Telegram&nbsp;↗</span></a><p class="cta-hint">Архивы открыты без оплаты. Если сборка помогла - можно <a class="inline-jump-link" data-track-goal="click_boosty" data-track-slug="playrooms" href="https://boosty.to/cd_tixo" target="_blank" rel="noopener">поддержать проект донатом или подпиской на Boosty&nbsp;↗</a>.</p></div>
-        <div class="vt-strip" aria-label="Отчёты VirusTotal"><a class="vt-link vt-warn" href="https://www.virustotal.com/gui/file/12dca05bbe4b94380dc125a29e557c8a6cf7e6268068f3677cd3c81a7973a73a" target="_blank" rel="noopener" title="Русификатор .zip: Playrooms-RU-v1.0.zip"><span class="vt-dot" aria-hidden="true"></span>VirusTotal: 1/66</a><details class="vt-why"><summary>Почему бывают 1-3 сработки?</summary><p>Установщик собран без платной подписи Windows (из РФ её не оформить, стоит ~200 $/год), поэтому 1-3 эвристики иногда ругаются на сам .exe. Defender, Kaspersky и Dr.Web чистые, код открыт на GitHub, а файлы из архива можно перенести вручную.</p></details></div>
+        <div class="vt-strip" aria-label="Отчёты VirusTotal"><span class="vt-label">VirusTotal:</span><a class="vt-link vt-warn" href="https://www.virustotal.com/gui/file/12dca05bbe4b94380dc125a29e557c8a6cf7e6268068f3677cd3c81a7973a73a" target="_blank" rel="noopener" title="Русификатор .zip: Playrooms-RU-v1.0.zip"><span class="vt-dot" aria-hidden="true"></span>Русификатор .zip · 1/66</a><a class="vt-link vt-warn" href="https://www.virustotal.com/gui/file/c2d209d4e797a71114fc94f0fbb0844c5a9613ff74ba0dc1239c9b388a87280d" target="_blank" rel="noopener" title="Сборка 2-в-1 .zip: Playrooms-Full-RU-v1.0.zip"><span class="vt-dot" aria-hidden="true"></span>Сборка 2-в-1 .zip · 9/66</a><p class="vt-note">Эвристика отдельных антивирусов срабатывает на неподписанные C#-файлы и работу с памятью игры - подробности открываются по ссылке отчёта.</p></div>
         <div class="game-ext-links"><a data-track-goal="click_github" data-track-slug="playrooms" href="https://github.com/neoru-droid/playrooms-ru" target="_blank" rel="noopener">Исходный код на GitHub</a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3844623165" target="_blank" rel="noopener">Руководство в Steam</a><a href="https://forum.zoneofgames.ru/topic/84635-playrooms/" target="_blank" rel="noopener">Тема на Zone of Games</a><a href="https://www.playground.ru/playrooms/cheat/playrooms_chit_mod_na_beskonechnuyu_vynoslivost_skorost_fonarik_i_besplatnye_navyki-1893135" target="_blank" rel="noopener">PlayGround (мод)</a><a href="https://www.playground.ru/playrooms/cheat/playrooms_tablitsa_dlya_cheat_engine_vynoslivost_fonarik_skorost_shary_i_dengi-1893464" target="_blank" rel="noopener">PlayGround (.CT)</a><a data-track-goal="click_telegram" data-track-slug="playrooms" href="https://t.me/neoru_droid" target="_blank" rel="noopener">Анонсы патчей в Telegram</a></div>
       </div>
     </section>

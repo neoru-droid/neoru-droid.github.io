@@ -1547,12 +1547,12 @@
       {
         "label": "Русификатор .zip",
         "filename": "AmINima-RU-v1.2.zip",
-        "sha256": "0eb5d6c7f4c7cace233925758201b5c247df8dd4b08b4e25a38396ca3bb290d9",
-        "malicious": 1,
+        "sha256": "836b64393be012e3b042f296b47c9496e02318a1579eddf345408e3af635c3fd",
+        "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/0eb5d6c7f4c7cace233925758201b5c247df8dd4b08b4e25a38396ca3bb290d9",
-        "scanned_at": "2026-11-28T18:08:33+00:00"
+        "url": "https://www.virustotal.com/gui/file/836b64393be012e3b042f296b47c9496e02318a1579eddf345408e3af635c3fd",
+        "scanned_at": "2026-11-28T18:30:09+00:00"
       },
       {
         "label": "Мод-меню .zip",
