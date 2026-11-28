@@ -45,16 +45,6 @@
     "cover_color": "#474d52",
     "vt_reports": [
       {
-        "label": "Установщик .exe",
-        "filename": "WeMarchAsOne-Trainer-Setup.exe",
-        "sha256": "2a40ea5ea09e312d8f70b18d22ae22ef58105bce70808f3e5319d92b377605b2",
-        "malicious": 24,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/2a40ea5ea09e312d8f70b18d22ae22ef58105bce70808f3e5319d92b377605b2",
-        "scanned_at": "2026-11-27T15:46:03+00:00"
-      },
-      {
         "label": "Русификатор .zip",
         "filename": "WeMarchAsOne-RU-v1.2.zip",
         "sha256": "fa57cf447481f233319493ad1165966cfc87c5f076eef49624fc4e9e92b2b3de",
@@ -127,16 +117,6 @@
     "cover_color": "#39362f",
     "vt_reports": [
       {
-        "label": "Установщик .exe",
-        "filename": "ZombiesArentReal-Trainer-Setup.exe",
-        "sha256": "f8b473dc305a3a485ce68a400e7ec43e788d82756e5d9d79e1d09c8a8b449b78",
-        "malicious": 4,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/f8b473dc305a3a485ce68a400e7ec43e788d82756e5d9d79e1d09c8a8b449b78",
-        "scanned_at": "2026-11-22T15:50:17+00:00"
-      },
-      {
         "label": "Русификатор .zip",
         "filename": "ZombiesArentReal-RU-v1.3.zip",
         "sha256": "48210a6b847068e7bb23caaa3aad11430863ba9c52b3133dc7935ca26cd2cc21",
@@ -199,16 +179,6 @@
     "cover_color": "#443e35",
     "vt_reports": [
       {
-        "label": "Установщик русификатора .exe",
-        "filename": "FrontierTale-RU-Setup.exe",
-        "sha256": "5cb53979e6c9b9356505bfca2dba63562b4c9097d46cb7f13f88c5a0c650e8be",
-        "malicious": 7,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/5cb53979e6c9b9356505bfca2dba63562b4c9097d46cb7f13f88c5a0c650e8be",
-        "scanned_at": "2026-11-28T06:37:29+00:00"
-      },
-      {
         "label": "Русификатор .zip",
         "filename": "FrontierTale-RU-v1.5.zip",
         "sha256": "c3d7736a624b23a49a37b3344cabe2917e4dcc68ae30418e0707b3f01c501222",
@@ -266,26 +236,6 @@
     "cover_cdn_url": "https://images.boosty.to/image/46c534f1-7eab-45e3-9935-647c40087eae",
     "cover_color": "#23272d",
     "vt_reports": [
-      {
-        "label": "Установщик русификатора .exe",
-        "filename": "DeletedWiki-RU-Setup.exe",
-        "sha256": "af8e5b5918df056c82debc5fec2ba9bdfa3387db3c5f7f8b179600d5f56a9160",
-        "malicious": 5,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/af8e5b5918df056c82debc5fec2ba9bdfa3387db3c5f7f8b179600d5f56a9160",
-        "scanned_at": "2026-11-28T15:50:49+00:00"
-      },
-      {
-        "label": "Установщик .exe",
-        "filename": "DeletedWiki-Trainer-Setup.exe",
-        "sha256": "9cfe97ede912010b3eeddce7999b6573a7f47a6fd068920f4600cc796c39c0e4",
-        "malicious": 4,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/9cfe97ede912010b3eeddce7999b6573a7f47a6fd068920f4600cc796c39c0e4",
-        "scanned_at": "2026-11-28T15:52:10+00:00"
-      },
       {
         "label": "Русификатор .zip",
         "filename": "DeletedWiki-RU-v1.0.zip",
@@ -423,16 +373,6 @@
     "cover_color": "#262828",
     "vt_reports": [
       {
-        "label": "Установщик .exe",
-        "filename": "HereComesTheHorde-Trainer-Setup.exe",
-        "sha256": "aca5dd6965245f44d547d3bbc775f497940d6f75c4fe942a6b00ab8bcb15d09b",
-        "malicious": 12,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/aca5dd6965245f44d547d3bbc775f497940d6f75c4fe942a6b00ab8bcb15d09b",
-        "scanned_at": "2026-11-28T15:57:52+00:00"
-      },
-      {
         "label": "Мод-меню .zip",
         "filename": "HereComesTheHorde-Trainer-RU-v1.1.zip",
         "sha256": "422229e63327256ed07002fd7a5624aa3bcc877852e276862799d555df6de940",
@@ -490,16 +430,6 @@
     "cover_cdn_url": "https://images.boosty.to/image/1cc69f12-3eb7-4916-a165-19fbc2b57056",
     "cover_color": "#202846",
     "vt_reports": [
-      {
-        "label": "Установщик .exe",
-        "filename": "BoosterPackHeroes-Trainer-Setup.exe",
-        "sha256": "6946657fdf0ebbc7625faa5a7e683aa1db7ed61efeeae50fcfc801ac50ccd00b",
-        "malicious": 5,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/6946657fdf0ebbc7625faa5a7e683aa1db7ed61efeeae50fcfc801ac50ccd00b",
-        "scanned_at": "2026-11-28T16:00:45+00:00"
-      },
       {
         "label": "Мод-меню .zip",
         "filename": "BoosterPackHeroes-Trainer-RU-v1.0.zip",
@@ -559,16 +489,6 @@
     "cover_color": "#554b33",
     "vt_reports": [
       {
-        "label": "Установщик .exe",
-        "filename": "HowTheyBuiltThePyramids-Trainer-Setup.exe",
-        "sha256": "815163b0405c852eea03bb905d11f3594a60e1d50975fbc813960e131bfbdca9",
-        "malicious": 8,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/815163b0405c852eea03bb905d11f3594a60e1d50975fbc813960e131bfbdca9",
-        "scanned_at": "2026-11-27T15:22:34+00:00"
-      },
-      {
         "label": "Мод-меню .zip",
         "filename": "HowTheyBuiltThePyramids-Trainer-RU-v1.0.zip",
         "sha256": "e978d4b0a3a841793b4cbad529d7c9cb1287503acb461407770197195a1d136c",
@@ -625,16 +545,6 @@
     "cover_cdn_url": "https://images.boosty.to/image/5a893431-56d5-442a-b726-4d56d460f2df",
     "cover_color": "#313628",
     "vt_reports": [
-      {
-        "label": "Установщик .exe",
-        "filename": "OneMoreLawn-Trainer-Setup.exe",
-        "sha256": "c8c9f12a316c92d0e634839a34e34985e32ede4af3dd492105a08a42a420f355",
-        "malicious": 4,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/c8c9f12a316c92d0e634839a34e34985e32ede4af3dd492105a08a42a420f355",
-        "scanned_at": "2026-11-28T16:05:35+00:00"
-      },
       {
         "label": "Мод-меню .zip",
         "filename": "OneMoreLawn-Trainer-RU-v1.0.zip",
@@ -695,16 +605,6 @@
     "cover_color": "#3e3f31",
     "vt_reports": [
       {
-        "label": "Установщик .exe",
-        "filename": "ShredABillion-Trainer-Setup.exe",
-        "sha256": "e3899742873a0d8466a195bfbddf7665cf48913c1f1d3762bad7ddd1a221f6de",
-        "malicious": 3,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/e3899742873a0d8466a195bfbddf7665cf48913c1f1d3762bad7ddd1a221f6de",
-        "scanned_at": "2026-11-28T16:07:42+00:00"
-      },
-      {
         "label": "Мод-меню .zip",
         "filename": "ShredABillion-Trainer-RU-v1.0.zip",
         "sha256": "2c02de08c8a34283b02619d239aafa9c7bef6ab15f061d4b5c22712e332d1906",
@@ -763,16 +663,6 @@
     "cover_cdn_url": "https://images.boosty.to/image/e8697702-fd9d-4690-8020-926620e9e0bc",
     "cover_color": "#503c32",
     "vt_reports": [
-      {
-        "label": "Установщик .exe",
-        "filename": "DiceHoarder-Trainer-Setup.exe",
-        "sha256": "c5d944761e794733cc75fea52d135ebc749856e2ee7823db9cdd1a1e61320d14",
-        "malicious": 5,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/c5d944761e794733cc75fea52d135ebc749856e2ee7823db9cdd1a1e61320d14",
-        "scanned_at": "2026-11-28T16:10:47+00:00"
-      },
       {
         "label": "Мод-меню .zip",
         "filename": "DiceHoarder-Trainer-RU-v1.0.zip",
@@ -833,16 +723,6 @@
     "cover_cdn_url": "https://images.boosty.to/image/f277435c-6fd4-4c30-8046-071a18813b98",
     "cover_color": "#3d3a42",
     "vt_reports": [
-      {
-        "label": "Установщик .exe",
-        "filename": "SkiEO-Trainer-Setup.exe",
-        "sha256": "857a2b7c9922f0b2ed7a1a7a91453fca95a65e2335fec0600da2724403cb2ca2",
-        "malicious": 4,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/857a2b7c9922f0b2ed7a1a7a91453fca95a65e2335fec0600da2724403cb2ca2",
-        "scanned_at": "2026-11-28T16:13:09+00:00"
-      },
       {
         "label": "Мод-меню .zip",
         "filename": "SkiEO-Trainer-RU-v1.0.zip",
@@ -905,26 +785,6 @@
     "cover_cdn_url": "https://images.boosty.to/image/711fa663-835d-4712-8ec5-850c502a8469",
     "cover_color": "#1c2238",
     "vt_reports": [
-      {
-        "label": "Установщик русификатора .exe",
-        "filename": "TheMagusCircle-RU-Setup.exe",
-        "sha256": "2d22bdb557aa7e61870f140b7e1809200de18d8554d244c01e05f4f53d08da05",
-        "malicious": 5,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/2d22bdb557aa7e61870f140b7e1809200de18d8554d244c01e05f4f53d08da05",
-        "scanned_at": "2026-11-28T16:16:27+00:00"
-      },
-      {
-        "label": "Установщик .exe",
-        "filename": "TheMagusCircle-Trainer-Setup.exe",
-        "sha256": "24dd0907442b8e55daea81788c849788c4608313dbdc4e4e49561c5d1b67ffda",
-        "malicious": 4,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/24dd0907442b8e55daea81788c849788c4608313dbdc4e4e49561c5d1b67ffda",
-        "scanned_at": "2026-11-28T16:17:31+00:00"
-      },
       {
         "label": "Русификатор .zip",
         "filename": "TheMagusCircle-RU-v1.0.zip",
@@ -997,16 +857,6 @@
     "ea_badge_pos": "bottom-left",
     "vt_reports": [
       {
-        "label": "Установщик .exe",
-        "filename": "PCStoreTogether-Trainer-Setup.exe",
-        "sha256": "278decdee0e01e547f17536261f349334110b070abbf8d6727dcdcad3278c954",
-        "malicious": 6,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/278decdee0e01e547f17536261f349334110b070abbf8d6727dcdcad3278c954",
-        "scanned_at": "2026-11-28T16:24:05+00:00"
-      },
-      {
         "label": "Мод-меню .zip",
         "filename": "PCStoreTogether-Trainer-RU-v1.0.zip",
         "sha256": "f53907d1a8c59c8c2e41066153a427595b11f3203a9ba6769feaf2670ee3c50c",
@@ -1070,16 +920,6 @@
     "cover_color": "#1e1f23",
     "vt_reports": [
       {
-        "label": "Установщик .exe",
-        "filename": "NoAsteroids-Trainer-Setup.exe",
-        "sha256": "e5d15d33f0cb57be11aacc40b0b43db67294007fff3cbe33c1239eef9c95481a",
-        "malicious": 5,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/e5d15d33f0cb57be11aacc40b0b43db67294007fff3cbe33c1239eef9c95481a",
-        "scanned_at": "2026-11-28T16:26:26+00:00"
-      },
-      {
         "label": "Мод-меню .zip",
         "filename": "NoAsteroids-Trainer-RU-v1.4.zip",
         "sha256": "755a52f8b2559e420cc72febcbab78b52117b77e7053aa01039a82227e72ec61",
@@ -1142,16 +982,6 @@
     "cover_color": "#312831",
     "cover_cdn_url": "https://images.boosty.to/image/ee7b5a86-1bdf-4bb5-9174-b807df5235e5",
     "vt_reports": [
-      {
-        "label": "Установщик .exe",
-        "filename": "Slotbound-Trainer-Setup.exe",
-        "sha256": "10ebc613b51bcf6d8198581d39488e132fe93393cbf12fd3e040975b38f6ecb7",
-        "malicious": 4,
-        "suspicious": 0,
-        "total": 60,
-        "url": "https://www.virustotal.com/gui/file/10ebc613b51bcf6d8198581d39488e132fe93393cbf12fd3e040975b38f6ecb7",
-        "scanned_at": "2026-11-28T16:30:02+00:00"
-      },
       {
         "label": "Мод-меню .zip",
         "filename": "Slotbound-Trainer-RU-v1.0.zip",
@@ -1223,26 +1053,6 @@
     ],
     "early_access_until": "2026-12-04T15:00:00+10:00",
     "vt_reports": [
-      {
-        "label": "Установщик русификатора .exe",
-        "filename": "Rekindled-RU-Setup.exe",
-        "sha256": "66ed3e2c69d992357b9c64f59f48b501b85b24d205252218f0da489983b50993",
-        "malicious": 5,
-        "suspicious": 0,
-        "total": 70,
-        "url": "https://www.virustotal.com/gui/file/66ed3e2c69d992357b9c64f59f48b501b85b24d205252218f0da489983b50993",
-        "scanned_at": "2026-11-27T02:15:28+00:00"
-      },
-      {
-        "label": "Установщик .exe",
-        "filename": "Rekindled-Trainer-Setup.exe",
-        "sha256": "53f9f41429b47c0459607b3e0c0cbc4f866900a105ce64ba04f15d3804125a2f",
-        "malicious": 7,
-        "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/53f9f41429b47c0459607b3e0c0cbc4f866900a105ce64ba04f15d3804125a2f",
-        "scanned_at": "2026-11-28T16:36:32+00:00"
-      },
       {
         "label": "Русификатор .zip",
         "filename": "Rekindled-RU-v1.0.zip",
@@ -1318,16 +1128,6 @@
     "cover_color": "#372921",
     "vt_reports": [
       {
-        "label": "Установщик .exe",
-        "filename": "Reshine-Trainer-Setup.exe",
-        "sha256": "24cb5d874bf49dbf9f641776f9a0566d6dcb0f9df6a2d2f48e757a0f7a993ea3",
-        "malicious": 8,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/24cb5d874bf49dbf9f641776f9a0566d6dcb0f9df6a2d2f48e757a0f7a993ea3",
-        "scanned_at": "2026-11-28T16:40:41+00:00"
-      },
-      {
         "label": "Мод-меню .zip",
         "filename": "Reshine-Trainer-RU-v1.0.zip",
         "sha256": "9cd5b02f769b3fc3d101ab83d25c5e4fed1b9cc63299c150db779b36d7d41f71",
@@ -1398,26 +1198,6 @@
     ],
     "early_access_until": "2026-12-04T20:00:00+10:00",
     "vt_reports": [
-      {
-        "label": "Установщик русификатора .exe",
-        "filename": "HARMA-RU-Setup.exe",
-        "sha256": "3f322f6b4b3db5aec3fc8e8b078d022e5cd0e78cbf8c1074e7780c346b2fbb8a",
-        "malicious": 6,
-        "suspicious": 0,
-        "total": 69,
-        "url": "https://www.virustotal.com/gui/file/3f322f6b4b3db5aec3fc8e8b078d022e5cd0e78cbf8c1074e7780c346b2fbb8a",
-        "scanned_at": "2026-11-27T10:04:31+00:00"
-      },
-      {
-        "label": "Установщик .exe",
-        "filename": "HARMA-Trainer-Setup.exe",
-        "sha256": "f87d9fd3e13b7033a7a35aa3f8963f4680c00bedb2e366313aabaa157633b413",
-        "malicious": 8,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/f87d9fd3e13b7033a7a35aa3f8963f4680c00bedb2e366313aabaa157633b413",
-        "scanned_at": "2026-11-28T16:43:16+00:00"
-      },
       {
         "label": "Русификатор .zip",
         "filename": "HARMA-RU-v1.0.zip",
@@ -1494,16 +1274,6 @@
     "cover_color": "#41423d",
     "vt_reports": [
       {
-        "label": "Установщик .exe",
-        "filename": "Sandustry-Trainer-Setup.exe",
-        "sha256": "e6ce8bc2a4b6adffb83428229d147f1e8b1384a9ed1670b4c3fbe48ef379a2e0",
-        "malicious": 6,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/e6ce8bc2a4b6adffb83428229d147f1e8b1384a9ed1670b4c3fbe48ef379a2e0",
-        "scanned_at": "2026-11-28T16:46:37+00:00"
-      },
-      {
         "label": "Мод-меню .zip",
         "filename": "Sandustry-Trainer-RU-v1.0.zip",
         "sha256": "0f37d2301109dbb6071e71be3c2872664b7cea63a8993720229514a14b01fdaa",
@@ -1569,16 +1339,6 @@
     "cover_cdn_url": "https://images.boosty.to/image/84fbfa5d-b1c5-4c5a-bb73-85e0c7424794",
     "cover_color": "#52402b",
     "vt_reports": [
-      {
-        "label": "Установщик .exe",
-        "filename": "FindTheNeedle-Trainer-Setup.exe",
-        "sha256": "d68614fdcbe0e1d59557cb632f74bb55ec3b883e161316836b6d4d8e2e9b649e",
-        "malicious": 4,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/d68614fdcbe0e1d59557cb632f74bb55ec3b883e161316836b6d4d8e2e9b649e",
-        "scanned_at": "2026-11-28T16:48:54+00:00"
-      },
       {
         "label": "Мод-меню .zip",
         "filename": "FindTheNeedle-Trainer-RU-v1.0.zip",
@@ -1646,16 +1406,6 @@
     "cover_color": "#58432b",
     "vt_reports": [
       {
-        "label": "Установщик .exe",
-        "filename": "CanEmAll-Trainer-Setup.exe",
-        "sha256": "edcc47a7eecba358db631e3697e96d757cf5bbe5dbf071ff65fe61cb2d3de2d8",
-        "malicious": 8,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/edcc47a7eecba358db631e3697e96d757cf5bbe5dbf071ff65fe61cb2d3de2d8",
-        "scanned_at": "2026-11-28T16:52:05+00:00"
-      },
-      {
         "label": "Мод-меню .zip",
         "filename": "CanEmAll-Trainer-RU-v1.0.zip",
         "sha256": "1102d39711bf5717d1010ae712783d6b6cb34e884a67b16ef16f6df0fe30fbda",
@@ -1721,16 +1471,6 @@
     "cover_cdn_url": "https://images.boosty.to/image/4108de0d-7e07-4d8b-9a40-5f9ecae74200",
     "cover_color": "#302d2c",
     "vt_reports": [
-      {
-        "label": "Установщик .exe",
-        "filename": "NeverSortByColor-Trainer-Setup.exe",
-        "sha256": "753a6daa821faca74b583243425fadcaf6a087349b237b6100adf0b9e1eb0f54",
-        "malicious": 6,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/753a6daa821faca74b583243425fadcaf6a087349b237b6100adf0b9e1eb0f54",
-        "scanned_at": "2026-11-28T16:56:12+00:00"
-      },
       {
         "label": "Мод-меню .zip",
         "filename": "NeverSortByColor-Trainer-RU-v1.0.zip",
@@ -1880,16 +1620,6 @@
       "соло"
     ],
     "vt_reports": [
-      {
-        "label": "Установщик .exe",
-        "filename": "Dungeonbound-Trainer-Setup.exe",
-        "sha256": "283972aa0a7a995549e7470012c0f9b933db8d941c175cd134f5697962579d05",
-        "malicious": 4,
-        "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/283972aa0a7a995549e7470012c0f9b933db8d941c175cd134f5697962579d05",
-        "scanned_at": "2026-11-28T15:37:20+00:00"
-      },
       {
         "label": "Мод-меню .zip",
         "filename": "Dungeonbound-Trainer-RU-v1.0.zip",

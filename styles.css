@@ -843,8 +843,41 @@ p, li, dd { text-wrap: pretty; }
 .vt-ok .vt-dot { background: var(--color-ru-text); }
 .vt-warn { border-color: var(--color-accent-edge); }
 .vt-warn .vt-dot { background: var(--color-accent-solid); }
-.vt-alert { border-color: rgba(248, 113, 113, 0.38); }
-.vt-alert .vt-dot { background: #f87171; }
+.vt-why {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+.vt-why[open] {
+  flex: 1 0 100%;
+}
+.vt-why summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  color: var(--color-text-muted);
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+  list-style: none;
+}
+.vt-why summary::-webkit-details-marker { display: none; }
+.vt-why summary:focus-visible {
+  outline: 2px solid var(--color-accent-solid);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+.vt-why[open] summary { color: var(--color-text-secondary); }
+.vt-why p {
+  margin: 6px 0 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-subtle);
+  color: var(--color-text-secondary);
+  line-height: 1.45;
+}
 .game-ext-links a + a::before {
   content: "·";
   margin-inline-end: 10px;
