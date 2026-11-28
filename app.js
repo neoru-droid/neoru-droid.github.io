@@ -49,6 +49,8 @@
         if (heroBox) {
           const heroBtn = heroBox.querySelector(".btn-primary");
           if (heroBtn) heroBtn.textContent = "Скачать бесплатно на Boosty ↗";
+          const eaHint = heroBox.querySelector("[data-ea-cta-hint]");
+          if (eaHint) eaHint.textContent = "Архивы открыты без оплаты.";
           heroBox.querySelectorAll("[data-ea-tg-remind]").forEach((el) => {
             el.removeAttribute("data-ea-tg-remind");
             el.setAttribute("data-open-tg-cta", "1");
@@ -67,7 +69,7 @@
       const clock = node.querySelector(".ea-clock");
       if (clock) {
         clock.textContent = node.classList.contains("ea-inline")
-          ? `Ранний доступ · откроется бесплатно всем через ${formatCountdown(diff)}`
+          ? `Ранний доступ · до открытия ${formatCountdown(diff)}`
           : `Ранний доступ · ${formatCountdown(diff)}`;
       }
     });

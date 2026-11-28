@@ -653,7 +653,7 @@ p, li, dd { text-wrap: pretty; }
   align-items: center;
   justify-content: space-between;
   gap: 10px 16px;
-  padding-block: 16px 14px;
+  padding-block: 10px 10px;
 }
 .breadcrumb {
   display: flex;
@@ -676,9 +676,9 @@ p, li, dd { text-wrap: pretty; }
 .game-hero {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-  gap: 32px;
+  gap: 28px;
   align-items: start;
-  padding-block-end: 36px;
+  padding-block-end: 22px;
 }
 .game-cover-frame {
   border-radius: 6px;
@@ -699,7 +699,7 @@ p, li, dd { text-wrap: pretty; }
 .game-info {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 .game-overline {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -830,6 +830,41 @@ p, li, dd { text-wrap: pretty; }
   border-block-start: 1px solid var(--color-border-subtle);
   font-size: 0.8125rem;
 }
+.vt-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+}
+.vt-label { color: var(--color-text-muted); }
+.vt-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  border-radius: 4px;
+  border: 1px solid var(--color-border-subtle);
+  background: var(--color-bg-surface);
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  line-height: 1.35;
+  transition: border-color 140ms ease-out, color 140ms ease-out, background-color 140ms ease-out;
+}
+.vt-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.vt-ok { border-color: rgba(110, 231, 183, 0.28); }
+.vt-ok .vt-dot { background: var(--color-ru-text); }
+.vt-warn { border-color: var(--color-accent-edge); }
+.vt-warn .vt-dot { background: var(--color-accent-solid); }
+.vt-alert { border-color: rgba(248, 113, 113, 0.38); }
+.vt-alert .vt-dot { background: #f87171; }
 .game-ext-links a + a::before {
   content: "·";
   margin-inline-end: 10px;
@@ -847,6 +882,12 @@ p, li, dd { text-wrap: pretty; }
 .game-section {
   padding-block: 30px;
   border-block-start: 1px solid var(--color-border-subtle);
+}
+.shots-section {
+  padding-block-start: 20px;
+}
+.shots-section .section-head {
+  margin-block-end: 12px;
 }
 .section-head {
   margin: 0 0 18px;
@@ -1392,6 +1433,11 @@ p, li, dd { text-wrap: pretty; }
     border-color: rgba(110, 231, 183, 0.56);
     color: var(--color-text-primary);
   }
+  .vt-link:hover {
+    background: var(--color-bg-elevated);
+    border-color: var(--color-border-strong);
+    color: var(--color-text-primary);
+  }
   .install-tg-note a:hover { color: var(--color-text-primary); }
   .chip:hover, .nav-link:hover, .tab-btn:hover { color: var(--color-text-primary); }
   .card:hover .card-cover { transform: scale(1.02); }
@@ -1512,7 +1558,7 @@ p, li, dd { text-wrap: pretty; }
   .btn:active:not(:disabled), .ea-tg-remind:active:not(:disabled), .chip:active:not(:disabled), .tab-btn:active:not(:disabled) { transform: none; }
 }
 </style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Полка neoru-droid", "item": "https://neoru-droid.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Frontier Tale", "item": "https://neoru-droid.github.io/games/frontier-tale/"}]}, {"@type": "SoftwareApplication", "name": "Frontier Tale - русификатор текста и шрифтов скачать", "applicationCategory": "GameApplication", "operatingSystem": "Windows, Steam Deck", "softwareVersion": "1.5", "description": "Сюжетные диалоги, предметы, рецепты, задания, мини-карта и редактор карт (7 401 строка) под патч 2.2.1.", "image": "https://neoru-droid.github.io/media/frontier-tale.jpg", "url": "https://neoru-droid.github.io/games/frontier-tale/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}, "author": {"@type": "Person", "name": "neoru-droid", "url": "https://neoru-droid.github.io/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как установить русификатор для Frontier Tale?", "acceptedAnswer": {"@type": "Answer", "text": "Скачайте архив со страницы игры на Boosty, распакуйте его и запустите установщик на Windows - он сам определит папку игры в Steam. На Steam Deck и Linux запустите скрипт install-steamdeck.sh из архива."}}, {"@type": "Question", "name": "Сохранится ли прогресс в Frontier Tale?", "acceptedAnswer": {"@type": "Answer", "text": "Да, перевод меняет только файлы текста и шрифтов, игровой прогресс остаётся на месте. Проверено на сборке Steam 2.2.1 (26968919) (Windows, Steam Deck)."}}, {"@type": "Question", "name": "Как удалить русификатор для Frontier Tale и вернуть оригинальные файлы?", "acceptedAnswer": {"@type": "Answer", "text": "Запустите тот же установщик (или скрипт удаления для Steam Deck) и выберите возврат резервной копии, либо выполните проверку целостности файлов игры в Steam."}}]}, {"@type": "VideoObject", "name": "Frontier Tale - видео-демо: Перевод меню, сложности, сюжетных диалогов, инвентаря и редактора карт под патч 2.2.1", "description": "Сюжетные диалоги, предметы, рецепты, задания, мини-карта и редактор карт (7 401 строка) под патч 2.2.1.", "thumbnailUrl": "https://neoru-droid.github.io/media/demos/frontier-tale-poster.webp", "contentUrl": "https://neoru-droid.github.io/media/demos/frontier-tale.mp4", "embedUrl": "https://neoru-droid.github.io/games/frontier-tale/", "uploadDate": "2026-11-28T14:52:12Z", "inLanguage": "ru"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Полка neoru-droid", "item": "https://neoru-droid.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Frontier Tale", "item": "https://neoru-droid.github.io/games/frontier-tale/"}]}, {"@type": "SoftwareApplication", "name": "Frontier Tale - русификатор текста и шрифтов скачать", "applicationCategory": "GameApplication", "operatingSystem": "Windows, Steam Deck", "softwareVersion": "1.5", "description": "Сюжетные диалоги, предметы, рецепты, задания, мини-карта и редактор карт (7 401 строка) под патч 2.2.1.", "image": "https://neoru-droid.github.io/media/frontier-tale.jpg", "url": "https://neoru-droid.github.io/games/frontier-tale/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}, "author": {"@type": "Person", "name": "neoru-droid", "url": "https://neoru-droid.github.io/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как установить русификатор для Frontier Tale?", "acceptedAnswer": {"@type": "Answer", "text": "Скачайте архив со страницы игры на Boosty, распакуйте его и запустите установщик на Windows - он сам определит папку игры в Steam. На Steam Deck и Linux запустите скрипт install-steamdeck.sh из архива."}}, {"@type": "Question", "name": "Сохранится ли прогресс в Frontier Tale?", "acceptedAnswer": {"@type": "Answer", "text": "Да, перевод меняет только файлы текста и шрифтов, игровой прогресс остаётся на месте. Проверено на сборке Steam 2.2.1 (26968919) (Windows, Steam Deck)."}}, {"@type": "Question", "name": "Как удалить русификатор для Frontier Tale и вернуть оригинальные файлы?", "acceptedAnswer": {"@type": "Answer", "text": "Запустите тот же установщик (или скрипт удаления для Steam Deck) и выберите возврат резервной копии, либо выполните проверку целостности файлов игры в Steam."}}]}, {"@type": "VideoObject", "name": "Frontier Tale - видео-демо: Перевод меню, сложности, сюжетных диалогов, инвентаря и редактора карт под патч 2.2.1", "description": "Сюжетные диалоги, предметы, рецепты, задания, мини-карта и редактор карт (7 401 строка) под патч 2.2.1.", "thumbnailUrl": "https://neoru-droid.github.io/media/demos/frontier-tale-poster.webp", "contentUrl": "https://neoru-droid.github.io/media/demos/frontier-tale.mp4", "embedUrl": "https://neoru-droid.github.io/games/frontier-tale/", "uploadDate": "2026-11-28T17:29:52Z", "inLanguage": "ru"}]}</script>
 </head>
 <body class="has-mobile-bar">
   <header class="site-nav"><div class="container site-nav-inner"><a class="brand-link" href="../../"><img class="brand-avatar" src="https://images.boosty.to/image/143f3aac-acd2-4964-abe8-508c11c3589f" data-fallback="../../media/avatar.png" referrerpolicy="no-referrer" alt="neoru-droid" width="34" height="34"><span class="brand-text"><span class="brand-name">neoru-droid</span><span class="brand-tag">переводы, мод-меню и таблицы .CT</span></span></a><nav class="nav-links" aria-label="Навигация сайта"><a class="nav-link" href="../../">Полка игр</a><a class="nav-link" href="../../?type=translation">Русификаторы</a><a class="nav-link" href="#order-game">Заказать игру</a><a class="nav-link" data-track-goal="click_telegram" data-track-slug="frontier-tale" href="https://t.me/neoru_droid" target="_blank" rel="noopener">Telegram ↗</a><a class="nav-link nav-link-accent" data-track-goal="click_boosty" data-track-slug="frontier-tale" href="https://boosty.to/cd_tixo" target="_blank" rel="noopener">Boosty ↗</a></nav></div></header>
@@ -1540,6 +1586,7 @@ p, li, dd { text-wrap: pretty; }
         </div>
         <p class="game-lead">Сюжетные диалоги, предметы, рецепты, задания, мини-карта и редактор карт (7 401 строка) под патч 2.2.1.</p>
         <div class="game-cta-box"><div class="game-cta-row"><a id="hero-boosty-cta" class="btn btn-primary btn-lg" data-track-goal="click_boosty" data-track-slug="frontier-tale" href="https://boosty.to/cd_tixo/posts/486ebb53-422d-4023-9da7-b1fdbc0b2a7f" target="_blank" rel="noopener">Скачать бесплатно на Boosty ↗</a><a class="btn btn-shelf btn-lg" data-track-goal="click_github" data-track-slug="frontier-tale" href="https://github.com/neoru-droid/frontier-tale-ru/releases/latest" target="_blank" rel="noopener">Релизы на GitHub ↗</a></div><a class="ea-tg-remind" data-open-tg-cta="1" data-track-goal="click_telegram" data-track-slug="frontier-tale" href="https://t.me/neoru_droid" target="_blank" rel="noopener"><svg class="tg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.2 4.3c.3-1.2-.8-2.2-2-1.7L2.8 9.1c-1.2.5-1.1 2.2.1 2.5l4.4 1.3 1.7 5.2c.3 1 1.6 1.3 2.3.5l2.4-2.5 4.4 3.2c.9.7 2.2.2 2.4-.9l2.7-14.1zm-3.9 3.4-7.6 6.8-.5 2.7-1.1-3.5 9.2-6z"/></svg><span class="tg-pill-label">Патчи и новые игры в Telegram&nbsp;↗</span></a><p class="cta-hint">Архивы открыты без оплаты. Если сборка помогла - можно <a class="inline-jump-link" data-track-goal="click_boosty" data-track-slug="frontier-tale" href="https://boosty.to/cd_tixo" target="_blank" rel="noopener">поддержать проект донатом или подпиской на Boosty&nbsp;↗</a>.</p></div>
+        <div class="vt-strip" aria-label="Отчёты VirusTotal"><span class="vt-label">VirusTotal:</span><a class="vt-link vt-alert" href="https://www.virustotal.com/gui/file/5cb53979e6c9b9356505bfca2dba63562b4c9097d46cb7f13f88c5a0c650e8be" target="_blank" rel="noopener" title="Установщик русификатора .exe: FrontierTale-RU-Setup.exe"><span class="vt-dot" aria-hidden="true"></span>Установщик русификатора .exe · 7/68</a><a class="vt-link vt-alert" href="https://www.virustotal.com/gui/file/c3d7736a624b23a49a37b3344cabe2917e4dcc68ae30418e0707b3f01c501222" target="_blank" rel="noopener" title="Русификатор .zip: FrontierTale-RU-v1.5.zip"><span class="vt-dot" aria-hidden="true"></span>Русификатор .zip · 5/66</a></div>
         <div class="game-ext-links"><a data-track-goal="click_github" data-track-slug="frontier-tale" href="https://github.com/neoru-droid/frontier-tale-ru" target="_blank" rel="noopener">Исходный код на GitHub</a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3840837132" target="_blank" rel="noopener">Руководство в Steam</a><a href="https://www.playground.ru/frontier_tale/file/frontier_tale_rusifikator_teksta_dlya_vseh_versij_igry-1891317" target="_blank" rel="noopener">PlayGround (русификатор)</a><a data-track-goal="click_telegram" data-track-slug="frontier-tale" href="https://t.me/neoru_droid" target="_blank" rel="noopener">Анонсы патчей в Telegram</a></div>
       </div>
     </section>
@@ -1625,6 +1672,8 @@ p, li, dd { text-wrap: pretty; }
         if (heroBox) {
           const heroBtn = heroBox.querySelector(".btn-primary");
           if (heroBtn) heroBtn.textContent = "Скачать бесплатно на Boosty ↗";
+          const eaHint = heroBox.querySelector("[data-ea-cta-hint]");
+          if (eaHint) eaHint.textContent = "Архивы открыты без оплаты.";
           heroBox.querySelectorAll("[data-ea-tg-remind]").forEach((el) => {
             el.removeAttribute("data-ea-tg-remind");
             el.setAttribute("data-open-tg-cta", "1");
@@ -1643,7 +1692,7 @@ p, li, dd { text-wrap: pretty; }
       const clock = node.querySelector(".ea-clock");
       if (clock) {
         clock.textContent = node.classList.contains("ea-inline")
-          ? `Ранний доступ · откроется бесплатно всем через ${formatCountdown(diff)}`
+          ? `Ранний доступ · до открытия ${formatCountdown(diff)}`
           : `Ранний доступ · ${formatCountdown(diff)}`;
       }
     });
