@@ -39,7 +39,7 @@
             freeAlt.href = coverLink.getAttribute("href") || "#";
             freeAlt.textContent = "Кадры и детали";
           }
-          const btn = card.querySelector(".btn-primary");
+          const btn = card.querySelector(".btn-ea-accent, .btn-primary");
           if (btn) {
             btn.className = "btn btn-shelf";
             btn.innerHTML = '<span class="btn-free-dot" aria-hidden="true"></span>Бесплатно на Boosty <span class="btn-shelf-arrow" aria-hidden="true">↗</span>';
@@ -157,12 +157,36 @@
     io.observe(heroCta);
   }
 
-  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const reducedMotion = Boolean(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  if (reducedMotion) {
     document.querySelectorAll(".demo-video").forEach((video) => {
       video.pause();
       video.controls = true;
     });
   }
+
+  // Hero media switcher (Видео-демо <-> Обложка)
+  document.querySelectorAll(".hero-media").forEach((stage) => {
+    const mTabs = Array.from(stage.querySelectorAll("[data-media-tab]"));
+    const mPanels = Array.from(stage.querySelectorAll("[data-media-panel]"));
+    if (!mTabs.length || !mPanels.length) return;
+    mTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const key = tab.dataset.mediaTab;
+        mTabs.forEach((t) => t.setAttribute("aria-selected", String(t === tab)));
+        mPanels.forEach((p) => { p.hidden = p.dataset.mediaPanel !== key; });
+        const vid = stage.querySelector("video");
+        if (vid) {
+          if (key === "cover") {
+            vid.pause();
+          } else if (!reducedMotion && typeof vid.play === "function") {
+            const p = vid.play();
+            if (p && typeof p.catch === "function") p.catch(() => {});
+          }
+        }
+      });
+    });
+  });
 
   // Home shelf search, filters, URL sync & keyboard shortcut
   const grid = document.getElementById("games-grid");
@@ -239,10 +263,8 @@
   function renderCard(game, idx) {
     const unlockMs = game.early_access_until ? Date.parse(game.early_access_until) : NaN;
     const isEarly = Number.isFinite(unlockMs) && unlockMs > Date.now();
-    const pos = game.ea_badge_pos;
-    const posCls = pos === "top-right" || pos === "bottom-left" || pos === "bottom-right" ? ` ea-badge--${pos}` : "";
-    const eaBadge = isEarly
-      ? `<div class="ea-badge${posCls}" data-ea-until="${escapeHtml(String(unlockMs))}"><span class="ea-dot" aria-hidden="true"></span><span class="ea-clock">Ранний доступ · ${formatCountdown(unlockMs - Date.now())}</span></div>`
+    const eaPill = isEarly
+      ? `<span class="ea-pill" data-ea-until="${escapeHtml(String(unlockMs))}"><span class="ea-dot" aria-hidden="true"></span><span class="ea-clock">Ранний доступ · ${formatCountdown(unlockMs - Date.now())}</span></span>`
       : "";
     const boostyHref = cleanUrl(game.boosty_url);
     const pageHref = `games/${encodeURIComponent(game.slug)}/`;
@@ -260,11 +282,14 @@
     const extAnchor = cleanGh
       ? `<a class="card-ext-link" ${ghTrack} href="${cleanGh}" target="_blank" rel="noopener">GitHub</a>`
       : (pgUrl ? `<a class="card-ext-link" href="${pgUrl}" target="_blank" rel="noopener">PlayGround</a>` : "");
-    const eaSecondBtn = freeHref
-      ? `<a class="btn btn-shelf" data-ea-free-btn="1"${freeTrack} href="${freeHref}" target="_blank" rel="noopener">${freeLabel}</a>`
+    const eaBoostyBtn = `<a class="btn btn-ea-accent" ${boostyTrack} href="${escapeHtml(boostyHref)}" target="_blank" rel="noopener">Мод-меню · 120 ₽ ↗</a>`;
+    const eaFreeBtn = freeHref
+      ? (game.has_translation
+        ? `<a class="btn btn-free-accent" data-ea-free-btn="1"${freeTrack} href="${freeHref}" target="_blank" rel="noopener"><span class="btn-free-dot" aria-hidden="true"></span>${freeLabel}</a>`
+        : `<a class="btn btn-shelf" data-ea-free-btn="1"${freeTrack} href="${freeHref}" target="_blank" rel="noopener">${freeLabel}</a>`)
       : `<a class="btn btn-secondary" href="${pageHref}">Кадры и детали</a>`;
     const ctaBtns = isEarly
-      ? `<a class="btn btn-primary" ${boostyTrack} href="${escapeHtml(boostyHref)}" target="_blank" rel="noopener">Мод-меню · 120 ₽ ↗</a>` + eaSecondBtn
+      ? (game.has_translation && freeHref ? eaFreeBtn + eaBoostyBtn : eaBoostyBtn + eaFreeBtn)
       : `<a class="btn btn-shelf" ${boostyTrack} href="${escapeHtml(boostyHref)}" target="_blank" rel="noopener"><span class="btn-free-dot" aria-hidden="true"></span>Бесплатно на Boosty <span class="btn-shelf-arrow" aria-hidden="true">↗</span></a>` +
         `<a class="btn btn-secondary" href="${pageHref}">Кадры и детали</a>`;
     const linksItems = isEarly
@@ -276,14 +301,15 @@
     const fbAttr = game.cover_cdn_url ? ` data-fallback="${localWebp}"` : "";
     const loadAttr = idx < 3 ? ' fetchpriority="high"' : (idx >= 6 ? ' loading="lazy" decoding="async"' : "");
     const bgStyle = game.cover_color ? ` style="background:${escapeHtml(game.cover_color)}"` : "";
+    const escTitle = escapeHtml(game.title);
 
     return '<' + 'article class="card">' +
-      `<a class="card-cover-link" href="${pageHref}"${bgStyle}>${eaBadge}` +
-      `<img class="card-cover" src="${imgSrc}"${fbAttr} referrerpolicy="no-referrer" alt="${escapeHtml(game.title)}" width="680" height="382"${loadAttr}>` +
+      `<a class="card-cover-link" href="${pageHref}" aria-label="${escTitle}"${bgStyle}>` +
+      `<img class="card-cover" src="${imgSrc}"${fbAttr} referrerpolicy="no-referrer" alt="" width="680" height="382"${loadAttr}>` +
       `</a>` +
-      `<div class="card-head"><h2 class="card-title"><a class="card-title-link" href="${pageHref}" title="${escapeHtml(game.title)}">${escapeHtml(game.title)}</a></h2>` +
+      `<div class="card-head"><h3 class="card-title"><a class="card-title-link" href="${pageHref}" title="${escTitle}">${escTitle}</a></h3>` +
       `<span class="card-ver">v${escapeHtml(game.version)} · ${escapeHtml(formatPlatforms(game))}</span></div>` +
-      `<div class="card-kit">${escapeHtml(formatKit(game))}</div>` +
+      `<div class="card-meta-row">${eaPill}<span class="card-kit">${escapeHtml(formatKit(game))}</span></div>` +
       `<p class="card-summary">${escapeHtml(game.summary)}</p>` +
       `<div class="card-cta-bar">${ctaBtns}</div>` +
       `<div class="card-links">${linksItems}</div>` +
