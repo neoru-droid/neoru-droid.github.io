@@ -1,16 +1,4 @@
 (function () {
-  function escapeHtml(text) {
-    return String(text)
-      .replaceAll("&", "&amp;")
-      .replaceAll("<", "&lt;")
-      .replaceAll(">", "&gt;")
-      .replaceAll('"', "&quot;");
-  }
-
-  function cleanUrl(rawUrl) {
-    return String(rawUrl || "").split("?")[0].trim();
-  }
-
   function formatCountdown(msLeft) {
     const totalSec = Math.max(0, Math.floor(msLeft / 1000));
     const hrs = String(Math.floor(totalSec / 3600)).padStart(2, "0");
@@ -102,7 +90,7 @@
   }
 
   // Per-game page interactions: platform tabs, screenshot lightbox, mobile sticky CTA
-  const tabList = document.querySelector("[role='tablist']");
+  const tabList = document.querySelector(".tab-list[role='tablist']");
   if (tabList) {
     const tabs = Array.from(tabList.querySelectorAll("[role='tab']"));
     const panels = Array.from(document.querySelectorAll("[role='tabpanel']"));
@@ -197,6 +185,18 @@
       });
     });
   });
+
+  function escapeHtml(text) {
+    return String(text)
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;");
+  }
+
+  function cleanUrl(rawUrl) {
+    return String(rawUrl || "").split("?")[0].trim();
+  }
 
   // Home shelf search, filters, URL sync & keyboard shortcut
   const grid = document.getElementById("games-grid");
