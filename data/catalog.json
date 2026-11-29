@@ -1652,5 +1652,109 @@
         "scanned_at": "2026-11-28T15:38:53+00:00"
       }
     ]
+  },
+  {
+    "slug": "gta-6",
+    "title": "Grand Theft Auto VI",
+    "appid": "gta-6-recomp",
+    "track": "track2",
+    "pinned": true,
+    "owned_on_steam": false,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": true,
+    "version": "1.0",
+    "steam_build": "1.0.2.1 (VIctory / Kelvaroq)",
+    "menu_hotkey": "F4 / Insert",
+    "gamepad_hotkey": "RB + Влево",
+    "early_access_until": "2026-12-13T10:00:00+10:00",
+    "ea_badge_pos": "top-right",
+    "platforms": {
+      "windows": true,
+      "steamdeck": false,
+      "macos": false
+    },
+    "summary": "Спавнер 12 авто, телепорт по метке на карте и 6 районам, погода, NoClip, геймпад Xbox/XInput и деньги для GTA VI (VIctory / Kelvaroq) + .CT и сейв.",
+    "features": [
+      "Спавнер 12 реальных моделей GTA VI: Tempesta, Cheetah Classic, Emerus, Dominator, Banshee, Kamacho, Carbon RS, Sanchez, Buzzard, Rhino, Riot и Seashark",
+      "Телепорт к метке на карте (Alt+6) и в 6 районов Леониды с безопасной посадкой на землю, 3 закладки и полёт NoClip",
+      "Геймпад Xbox / XInput (и экспериментально DualSense / DS4): вызов RB+Влево, вкладки LB/RB, блокировка ввода игры и полёт NoClip на стиках",
+      "Бессмертие, броня, выносливость, розыск 0-6 звёзд, 9 режимов погоды, скорость времени 0.5x-5x, деньги (+HUD после траты/сейва) и патроны 999+",
+      "Таблица GTA6_VIctory_RU_v1.0.CT (5 строк) и стартовое сохранение после пролога ($40 000 и 999 патронов) для VIctory-NVIDIA и Kelvaroq"
+    ],
+    "install_steps": [
+      "Распакуйте GTA6-ModMenu-RU-v1.0.zip в любую папку (GTA6-ModMenu-RU.exe и GTA6Bridge.dll должны лежать рядом).",
+      "Запустите Grand Theft Auto VI через VIctory-NVIDIA или Kelvaroq и загрузите игровой мир.",
+      "Запустите GTA6-ModMenu-RU.exe. Открыть / скрыть меню: F4, Insert или RB+Влево на геймпаде; быстрые клавиши Alt+1..6.",
+      "Таблица .CT: откройте GTA6_VIctory_RU_v1.0.CT в Cheat Engine 7.4+, выберите процесс игры и включайте строки по одной (без Ctrl+A)."
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/3125814a-d16f-400d-b965-01db6f48d97b",
+    "github_url": "",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "cover_cdn_url": "https://images.boosty.to/image/cc9f5589-69d1-4377-b1ba-01de0417b7a4",
+    "cover_color": "#1a1420",
+    "pg_cards": [
+      {
+        "id": "1894845",
+        "kind": "ct",
+        "url": "https://www.playground.ru/gta_6/cheat/grand_theft_auto_6_tablitsa_dlya_cheat_engine_bessmertie_vynoslivost_bez_politsii_patrony_dengi-1894845"
+      },
+      {
+        "id": "1894846",
+        "kind": "save",
+        "url": "https://www.playground.ru/gta_6/cheat/grand_theft_auto_6_sohranenie_posle_prologa_40_000_i_999_patronov-1894846"
+      }
+    ],
+    "keywords": [
+      "gta 6",
+      "gta vi",
+      "гта 6",
+      "гта ви",
+      "grand theft auto 6",
+      "victory",
+      "kelvaroq",
+      "спавнер авто",
+      "телепорт",
+      "noclip",
+      "геймпад",
+      "мод-меню",
+      "трейнер",
+      "cheat engine",
+      "сохранение"
+    ],
+    "vt_reports": [
+      {
+        "label": "Мод-меню .zip",
+        "filename": "GTA6-ModMenu-RU-v1.0.zip",
+        "sha256": "ffb649f940b62e724da7bcab66127b7dfced0b790d61ec1be7c030e2e61f093d",
+        "malicious": 5,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/ffb649f940b62e724da7bcab66127b7dfced0b790d61ec1be7c030e2e61f093d",
+        "scanned_at": "2026-11-29T12:11:49+00:00"
+      },
+      {
+        "label": "Таблица .CT",
+        "filename": "GTA6_VIctory_RU_v1.0.CT",
+        "sha256": "4bebe7c17bc52dec6179d6eeb3fe5fe4bb17bbb9360aa4af1d244610fbea3fc9",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/4bebe7c17bc52dec6179d6eeb3fe5fe4bb17bbb9360aa4af1d244610fbea3fc9",
+        "scanned_at": "2026-11-29T11:09:24+00:00"
+      },
+      {
+        "label": "Сохранение .zip",
+        "filename": "GTA6-VIctory-Save-RU-v1.0.zip",
+        "sha256": "e7deae24d490ecdf68ff1accf1d0523814d444995bb0e74928205b0cb0f4b54e",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/e7deae24d490ecdf68ff1accf1d0523814d444995bb0e74928205b0cb0f4b54e",
+        "scanned_at": "2026-11-29T12:16:00+00:00"
+      }
+    ]
   }
 ]
