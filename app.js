@@ -67,7 +67,7 @@
       const clock = node.querySelector(".ea-clock");
       if (clock) {
         clock.textContent = node.classList.contains("ea-inline")
-          ? `Ранний доступ · до открытия ${formatCountdown(diff)}`
+          ? `Ранний доступ · до открытия ${formatCardCountdown(diff)}`
           : `Ранний доступ · ${formatCardCountdown(diff)}`;
       }
     });
