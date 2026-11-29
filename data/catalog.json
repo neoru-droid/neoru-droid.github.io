@@ -317,12 +317,13 @@
       {
         "label": "Сборка 2-в-1 .zip",
         "filename": "Playrooms-Full-RU-v1.0.zip",
-        "sha256": "c2d209d4e797a71114fc94f0fbb0844c5a9613ff74ba0dc1239c9b388a87280d",
-        "malicious": 9,
+        "sha256": "add4d8282d5a1881a0f85eeb0d16492b695dbb26bbf6f54d95e93c3d6f7e875f",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/c2d209d4e797a71114fc94f0fbb0844c5a9613ff74ba0dc1239c9b388a87280d",
-        "scanned_at": "2026-11-28T15:56:43+00:00"
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/add4d8282d5a1881a0f85eeb0d16492b695dbb26bbf6f54d95e93c3d6f7e875f",
+        "scanned_at": "2026-11-29T02:12:29+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -375,12 +376,13 @@
       {
         "label": "Мод-меню .zip",
         "filename": "HereComesTheHorde-Trainer-RU-v1.1.zip",
-        "sha256": "422229e63327256ed07002fd7a5624aa3bcc877852e276862799d555df6de940",
-        "malicious": 9,
+        "sha256": "3239b8905a0cfab17a7d50639dc512e444af7f660728f004cdf5913820827b48",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/422229e63327256ed07002fd7a5624aa3bcc877852e276862799d555df6de940",
-        "scanned_at": "2026-11-28T15:58:53+00:00"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/3239b8905a0cfab17a7d50639dc512e444af7f660728f004cdf5913820827b48",
+        "scanned_at": "2026-11-29T02:19:46+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -1064,12 +1066,13 @@
       {
         "label": "Сборка 2-в-1 .zip",
         "filename": "Rekindled-Full-RU-v1.0.zip",
-        "sha256": "b9f68dc0d08a18c39c64ac2eaa001d0682156aac8d3e8bf02d612cf4b2872646",
-        "malicious": 8,
+        "sha256": "338dc68885dd9513d6a3a97a65cdfc925fdde9ec8373d33764800d04123e56b3",
+        "malicious": 1,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/b9f68dc0d08a18c39c64ac2eaa001d0682156aac8d3e8bf02d612cf4b2872646",
-        "scanned_at": "2026-11-28T16:38:55+00:00"
+        "url": "https://www.virustotal.com/gui/file/338dc68885dd9513d6a3a97a65cdfc925fdde9ec8373d33764800d04123e56b3",
+        "scanned_at": "2026-11-29T02:14:02+00:00",
+        "severity": "warning"
       }
     ]
   },
@@ -1209,12 +1212,13 @@
       {
         "label": "Сборка 2-в-1 .zip",
         "filename": "HARMA-Full-RU-v1.0.zip",
-        "sha256": "f588b137ee67b63477ee14b065b2eab6626b11761e98b15dbf2e2b20e345e792",
-        "malicious": 8,
+        "sha256": "8891ce814073832239134ecbec8267d542350df26093e63430b116e279034264",
+        "malicious": 2,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/f588b137ee67b63477ee14b065b2eab6626b11761e98b15dbf2e2b20e345e792",
-        "scanned_at": "2026-11-28T16:44:55+00:00"
+        "url": "https://www.virustotal.com/gui/file/8891ce814073832239134ecbec8267d542350df26093e63430b116e279034264",
+        "scanned_at": "2026-11-29T02:20:36+00:00",
+        "severity": "warning"
       }
     ]
   },
