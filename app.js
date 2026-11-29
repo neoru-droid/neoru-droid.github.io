@@ -19,6 +19,16 @@
     return `${hrs}:${mins}:${secs}`;
   }
 
+  function formatCardCountdown(msLeft) {
+    const totalSec = Math.max(0, Math.floor(msLeft / 1000));
+    if (totalSec >= 86400) {
+      const days = Math.floor(totalSec / 86400);
+      const hrs = Math.floor((totalSec % 86400) / 3600);
+      return `${days} дн ${hrs} ч`;
+    }
+    return formatCountdown(msLeft);
+  }
+
   function tickEarlyAccessTimers() {
     const timers = document.querySelectorAll("[data-ea-until]");
     if (!timers.length) return;
@@ -70,7 +80,7 @@
       if (clock) {
         clock.textContent = node.classList.contains("ea-inline")
           ? `Ранний доступ · до открытия ${formatCountdown(diff)}`
-          : `Ранний доступ · ${formatCountdown(diff)}`;
+          : `Ранний доступ · ${formatCardCountdown(diff)}`;
       }
     });
   }
@@ -264,7 +274,7 @@
     const unlockMs = game.early_access_until ? Date.parse(game.early_access_until) : NaN;
     const isEarly = Number.isFinite(unlockMs) && unlockMs > Date.now();
     const eaPill = isEarly
-      ? `<span class="ea-pill" data-ea-until="${escapeHtml(String(unlockMs))}"><span class="ea-dot" aria-hidden="true"></span><span class="ea-clock">Ранний доступ · ${formatCountdown(unlockMs - Date.now())}</span></span>`
+      ? `<span class="ea-pill" data-ea-until="${escapeHtml(String(unlockMs))}"><span class="ea-dot" aria-hidden="true"></span><span class="ea-clock">Ранний доступ · ${formatCardCountdown(unlockMs - Date.now())}</span></span>`
       : "";
     const boostyHref = cleanUrl(game.boosty_url);
     const pageHref = `games/${encodeURIComponent(game.slug)}/`;
