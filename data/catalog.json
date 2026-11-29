@@ -879,7 +879,6 @@
     "has_ct": true,
     "version": "1.4",
     "steam_build": "1.0.9-2f2401a4d (26982903)",
-    "early_access_until": "2026-11-29T10:00:00+10:00",
     "platforms": {
       "windows": true,
       "steamdeck": true,
