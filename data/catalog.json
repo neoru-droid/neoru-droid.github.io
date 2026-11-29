@@ -55,14 +55,14 @@
         "scanned_at": "2026-11-28T15:41:51+00:00"
       },
       {
-        "label": "Сборка 2-в-1 .zip",
+        "label": "Полное издание 2-в-1 v1.2",
         "filename": "WeMarchAsOne-Full-RU-v1.2.zip",
-        "sha256": "f396a673a75733fdd380c50939eb9ac83c6e4840f8361ffae85651afe09a9868",
-        "malicious": 6,
+        "sha256": "cd435c12cc9f102d7076f2715e89201d97019a78f369aa17ba9908e2faf115c5",
+        "malicious": 3,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/f396a673a75733fdd380c50939eb9ac83c6e4840f8361ffae85651afe09a9868",
-        "scanned_at": "2026-11-28T15:43:28+00:00"
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/cd435c12cc9f102d7076f2715e89201d97019a78f369aa17ba9908e2faf115c5",
+        "scanned_at": "2026-11-29T04:52:05+00:00"
       }
     ]
   },
@@ -127,14 +127,14 @@
         "scanned_at": "2026-11-28T15:45:14+00:00"
       },
       {
-        "label": "Сборка 2-в-1 .zip",
+        "label": "Полное издание 2-в-1 v1.3",
         "filename": "ZombiesArentReal-Full-RU-v1.3.zip",
-        "sha256": "7f63053230983d5910cb62becdea0d79000ed061e73f52b8237f7cf4fccff51f",
-        "malicious": 7,
+        "sha256": "445addca31beec305bd874c4063f37ed137b6da5e195f8219214b03a37b31689",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/7f63053230983d5910cb62becdea0d79000ed061e73f52b8237f7cf4fccff51f",
-        "scanned_at": "2026-11-28T15:47:12+00:00"
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/445addca31beec305bd874c4063f37ed137b6da5e195f8219214b03a37b31689",
+        "scanned_at": "2026-11-29T04:31:08+00:00"
       }
     ]
   },
@@ -179,14 +179,14 @@
     "cover_color": "#443e35",
     "vt_reports": [
       {
-        "label": "Русификатор .zip",
+        "label": "Русификатор v1.5",
         "filename": "FrontierTale-RU-v1.5.zip",
-        "sha256": "c3d7736a624b23a49a37b3344cabe2917e4dcc68ae30418e0707b3f01c501222",
-        "malicious": 5,
+        "sha256": "ccf377f40a223ee430a22cedf3d91498a52fd53f2245ff5dd6c59d282f29d73d",
+        "malicious": 2,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/c3d7736a624b23a49a37b3344cabe2917e4dcc68ae30418e0707b3f01c501222",
-        "scanned_at": "2026-11-28T15:48:37+00:00"
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/ccf377f40a223ee430a22cedf3d91498a52fd53f2245ff5dd6c59d282f29d73d",
+        "scanned_at": "2026-11-29T04:09:42+00:00"
       }
     ]
   },
@@ -247,14 +247,14 @@
         "scanned_at": "2026-11-28T15:53:31+00:00"
       },
       {
-        "label": "Сборка 2-в-1 .zip",
+        "label": "Полное издание 2-в-1 v1.0",
         "filename": "DeletedWiki-Full-RU-v1.0.zip",
-        "sha256": "e7be5b36daf55221131cf0fa083ef675a32f6f16cc42c242d4be6eb99e8f3117",
-        "malicious": 6,
+        "sha256": "fe1138ec2839fc382ed13d6d67a138a2e1a75279d05d80fc6a70a5eb0cab4846",
+        "malicious": 3,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/e7be5b36daf55221131cf0fa083ef675a32f6f16cc42c242d4be6eb99e8f3117",
-        "scanned_at": "2026-11-28T15:54:33+00:00"
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/fe1138ec2839fc382ed13d6d67a138a2e1a75279d05d80fc6a70a5eb0cab4846",
+        "scanned_at": "2026-11-29T04:03:44+00:00"
       }
     ]
   },
@@ -798,14 +798,24 @@
         "scanned_at": "2026-11-28T16:19:48+00:00"
       },
       {
-        "label": "Сборка 2-в-1 .zip",
+        "label": "Полное издание 2-в-1 v1.0",
         "filename": "TheMagusCircle-Full-RU-v1.0.zip",
-        "sha256": "4e18b9e786770407bff2b8768c364ed52044ef1e08b4c83cdecbcc983fcc8c77",
-        "malicious": 6,
+        "sha256": "cda2614f679d8e7c5face2894951c067f18be9bfed7e997e1c7a6340036324aa",
+        "malicious": 2,
         "suspicious": 0,
         "total": 66,
-        "url": "https://www.virustotal.com/gui/file/4e18b9e786770407bff2b8768c364ed52044ef1e08b4c83cdecbcc983fcc8c77",
-        "scanned_at": "2026-11-28T16:22:45+00:00"
+        "url": "https://www.virustotal.com/gui/file/cda2614f679d8e7c5face2894951c067f18be9bfed7e997e1c7a6340036324aa",
+        "scanned_at": "2026-11-29T04:53:21+00:00"
+      },
+      {
+        "label": "Мод-меню v1.0",
+        "filename": "TheMagusCircle-Trainer-RU-v1.0.zip",
+        "sha256": "3e51d9ebeff74da2ff4c3951e719b25e753df9906430387bd29909cd04041388",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/3e51d9ebeff74da2ff4c3951e719b25e753df9906430387bd29909cd04041388",
+        "scanned_at": "2026-11-29T04:54:44+00:00"
       }
     ]
   },
