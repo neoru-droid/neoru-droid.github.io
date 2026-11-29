@@ -188,6 +188,9 @@
         "url": "https://www.virustotal.com/gui/file/ccf377f40a223ee430a22cedf3d91498a52fd53f2245ff5dd6c59d282f29d73d",
         "scanned_at": "2026-11-29T04:09:42+00:00"
       }
+    ],
+    "waived_gaps": [
+      "no_zog"
     ]
   },
   {
@@ -817,6 +820,9 @@
         "url": "https://www.virustotal.com/gui/file/3e51d9ebeff74da2ff4c3951e719b25e753df9906430387bd29909cd04041388",
         "scanned_at": "2026-11-29T04:54:44+00:00"
       }
+    ],
+    "waived_gaps": [
+      "no_steam_guide"
     ]
   },
   {
@@ -1084,6 +1090,9 @@
         "scanned_at": "2026-11-29T02:14:02+00:00",
         "severity": "warning"
       }
+    ],
+    "waived_gaps": [
+      "no_steam_guide"
     ]
   },
   {
