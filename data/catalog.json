@@ -502,6 +502,26 @@
         "total": 63,
         "url": "https://www.virustotal.com/gui/file/e978d4b0a3a841793b4cbad529d7c9cb1287503acb461407770197195a1d136c",
         "scanned_at": "2026-11-28T16:03:17+00:00"
+      },
+      {
+        "label": "Чит-мод v2.0 (без .exe)",
+        "filename": "HowTheyBuiltThePyramids-CheatMod-RU-v2.0.zip",
+        "sha256": "762a6527314075d71883e7c41ca5161d72165a9fc891c19a0e31ad303992dfe6",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/762a6527314075d71883e7c41ca5161d72165a9fc891c19a0e31ad303992dfe6",
+        "scanned_at": "2026-11-30T16:08:31+00:00"
+      },
+      {
+        "label": "Мод-меню .zip",
+        "filename": "HowTheyBuiltThePyramids-Trainer-RU-v2.0.zip",
+        "sha256": "0de6a6514013085256f003125ab0217a81c48a102a4f5613368e39a72c0310b4",
+        "malicious": 5,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/0de6a6514013085256f003125ab0217a81c48a102a4f5613368e39a72c0310b4",
+        "scanned_at": "2026-11-30T16:10:38+00:00"
       }
     ]
   },
@@ -1566,6 +1586,7 @@
       "Таблица AmINima_RU_v1.1.CT (5 базовых строк под v1.0.8) и коллекционное сохранение (224 сюжетных слова и галерея 11 из 11 концовок)"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323",
+    "boosty_free_url": "https://boosty.to/cd_tixo/posts/a1055e8c-2501-454c-81c1-c549c58d1aab",
     "github_url": "https://github.com/neoru-droid/am-i-nima-ru",
     "mod_github_url": "https://github.com/neoru-droid/am-i-nima-mod-ru",
     "steam_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847378430",
@@ -1891,6 +1912,7 @@
       "12 печатей (+100/+1K золота, Замок и Армия бессмертны, Враги 1 ОЗ, Урон x3, Реролл 0, Торговец, x1..x6), таблица .CT и стартовый сейв"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a",
+    "boosty_free_url": "https://boosty.to/cd_tixo/posts/413f64d6-a5fd-4f2e-bba7-c50b3781a453",
     "github_url": "https://github.com/neoru-droid/9-kings-mod-ru",
     "steam_guide_url": "",
     "zog_url": "",

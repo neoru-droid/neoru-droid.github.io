@@ -89,17 +89,34 @@
     });
   }
 
+  function bindTablist(tabs, activate) {
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener("click", () => activate(tab));
+      tab.addEventListener("keydown", (e) => {
+        const key = e.key;
+        if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(key)) return;
+        e.preventDefault();
+        const nextIdx = key === "Home" ? 0 : key === "End" ? tabs.length - 1 : (idx + (key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length;
+        const next = tabs[nextIdx];
+        activate(next);
+        if (typeof next.focus === "function") next.focus();
+      });
+    });
+  }
+
   // Per-game page interactions: platform tabs, screenshot lightbox, mobile sticky CTA
   const tabList = document.querySelector(".tab-list[role='tablist']");
   if (tabList) {
     const tabs = Array.from(tabList.querySelectorAll("[role='tab']"));
     const panels = Array.from(document.querySelectorAll("[role='tabpanel']"));
-    tabs.forEach((tab) => {
-      tab.addEventListener("click", () => {
-        const targetId = tab.getAttribute("aria-controls");
-        tabs.forEach((t) => t.setAttribute("aria-selected", String(t === tab)));
-        panels.forEach((p) => { p.hidden = p.id !== targetId; });
+    bindTablist(tabs, (tab) => {
+      const targetId = tab.getAttribute("aria-controls");
+      tabs.forEach((t) => {
+        const active = t === tab;
+        t.setAttribute("aria-selected", String(active));
+        t.setAttribute("tabindex", active ? "0" : "-1");
       });
+      panels.forEach((p) => { p.hidden = p.id !== targetId; });
     });
   }
 
@@ -163,26 +180,34 @@
     });
   }
 
-  // Hero media switcher (Видео-демо <-> Обложка)
+  // Hero media switcher (1 или несколько видео-демо <-> Обложка)
   document.querySelectorAll(".hero-media").forEach((stage) => {
     const mTabs = Array.from(stage.querySelectorAll("[data-media-tab]"));
     const mPanels = Array.from(stage.querySelectorAll("[data-media-panel]"));
     if (!mTabs.length || !mPanels.length) return;
-    mTabs.forEach((tab) => {
-      tab.addEventListener("click", () => {
-        const key = tab.dataset.mediaTab;
-        mTabs.forEach((t) => t.setAttribute("aria-selected", String(t === tab)));
-        mPanels.forEach((p) => { p.hidden = p.dataset.mediaPanel !== key; });
-        const vid = stage.querySelector("video");
-        if (vid) {
-          if (key === "cover") {
-            vid.pause();
-          } else if (!reducedMotion && typeof vid.play === "function") {
-            const p = vid.play();
-            if (p && typeof p.catch === "function") p.catch(() => {});
-          }
+    const badgeEl = stage.querySelector(".demo-badge");
+    const capEl = stage.querySelector(".demo-caption");
+    bindTablist(mTabs, (tab) => {
+      const key = tab.dataset.mediaTab;
+      mTabs.forEach((t) => {
+        const active = t === tab;
+        t.setAttribute("aria-selected", String(active));
+        t.setAttribute("tabindex", active ? "0" : "-1");
+      });
+      mPanels.forEach((p) => {
+        const isTarget = p.dataset.mediaPanel === key;
+        p.hidden = !isTarget;
+        const vid = p.querySelector && p.querySelector("video");
+        if (!vid) return;
+        if (!isTarget) {
+          vid.pause();
+        } else if (!reducedMotion && typeof vid.play === "function") {
+          const pr = vid.play();
+          if (pr && typeof pr.catch === "function") pr.catch(() => {});
         }
       });
+      if (badgeEl && tab.dataset.badge) badgeEl.textContent = tab.dataset.badge;
+      if (capEl && tab.dataset.caption) capEl.textContent = tab.dataset.caption;
     });
   });
 
@@ -279,28 +304,30 @@
     const boostyHref = cleanUrl(game.boosty_url);
     const pageHref = `games/${encodeURIComponent(game.slug)}/`;
     const cleanGh = escapeHtml(String(game.github_url || "").trim().replace(/\/$/, ""));
+    const freeBoosty = escapeHtml(cleanUrl(game.boosty_free_url || ""));
     const pgCard = (game.pg_cards || []).find((c) => c && c.kind === "ct" && c.url) || (game.pg_cards || []).find((c) => c && c.url);
     const pgUrl = pgCard ? escapeHtml(String(pgCard.url).trim()) : "";
-    const freeHref = cleanGh ? `${cleanGh}/releases/latest` : pgUrl;
+    const freeHref = freeBoosty || (cleanGh ? `${cleanGh}/releases/latest` : pgUrl);
     const freeLabel = game.has_translation
       ? "Русификатор · бесплатно ↗"
-      : (game.has_ct ? ".CT и сейв · бесплатно ↗" : "Сохранение · бесплатно ↗");
+      : (game.boosty_free_label && freeBoosty ? escapeHtml(String(game.boosty_free_label).trim()) : (game.has_ct ? ".CT и сейв · бесплатно ↗" : "Сохранение · бесплатно ↗"));
     const slugAttr = escapeHtml(game.slug);
-    const boostyTrack = `data-track-goal="click_boosty" data-track-slug="${slugAttr}"`;
+    const boostyEaTrack = `data-track-goal="click_boosty" data-track-slug="${slugAttr}" data-track-tier="ea"`;
+    const boostyFreeTrack = `data-track-goal="click_boosty" data-track-slug="${slugAttr}" data-track-tier="free"`;
     const ghTrack = `data-track-goal="click_github" data-track-slug="${slugAttr}"`;
-    const freeTrack = cleanGh ? ` ${ghTrack}` : "";
+    const freeTrack = freeBoosty ? ` ${boostyFreeTrack}` : (cleanGh ? ` ${ghTrack}` : "");
     const extAnchor = cleanGh
       ? `<a class="card-ext-link" ${ghTrack} href="${cleanGh}" target="_blank" rel="noopener">GitHub</a>`
       : (pgUrl ? `<a class="card-ext-link" href="${pgUrl}" target="_blank" rel="noopener">PlayGround</a>` : "");
-    const eaBoostyBtn = `<a class="btn btn-ea-accent" ${boostyTrack} href="${escapeHtml(boostyHref)}" target="_blank" rel="noopener">Мод-меню · 120 ₽ ↗</a>`;
+    const eaBoostyBtn = `<a class="btn btn-ea-accent" ${boostyEaTrack} href="${escapeHtml(boostyHref)}" target="_blank" rel="noopener">Мод-меню · 120 ₽/мес ↗</a>`;
     const eaFreeBtn = freeHref
       ? (game.has_translation
         ? `<a class="btn btn-free-accent" data-ea-free-btn="1"${freeTrack} href="${freeHref}" target="_blank" rel="noopener"><span class="btn-free-dot" aria-hidden="true"></span>${freeLabel}</a>`
         : `<a class="btn btn-shelf" data-ea-free-btn="1"${freeTrack} href="${freeHref}" target="_blank" rel="noopener">${freeLabel}</a>`)
       : `<a class="btn btn-secondary" href="${pageHref}">Кадры и детали</a>`;
     const ctaBtns = isEarly
-      ? (game.has_translation && freeHref ? eaFreeBtn + eaBoostyBtn : eaBoostyBtn + eaFreeBtn)
-      : `<a class="btn btn-shelf" ${boostyTrack} href="${escapeHtml(boostyHref)}" target="_blank" rel="noopener"><span class="btn-free-dot" aria-hidden="true"></span>Бесплатно на Boosty <span class="btn-shelf-arrow" aria-hidden="true">↗</span></a>` +
+      ? eaBoostyBtn + eaFreeBtn
+      : `<a class="btn btn-shelf" ${boostyFreeTrack} href="${escapeHtml(boostyHref)}" target="_blank" rel="noopener"><span class="btn-free-dot" aria-hidden="true"></span>Бесплатно на Boosty <span class="btn-shelf-arrow" aria-hidden="true">↗</span></a>` +
         `<a class="btn btn-secondary" href="${pageHref}">Кадры и детали</a>`;
     const linksItems = isEarly
       ? `<a class="card-detail-link" href="${pageHref}">Кадры и детали</a>${extAnchor}`
