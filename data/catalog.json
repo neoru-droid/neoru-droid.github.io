@@ -1675,14 +1675,14 @@
       "steamdeck": false,
       "macos": false
     },
-    "summary": "Спавнер 16 стволов, 18 авто, телепорт, геймпад, .CT v1.2, сейв 34% и русский лаунчер VIctory + менеджер сохранений для GTA VI.",
+    "summary": "Спавнер 16 стволов, 18 авто, телепорт к метке, геймпад (на русском, без инжектора, VIctory / Kelvaroq), .CT v1.2, сейв 34% и лаунчер v1.1.",
     "features": [
       "Оружие и редактор: выдача 16 стволов с обвесами и кнопка всего арсенала (11 калибров), настройка урона (1x-100x), темпа, нулевой отдачи, разброса, без перезарядки и «Сброс»",
       "Спавнер 18 моделей транспорта: P-996 Lazer, Shamal, Cargobob, Airgator, Thrax, Infernus Classic + 12 машин из v1.0, неуязвимость и ремонт авто",
       "Телепорт к метке на карте (Alt+6) и в 6 районов Леониды с безопасной посадкой на землю, 3 закладки и полёт NoClip",
       "Геймпад Xbox / XInput (и экспериментально DualSense / DS4): вызов RB+Влево, вкладки LB/RB, блокировка ввода игры и полёт NoClip на стиках",
       "Объединённое бессмертие (здоровье и броня), розыск 0-6 звёзд, 9 режимов погоды, пост-прологовый банк, таблица .CT v1.2 и два сохранения (пролог и 34% за Джейсона и Лусию)",
-      "Русский лаунчер VIctory-NVIDIA (0 .exe, VT 0/64): 3 пресета (Макс. FPS, Баланс, Картинка), DLSS, FrameGen (DLSS / FSR 3 / 4), мышь и запуск с мод-меню",
+      "Русский лаунчер VIctory-NVIDIA v1.1 (0 .exe, VT 0/65): 3 пресета, DLSS/FrameGen, мышь и автозапуск любого трейнера или инжектора с задержкой",
       "Компоненты VIctory в один клик: установка NVIDIA DLSS, AMD FSR 3, DirectX 12 для Windows 10 и MFG Unlocker для RTX 20/30, прогрев и очистка кэша шейдеров",
       "Менеджер сохранений VIctory: названия миссий из слотов SARC, установка .zip/папки с автобэкапом, восстановление копий и кнопка «Сделать первым»"
     ],
@@ -1692,7 +1692,7 @@
       "Запустите GTA6-ModMenu-RU.exe. Открыть / скрыть меню: F4, Insert или RB+Влево на геймпаде; быстрые клавиши Alt+1..6.",
       "Таблица .CT: откройте GTA6_VIctory_RU_v1.2.CT в Cheat Engine 7.4+, выберите процесс игры и включайте строки по одной (без Ctrl+A).",
       "Сохранение 34%: скопируйте папку SARC0015~f3ad35e1a05a7da0 в папку сохранений VIctory (точный путь и резервная копия указаны в README_RU.txt внутри архива).",
-      "Лаунчер VIctory-NVIDIA (опционально): распакуйте GTA6-Victory-Launcher-RU-v1.0.zip и запустите GTA6-Victory-Launcher-RU.bat для настройки графики, установки DLSS/FSR/D3D12 и управления сохранениями SARC."
+      "Лаунчер VIctory-NVIDIA v1.1 (опционально): распакуйте GTA6-Victory-Launcher-RU-v1.1.zip и запустите GTA6-Victory-Launcher-RU.bat для графики, DLSS/FSR/D3D12, сейвов SARC и автозапуска трейнера."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/3125814a-d16f-400d-b965-01db6f48d97b",
     "github_url": "",
@@ -1775,14 +1775,14 @@
         "scanned_at": "2026-11-29T15:53:56+00:00"
       },
       {
-        "label": "Лаунчер VIctory v1.0 .zip",
-        "filename": "GTA6-Victory-Launcher-RU-v1.0.zip",
-        "sha256": "8add12aee117af6385c4148e8c7ca6edd0c29505198b54d61e02246fa07ccb1f",
+        "label": "Лаунчер VIctory v1.1 .zip",
+        "filename": "GTA6-Victory-Launcher-RU-v1.1.zip",
+        "sha256": "e5688da5ee696035818068dde0556f9f7501f5a31ac511153d6cbb84b8223cfa",
         "malicious": 0,
         "suspicious": 0,
-        "total": 64,
-        "url": "https://www.virustotal.com/gui/file/8add12aee117af6385c4148e8c7ca6edd0c29505198b54d61e02246fa07ccb1f",
-        "scanned_at": "2026-11-29T23:31:50+00:00"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/e5688da5ee696035818068dde0556f9f7501f5a31ac511153d6cbb84b8223cfa",
+        "scanned_at": "2026-11-30T00:06:14+00:00"
       }
     ]
   }
