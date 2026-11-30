@@ -914,6 +914,11 @@
     "zog_url": "",
     "pg_cards": [
       {
+        "id": "1895105",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/no_asteroids/cheat/no_asteroids_chit_mod_na_kislorod_dzhetpak_tryum_bur_drony_apgrejdy_i_kredity-1895105"
+      },
+      {
         "id": "1894088",
         "kind": "ct",
         "url": "https://www.playground.ru/no_asteroids/cheat/no_asteroids_tablitsa_dlya_cheat_engine_kredity_kislorod_dzhetpak_tryum_skorost_zaryady_i_sloty-1894088"
@@ -945,6 +950,17 @@
         "total": 67,
         "url": "https://www.virustotal.com/gui/file/dc9b36978047e3a678fc2da7023c727177cd72cdd68d59113bd00985eed9af90",
         "scanned_at": "2026-11-30T07:36:30+00:00"
+      },
+      {
+        "label": "Чит-мод v1.5 (без .exe)",
+        "filename": "NoAsteroids-CheatMod-RU-v1.5.zip",
+        "sha256": "2f7ebf383b05ffd9db04adb24ed6f9e92fb528c25860517f5a720371d0e076a1",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/2f7ebf383b05ffd9db04adb24ed6f9e92fb528c25860517f5a720371d0e076a1",
+        "scanned_at": "2026-11-30T14:24:56+00:00",
+        "severity": "ok"
       },
       {
         "label": "Таблица .CT v1.5",
