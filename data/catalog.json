@@ -455,24 +455,29 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.0",
+    "version": "2.0",
     "steam_build": "0.43.0 (26807962)",
     "platforms": {
       "windows": true,
       "steamdeck": true,
       "macos": false
     },
-    "summary": "Лагерь 10 уровня со старта, запас монет, кирпичей и глины, быстрый бег, лёгкая переноска блоков и защита от жары.",
+    "summary": "Скрижаль Зодчего v2.0: достройка ярусов, Золотой кирпич, казна, золото, ушабти, сушка x25, конвейеры x4, экипировка торговца и телепорты.",
     "features": [
-      "Монеты +1 000 / +10 000 и прокачка всех 5 веток лагеря до 10 уровня",
-      "Запас кирпичей и глины, отключение жары и обмороков",
-      "Быстрый бег x1.9, высокий прыжок и лёгкая переноска"
+      "Достройка текущего яруса, призыв Золотого кирпича, казна +10 000, золотые слитки +50 и лагерь 10 уровня",
+      "Сушка форм x25, турбо-конвейеры x4, турбо-ушабти, +5 золотых ушабти и обновление рынка",
+      "Защита от жары, бег x1.9, лёгкая переноска, экипировка торговца, телепорты, 3 пресета и бэкап сейва"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a",
     "github_url": "https://github.com/neoru-droid/how-they-built-the-pyramids-mod-ru",
     "steam_guide_url": "",
     "zog_url": "",
     "pg_cards": [
+      {
+        "id": "1895130",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/how_they_built_the_pyramids/cheat/how_they_built_the_pyramids_chit_mod_skrizhal_zodchego_na_yarusy_zolotoj_kirpich_kaznu_ushabti_sushku_i_teleport-1895130"
+      },
       {
         "id": "1893513",
         "kind": "save",
@@ -493,16 +498,6 @@
     "cover_cdn_url": "https://images.boosty.to/image/a455e175-7be3-4e12-a684-04a67e0f0487",
     "cover_color": "#554b33",
     "vt_reports": [
-      {
-        "label": "Мод-меню .zip",
-        "filename": "HowTheyBuiltThePyramids-Trainer-RU-v1.0.zip",
-        "sha256": "e978d4b0a3a841793b4cbad529d7c9cb1287503acb461407770197195a1d136c",
-        "malicious": 1,
-        "suspicious": 0,
-        "total": 63,
-        "url": "https://www.virustotal.com/gui/file/e978d4b0a3a841793b4cbad529d7c9cb1287503acb461407770197195a1d136c",
-        "scanned_at": "2026-11-28T16:03:17+00:00"
-      },
       {
         "label": "Чит-мод v2.0 (без .exe)",
         "filename": "HowTheyBuiltThePyramids-CheatMod-RU-v2.0.zip",
