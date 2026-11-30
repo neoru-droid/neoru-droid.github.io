@@ -1565,7 +1565,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.6",
+    "version": "1.7",
     "steam_build": "1.0.8 (27021442)",
     "early_access_until": "2026-12-05T16:30:00+10:00",
     "ea_badge_pos": "top-right",
@@ -1618,14 +1618,14 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.6",
-        "filename": "AmINima-RU-v1.6.zip",
-        "sha256": "7fa4988796f25d25a0e72af51c07f81077d5f73fed6bdfaa10e45afd08695104",
+        "label": "Русификатор v1.7",
+        "filename": "AmINima-RU-v1.7.zip",
+        "sha256": "9f758a6079b0d18f213e4dfa8a6b870a286a9594a9c02968872b167b30e4aad3",
         "malicious": 1,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/7fa4988796f25d25a0e72af51c07f81077d5f73fed6bdfaa10e45afd08695104",
-        "scanned_at": "2026-11-30T16:33:35+00:00"
+        "url": "https://www.virustotal.com/gui/file/9f758a6079b0d18f213e4dfa8a6b870a286a9594a9c02968872b167b30e4aad3",
+        "scanned_at": "2026-11-30T21:54:40+00:00"
       },
       {
         "label": "Мод-меню v1.1",
@@ -1978,5 +1978,97 @@
     ],
     "cover_cdn_url": "https://images.boosty.to/image/0e532034-48c2-41d5-a9b3-90c1cc1fdf4b",
     "cover_color": "#1f1d1d"
+  },
+  {
+    "slug": "transport-fever-3",
+    "title": "Transport Fever 3",
+    "appid": "3493540",
+    "track": "track2",
+    "owned_on_steam": false,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": false,
+    "version": "1.0",
+    "steam_build": "26643808",
+    "ea_tier": "flagship",
+    "early_access_until": "2026-12-31T10:00:00+10:00",
+    "ea_badge_pos": "top-left",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": true
+    },
+    "summary": "Нативный Lua-пакет «Пульт диспетчера» + «Конструктор карты» + «Все эпохи (1850-2050)» (0 .exe, Windows / Steam Deck / macOS) и таблица .CT (5 скриптов).",
+    "features": [
+      "«Пульт диспетчера» (нативный Lua + React): казна (+1/+10/+100 млн, +1 млрд, займы, бесплатная стройка), парк x1..x5 с тихим ходом 0 дБ и кабиной в 1 клик",
+      "2-й режим «Конструктор карты на лету»: основание нового города прямо под камерой в текущем сейве, рост городов, маркетинг 100%, заводы x1..x10, апгрейд и автосвязка",
+      "Эпоха и небо (1850-2050, стоп-календарь, x1..x16, закат, 5 закладок камеры, 3 пресета, мини-HUD), автономный мод «Все эпохи» и таблица .CT (5 AOB-скриптов)"
+    ],
+    "install_steps": [
+      "Нативные моды (Windows / Steam Deck / Linux / macOS): распакуй папки neoru_tf3_dispatcher_1 и neoru_tf3_all_eras_1 из TransportFever3-Trainer-RU-v1.0.zip в папку mods игры (<папка Transport Fever 3>/mods/release/ или пользовательскую папку mods).",
+      "В главном меню игры открой «Загрузить игру» (или «Новая игра») -> шестерёнка у сохранения -> «Добавить модификации» и отметь нужные модули.",
+      "В игре нажми кнопку «Пульт» в левом верхнем углу (закрытие по ESC). Для удаления сначала сними галочки в «Добавить модификации», пересохрани мир и удали папки.",
+      "Таблица .CT: открой TransportFever3_RU_v1.0.CT в Cheat Engine 7.5+, выбери процесс TransportFever3.exe (игра снята с паузы) и отмечай нужные строки по одной."
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a",
+    "boosty_free_url": "https://boosty.to/cd_tixo/posts/66a24f35-468c-4463-a101-c706669d0dee",
+    "github_url": "https://github.com/neoru-droid/transport-fever-3-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "pg_cards": [
+      {
+        "id": "1895216",
+        "kind": "ct",
+        "url": "https://www.playground.ru/transport_fever_3/cheat/transport_fever_3_tablitsa_dlya_cheat_engine_balans_10_mln_zamorozka_trat_kazna_50_mln_skorost_x8_stop_data-1895216"
+      }
+    ],
+    "keywords": [
+      "транспорт фивер 3",
+      "transport fever 3",
+      "tf3",
+      "пульт диспетчера",
+      "конструктор карты",
+      "все эпохи",
+      "поезда",
+      "симулятор",
+      "экономическая стратегия",
+      "steam deck",
+      "macos"
+    ],
+    "vt_reports": [
+      {
+        "label": "Мод-меню «Пульт диспетчера» + «Все эпохи» (.zip)",
+        "filename": "TransportFever3-Trainer-RU-v1.0.zip",
+        "sha256": "4ce44497c7217cb31331bebf69ee40aec5fd07591c90649bb34736b991384afc",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/4ce44497c7217cb31331bebf69ee40aec5fd07591c90649bb34736b991384afc",
+        "scanned_at": "2026-11-30T20:38:44+00:00"
+      },
+      {
+        "label": "Таблица Cheat Engine (.zip)",
+        "filename": "TransportFever3-CheatTable-RU-v1.0.zip",
+        "sha256": "ad6343c7f4fff0412c2b23fa2f4ea8a84023fc50bffd38ff9c7f305a84682c95",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/ad6343c7f4fff0412c2b23fa2f4ea8a84023fc50bffd38ff9c7f305a84682c95",
+        "scanned_at": "2026-11-30T20:39:28+00:00"
+      },
+      {
+        "label": "Таблица Cheat Engine (.CT)",
+        "filename": "TransportFever3_RU_v1.0.CT",
+        "sha256": "d01dd81d80578fc5291570f6eabd1dc801818cee5cbb288ec1fcaf07f59d9f45",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 59,
+        "url": "https://www.virustotal.com/gui/file/d01dd81d80578fc5291570f6eabd1dc801818cee5cbb288ec1fcaf07f59d9f45",
+        "scanned_at": "2026-11-30T20:39:53+00:00"
+      }
+    ],
+    "cover_cdn_url": "https://images.boosty.to/image/83135899-71a5-4b10-afb9-f2530f780781",
+    "cover_color": "#2b2f2e"
   }
 ]
