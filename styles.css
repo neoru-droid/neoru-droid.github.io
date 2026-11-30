@@ -797,18 +797,19 @@ p, li, dd { text-wrap: pretty; }
   padding-block: 28px;
   border-block-start: 1px solid var(--color-border-subtle);
 }
-.order-compact {
+.game-section.order-compact {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 14px 24px;
+  margin-block-start: 24px;
   padding: 18px 20px;
   border-radius: 10px;
   background: var(--color-bg-surface);
   border: 1px solid var(--color-border-subtle);
 }
-.order-compact-tg {
+.game-section.order-compact-tg {
   border-inline-start: 3px solid rgba(110, 231, 183, 0.55);
 }
 .order-compact-copy {
@@ -1116,9 +1117,9 @@ p, li, dd { text-wrap: pretty; }
 }
 .install-tg-note {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px 8px;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: 10px;
   margin: 14px 0 0;
   padding: 10px 12px;
   border-radius: 8px;
@@ -1127,6 +1128,12 @@ p, li, dd { text-wrap: pretty; }
   font-size: 0.84375rem;
   line-height: 1.45;
   color: var(--color-text-secondary);
+}
+.install-tg-note .tg-icon {
+  margin-block-start: 3px;
+}
+.install-tg-note > span {
+  min-width: 0;
 }
 .install-tg-note a {
   display: inline-flex;

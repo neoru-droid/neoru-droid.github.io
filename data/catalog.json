@@ -1534,7 +1534,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.5",
+    "version": "1.6",
     "steam_build": "1.0.8 (27021442)",
     "early_access_until": "2026-12-05T16:30:00+10:00",
     "ea_badge_pos": "top-right",
@@ -1586,14 +1586,14 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.5",
-        "filename": "AmINima-RU-v1.5.zip",
-        "sha256": "29bfa21bc06c4255daba4918b534f76915cb6890e9020527ca94e7aee1ae1a96",
+        "label": "Русификатор v1.6",
+        "filename": "AmINima-RU-v1.6.zip",
+        "sha256": "57e23b8d4b5f40958644f6029e978dd9e404dbbc3d23d645cb88a6ad0cd92711",
         "malicious": 1,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/29bfa21bc06c4255daba4918b534f76915cb6890e9020527ca94e7aee1ae1a96",
-        "scanned_at": "2026-11-30T07:55:09+00:00"
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/57e23b8d4b5f40958644f6029e978dd9e404dbbc3d23d645cb88a6ad0cd92711",
+        "scanned_at": "2026-11-30T11:18:46+00:00"
       },
       {
         "label": "Мод-меню v1.1",
