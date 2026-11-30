@@ -47,19 +47,23 @@
         if (heroBox) {
           const heroBtn = heroBox.querySelector(".btn-primary");
           if (heroBtn) heroBtn.textContent = "Скачать бесплатно на Boosty ↗";
+          const valNote = heroBox.querySelector(".ea-value-note");
+          if (valNote) valNote.remove();
+          heroBox.querySelectorAll("[data-ea-free-btn]").forEach((el) => el.remove());
           const eaHint = heroBox.querySelector("[data-ea-cta-hint]");
           if (eaHint) eaHint.textContent = "Архивы открыты без оплаты.";
           heroBox.querySelectorAll("[data-ea-tg-remind]").forEach((el) => {
             el.removeAttribute("data-ea-tg-remind");
             el.setAttribute("data-open-tg-cta", "1");
             const nextText = el.getAttribute("data-open-label") || "Патчи и новые игры в Telegram ↗";
-            const lbl = el.querySelector(".tg-pill-label");
-            if (lbl) {
-              lbl.textContent = nextText;
-            } else {
-              el.textContent = nextText;
-            }
+            (el.querySelector(".tg-pill-label") || el).textContent = nextText;
           });
+          const mobBar = document.getElementById("mobile-cta-bar");
+          if (mobBar) {
+            const mobBtn = mobBar.querySelector(".btn-primary");
+            if (mobBtn) mobBtn.textContent = "Бесплатно на Boosty ↗";
+            mobBar.querySelectorAll("[data-ea-free-btn]").forEach((el) => el.remove());
+          }
         }
         node.remove();
         return;
@@ -319,7 +323,10 @@
     const extAnchor = cleanGh
       ? `<a class="card-ext-link" ${ghTrack} href="${cleanGh}" target="_blank" rel="noopener">GitHub</a>`
       : (pgUrl ? `<a class="card-ext-link" href="${pgUrl}" target="_blank" rel="noopener">PlayGround</a>` : "");
-    const eaBoostyBtn = `<a class="btn btn-ea-accent" ${boostyEaTrack} href="${escapeHtml(boostyHref)}" target="_blank" rel="noopener">Мод-меню · 120 ₽/мес ↗</a>`;
+    const eaBtnLabel = String(game.ea_tier || "").trim().toLowerCase() === "flagship"
+      ? "Мод-меню · 290 ₽/мес ↗"
+      : "Мод-меню · 120 ₽/мес ↗";
+    const eaBoostyBtn = `<a class="btn btn-ea-accent" ${boostyEaTrack} href="${escapeHtml(boostyHref)}" target="_blank" rel="noopener">${eaBtnLabel}</a>`;
     const eaFreeBtn = freeHref
       ? (game.has_translation
         ? `<a class="btn btn-free-accent" data-ea-free-btn="1"${freeTrack} href="${freeHref}" target="_blank" rel="noopener"><span class="btn-free-dot" aria-hidden="true"></span>${freeLabel}</a>`

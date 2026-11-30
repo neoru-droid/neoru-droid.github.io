@@ -265,6 +265,7 @@ p, li, dd { text-wrap: pretty; }
   z-index: 20;
   background: rgba(19, 19, 18, 0.94);
   backdrop-filter: blur(10px);
+  border-block-start: 1px solid var(--color-border-subtle);
   border-block-end: 1px solid var(--color-border-subtle);
 }
 .toolbar-inner {
@@ -402,7 +403,7 @@ p, li, dd { text-wrap: pretty; }
 /* Compact Editorial Home Hero & Unboxed Game Poster Shelf */
 .main-content { padding-block: 16px 20px; }
 .home-hero {
-  margin-block-end: 18px;
+  margin-block: 14px;
   padding: 18px 22px;
   border-radius: 12px;
   background: radial-gradient(ellipse 68% 140% at 6% 0%, rgba(229, 162, 60, 0.11), transparent 62%), var(--color-bg-surface);
@@ -1060,7 +1061,7 @@ p, li, dd { text-wrap: pretty; }
 }
 .media-switcher {
   display: inline-flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   gap: 2px;
   padding: 2px;
@@ -1068,7 +1069,11 @@ p, li, dd { text-wrap: pretty; }
   background: var(--color-bg-surface);
   border: 1px solid var(--color-border-subtle);
   max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
 }
+.media-switcher::-webkit-scrollbar { display: none; }
 .media-tab {
   min-height: 30px;
   padding: 4px 10px;
@@ -2032,10 +2037,11 @@ p, li, dd { text-wrap: pretty; }
   .nav-link-accent { padding: 5px 10px; }
   .toolbar { position: static; backdrop-filter: none; background: var(--color-bg-canvas); }
   .toolbar-inner { padding-block: 8px; gap: 8px; }
-  .home-hero { padding: 14px 16px; }
+  .home-hero { margin-block: 10px; padding: 14px 16px; }
   .home-hero-actions { width: 100%; }
   .home-hero-actions > .btn { flex: 1 1 auto; }
   .game-hero { padding: 12px; gap: 16px; }
+  .media-tab { padding: 4px 8px; font-size: 0.75rem; }
   .filter-row-wrap {
     width: 100%;
     overflow: hidden;
