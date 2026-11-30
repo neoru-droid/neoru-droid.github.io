@@ -1270,6 +1270,16 @@ p, li, dd { text-wrap: pretty; }
 }
 
 /* Optional In-Game Demo Showcase (.mp4/.webm/.webp/.gif) */
+.demos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.demos-grid .demo-showcase {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
 .demo-showcase {
   margin: 0 0 20px;
   padding: 4px;
@@ -1940,7 +1950,7 @@ p, li, dd { text-wrap: pretty; }
 }
 
 @media (max-width: 640px) {
-  .games-grid, .shots-grid, .related-grid { grid-template-columns: 1fr; }
+  .games-grid, .shots-grid, .demos-grid, .related-grid { grid-template-columns: 1fr; }
   .games-grid { gap: 28px; }
   .card {
     display: flex;

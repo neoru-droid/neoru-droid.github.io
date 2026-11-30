@@ -895,18 +895,18 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.4",
-    "steam_build": "1.0.9-2f2401a4d (26982903)",
+    "version": "1.5",
+    "steam_build": "1.0.11-a9a4948cf (27015344)",
     "platforms": {
       "windows": true,
       "steamdeck": true,
       "macos": true
     },
-    "summary": "Бортовой терминал SX-19 на 13 функций, таблица .CT на 10 скриптов (автопоиск процесса) и стартовое сохранение на 1 100 000 ₵.",
+    "summary": "Бортовой терминал SX-19 (14 функций, дроны и апгрейды), таблица .CT на 10 скриптов и стартовое сохранение rev: 7 на 1 100 000 ₵.",
     "features": [
-      "Кислород O2, джетпак H2O2, безлимитный трюм, заряды и спецсредства, скорость 1x-3x и телепорт к челноку",
-      "Мощность бура 1x-5x, все 8 инструментов, 6 слотов орудий, тяговый луч и полные навыки скафандра под 1.0.9 (рюкзак 17)",
-      "Единый комплект v1.4 под 1.0.9: мод-меню с защитой от отката при патчах, .CT (быстрый автопоиск) и стартовое сохранение на 1 100 000 ₵"
+      "Кислород O2, джетпак H2O2, безлимитный трюм, заряды и спецсредства, скорость 1x-3x и телепорт к челноку (Q/E не крутят крен)",
+      "Мощность бура 1x-5x, все 8 инструментов, 6 слотов орудий, тяговый луч, навыки скафандра + новая карточка «Дроны и апгрейды» (4 дрона и макс. улучшения)",
+      "Комплект v1.5 под 1.0.11: мод-меню SX-19, таблица .CT (10 скриптов с быстрым автопоиском) и стартовое сохранение rev: 7 на 1 100 000 ₵"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea",
     "github_url": "https://github.com/neoru-droid/no-asteroids-mod-ru",
@@ -937,14 +937,34 @@
     "cover_color": "#1e1f23",
     "vt_reports": [
       {
-        "label": "Мод-меню .zip",
-        "filename": "NoAsteroids-Trainer-RU-v1.4.zip",
-        "sha256": "755a52f8b2559e420cc72febcbab78b52117b77e7053aa01039a82227e72ec61",
-        "malicious": 2,
+        "label": "Мод-меню v1.5",
+        "filename": "NoAsteroids-Trainer-RU-v1.5.zip",
+        "sha256": "dc9b36978047e3a678fc2da7023c727177cd72cdd68d59113bd00985eed9af90",
+        "malicious": 1,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/755a52f8b2559e420cc72febcbab78b52117b77e7053aa01039a82227e72ec61",
-        "scanned_at": "2026-11-28T16:27:43+00:00"
+        "url": "https://www.virustotal.com/gui/file/dc9b36978047e3a678fc2da7023c727177cd72cdd68d59113bd00985eed9af90",
+        "scanned_at": "2026-11-30T07:36:30+00:00"
+      },
+      {
+        "label": "Таблица .CT v1.5",
+        "filename": "NoAsteroids-CheatTable-RU-v1.5.zip",
+        "sha256": "dbe148b5850310ad484a9540497d212ead2173746e7b7d6da188773a0ba623ab",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/dbe148b5850310ad484a9540497d212ead2173746e7b7d6da188773a0ba623ab",
+        "scanned_at": "2026-11-30T07:36:30+00:00"
+      },
+      {
+        "label": "Сохранение v1.5",
+        "filename": "NoAsteroids-Save-RU-v1.5.zip",
+        "sha256": "84b6983935ef22844a6f63b3601f4fe7a70444df6270680da15ccf13d950ca8b",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/84b6983935ef22844a6f63b3601f4fe7a70444df6270680da15ccf13d950ca8b",
+        "scanned_at": "2026-11-30T07:36:30+00:00"
       }
     ]
   },
@@ -1676,32 +1696,36 @@
       "steamdeck": false,
       "macos": false
     },
-    "summary": "50 авто в 7 категориях, 24 ствола с пресетами, Slow-Mo 0.25x, 16 погод, 12 районов с откатом, геймпад, лаунчер VIctory v1.1, .CT v1.2 и сейв 34%.",
+    "summary": "Chaos Mod Pro v1.0 (33 эффекта, Twitch/OBS) + бесплатный Lite, Мод-меню v1.2 (50 авто, 24 ствола, Slow-Mo 0.25x), лаунчер v1.2, .CT и сейв 34%.",
     "features": [
-      "Транспорт 2.0: 50 моделей в 7 категориях с поиском, переворот на колёса + ремонт, авторемонт, «Пригнать мою машину» и «К моей машине»",
-      "Оружие 2.0: 24 ствола с поиском, кнопка «Весь арсенал», 1-клик пресеты (Норма / Терминатор / Хаос), урон 1x-100x, 3x темп, без отдачи, супер-импульс 20x и дальность 2000 м",
-      "Мир 2.0: настоящее замедление времени Slow-Mo (0.25x / 0.5x / 1x), 16 режимов погоды, время суток, заморозка и скорость часов",
-      "Телепорт 2.0: перенос к метке на карте (Alt+6) и в 12 районов Леониды с откатом назад (до 10 точек), 3 личные закладки и полёт NoClip",
-      "4 профиля (Сюжет / Драйв / Хаос 6 звёзд / Сброс), 5 настраиваемых быстрых клавиш и полная поддержка геймпада Xbox / DualSense",
-      "Русский лаунчер VIctory-NVIDIA v1.1 (0 .exe, VT 0/65): 3 пресета, DLSS/FrameGen, мышь и автозапуск любого трейнера или инжектора с задержкой",
-      "Компоненты VIctory в один клик: установка NVIDIA DLSS, AMD FSR 3, DirectX 12 для Windows 10 и MFG Unlocker для RTX 20/30, прогрев и очистка кэша шейдеров",
-      "Менеджер сохранений VIctory: названия миссий из слотов SARC, установка .zip/папки с автобэкапом, восстановление копий и кнопка «Сделать первым»"
+      "Chaos Mod Pro v1.0 (33 эффекта): Антигравитация, Смерч, Взрыв машин, Луна, Прыжки авто, Бейблейд, P-996 и Rhino с неба, Слоумо 0.25x",
+      "Стрим-интерактив Chaos Mod Pro: голосование зрителей 1-4 в чате Twitch (без пароля), веб-пульт (YouTube / VK Play) и виджет OBS (/obs)",
+      "Бесплатный Chaos Mod Lite v1.0 (14 эффектов): авто-хаос каждые 20/30 с, пульт F5/F6/F7 и полоска таймера - открыто на Boosty и PlayGround",
+      "Транспорт 2.0 (Мод-меню v1.2): 50 моделей в 7 категориях, поиск, переворот + ремонт, авторемонт, «Пригнать мою машину» и «К моей машине»",
+      "Оружие 2.0: 24 ствола с поиском, «Весь арсенал», пресеты (Норма / Терминатор / Хаос), урон 1x-100x, 3x темп, без отдачи и импульс 20x",
+      "Мир 2.0 и Телепорт 2.0: Slow-Mo 0.25x / 0.5x / 1x, 16 погод, 12 районов с откатом (10 точек), метка на карте, NoClip и геймпад",
+      "Русский лаунчер VIctory v1.2 (0 .exe, VT 0/63): DLSS / FSR 3 / D3D12 / MFG, автопоиск Мод-меню и Chaos Mod (Pro/Lite), сейвы SARC",
+      "Таблица Cheat Engine v1.2 (5 строк) и сохранение 34% (Джейсон и Лусия, 21 ствол, все 11 калибров, $60 000)"
     ],
     "install_steps": [
-      "Распакуйте GTA6-ModMenu-RU-v1.2.zip целиком в любую папку (GTA6-ModMenu-RU.exe и GTA6Bridge.dll должны лежать рядом).",
-      "Запустите Grand Theft Auto VI через VIctory-NVIDIA или Kelvaroq и загрузите игровой мир.",
-      "Запустите GTA6-ModMenu-RU.exe. Открыть / скрыть меню: F4, Insert или RB+Влево на геймпаде; быстрые клавиши Alt+1..9 настраиваются во вкладке «Телепорт».",
-      "Лаунчер VIctory-NVIDIA v1.1 (опционально): распакуйте GTA6-Victory-Launcher-RU-v1.1.zip и запустите GTA6-Victory-Launcher-RU.bat для графики, DLSS/FSR/D3D12, сейвов SARC и автозапуска трейнера.",
+      "Chaos Mod Pro / Lite v1.0: распакуйте архив целиком (GTA6-ChaosMod-RU.exe или GTA6-ChaosMod-Lite-RU.exe рядом с GTA6Bridge.dll), загрузите мир GTA VI и запустите мод (F5 - пульт, F6 - пауза, F7 - эффект сразу).",
+      "Мод-меню v1.2: распакуйте GTA6-ModMenu-RU-v1.2.zip целиком, загрузите мир и запустите GTA6-ModMenu-RU.exe (F4 / Insert / RB+Влево). Chaos Mod и Мод-меню не запускайте одновременно.",
+      "Лаунчер VIctory-NVIDIA v1.2: распакуйте GTA6-Victory-Launcher-RU-v1.2.zip и запустите GTA6-Victory-Launcher-RU.bat для графики, DLSS/FSR/D3D12, сейвов SARC и автозапуска Мод-меню или Chaos Mod.",
       "Таблица .CT: откройте GTA6_VIctory_RU_v1.2.CT в Cheat Engine 7.4+, выберите процесс игры и включайте строки по одной (без Ctrl+A).",
-      "Сохранение 34%: установите через менеджер сохранений в лаунчере или скопируйте SARC0015~f3ad35e1a05a7da0 в папку сейвов VIctory (путь в README_RU.txt)."
+      "Сохранение 34%: установите через менеджер сохранений в лаунчере или скопируйте SARC0015~f3ad35e1a05a7da0 в папку сейвов VIctory."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/3125814a-d16f-400d-b965-01db6f48d97b",
     "github_url": "",
     "steam_guide_url": "",
     "zog_url": "",
-    "cover_cdn_url": "https://images.boosty.to/image/2d1d8073-fed5-495c-b9f3-8761651606fd",
+    "cover_cdn_url": "https://images.boosty.to/image/2553adab-2602-46f8-935e-d3cb6e464338",
     "cover_color": "#1a1420",
     "pg_cards": [
+      {
+        "id": "1895010",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/gta_6/cheat/grand_theft_auto_6_chaos_mod_lite_na_russkom_14_effektov_avto_haos_victory_kelvaroq_v1_0-1895010"
+      },
       {
         "id": "1894845",
         "kind": "ct",
@@ -1742,9 +1766,34 @@
       "трейнер",
       "cheat engine",
       "сохранение 34%",
-      "джейсон и лусия"
+      "джейсон и лусия",
+      "chaos mod",
+      "хаос мод",
+      "хаос-мод",
+      "twitch",
+      "obs"
     ],
     "vt_reports": [
+      {
+        "label": "Chaos Mod Pro v1.0 .zip",
+        "filename": "GTA6-ChaosMod-Pro-RU-v1.0.zip",
+        "sha256": "5dc1e186c2965442b093e5d76fd0db392d59449dc9d89aa858d9b0a76ce94037",
+        "malicious": 5,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/5dc1e186c2965442b093e5d76fd0db392d59449dc9d89aa858d9b0a76ce94037",
+        "scanned_at": "2026-11-30T06:41:34+00:00"
+      },
+      {
+        "label": "Chaos Mod Lite v1.0 .zip",
+        "filename": "GTA6-ChaosMod-Lite-RU-v1.0.zip",
+        "sha256": "48a8f7fd63222416e927d5cd44bf72a63ab4379b3da581376cacafd933c2188f",
+        "malicious": 5,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/48a8f7fd63222416e927d5cd44bf72a63ab4379b3da581376cacafd933c2188f",
+        "scanned_at": "2026-11-30T06:40:33+00:00"
+      },
       {
         "label": "Мод-меню v1.2 .zip",
         "filename": "GTA6-ModMenu-RU-v1.2.zip",
@@ -1754,6 +1803,16 @@
         "total": 67,
         "url": "https://www.virustotal.com/gui/file/8830da654e6eb2223edcc42275d61f96442f9d83a6ca4dfbd5e89b846412c2b6",
         "scanned_at": "2026-11-30T01:59:16+00:00"
+      },
+      {
+        "label": "Лаунчер VIctory v1.2 .zip",
+        "filename": "GTA6-Victory-Launcher-RU-v1.2.zip",
+        "sha256": "63325ba87191a1383fc9ead04e554a0822a5b8214ffafba4cf9a9aa15c63c2e0",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/63325ba87191a1383fc9ead04e554a0822a5b8214ffafba4cf9a9aa15c63c2e0",
+        "scanned_at": "2026-11-30T04:02:44+00:00"
       },
       {
         "label": "Таблица v1.2 .CT",
@@ -1774,18 +1833,10 @@
         "total": 63,
         "url": "https://www.virustotal.com/gui/file/2358dfdcf4f1f4fdd9f29eb89bc705322c234f1626d9e5c7e7ecdccae84c1856",
         "scanned_at": "2026-11-29T15:53:56+00:00"
-      },
-      {
-        "label": "Лаунчер VIctory v1.1 .zip",
-        "filename": "GTA6-Victory-Launcher-RU-v1.1.zip",
-        "sha256": "e5688da5ee696035818068dde0556f9f7501f5a31ac511153d6cbb84b8223cfa",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 65,
-        "url": "https://www.virustotal.com/gui/file/e5688da5ee696035818068dde0556f9f7501f5a31ac511153d6cbb84b8223cfa",
-        "scanned_at": "2026-11-30T00:06:14+00:00"
       }
-    ]
+    ],
+    "boosty_free_url": "https://boosty.to/cd_tixo/posts/358f1fbc-a534-4f10-8e45-151325b8cb32",
+    "boosty_free_label": "Chaos Mod Lite · бесплатно ↗"
   },
   {
     "slug": "9-kings",
