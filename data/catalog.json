@@ -1620,22 +1620,22 @@
       {
         "label": "Русификатор v1.6",
         "filename": "AmINima-RU-v1.6.zip",
-        "sha256": "da89cbdc1fdb586660c9014077f86d62c79c5e3788e8f4099eafb1b80bdbcaaf",
+        "sha256": "7fa4988796f25d25a0e72af51c07f81077d5f73fed6bdfaa10e45afd08695104",
         "malicious": 1,
         "suspicious": 0,
-        "total": 65,
-        "url": "https://www.virustotal.com/gui/file/da89cbdc1fdb586660c9014077f86d62c79c5e3788e8f4099eafb1b80bdbcaaf",
-        "scanned_at": "2026-11-30T14:25:38+00:00"
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/7fa4988796f25d25a0e72af51c07f81077d5f73fed6bdfaa10e45afd08695104",
+        "scanned_at": "2026-11-30T16:33:35+00:00"
       },
       {
         "label": "Мод-меню v1.1",
         "filename": "AmINima-Trainer-RU-v1.1.zip",
-        "sha256": "53135d845e172b3df3a1cf417988d5d792db3794d0d561de95470e595870c0fe",
-        "malicious": 2,
+        "sha256": "b996515ea86072d0156afef7307f84d652caa6b3da5df09f3806eb6213eb83fa",
+        "malicious": 1,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/53135d845e172b3df3a1cf417988d5d792db3794d0d561de95470e595870c0fe",
-        "scanned_at": "2026-11-30T07:57:01+00:00"
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/b996515ea86072d0156afef7307f84d652caa6b3da5df09f3806eb6213eb83fa",
+        "scanned_at": "2026-11-30T16:44:13+00:00"
       },
       {
         "label": "Таблица .CT v1.1",
