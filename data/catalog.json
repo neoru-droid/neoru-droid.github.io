@@ -1786,5 +1786,102 @@
         "scanned_at": "2026-11-30T00:06:14+00:00"
       }
     ]
+  },
+  {
+    "slug": "9-kings",
+    "title": "9 Kings",
+    "appid": "2784470",
+    "track": "track2",
+    "owned_on_steam": false,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": true,
+    "version": "1.0",
+    "steam_build": "26957174",
+    "early_access_until": "2026-12-14T11:00:00+10:00",
+    "ea_badge_pos": "top-left",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "summary": "«Стол Короля» (доска 5x5, 140 карт в руку, 145 указов, дипломатия, 10 королей ур. 99), таблица .CT (4 строки) и стартовое сохранение.",
+    "features": [
+      "«Стол Короля» (доска 5x5): открытие всех 25 клеток, апгрейд +1 уровень, +5 бойцов и очистка любой клетки через карту-инспектор",
+      "Колода 140 русских карт (11 фильтров, выдача в руку), 145 королевских указов, дипломатия Враг/Союзник и все 10 королей (ур. 99)",
+      "12 печатей (+100/+1K золота, Замок и Армия бессмертны, Враги 1 ОЗ, Урон x3, Реролл 0, Торговец, x1..x6), таблица .CT и стартовый сейв"
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a",
+    "github_url": "https://github.com/neoru-droid/9-kings-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "pg_cards": [
+      {
+        "id": "1894961",
+        "kind": "ct",
+        "url": "https://www.playground.ru/9_kings/cheat/9_kings_tablitsa_dlya_cheat_engine_zoloto_bessmertie_zamka_torgovets_kazhdyj_god_i_besplatnye_rerolly-1894961"
+      },
+      {
+        "id": "1894962",
+        "kind": "save",
+        "url": "https://www.playground.ru/9_kings/cheat/9_kings_sohranenie_vse_10_korolej_99_urovnya_i_81_ispytanie-1894962"
+      }
+    ],
+    "keywords": [
+      "9 кингс",
+      "девять королей",
+      "стол короля",
+      "колода карт",
+      "указы",
+      "дипломатия",
+      "рогалик",
+      "стратегия",
+      "gog"
+    ],
+    "vt_reports": [
+      {
+        "label": "Мод-меню «Стол Короля» (.zip)",
+        "filename": "9Kings-Trainer-RU-v1.0.zip",
+        "sha256": "7a6fb647278d9863393d05d11769eb72d6c6ed3f0747c8f9e8bf12926bfb48aa",
+        "malicious": 1,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/7a6fb647278d9863393d05d11769eb72d6c6ed3f0747c8f9e8bf12926bfb48aa",
+        "scanned_at": "2026-11-30T00:32:09+00:00"
+      },
+      {
+        "label": "Таблица Cheat Engine (.zip)",
+        "filename": "9Kings-CheatTable-RU-v1.0.zip",
+        "sha256": "e2bec28931b326fdfb2ba08a83facdc0807c698268215fc0081c520099cecac6",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/e2bec28931b326fdfb2ba08a83facdc0807c698268215fc0081c520099cecac6",
+        "scanned_at": "2026-11-30T00:33:58+00:00"
+      },
+      {
+        "label": "Таблица Cheat Engine (.CT)",
+        "filename": "9Kings_RU_v1.0.CT",
+        "sha256": "ad572e136f7aa1e8603341ba22c1ac523b2f3e3c6d944b14f41d650027cb7a0d",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/ad572e136f7aa1e8603341ba22c1ac523b2f3e3c6d944b14f41d650027cb7a0d",
+        "scanned_at": "2026-11-30T00:33:15+00:00"
+      },
+      {
+        "label": "Стартовое сохранение (.zip)",
+        "filename": "9Kings-Save-10Kings-Lv99-RU-v1.0.zip",
+        "sha256": "ce8e440b8cbe90d4b4abeba84e2b7a1892a19ea6ae4afeafb91d49ef25b84c5f",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/ce8e440b8cbe90d4b4abeba84e2b7a1892a19ea6ae4afeafb91d49ef25b84c5f",
+        "scanned_at": "2026-11-30T00:20:41+00:00"
+      }
+    ],
+    "cover_cdn_url": "https://images.boosty.to/image/0e532034-48c2-41d5-a9b3-90c1cc1fdf4b",
+    "cover_color": "#1f1d1d"
   }
 ]
