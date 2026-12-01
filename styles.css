@@ -463,6 +463,42 @@ p, li, dd { text-wrap: pretty; }
   border-color: rgba(110, 231, 183, 0.28);
   color: var(--color-ru-text);
 }
+.cat-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-block-start: 6px;
+}
+.cat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 5px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--color-border-subtle);
+  background: var(--color-bg-elevated);
+  color: var(--color-text-secondary);
+  font-size: 0.84375rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 140ms ease-out, border-color 140ms ease-out, background-color 140ms ease-out;
+}
+.cat-pill:focus-visible {
+  outline: 2px solid var(--color-accent-solid);
+  outline-offset: 2px;
+}
+.cat-pill[aria-current="page"] {
+  color: var(--color-accent-solid);
+  border-color: var(--color-accent-edge);
+  background: var(--color-accent-soft);
+}
+.cat-pill--ru[aria-current="page"] {
+  color: var(--color-ru-text);
+  border-color: rgba(110, 231, 183, 0.36);
+  background: rgba(110, 231, 183, 0.12);
+}
+.cat-shelf { padding-block: 18px 28px; }
 .home-hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -1993,7 +2029,7 @@ p, li, dd { text-wrap: pretty; }
     border-color: rgba(110, 231, 183, 0.56);
     color: var(--color-text-primary);
   }
-  .vt-link:hover, .game-ext-links a:hover {
+  .vt-link:hover, .game-ext-links a:hover, .cat-pill:hover {
     background: var(--color-bg-elevated);
     border-color: var(--color-border-strong);
     color: var(--color-text-primary);
@@ -2177,6 +2213,6 @@ p, li, dd { text-wrap: pretty; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .btn, .ea-tg-remind, .vt-link, .game-ext-links a, .tier-col, .media-tab, .chip, .card-cover, .spotlight-cover, .spotlight-play, .spotlight-title a, .mobile-cta-bar, .faq-item, .faq-q::after, .cmp-preview-cap, .shelf-note-link, .inline-jump-link, .demo-showcase, .demo-video, .demo-img, .filter-row-wrap::after { transition: none; }
+  .btn, .ea-tg-remind, .vt-link, .game-ext-links a, .cat-pill, .tier-col, .media-tab, .chip, .card-cover, .spotlight-cover, .spotlight-play, .spotlight-title a, .mobile-cta-bar, .faq-item, .faq-q::after, .cmp-preview-cap, .shelf-note-link, .inline-jump-link, .demo-showcase, .demo-video, .demo-img, .filter-row-wrap::after { transition: none; }
   .btn:active:not(:disabled), .ea-tg-remind:active:not(:disabled), .tier-col:active, .chip:active:not(:disabled), .tab-btn:active:not(:disabled), .media-tab:active:not(:disabled), .spotlight-play:active:not(:disabled) { transform: none; }
 }
