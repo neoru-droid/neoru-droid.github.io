@@ -273,7 +273,7 @@
     const p = params.get("platform") || "";
     const s = params.get("sort") || "newest";
     state.query = q;
-    state.type = ["all", "translation", "mod"].includes(t) ? t : "all";
+    state.type = ["all", "translation", "mod", "flagship"].includes(t) ? t : "all";
     state.platform = p === "macos" ? "macos" : "";
     state.sort = s === "alpha" ? "alpha" : "newest";
     searchInput.value = state.query;
@@ -346,7 +346,9 @@
     const extAnchor = cleanGh
       ? `<a class="card-ext-link" ${ghTrack} href="${cleanGh}" target="_blank" rel="noopener">GitHub</a>`
       : (pgUrl ? `<a class="card-ext-link" href="${pgUrl}" target="_blank" rel="noopener">PlayGround</a>` : "");
-    const eaBtnLabel = String(game.ea_tier || "").trim().toLowerCase() === "flagship"
+    const isFlagship = String(game.ea_tier || "").trim().toLowerCase() === "flagship";
+    const flagshipPill = isFlagship ? '<span class="flagship-pill">Флагман</span>' : "";
+    const eaBtnLabel = isFlagship
       ? "Мод-меню · 290 ₽/мес ↗"
       : "Мод-меню · 120 ₽/мес ↗";
     const eaBoostyBtn = `<a class="btn btn-ea-accent" ${boostyEaTrack} href="${escapeHtml(boostyHref)}" target="_blank" rel="noopener">${eaBtnLabel}</a>`;
@@ -373,13 +375,13 @@
     const bgStyle = game.cover_color ? ` style="background:${escapeHtml(game.cover_color)}"` : "";
     const escTitle = escapeHtml(game.title);
 
-    return '<' + 'article class="card">' +
+    return '<' + `article class="card${isFlagship ? " is-flagship" : ""}">` +
       `<a class="card-cover-link" href="${pageHref}" aria-label="${escTitle}"${bgStyle}>` +
       `<img class="card-cover" src="${imgSrc}"${fbAttr} referrerpolicy="no-referrer" alt="" width="680" height="382"${loadAttr}>` +
       `</a>` +
       `<div class="card-head"><h3 class="card-title"><a class="card-title-link" href="${pageHref}" title="${escTitle}">${escTitle}</a></h3>` +
       `<span class="card-ver">v${escapeHtml(game.version)} · ${escapeHtml(formatPlatforms(game))}</span></div>` +
-      `<div class="card-meta-row">${eaPill}<span class="card-kit">${escapeHtml(formatKit(game))}</span></div>` +
+      `<div class="card-meta-row">${flagshipPill}${eaPill}<span class="card-kit">${escapeHtml(formatKit(game))}</span></div>` +
       `<p class="card-summary">${escapeHtml(game.summary)}</p>` +
       `<div class="card-cta-bar">${ctaBtns}</div>` +
       `<div class="card-links">${linksItems}</div>` +
@@ -393,11 +395,13 @@
     const filtered = state.games.filter((g) => {
       if (state.type === "translation" && !g.has_translation) return false;
       if (state.type === "mod" && !(g.has_mod_menu || g.has_ct)) return false;
+      if (state.type === "flagship" && String(g.ea_tier || "").trim().toLowerCase() !== "flagship") return false;
       if (state.platform === "macos" && !(g.platforms && g.platforms.macos)) return false;
       if (!q) return true;
       const implicit = [];
       if (g.has_translation) implicit.push("русификатор перевод шрифт локализация");
       if (g.has_mod_menu || g.has_ct) implicit.push("мод меню трейнер чит таблица сохранение");
+      if (String(g.ea_tier || "").trim().toLowerCase() === "flagship") implicit.push("флагман flagship");
       const hay = [g.title, g.summary, ...(g.features || []), ...(g.keywords || []), ...implicit].join(" ").toLowerCase();
       return hay.includes(q);
     });

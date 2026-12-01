@@ -1,5 +1,54 @@
 [
   {
+    "slug": "broken-reality",
+    "title": "Broken Reality",
+    "appid": "757480",
+    "track": "track1",
+    "owned_on_steam": false,
+    "has_translation": true,
+    "has_mod_menu": false,
+    "has_ct": false,
+    "version": "1.0",
+    "steam_build": "v1.0 (Steam)",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "summary": "Полный перевод всех 1 680 строк (7 баз диалогов, 30 заданий, 3D-реплики, браузер, терминалы, HUD) и 35 имён персонажей без правки файлов игры.",
+    "features": [
+      "Переведены все 7 баз диалогов (АкваНет, Аксис-Плаза, Круиз Любви 64, Домо Парадиссо, ГеоСити, Внутренняя Сеть, Комната) и 3D-реплики прохожих: 1 419 строк",
+      "Переведены все 30 заданий журнала, системные терминалы, обучение, вкладки внутриигрового браузера, 50 HUD-уведомлений и 35 описательных имён персонажей",
+      "Системные кириллические шрифты Tahoma и Consolas Bold, иконки FontAwesome сохранены",
+      "Исходные файлы игры не изменяются: работает через загрузчик winhttp.dll и удаляется в один клик"
+    ],
+    "boosty_url": "",
+    "github_url": "https://github.com/neoru-droid/broken-reality-ru",
+    "zog_url": "https://forum.zoneofgames.ru/topic/84747-broken-reality/",
+    "pg_cards": [],
+    "keywords": [
+      "брокен реалити",
+      "broken reality",
+      "русификатор",
+      "vaporwave",
+      "вебпанк",
+      "домо парадиссо"
+    ],
+    "vt_reports": [
+      {
+        "label": "Русификатор v1.0",
+        "filename": "BrokenReality-RU-v1.0.zip",
+        "sha256": "92e3cbafbaeced34ada20cfdfb8548407897cf6688eb9ce49166b6de3e7cb77c",
+        "malicious": 3,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/92e3cbafbaeced34ada20cfdfb8548407897cf6688eb9ce49166b6de3e7cb77c",
+        "scanned_at": "2026-12-01T07:22:13+00:00"
+      }
+    ],
+    "cover_color": "#2b283b"
+  },
+  {
     "slug": "grim-trials",
     "title": "Grim Trials",
     "appid": "2621930",

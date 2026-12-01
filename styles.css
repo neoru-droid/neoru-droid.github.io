@@ -802,6 +802,9 @@ p, li, dd { text-wrap: pretty; }
   column-gap: 28px;
   row-gap: 0;
 }
+.games-grid[data-cols="2"] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
 .card {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -810,6 +813,15 @@ p, li, dd { text-wrap: pretty; }
   row-gap: 0;
   min-width: 0;
 }
+.card.is-flagship {
+  padding: 12px 12px 0;
+  margin-block-end: 16px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(167, 139, 250, 0.06) 0%, var(--color-bg-surface) 140px);
+  border: 1px solid rgba(196, 181, 253, 0.28);
+  transition: border-color 140ms ease-out;
+}
+.card.is-flagship .card-links { padding-block-end: 12px; }
 .card[hidden] { display: none; }
 .card-cover-link {
   display: block;
@@ -1041,6 +1053,15 @@ p, li, dd { text-wrap: pretty; }
   color: inherit;
   transition: border-color 140ms ease-out, background-color 140ms ease-out, transform 150ms ease-out;
 }
+.tier-col.is-flagship {
+  border-color: var(--color-flagship-edge);
+  background: linear-gradient(135deg, rgba(167, 139, 250, 0.08) 0%, var(--color-bg-surface) 58%);
+}
+.tier-col.is-flagship .tier-tag {
+  color: var(--color-flagship-text);
+  background: var(--color-flagship-soft);
+  border-color: var(--color-flagship-edge);
+}
 .tier-col:active { transform: scale(0.99); }
 .tier-head {
   display: flex;
@@ -1124,6 +1145,13 @@ p, li, dd { text-wrap: pretty; }
   border: 1px solid var(--color-border-subtle);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 14px 36px rgba(0, 0, 0, 0.34);
 }
+.game-hero.is-flagship {
+  border-color: var(--color-flagship-edge);
+  background:
+    radial-gradient(ellipse 68% 82% at 22% 16%, color-mix(in srgb, var(--cover-glow, #a78bfa) 24%, transparent), transparent 72%),
+    radial-gradient(ellipse 52% 90% at 88% 0%, var(--color-flagship-soft), transparent 68%),
+    var(--color-bg-surface);
+}
 .hero-media {
   padding: 4px;
   min-width: 0;
@@ -1201,6 +1229,12 @@ p, li, dd { text-wrap: pretty; }
   display: flex;
   flex-direction: column;
   gap: 8px;
+}
+.game-overline-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
 }
 .game-overline {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -2125,8 +2159,14 @@ p, li, dd { text-wrap: pretty; }
     background: var(--color-bg-elevated);
     border-color: var(--color-accent-edge);
   }
+  .tier-col.is-flagship:hover {
+    background: linear-gradient(135deg, rgba(167, 139, 250, 0.14) 0%, var(--color-bg-elevated) 62%);
+    border-color: var(--color-flagship-text);
+  }
   .install-tg-note a:hover { color: var(--color-text-primary); }
   .chip:hover, .nav-link:hover, .tab-btn:hover, .media-tab:hover { color: var(--color-text-primary); }
+  .filter-chip--flagship:hover { color: var(--color-flagship-text); }
+  .card.is-flagship:hover { border-color: rgba(196, 181, 253, 0.48); }
   .card:hover .card-cover { transform: scale(1.02); }
   .spotlight-cover-link:hover .spotlight-cover { transform: scale(1.02); }
   .spotlight-play:hover {
@@ -2259,14 +2299,15 @@ p, li, dd { text-wrap: pretty; }
 }
 
 @media (max-width: 640px) {
-  .games-grid, .shots-grid, .demos-grid, .related-grid { grid-template-columns: 1fr; }
+  .games-grid, .games-grid[data-cols="2"], .shots-grid, .demos-grid, .related-grid { grid-template-columns: 1fr; }
   .games-grid { gap: 28px; }
   .card {
     display: flex;
     flex-direction: column;
     grid-row: auto;
   }
-  .card-links { padding-block-end: 0; }
+  .card.is-flagship { padding: 12px; margin-block-end: 0; }
+  .card-links, .card.is-flagship .card-links { padding-block-end: 0; }
   .card-cta-bar { flex-wrap: wrap; }
   .pinned-spotlight { padding: 12px; margin-block-end: 18px; }
   .spotlight-play {
@@ -2314,6 +2355,6 @@ p, li, dd { text-wrap: pretty; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .btn, .ea-tg-remind, .vt-link, .game-ext-links a, .cat-pill, .tier-col, .media-tab, .chip, .card-cover, .spotlight-cover, .spotlight-play, .spotlight-title a, .mobile-cta-bar, .faq-item, .faq-q::after, .cmp-preview-cap, .shelf-note-link, .inline-jump-link, .demo-showcase, .demo-video, .demo-img, .filter-row-wrap::after { transition: none; }
+  .btn, .ea-tg-remind, .vt-link, .game-ext-links a, .cat-pill, .tier-col, .media-tab, .chip, .card.is-flagship, .card-cover, .spotlight-cover, .spotlight-play, .spotlight-title a, .mobile-cta-bar, .faq-item, .faq-q::after, .cmp-preview-cap, .shelf-note-link, .inline-jump-link, .demo-showcase, .demo-video, .demo-img, .filter-row-wrap::after { transition: none; }
   .btn:active:not(:disabled), .ea-tg-remind:active:not(:disabled), .tier-col:active, .chip:active:not(:disabled), .tab-btn:active:not(:disabled), .media-tab:active:not(:disabled), .spotlight-play:active:not(:disabled) { transform: none; }
 }
