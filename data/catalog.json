@@ -2090,5 +2090,61 @@
     ],
     "cover_cdn_url": "https://images.boosty.to/image/83135899-71a5-4b10-afb9-f2530f780781",
     "cover_color": "#2b2f2e"
+  },
+  {
+    "slug": "rage-in-peace",
+    "title": "Rage in Peace",
+    "appid": "658690",
+    "track": "track1",
+    "owned_on_steam": false,
+    "has_translation": true,
+    "has_mod_menu": false,
+    "has_ct": false,
+    "version": "1.0",
+    "steam_build": "v1.0 (Steam / GOG)",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "summary": "Все 2 052 строки сюжета и меню, 4 кириллических SDF-шрифта, логотип Т.Р.А.Г.И.К. и штамп ПОГИБ без правки файлов игры.",
+    "features": [
+      "Переведены все 2 052 строки: сюжетные диалоги, досье и записи Тимми, карта глав, обучение, меню и субтитры",
+      "Встроены 4 векторных кириллических SDF-шрифта (Balsamiq Sans и Montserrat)",
+      "Перерисованы ключевые элементы интерфейса: логотип «Т.Р.А.Г.И.К.» и штамп «ПОГИБ»",
+      "Отдельный пункт языка «Русский» в настройках, исходные файлы игры не изменяются"
+    ],
+    "boosty_url": "",
+    "github_url": "https://github.com/neoru-droid/rage-in-peace-ru",
+    "zog_url": "https://forum.zoneofgames.ru/topic/84745-rage-in-peace/",
+    "pg_cards": [
+      {
+        "id": "1895256",
+        "kind": "localization",
+        "url": "https://www.playground.ru/rage_in_peace/file/rage_in_peace_rusifikator_teksta_shriftov_i_grafiki-1895256"
+      }
+    ],
+    "keywords": [
+      "рейдж ин пис",
+      "rage in peace",
+      "русификатор",
+      "тимми",
+      "жнец",
+      "трагик",
+      "платформер"
+    ],
+    "vt_reports": [
+      {
+        "label": "Русификатор v1.0",
+        "filename": "RageInPeace-RU-v1.0.zip",
+        "sha256": "5a8bd46bd28b01934a171cba26c7a2b00e0e7d7ae1d8eb9ab37a0d1165a77e81",
+        "malicious": 2,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/5a8bd46bd28b01934a171cba26c7a2b00e0e7d7ae1d8eb9ab37a0d1165a77e81",
+        "scanned_at": "2026-12-01T04:53:30+00:00"
+      }
+    ],
+    "cover_color": "#3e2a25"
   }
 ]

@@ -332,9 +332,12 @@
         ? `<a class="btn btn-free-accent" data-ea-free-btn="1"${freeTrack} href="${freeHref}" target="_blank" rel="noopener"><span class="btn-free-dot" aria-hidden="true"></span>${freeLabel}</a>`
         : `<a class="btn btn-shelf" data-ea-free-btn="1"${freeTrack} href="${freeHref}" target="_blank" rel="noopener">${freeLabel}</a>`)
       : `<a class="btn btn-secondary" href="${pageHref}">Кадры и детали</a>`;
+    const openHref = boostyHref ? escapeHtml(boostyHref) : (cleanGh ? `${cleanGh}/releases/latest` : pgUrl);
+    const openTrack = boostyHref ? boostyFreeTrack : (cleanGh ? ghTrack : "");
+    const openLabel = boostyHref ? "Бесплатно на Boosty" : "Бесплатно на GitHub";
     const ctaBtns = isEarly
       ? eaBoostyBtn + eaFreeBtn
-      : `<a class="btn btn-shelf" ${boostyFreeTrack} href="${escapeHtml(boostyHref)}" target="_blank" rel="noopener"><span class="btn-free-dot" aria-hidden="true"></span>Бесплатно на Boosty <span class="btn-shelf-arrow" aria-hidden="true">↗</span></a>` +
+      : `<a class="btn btn-shelf" ${openTrack} href="${openHref}" target="_blank" rel="noopener"><span class="btn-free-dot" aria-hidden="true"></span>${openLabel} <span class="btn-shelf-arrow" aria-hidden="true">↗</span></a>` +
         `<a class="btn btn-secondary" href="${pageHref}">Кадры и детали</a>`;
     const linksItems = isEarly
       ? `<a class="card-detail-link" href="${pageHref}">Кадры и детали</a>${extAnchor}`
