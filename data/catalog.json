@@ -26,6 +26,10 @@
     "github_url": "https://github.com/neoru-droid/broken-reality-ru",
     "zog_url": "https://forum.zoneofgames.ru/topic/84747-broken-reality/",
     "pg_cards": [],
+    "waived_gaps": [
+      "no_boosty",
+      "no_pg"
+    ],
     "keywords": [
       "брокен реалити",
       "broken reality",
@@ -82,6 +86,9 @@
         "kind": "localization",
         "url": "https://www.playground.ru/grim_trials/file/grim_trials_rusifikator_teksta_v1_0_steam-1895281"
       }
+    ],
+    "waived_gaps": [
+      "no_boosty"
     ],
     "keywords": [
       "грим трайлс",
@@ -2320,6 +2327,9 @@
         "url": "https://www.playground.ru/rage_in_peace/file/rage_in_peace_rusifikator_teksta_shriftov_i_grafiki-1895256"
       }
     ],
+    "waived_gaps": [
+      "no_boosty"
+    ],
     "keywords": [
       "рейдж ин пис",
       "rage in peace",
@@ -2454,5 +2464,113 @@
     ],
     "cover_cdn_url": "https://images.boosty.to/image/006a148c-7033-42a2-93fd-3deaae3f181b",
     "cover_color": "#343230"
+  },
+  {
+    "slug": "dawn-of-war-4",
+    "title": "Warhammer 40,000: Dawn of War IV",
+    "appid": "2272360",
+    "track": "track2",
+    "owned_on_steam": false,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": false,
+    "version": "1.0",
+    "steam_build": "26978849",
+    "ea_tier": "flagship",
+    "early_access_until": "2026-12-31T16:00:00+10:00",
+    "ea_badge_pos": "top-left",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "summary": "Нативный модуль «Тактический когитатор» (бесплатный Lite на 4 вкладки + Full с Песочницей и Режиссёром боя на 18 отрядов) и таблица .CT (5 скриптов).",
+    "features": [
+      "«Тактический когитатор Full» (ранний доступ): камера 3.0x, без тумана (Alt+8), без КД (Alt+6), технологии, неуязвимость, 4x стройка и спавн 18 отрядов 4 фракций",
+      "Бесплатный Lite (winhttp.dll, 0 .exe, Steam Deck): камера 3.0x, наклон, границы, без HUD (Alt+3), фоторежим, 0.25x-3x, покраска, бэкап сейвов, +2 500 ресурсов и лимит +100",
+      "Таблица Cheat Engine (.CT, Windows): 5 AOB-скриптов на Влияние +2 500, Энергию +2 500, лимит армии +100, отдаление камеры 2.0x и скорость боя 2x"
+    ],
+    "install_steps": [
+      "Нативный модуль (Windows): распакуйте winhttp.dll из DawnOfWar4-Cogitator-Lite-RU-v1.0.zip (бесплатный Lite) или DawnOfWar4-Cogitator-Full-RU-v1.0.zip (Full) в корневую папку игры рядом с DawnOfWar4.exe.",
+      "На Steam Deck / Linux добавьте в параметры запуска Steam строку WINEDLLOVERRIDES=\"winhttp=n,b\" %COMMAND%.",
+      "В одиночной кампании или столкновении нажмите F1 (или L3 + R3 на геймпаде); в мультиплеере модуль отключается сам.",
+      "Таблица .CT (Windows): откройте DawnOfWar4_RU_v1.0.CT в Cheat Engine 7.5+, выберите процесс DawnOfWar4.exe (игра снята с паузы) и включайте скрипты по одному (без Ctrl+A)."
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5",
+    "boosty_free_url": "https://boosty.to/cd_tixo/posts/98c747cf-f3f2-4575-b61c-28d4dfe98900",
+    "boosty_free_label": "Lite-мод и .CT · бесплатно ↗",
+    "github_url": "https://github.com/neoru-droid/dawn-of-war-4-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "pg_cards": [
+      {
+        "id": "1895401",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/warhammer_40000_dawn_of_war_4/cheat/warhammer_40_000_dawn_of_war_iv_takticheskij_kogitator_lite_kamera_3_0x_resursy_limit_armii_100_i_fotorezhim-1895401"
+      },
+      {
+        "id": "1895407",
+        "kind": "ct",
+        "url": "https://www.playground.ru/warhammer_40000_dawn_of_war_4/cheat/warhammer_40_000_dawn_of_war_iv_tablitsa_dlya_cheat_engine_vliyanie_energiya_limit_100_kamera_2_0x_i_skorost_2x-1895407"
+      }
+    ],
+    "keywords": [
+      "warhammer 40000 dawn of war 4",
+      "dawn of war iv",
+      "dow4",
+      "вархаммер",
+      "дов 4",
+      "тактический когитатор",
+      "камера",
+      "режиссёр боя",
+      "стратегия",
+      "rts",
+      "steam deck"
+    ],
+    "vt_reports": [
+      {
+        "label": "Тактический когитатор Full (.zip)",
+        "filename": "DawnOfWar4-Cogitator-Full-RU-v1.0.zip",
+        "sha256": "49b8e59a20ea1438a5675514f376d6d43764991f9037a4eb1e7c85d5c04e10f0",
+        "malicious": 1,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/49b8e59a20ea1438a5675514f376d6d43764991f9037a4eb1e7c85d5c04e10f0",
+        "scanned_at": "2026-12-01T13:21:57+00:00"
+      },
+      {
+        "label": "Бесплатный Lite (.zip)",
+        "filename": "DawnOfWar4-Cogitator-Lite-RU-v1.0.zip",
+        "sha256": "29b9ce2f1d7cec893845cd3a2bc2922b1f5983ac9c9810cb6fc1dc3fd3fc8fe0",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/29b9ce2f1d7cec893845cd3a2bc2922b1f5983ac9c9810cb6fc1dc3fd3fc8fe0",
+        "scanned_at": "2026-12-01T13:20:55+00:00"
+      },
+      {
+        "label": "Таблица Cheat Engine (.zip)",
+        "filename": "DawnOfWar4-CheatTable-RU-v1.0.zip",
+        "sha256": "f1759f12d1400a7e4c365334079a502362737475aa590e948a710e3a053d6040",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/f1759f12d1400a7e4c365334079a502362737475aa590e948a710e3a053d6040",
+        "scanned_at": "2026-12-01T14:13:41+00:00"
+      },
+      {
+        "label": "Таблица Cheat Engine (.CT)",
+        "filename": "DawnOfWar4_RU_v1.0.CT",
+        "sha256": "144f64fd38c2a75f44943e6b0d39f430f28cae2a0b1ba544cffa427097039d71",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/144f64fd38c2a75f44943e6b0d39f430f28cae2a0b1ba544cffa427097039d71",
+        "scanned_at": "2026-12-01T14:13:13+00:00"
+      }
+    ],
+    "cover_cdn_url": "https://images.boosty.to/image/5f3f866c-e627-452a-8b85-821cbcda8879",
+    "cover_color": "#554d47"
   }
 ]
