@@ -2572,5 +2572,119 @@
     ],
     "cover_cdn_url": "https://images.boosty.to/image/5f3f866c-e627-452a-8b85-821cbcda8879",
     "cover_color": "#554d47"
+  },
+  {
+    "slug": "sulfur",
+    "title": "SULFUR",
+    "appid": "2124120",
+    "track": "track2",
+    "owned_on_steam": false,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": true,
+    "version": "1.0",
+    "steam_build": "26756522",
+    "early_access_until": "2026-12-16T08:00:00+10:00",
+    "ea_badge_pos": "top-left",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "summary": "«Книга Прихода» для SULFUR 1.0: страховка лута, 1 781 рецепт Кулинарии, Мастерская масел, Каталог, 14 биомов, бесплатный Lite, .CT и сейв.",
+    "features": [
+      "«Книга Прихода Full» (ранний доступ): страховка лута при смерти, Мастерская масел (снятие в 1 клик, смена калибра), Кулинария (1 781 рецепт), Каталог и 14 биомов",
+      "Бесплатная «Книга Прихода Lite» (0 .exe, Steam Deck): неуязвимость (Alt+1), патроны (Alt+2), прочность (Alt+3), Амулет, казна, бэкап (.sss) и Кулинария (1 781 рецепт)",
+      "Таблица Cheat Engine (.CT, 5 скриптов на Unity Mono с полным откатом) и стартовое сохранение в Церкви после пролога (40 000 Сульф-монет, 50 Марок и все 6 калибров)"
+    ],
+    "install_steps": [
+      "Полная версия (Windows): распакуйте Sulfur-Trainer-RU-v1.0.zip и запустите Setup.exe (или install-manual.bat). На Steam Deck / Linux выполните sh install-steamdeck.sh.",
+      "Бесплатная версия Lite: распакуйте Sulfur-Lite-CheatMod-RU-v1.0.zip и запустите install-manual.bat (на Steam Deck: sh install-steamdeck.sh). Меню в игре открывается по F1 или L3 + R3.",
+      "Таблица .CT и сейв: откройте Sulfur_RU_v1.0.CT в Cheat Engine 7.5+ (процесс Sulfur.exe); стартовый Sulfur_SaveSlot_1.sss копируется в %USERPROFILE%\\AppData\\LocalLow\\Perfect Random\\Sulfur\\."
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4",
+    "boosty_free_url": "https://boosty.to/cd_tixo/posts/fc0bcdbf-e123-4eb6-a997-41e10d2db4e4",
+    "boosty_free_label": "Lite-мод, .CT и сейв · бесплатно ↗",
+    "github_url": "https://github.com/neoru-droid/sulfur-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "cover_cdn_url": "https://images.boosty.to/image/e2ae2d48-dce9-434a-a72d-939e4e852d1c",
+    "cover_color": "#332121",
+    "pg_cards": [
+      {
+        "id": "1895530",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/sulfur/cheat/sulfur_kniga_prihoda_lite_na_zdorove_patrony_prochnost_monety_bekap_sejva_i_kulinariyu-1895530"
+      },
+      {
+        "id": "1895533",
+        "kind": "ct",
+        "url": "https://www.playground.ru/sulfur/cheat/sulfur_tablitsa_dlya_cheat_engine_bessmertie_beskonechnye_patrony_prochnost_zaryad_amuleta_sulf_monety_i_marki-1895533"
+      },
+      {
+        "id": "1895535",
+        "kind": "save",
+        "url": "https://www.playground.ru/sulfur/cheat/sulfur_sohranenie_v_tserkvi_posle_prologa_s_monetami_markami_i_vsemi_patronami-1895535"
+      }
+    ],
+    "keywords": [
+      "сульфур",
+      "sulfur",
+      "книга прихода",
+      "кулинарная книга",
+      "рецепты",
+      "масла",
+      "страховка лута",
+      "рогалик",
+      "шутер",
+      "steam deck"
+    ],
+    "vt_reports": [
+      {
+        "label": "Книга Прихода Full v1.0 (.zip)",
+        "filename": "Sulfur-Trainer-RU-v1.0.zip",
+        "sha256": "8e926c333914825d0e3a3d37c45ba74d5e1ee5b5739483d2e545af3969730e67",
+        "malicious": 1,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/8e926c333914825d0e3a3d37c45ba74d5e1ee5b5739483d2e545af3969730e67",
+        "scanned_at": "2026-12-01T14:59:35+00:00",
+        "severity": "warning"
+      },
+      {
+        "label": "Книга Прихода Lite v1.0 (.zip)",
+        "filename": "Sulfur-Lite-CheatMod-RU-v1.0.zip",
+        "sha256": "d95f8449c64774d560f9af44cc71c24550672d13741d31220b279cb0f9f55eb2",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/d95f8449c64774d560f9af44cc71c24550672d13741d31220b279cb0f9f55eb2",
+        "scanned_at": "2026-12-01T15:01:26+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 (.zip)",
+        "filename": "Sulfur-CheatTable-RU-v1.0.zip",
+        "sha256": "90c73fc437b5eb0f3d699651009133a4e420d20397d17e813eb593b158baa1ae",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/90c73fc437b5eb0f3d699651009133a4e420d20397d17e813eb593b158baa1ae",
+        "scanned_at": "2026-12-01T14:49:53+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Стартовое сохранение в Церкви v1.0 (.zip)",
+        "filename": "Sulfur-Save-Church-RU-v1.0.zip",
+        "sha256": "bc925521c838cea4d2accbf3cae7311d23a65a23ef52a1ff467962d0ce3c2c3e",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/bc925521c838cea4d2accbf3cae7311d23a65a23ef52a1ff467962d0ce3c2c3e",
+        "scanned_at": "2026-12-01T14:53:23+00:00",
+        "severity": "ok"
+      }
+    ]
   }
 ]
