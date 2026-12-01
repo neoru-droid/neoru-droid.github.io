@@ -1,5 +1,9 @@
 User-agent: *
 Allow: /
+
+User-agent: Yandex
+Allow: /
 Clean-param: utm_source&utm_medium&utm_campaign&q&type&platform&sort /
 Host: https://neoru-droid.github.io
+
 Sitemap: https://neoru-droid.github.io/sitemap.xml

@@ -1642,13 +1642,14 @@ p, li, dd { text-wrap: pretty; }
 /* Related Posters */
 .related-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
 }
 .related-card {
   display: flex;
   flex-direction: column;
   gap: 9px;
+  min-width: 0;
   text-decoration: none;
   color: var(--color-text-primary);
 }
@@ -1669,11 +1670,16 @@ p, li, dd { text-wrap: pretty; }
   justify-content: space-between;
   align-items: first baseline;
   gap: 8px;
+  min-width: 0;
 }
 .related-title {
   font-family: "Manrope", sans-serif;
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 .related-meta {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -1879,6 +1885,11 @@ p, li, dd { text-wrap: pretty; }
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px 20px;
   align-items: start;
+}
+.faq-grid--stack {
+  grid-template-columns: 1fr;
+  gap: 10px;
+  max-width: 840px;
 }
 .faq-item {
   background: var(--color-bg-surface);
