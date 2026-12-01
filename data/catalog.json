@@ -46,6 +46,8 @@
         "scanned_at": "2026-12-01T07:22:13+00:00"
       }
     ],
+    "steam_discussion_url": "https://steamcommunity.com/app/757480/discussions/0/569304523156291627/",
+    "cover_cdn_url": "https://images.boosty.to/image/3db9d21a-5cdf-4073-b9b1-fea8e2aa5534",
     "cover_color": "#2b283b"
   },
   {
@@ -102,6 +104,8 @@
         "scanned_at": "2026-12-01T06:59:52+00:00"
       }
     ],
+    "steam_discussion_url": "https://steamcommunity.com/app/2621930/discussions/0/568178626846065371/",
+    "cover_cdn_url": "https://images.boosty.to/image/580e6430-236b-444e-8450-810a5cccabe9",
     "cover_color": "#492c35"
   },
   {
@@ -2250,6 +2254,118 @@
         "scanned_at": "2026-12-01T04:53:30+00:00"
       }
     ],
+    "steam_discussion_url": "https://steamcommunity.com/app/658690/discussions/0/562549124100069359/",
+    "cover_cdn_url": "https://images.boosty.to/image/4bc372db-4ab7-46c3-ab87-e07e3f2de230",
     "cover_color": "#3e2a25"
+  },
+  {
+    "slug": "warhammer-survivors",
+    "title": "Warhammer Survivors",
+    "appid": "3669620",
+    "track": "track2",
+    "owned_on_steam": false,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": true,
+    "version": "1.0",
+    "steam_build": "60192660478431275",
+    "early_access_until": "2026-12-15T11:00:00+10:00",
+    "ea_badge_pos": "top-left",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "summary": "«Когитатор Оружейной» (40K и AoS, эволюции, ДПС, 194 оружия и 20 Таро, 170 красок Citadel), бесплатный Lite, таблица .CT и сейв.",
+    "features": [
+      "Эволюции и ДПС (также в бесплатном Lite): живой граф эволюций оружия, ДПС по слотам, автопауза, пропуск сундуков, бэкап SaveData и автотема 40K / AoS",
+      "Арсенал и Таро (Full): выдача, прокачка и удаление 194 пушек и пассивок, 20 карт Таро с русским поиском (ё = е), сборка эволюции в 1 клик и 12 слотов",
+      "Поле боя и коллекция: 7 режимов (Alt+1..7 / Alt+0), Экстерминатус, Злая Луна, +100 000 золота, 51 герой, 16 арен и 169 красок Citadel + .CT и сейв"
+    ],
+    "install_steps": [
+      "Windows (Full): закройте игру, распакуйте WarhammerSurvivors-Cogitator-Full-RU-v1.0.zip целиком и запустите WarhammerSurvivors-Cogitator-Setup.exe (или install-manual.bat). В игре меню открывается по F1 или L3 + R3.",
+      "Windows (бесплатный Lite без читов): распакуйте WarhammerSurvivors-Helper-Lite-RU-v1.0.zip и запустите install-manual.bat (или скопируйте payload\\files\\winhttp.dll в папку с WarhammerSurvivors.exe).",
+      "Steam Deck / Linux (Proton): выполните sh install-steamdeck.sh и добавьте в параметры запуска Steam: WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
+      "Таблица .CT и сейв: откройте WarhammerSurvivors_RU_v1.0.CT в Cheat Engine 7.5+ (процесс WarhammerSurvivors.exe); стартовый SaveData копируется в <Steam>\\userdata\\<ID>\\3669620\\remote\\ или %LOCALAPPDATA%\\GOG.com\\Galaxy\\Applications\\59520636985326232\\Storage\\Shared\\Files\\."
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24",
+    "boosty_free_url": "https://boosty.to/cd_tixo/posts/97e8e692-44d0-4ba6-9ccc-2c7f9003d1bf",
+    "github_url": "https://github.com/neoru-droid/warhammer-survivors-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "pg_cards": [
+      {
+        "id": "1895341",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/warhammer_survivors/file/warhammer_survivors_kogitator_oruzhejnoj_lite_graf_evolyutsij_dps_metr_i_avtopauza-1895341"
+      },
+      {
+        "id": "1895343",
+        "kind": "ct",
+        "url": "https://www.playground.ru/warhammer_survivors/cheat/warhammer_survivors_tablitsa_dlya_cheat_engine_opyt_x3_zoloto_x3_skorost_geroya_x1_5_oslablenie_vragov-1895343"
+      },
+      {
+        "id": "1895345",
+        "kind": "save",
+        "url": "https://www.playground.ru/warhammer_survivors/cheat/warhammer_survivors_startovoe_sohranenie_600_000_zolota_51_geroj_16_aren_20_taro_i_169_krasok_citadel-1895345"
+      }
+    ],
+    "keywords": [
+      "вархаммер сурвайворс",
+      "warhammer 40000",
+      "age of sigmar",
+      "когитатор оружейной",
+      "эволюции оружия",
+      "дпс метр",
+      "таро императора",
+      "экстерминатус",
+      "citadel",
+      "gog"
+    ],
+    "vt_reports": [
+      {
+        "label": "Помощник Lite (.zip)",
+        "filename": "WarhammerSurvivors-Helper-Lite-RU-v1.0.zip",
+        "sha256": "5c3d118232cee2183797214de1d43704aaff591e235ba87787806f7d4b4a59a6",
+        "malicious": 2,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/5c3d118232cee2183797214de1d43704aaff591e235ba87787806f7d4b4a59a6",
+        "scanned_at": "2026-12-01T09:04:59.430204+00:00"
+      },
+      {
+        "label": "Стартовое сохранение (.zip)",
+        "filename": "WarhammerSurvivors-StarterSave-RU-v1.0.zip",
+        "sha256": "84299961601ad6f7a989508d0b13b4bf9980c72929e1818ca3b6f3b3397a3b05",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/84299961601ad6f7a989508d0b13b4bf9980c72929e1818ca3b6f3b3397a3b05",
+        "scanned_at": "2026-12-01T08:28:45.714384+00:00"
+      },
+      {
+        "label": "Когитатор Full (.zip)",
+        "filename": "WarhammerSurvivors-Cogitator-Full-RU-v1.0.zip",
+        "sha256": "4bb8788dd5cd670d732c6084cfed183aea2e5ee406671a69dbc3e8d8bbf72100",
+        "malicious": 3,
+        "suspicious": 0,
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/4bb8788dd5cd670d732c6084cfed183aea2e5ee406671a69dbc3e8d8bbf72100",
+        "scanned_at": "2026-12-01T09:07:57.734922+00:00"
+      },
+      {
+        "label": "Таблица Cheat Engine (.zip)",
+        "filename": "WarhammerSurvivors-CheatTable-RU-v1.0.zip",
+        "sha256": "369e9347d76fc9b287362740b8b6d71a4e462a38a58b3da4a1501b79cb09d0fe",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/369e9347d76fc9b287362740b8b6d71a4e462a38a58b3da4a1501b79cb09d0fe",
+        "scanned_at": "2026-12-01T07:14:29.273089+00:00"
+      }
+    ],
+    "cover_cdn_url": "https://images.boosty.to/image/006a148c-7033-42a2-93fd-3deaae3f181b",
+    "cover_color": "#343230"
   }
 ]
