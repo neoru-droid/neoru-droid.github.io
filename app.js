@@ -215,6 +215,29 @@
     });
   });
 
+  // Contextual single-row Telegram return pill for visitors from installer / overlay / launcher / .CT
+  const utmBar = document.getElementById("utm-return-bar");
+  const utmLoc = typeof location === "object" && location ? location : (typeof window === "object" && window && window.location ? window.location : null);
+  const utmSearch = utmLoc && utmLoc.search ? utmLoc.search : "";
+  if (utmBar && utmSearch) {
+    const utmSource = (new URLSearchParams(utmSearch).get("utm_source") || "").trim().toLowerCase();
+    const productSources = ["installer", "setup", "overlay", "mod_menu", "launcher", "launcher_modmenu", "launcher_saves"];
+    const ctSources = ["ct_table", "ct"];
+    let returnMsg = "";
+    if (productSources.includes(utmSource)) {
+      returnMsg = utmBar.getAttribute("data-is-steam") === "0"
+        ? "Уже пользуешься сборкой? Фиксы под свежие патчи выходят в @neoru_droid"
+        : "Уже пользуешься сборкой? Фиксы под патчи Steam выходят в @neoru_droid";
+    } else if (ctSources.includes(utmSource)) {
+      returnMsg = "Пользуешься таблицей .CT? Фиксы под патчи и открытия - в @neoru_droid";
+    }
+    if (returnMsg) {
+      const utmText = utmBar.querySelector("[data-utm-return-text]");
+      if (utmText) utmText.textContent = returnMsg;
+      utmBar.hidden = false;
+    }
+  }
+
   function escapeHtml(text) {
     return String(text)
       .replaceAll("&", "&amp;")
