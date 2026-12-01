@@ -1156,6 +1156,11 @@
     "zog_url": "",
     "pg_cards": [
       {
+        "id": "1895363",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/slotbound/cheat/slotbound_chit_mod_na_zoloto_essentsiyu_spiny_bessmertie_uron_i_kuznyu-1895363"
+      },
+      {
         "id": "1894209",
         "kind": "ct",
         "url": "https://www.playground.ru/slotbound/cheat/slotbound_tablitsa_dlya_cheat_engine_zoloto_essentsiya_spiny_vyigrysh_slota_baza_armiya_uron_skorost_i_kuznya-1894209"
@@ -1187,6 +1192,16 @@
         "total": 62,
         "url": "https://www.virustotal.com/gui/file/aaf2d1a1f83756645556d0ae0a8738d1f3fd4173392cbd49662ed0ce6c5e5fd9",
         "scanned_at": "2026-11-28T16:33:40+00:00"
+      },
+      {
+        "label": "Чит-мод .zip",
+        "filename": "Slotbound-CheatMod-RU-v1.0.zip",
+        "sha256": "09501a37332210d143a849be03d3a250c77f38c570e9122ce34e14392f0b4657",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 72,
+        "url": "https://www.virustotal.com/gui/file/09501a37332210d143a849be03d3a250c77f38c570e9122ce34e14392f0b4657",
+        "scanned_at": "2026-12-01T12:53:48+00:00"
       }
     ]
   },
@@ -1418,6 +1433,26 @@
         "url": "https://www.virustotal.com/gui/file/8891ce814073832239134ecbec8267d542350df26093e63430b116e279034264",
         "scanned_at": "2026-11-29T02:20:36+00:00",
         "severity": "warning"
+      },
+      {
+        "label": "Мод-меню .zip",
+        "filename": "HARMA-Trainer-RU-v1.0.zip",
+        "sha256": "bac43ce0f27b9826ba863fda49a668528ffb1ea3bf88dd3812a00907a7d6c5c7",
+        "malicious": 1,
+        "suspicious": 0,
+        "total": 72,
+        "url": "https://www.virustotal.com/gui/file/bac43ce0f27b9826ba863fda49a668528ffb1ea3bf88dd3812a00907a7d6c5c7",
+        "scanned_at": "2026-12-01T14:10:48+00:00"
+      },
+      {
+        "label": "Чит-мод .zip",
+        "filename": "HARMA-CheatMod-RU-v1.0.zip",
+        "sha256": "61ba4638a6f54e6f442b0dd1e0de5abbf77b1524c3e2985e9e2fede1ffd53ae2",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 72,
+        "url": "https://www.virustotal.com/gui/file/61ba4638a6f54e6f442b0dd1e0de5abbf77b1524c3e2985e9e2fede1ffd53ae2",
+        "scanned_at": "2026-12-01T14:10:48+00:00"
       }
     ]
   },
@@ -1477,12 +1512,22 @@
       {
         "label": "Мод-меню .zip",
         "filename": "Sandustry-Trainer-RU-v1.0.zip",
-        "sha256": "0f37d2301109dbb6071e71be3c2872664b7cea63a8993720229514a14b01fdaa",
-        "malicious": 3,
+        "sha256": "f330b4ef646b368573dfdf1ed918e4e45ac1012ea805ea8b7ebcab4d4d9660b0",
+        "malicious": 2,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/0f37d2301109dbb6071e71be3c2872664b7cea63a8993720229514a14b01fdaa",
-        "scanned_at": "2026-11-28T16:47:41+00:00"
+        "total": 72,
+        "url": "https://www.virustotal.com/gui/file/f330b4ef646b368573dfdf1ed918e4e45ac1012ea805ea8b7ebcab4d4d9660b0",
+        "scanned_at": "2026-12-01T14:10:48+00:00"
+      },
+      {
+        "label": "Чит-мод .zip",
+        "filename": "Sandustry-CheatMod-RU-v1.0.zip",
+        "sha256": "a6594c16c5b7b2838185a4943702ca0aae703ebaa86057f386a73242014c7755",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 72,
+        "url": "https://www.virustotal.com/gui/file/a6594c16c5b7b2838185a4943702ca0aae703ebaa86057f386a73242014c7755",
+        "scanned_at": "2026-12-01T14:10:48+00:00"
       }
     ]
   },
@@ -1775,6 +1820,16 @@
         "total": 64,
         "url": "https://www.virustotal.com/gui/file/19cbe9f1fe8dd3ab06326bd7db760f4368df3256be9cdda21bcae899f7338ed8",
         "scanned_at": "2026-11-30T07:58:17+00:00"
+      },
+      {
+        "label": "Чит-мод v1.1",
+        "filename": "AmINima-CheatMod-RU-v1.1.zip",
+        "sha256": "0778775111f5e25739f14e062300c00abe63459ec39a66cc85b99e2789999b81",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 72,
+        "url": "https://www.virustotal.com/gui/file/0778775111f5e25739f14e062300c00abe63459ec39a66cc85b99e2789999b81",
+        "scanned_at": "2026-12-01T14:10:48+00:00"
       }
     ]
   },
@@ -2042,6 +2097,11 @@
     "zog_url": "",
     "pg_cards": [
       {
+        "id": "1895385",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/9_kings/cheat/9_kings_stol_korolya_lite_zoloto_bessmertie_zamka_besplatnye_rerolly_torgovets_i_skorost_boya-1895385"
+      },
+      {
         "id": "1894961",
         "kind": "ct",
         "url": "https://www.playground.ru/9_kings/cheat/9_kings_tablitsa_dlya_cheat_engine_zoloto_bessmertie_zamka_torgovets_kazhdyj_god_i_besplatnye_rerolly-1894961"
@@ -2067,12 +2127,12 @@
       {
         "label": "Мод-меню «Стол Короля» (.zip)",
         "filename": "9Kings-Trainer-RU-v1.0.zip",
-        "sha256": "7a6fb647278d9863393d05d11769eb72d6c6ed3f0747c8f9e8bf12926bfb48aa",
-        "malicious": 1,
+        "sha256": "a2f1aa10a928ac499af0c159569e8b076e474d33bd6e9d01bfacd79c4b00c7d6",
+        "malicious": 9,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/7a6fb647278d9863393d05d11769eb72d6c6ed3f0747c8f9e8bf12926bfb48aa",
-        "scanned_at": "2026-11-30T00:32:09+00:00"
+        "total": 72,
+        "url": "https://www.virustotal.com/gui/file/a2f1aa10a928ac499af0c159569e8b076e474d33bd6e9d01bfacd79c4b00c7d6",
+        "scanned_at": "2026-12-01T14:10:48+00:00"
       },
       {
         "label": "Таблица Cheat Engine (.zip)",
@@ -2103,6 +2163,16 @@
         "total": 63,
         "url": "https://www.virustotal.com/gui/file/ce8e440b8cbe90d4b4abeba84e2b7a1892a19ea6ae4afeafb91d49ef25b84c5f",
         "scanned_at": "2026-11-30T00:20:41+00:00"
+      },
+      {
+        "label": "Стол Короля Lite (.zip)",
+        "filename": "9Kings-Lite-RU-v1.0.zip",
+        "sha256": "23deeab25ab66c86425da7e126fff47c514a2593131c7693ac29189cca1b5e1a",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 72,
+        "url": "https://www.virustotal.com/gui/file/23deeab25ab66c86425da7e126fff47c514a2593131c7693ac29189cca1b5e1a",
+        "scanned_at": "2026-12-01T14:10:48+00:00"
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/0e532034-48c2-41d5-a9b3-90c1cc1fdf4b",
