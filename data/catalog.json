@@ -74,18 +74,18 @@
     "has_translation": true,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.3",
-    "steam_build": "0.44.0 (26799228)",
+    "version": "2.0",
+    "steam_build": "0.45.1 (26920962)",
     "platforms": {
       "windows": true,
       "steamdeck": true,
       "macos": false
     },
-    "summary": "3 009 строк кампании, снаряжения и кооператива с пиксельным шрифтом 8x8, тактическим экраном и запасом бюджета.",
+    "summary": "3 104 строки кампании, редактора и кооператива под 0.45.1 с пиксельным шрифтом 8x8, мод-меню на 20 функций и таблицей .CT.",
     "features": [
-      "3 009 строк и 7 мутаторов, пиксельный и тактический шрифты",
-      "Сборка 2-в-1 с мод-меню v1.0 и таблицей .CT v1.0",
-      "Поддержка одиночной игры и кооператива"
+      "3 104 строки под патч 0.45.1 (Update #3), пиксельный шрифт 8x8, Tactical HUD и открытые словари MIT",
+      "Мод-меню «Штабной терминал Обороны» v2.0: 20 функций (живая подгрузка за 0.5с), 4 пресета, 8 перков и снимки сейвов",
+      "Таблица Cheat Engine v2.0 (.CT) под 0.45.1, Windows и Steam Deck, сборка 2-в-1"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/0ec0506b-063f-4be2-a788-40ebe320add7",
     "github_url": "https://github.com/neoru-droid/zombies-arent-real-ru",
@@ -117,24 +117,44 @@
     "cover_color": "#39362f",
     "vt_reports": [
       {
-        "label": "Русификатор .zip",
-        "filename": "ZombiesArentReal-RU-v1.3.zip",
-        "sha256": "48210a6b847068e7bb23caaa3aad11430863ba9c52b3133dc7935ca26cd2cc21",
+        "label": "Полное издание 2-в-1 v2.0",
+        "filename": "ZombiesArentReal-Full-RU-v2.0.zip",
+        "sha256": "01537d47ddf667b6222fa0aa3a26de6aa3a025bf858cb2b20fd7ad1678869eb2",
         "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/48210a6b847068e7bb23caaa3aad11430863ba9c52b3133dc7935ca26cd2cc21",
-        "scanned_at": "2026-11-28T15:45:14+00:00"
+        "url": "https://www.virustotal.com/gui/file/01537d47ddf667b6222fa0aa3a26de6aa3a025bf858cb2b20fd7ad1678869eb2",
+        "scanned_at": "2026-11-30T23:48:03+00:00"
       },
       {
-        "label": "Полное издание 2-в-1 v1.3",
-        "filename": "ZombiesArentReal-Full-RU-v1.3.zip",
-        "sha256": "445addca31beec305bd874c4063f37ed137b6da5e195f8219214b03a37b31689",
+        "label": "Русификатор .zip",
+        "filename": "ZombiesArentReal-RU-v2.0.zip",
+        "sha256": "e0f26700a68500c9746112ff6f77bb75316f1100632ed32401397c85f48e1759",
+        "malicious": 1,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/e0f26700a68500c9746112ff6f77bb75316f1100632ed32401397c85f48e1759",
+        "scanned_at": "2026-11-30T22:16:42+00:00"
+      },
+      {
+        "label": "Мод-меню v2.0 (.bat + PS1)",
+        "filename": "ZombiesArentReal-CheatMod-RU-v2.0.zip",
+        "sha256": "559b4a7a2804e87eb669847c77ec5398351951f69c72f91228f2b1f78304c226",
         "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/445addca31beec305bd874c4063f37ed137b6da5e195f8219214b03a37b31689",
-        "scanned_at": "2026-11-29T04:31:08+00:00"
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/559b4a7a2804e87eb669847c77ec5398351951f69c72f91228f2b1f78304c226",
+        "scanned_at": "2026-11-30T23:46:46+00:00"
+      },
+      {
+        "label": "Таблица Cheat Engine v2.0 (.CT)",
+        "filename": "ZombiesArentReal_RU_v2.0.CT",
+        "sha256": "1648bfac016871dcf37bf330b85cc993bda76080ae07b604499f59605a80e6bf",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/1648bfac016871dcf37bf330b85cc993bda76080ae07b604499f59605a80e6bf",
+        "scanned_at": "2026-11-30T22:14:04+00:00"
       }
     ]
   },
