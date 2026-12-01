@@ -1,5 +1,61 @@
 [
   {
+    "slug": "grim-trials",
+    "title": "Grim Trials",
+    "appid": "2621930",
+    "track": "track1",
+    "owned_on_steam": false,
+    "has_translation": true,
+    "has_mod_menu": false,
+    "has_ct": false,
+    "version": "1.0",
+    "steam_build": "v1.0.20260820 (Steam)",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "summary": "Полный перевод всех 4 169 строк сюжета, навыков, благословений, снаряжения и достижений с родными кириллическими шрифтами Gentium Book Plus.",
+    "features": [
+      "Переведены все 4 169 строк таблицы I2Languages: сюжетные диалоги Академии, поручения, испытания и финал",
+      "Переведены все навыки, благословения, руны душ, улучшения ячеек, описания снаряжения, гримуар знаний, достижения и настройки",
+      "Используются родные динамические шрифты игры (Gentium Book Plus) с полной кириллицей, без подмены DLL",
+      "Бинарный патч NSDL с автоматической резервной копией resources.assets, проверкой SHA-256 и откатом в один клик"
+    ],
+    "boosty_url": "",
+    "github_url": "https://github.com/neoru-droid/grim-trials-ru",
+    "zog_url": "https://forum.zoneofgames.ru/topic/84746-grim-trials/",
+    "pg_cards": [
+      {
+        "id": "1895281",
+        "kind": "localization",
+        "url": "https://www.playground.ru/grim_trials/file/grim_trials_rusifikator_teksta_v1_0_steam-1895281"
+      }
+    ],
+    "keywords": [
+      "грим трайлс",
+      "grim trials",
+      "русификатор",
+      "авелин",
+      "жнец",
+      "рогалик",
+      "мрачные испытания"
+    ],
+    "vt_reports": [
+      {
+        "label": "Русификатор v1.0",
+        "filename": "GrimTrials-RU-v1.0.zip",
+        "sha256": "5f79b1eda5a5282681c85661cfb56435be28f8a3a83547aac57006836458de38",
+        "malicious": 3,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/5f79b1eda5a5282681c85661cfb56435be28f8a3a83547aac57006836458de38",
+        "scanned_at": "2026-12-01T06:59:52+00:00"
+      }
+    ],
+    "cover_color": "#492c35"
+  },
+  {
     "slug": "we-march-as-one",
     "title": "We March as One",
     "appid": "5189160",
