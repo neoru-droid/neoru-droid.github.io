@@ -1,5 +1,83 @@
 [
   {
+    "slug": "graveyard-keeper-2",
+    "title": "Graveyard Keeper 2",
+    "appid": "4358690",
+    "track": "track2",
+    "owned_on_steam": false,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": false,
+    "has_save": false,
+    "version": "1.0",
+    "steam_build": "1.012.9",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "«Фолиант Хранителя» v1.0 (RU | EN, Native Mod, 0 .exe): магнит лута и сфер, быстрый сон, Гримуар алхимии (29 формул), 3 слота бэкапа и песочница.",
+    "summary_en": "Keeper's Folio v1.0 (EN | RU, Native Mod, zero .exe): loot & tech orb magnet, fast sleep, 29-formula Alchemy Grimoire, 3-slot save backups & opt-in sandbox.",
+    "features": [
+      "Комфорт (Native Mod, 0 .exe): магнит лута и К/З/С сфер (x2/x3/Зона), быстрый сон (x2-x5), умные стаки (x2-x10), бережные инструменты, свободный перенос и HUD-календарь 6 дней",
+      "Живой Гримуар алхимии (29 формул из базы игры): поиск с ё -> е, фильтры рун (Красн./Зел./Син.) и режим «Без спойлеров»",
+      "Хозяйство и опциональная Песочница: ускорение станков и зомби, склад всей зоны, 3 слота бэкапа сейвов, каталог на 664 предмета, Steam Deck 80% и откат Alt+0"
+    ],
+    "features_en": [
+      "Pure Comfort (Native Mod, zero .exe): loot & R/G/B orb magnet (x2/x3/Zone), fast sleep (x2-x5), smart stacks (x2-x10), gentle tools, free building move & 6-day Calendar HUD",
+      "Live Alchemy Grimoire (29 formulas straight from GameBalance): search, Red/Green/Blue rune filters, and No Spoilers toggle",
+      "Homestead & opt-in Sandbox: workbench/zombie speed, zone-wide storage, 3-slot offline save backups, 664-item sanitized spawner, Steam Deck 80% & Alt+0 rollback"
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/f7be0eaf-ac69-4626-95be-290de67a2ec6",
+    "github_url": "https://github.com/neoru-droid/graveyard-keeper-2-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "cover_en_src": "/Users/konstantin/Documents/graveyard-keeper-2-mod-ru/public_repo/docs/screenshots/cover_wide_en.png",
+    "pg_cards": [
+      {
+        "id": "1895755",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/graveyard_keeper_2/cheat/graveyard_keeper_2_foliant_hranitelya_magnit_luta_bystryj_son_grimuar_alhimii_i_3_slota_bekapa-1895755"
+      }
+    ],
+    "keywords": [
+      "graveyard keeper 2",
+      "грейвярд кипер 2",
+      "фолиант хранителя",
+      "мод-меню",
+      "гримуар алхимии",
+      "бэкап сейвов",
+      "steam deck"
+    ],
+    "keywords_en": [
+      "graveyard keeper 2 mod",
+      "graveyard keeper 2 native mod",
+      "keepers folio",
+      "graveyard keeper 2 alchemy grimoire",
+      "graveyard keeper 2 comfort mod",
+      "graveyard keeper 2 steam deck"
+    ],
+    "vt_reports": [
+      {
+        "label": "Фолиант Хранителя v1.0 (Native Mod, 0 .exe, .zip)",
+        "filename": "GraveyardKeeper2-Folio-Nexus-v1.0.zip",
+        "sha256": "165d894686b3058ba8edc0f927ab77c054080504a2dc996b238d2c7047524728",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/165d894686b3058ba8edc0f927ab77c054080504a2dc996b238d2c7047524728",
+        "scanned_at": "2026-12-02T16:11:42+00:00",
+        "severity": "ok"
+      }
+    ],
+    "cover_cdn_url": "https://images.boosty.to/image/06024f30-375a-4356-b42e-79bb393eb242",
+    "cover_color": "#38262f"
+  },
+  {
     "slug": "broken-reality",
     "title": "Broken Reality",
     "appid": "757480",
