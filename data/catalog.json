@@ -2509,7 +2509,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.1",
+    "version": "1.2",
     "steam_build": "26957174",
     "platforms": {
       "windows": true,
@@ -2520,17 +2520,17 @@
       "en",
       "ru"
     ],
-    "summary": "«Стол Короля» (RU | EN): доска 5x5, 140 карт в руку, 145 указов, дипломатия, 10 королей ур. 99, таблица .CT и стартовый сейв.",
-    "summary_en": "King's Table mod menu (EN | RU): 5x5 board editor, 140 cards to hand, 145 decrees, diplomacy, 10 kings Lv.99, .CT table & starter save.",
+    "summary": "«Стол Короля» v1.2 (RU | EN, 0 .exe): Архитектор 5x5 (Swap Tile), Конструктор руки с пресетами, урон/ОЗ армии 1x-10x, 145 указов, .CT и сейв.",
+    "summary_en": "King's Table v1.2 (EN | RU, zero .exe): 5x5 Architect (Swap Tile), Hand Deck Builder with presets, 1x-10x army dmg/HP, 145 decrees, .CT & save.",
     "features": [
-      "«Стол Короля» (доска 5x5, RU | EN): открытие всех 25 клеток, апгрейд +1 уровень, +5 бойцов и очистка любой клетки через карту-инспектор",
-      "Колода 140 карт (11 фильтров, выдача в руку), 145 королевских указов, дипломатия Враг/Союзник и все 10 королей (ур. 99)",
-      "12 печатей (+100/+1K золота, Замок и Армия бессмертны, Враги 1 ОЗ, Урон x3, Реролл 0, Торговец, x1..x6), таблица .CT и стартовый сейв"
+      "Архитектор 5x5 (RU | EN): открытие 25 клеток, обмен клеток Swap Tile, прямая установка карт на доску, +1/-1 уровень, +5/-5 бойцов и очистка",
+      "Конструктор руки: полоса текущих карт с удалением [x], 3 сохраняемых пресета руки, 140 карт (11 фильтров), 145 указов, дипломатия и 10 королей",
+      "Множители урона и ОЗ армии (1x-10x), 12 печатей, Steam Deck 80%, геймпад L3+R3, откат Alt+0, таблица .CT v1.2 и стартовый сейв"
     ],
     "features_en": [
-      "King's Table (5x5 board, EN | RU): unlock all 25 plots, +1 level upgrade, +5 units, and clear any tile via the live board inspector",
-      "140-card deck spawner (11 filters, add straight to hand), 145 royal decrees, Enemy/Ally diplomacy, and all 10 kings (level 99)",
-      "12 seals (+100/+1K gold, invincible Castle & Army, 1 HP enemies, 3x damage, 0-cost rerolls, Merchant every year, 1x-6x speed), .CT & starter save"
+      "5x5 Architect (EN | RU): unlock all 25 tiles, live Swap Tile, direct card placement onto board, +1/-1 level, +5/-5 troops & clear tile",
+      "Hand Deck Builder: live hand strip with 1-click [x] remove, 3 saved hand presets, 140 cards (11 filters), 145 decrees, diplomacy & 10 kings",
+      "Army Damage & HP multipliers (1x-10x), 12 quick seals, Steam Deck 80%, L3+R3 gamepad, Alt+0 reset, .CT v1.2 & starter save"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a",
     "github_url": "https://github.com/neoru-droid/9-kings-mod-ru",
@@ -2575,52 +2575,62 @@
     ],
     "vt_reports": [
       {
-        "label": "Стол Короля Full v1.1 (.zip)",
-        "filename": "9Kings-Trainer-RU-v1.1.zip",
-        "sha256": "1026d996723e0ba2576272a5f34fd90d6a052ffc45b369efe4c5356dc9feae8e",
-        "malicious": 7,
+        "label": "Стол Короля v1.2 (.zip, 0 .exe)",
+        "filename": "9Kings-ModMenu-Nexus-v1.2.zip",
+        "sha256": "278576eb4858beebdddfdc19dd6b45fd34092f99bc7914bb3d51593e9e193d92",
+        "malicious": 1,
         "suspicious": 0,
-        "total": 65,
-        "url": "https://www.virustotal.com/gui/file/1026d996723e0ba2576272a5f34fd90d6a052ffc45b369efe4c5356dc9feae8e",
-        "scanned_at": "2026-12-02T05:01:37+00:00",
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/278576eb4858beebdddfdc19dd6b45fd34092f99bc7914bb3d51593e9e193d92",
+        "scanned_at": "2026-12-02T15:05:32+00:00",
         "severity": "warning"
       },
       {
-        "label": "Стол Короля Lite v1.1 (.zip)",
-        "filename": "9Kings-Lite-RU-v1.1.zip",
-        "sha256": "482fbbae17cd3b804e5aa10b02ba62cb1032871a0235f26e75caa1bdde379260",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/482fbbae17cd3b804e5aa10b02ba62cb1032871a0235f26e75caa1bdde379260",
-        "scanned_at": "2026-12-02T05:04:57+00:00",
-        "severity": "ok"
-      },
-      {
-        "label": "Таблица Cheat Engine v1.1 (.zip)",
-        "filename": "9Kings-CheatTable-RU-v1.1.zip",
-        "sha256": "6cc6de601dd47cdcad5345385b671021cde0c747c0d1b77737f3e1ba4758d97b",
+        "label": "Таблица .CT v1.2 (.zip)",
+        "filename": "9Kings-CheatTable-RU-v1.2.zip",
+        "sha256": "98828dce9299d08ae071438139ec15e4d80782131493c5f0e24def06137f456a",
         "malicious": 0,
         "suspicious": 0,
         "total": 64,
-        "url": "https://www.virustotal.com/gui/file/6cc6de601dd47cdcad5345385b671021cde0c747c0d1b77737f3e1ba4758d97b",
-        "scanned_at": "2026-12-02T05:05:57+00:00",
+        "url": "https://www.virustotal.com/gui/file/98828dce9299d08ae071438139ec15e4d80782131493c5f0e24def06137f456a",
+        "scanned_at": "2026-12-02T15:06:31+00:00",
         "severity": "ok"
       },
       {
-        "label": "Стартовое сохранение v1.1 (.zip)",
-        "filename": "9Kings-Save-10Kings-Lv99-RU-v1.1.zip",
-        "sha256": "e8df269ec06525f065fa9147e8b90260e853942cd242f37692d88d765ead269d",
+        "label": "Таблица .CT v1.2 (.CT)",
+        "filename": "9Kings_RU_v1.2.CT",
+        "sha256": "e0eca7cfa373cee8d73266249e2f3ef8210253f98fce9a334c7edcf1294b0063",
         "malicious": 0,
         "suspicious": 0,
-        "total": 62,
-        "url": "https://www.virustotal.com/gui/file/e8df269ec06525f065fa9147e8b90260e853942cd242f37692d88d765ead269d",
-        "scanned_at": "2026-12-02T05:06:59+00:00",
+        "total": 60,
+        "url": "https://www.virustotal.com/gui/file/e0eca7cfa373cee8d73266249e2f3ef8210253f98fce9a334c7edcf1294b0063",
+        "scanned_at": "2026-12-02T05:04:16+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Стартовое сохранение v1.2 (.zip)",
+        "filename": "9Kings-Save-10Kings-Lv99-RU-v1.2.zip",
+        "sha256": "d1b6f228a2b0a62166d0b17cde63e06a57e7ca0f884609f16f8207a3d5d48f20",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/d1b6f228a2b0a62166d0b17cde63e06a57e7ca0f884609f16f8207a3d5d48f20",
+        "scanned_at": "2026-12-02T15:08:34+00:00",
         "severity": "ok"
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/0e532034-48c2-41d5-a9b3-90c1cc1fdf4b",
-    "cover_color": "#1f1d1d"
+    "cover_color": "#1f1d1d",
+    "install_steps": [
+      "Мод-меню (Windows Steam/GOG): распакуйте payload\\files\\winhttp.dll из 9Kings-ModMenu-Nexus-v1.2.zip рядом с 9Kings.exe, в игре нажмите F1 или L3 + R3.",
+      "Steam Deck / Linux (Proton): выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
+      "Таблица .CT и сейв: откройте 9Kings_RU_v1.2.CT в Cheat Engine 7.5+ (9Kings.exe); скопируйте 9KingsSettings.json в %USERPROFILE%\\AppData\\LocalLow\\SadSocket\\9Kings\\."
+    ],
+    "install_steps_en": [
+      "Mod Menu (Windows Steam/GOG): extract payload\\files\\winhttp.dll from 9Kings-ModMenu-Nexus-v1.2.zip next to 9Kings.exe and press F1 or L3 + R3.",
+      "Steam Deck / Linux (Proton): run sh install-steamdeck.sh --lang en and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam Launch Options.",
+      "Cheat Engine .CT & save: open 9Kings_RU_v1.2.CT in Cheat Engine 7.5+ (9Kings.exe); copy 9KingsSettings.json into %USERPROFILE%\\AppData\\LocalLow\\SadSocket\\9Kings\\."
+    ]
   },
   {
     "slug": "transport-fever-3",
@@ -3204,7 +3214,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "27062720",
     "platforms": {
       "windows": true,
@@ -3212,29 +3222,30 @@
       "macos": false
     },
     "ui_languages": [
+      "en",
       "ru"
     ],
-    "summary": "«Чаша Костей» для GrimKeep: стол костей 1-6, 10 особых костей, Гримуар на 296 предметов, режиссёр боя и карты, .CT и стартовый сейв.",
-    "summary_en": "Dice Cup mod menu for GrimKeep: 1-6 die face editor, 10 special dice, 296-item Grimoire spawner, combat & map director, .CT & save.",
+    "summary": "«Чаша Костей» v1.1 (RU | EN, 0 .exe): живой стол костей 1-6, калькулятор комбо ATK/DEF, пресеты чаши, Гримуар (296), .CT и сейв.",
+    "summary_en": "Dice Cup v1.1 (EN | RU, zero .exe): live 1-6 dice editor, Best ATK/DEF combo calc, bowl presets, 296-item Grimoire, .CT & save.",
     "features": [
-      "«Чаша Костей»: стол костей 1-6, 4 пресета комбо, 10 видов особых костей, русский Гримуар (296 реликвий и навыков), подмена намерений врага и узлы карты",
-      "Бой и комфорт (Steam Deck): бессмертие (Alt+1), заморозка золота (Alt+2), бесконечные перебросы (Alt+3), враг 1 HP (Alt+4), множитель урона и бэкап сейва",
-      "Таблица Cheat Engine (.CT, 5 обратимых скриптов IL2CPP) и стартовое сохранение Profile1 (все 7 героев, 2 000 очков навыков, все навыки)"
+      "Живой стол костей и калькулятор комбо (RU | EN): выбор граней 1-6, 4 пресета комбо, расчёт лучшей ATK/DEF, 4 пресета чаши + 3 слота и 10 особых костей",
+      "Гримуар (296 предметов): поиск (ё -> е), фильтры редкости, выдача реликвий, расходников и навыков в слоты забега, открытие всех 7 героев (0 достижений)",
+      "Режиссёр боя и карты: подмена намерений врага, статусы, воскрешение, враг 1 HP, Steam Deck 80%, геймпад L3+R3, откат Alt+0, .CT и сейв"
     ],
     "features_en": [
-      "Dice Cup: 1-6 die face editor, 4 one-click combo presets, 10 special dice, 296-item Grimoire spawner, enemy intent override, and map node unlock",
-      "Combat & QoL (Steam Deck): god mode (Alt+1), gold freeze (Alt+2), infinite rerolls (Alt+3), enemy 1 HP (Alt+4), 1x/2x/5x damage, and save backup",
-      "Cheat Engine .CT table (5 reversible IL2CPP scripts) and starter Profile1 save (all 7 heroes unlocked, 2,000 skill points, all skills unlocked)"
+      "Live Dice Table & Combo Calc (EN | RU): set faces 1-6, 4 combo presets, live Best ATK/DEF picker, 4 bowl presets + 3 custom slots & 10 special dice",
+      "Grimoire (296 items): search & rarity filters, direct spawn of relics, consumables & skills into active run slots, unlock all 7 heroes (0 achievements)",
+      "Combat & Map Director: enemy intent override, statuses, death-die revive, 1 HP enemy, Steam Deck 80%, L3+R3 gamepad, Alt+0 reset, .CT & save"
     ],
     "install_steps": [
       "Мод-меню (Windows): закройте GrimKeep, распакуйте GrimKeep-Trainer-RU-v1.0.zip целиком и запустите Setup.exe (или install-manual.bat). Меню по F1 или L3 + R3.",
       "Steam Deck / Linux: выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
-      "Таблица .CT и сейв: откройте GrimKeep_RU_v1.0.CT в Cheat Engine 7.5+ (GrimKeep.exe); стартовый Profile1/PlayerSaveData.json копируется в %USERPROFILE%\\AppData\\LocalLow\\Resolution Games\\GrimKeep\\GrimKeepSaves\\."
+      "Таблица .CT и сейв: откройте GrimKeep_RU_v1.1.CT в Cheat Engine 7.5+ (GrimKeep.exe); стартовый Profile1/PlayerSaveData.json копируется в %USERPROFILE%\\AppData\\LocalLow\\Resolution Games\\GrimKeep\\GrimKeepSaves\\."
     ],
     "install_steps_en": [
       "Mod Menu (Windows): close GrimKeep, extract GrimKeep-Trainer-RU-v1.0.zip completely, and run GrimKeep-Trainer-Setup.exe (or install-manual.bat). Press F1 or L3 + R3.",
       "Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam launch options.",
-      "Cheat Engine .CT & save: open GrimKeep_RU_v1.0.CT in Cheat Engine 7.5+ (GrimKeep.exe); copy Profile1/PlayerSaveData.json to %USERPROFILE%\\AppData\\LocalLow\\Resolution Games\\GrimKeep\\GrimKeepSaves\\."
+      "Cheat Engine .CT & save: open GrimKeep_RU_v1.1.CT in Cheat Engine 7.5+ (GrimKeep.exe); copy Profile1/PlayerSaveData.json to %USERPROFILE%\\AppData\\LocalLow\\Resolution Games\\GrimKeep\\GrimKeepSaves\\."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/df614f99-f1d8-4de7-bbf2-9179d3002e81",
     "github_url": "https://github.com/neoru-droid/grimkeep-mod-ru",
@@ -3283,30 +3294,19 @@
     ],
     "vt_reports": [
       {
-        "label": "Чаша Костей Full v1.0 (.zip)",
-        "filename": "GrimKeep-Trainer-RU-v1.0.zip",
-        "sha256": "74da6fa8741e4453d70bd59c4a513f11652dbde958dfce70298366fc32581755",
-        "malicious": 6,
-        "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/74da6fa8741e4453d70bd59c4a513f11652dbde958dfce70298366fc32581755",
-        "scanned_at": "2026-12-02T05:36:55.528913+00:00",
-        "severity": "warning"
-      },
-      {
-        "label": "Чаша Костей Lite v1.0 (.zip)",
-        "filename": "GrimKeep-Lite-RU-v1.0.zip",
-        "sha256": "ec4afbb2218aa031f44736fe2258c29d69756c2dd64b831a6f68cdbef70a0687",
+        "label": "Чаша Костей v1.1 (0 .exe, .zip)",
+        "filename": "GrimKeep-DiceCup-Nexus-v1.1.zip",
+        "sha256": "a42b256206cec871a65cf3d4f909272432bcee359aa29a410b812ed4ae634d59",
         "malicious": 1,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/ec4afbb2218aa031f44736fe2258c29d69756c2dd64b831a6f68cdbef70a0687",
-        "scanned_at": "2026-12-02T05:30:16.773014+00:00",
+        "url": "https://www.virustotal.com/gui/file/a42b256206cec871a65cf3d4f909272432bcee359aa29a410b812ed4ae634d59",
+        "scanned_at": "2026-12-02T14:25:00+00:00",
         "severity": "warning"
       },
       {
-        "label": "Таблица Cheat Engine v1.0 (.zip)",
-        "filename": "GrimKeep-CheatTable-RU-v1.0.zip",
+        "label": "Таблица Cheat Engine v1.1 (.zip)",
+        "filename": "GrimKeep-CheatTable-RU-v1.1.zip",
         "sha256": "71bd91c4db38bade0deaa372422257b583a7b21ef05dd82d063dd118b18aea23",
         "malicious": 0,
         "suspicious": 0,
@@ -3316,8 +3316,8 @@
         "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine v1.0 (.CT)",
-        "filename": "GrimKeep_RU_v1.0.CT",
+        "label": "Таблица Cheat Engine v1.1 (.CT)",
+        "filename": "GrimKeep_RU_v1.1.CT",
         "sha256": "e2bc457b7eab6248b95e8e16c91df5ee73e09cfa7cd7ef0eadb388a78a8a3d43",
         "malicious": 0,
         "suspicious": 0,
@@ -3327,8 +3327,8 @@
         "severity": "ok"
       },
       {
-        "label": "Стартовое сохранение v1.0 (.zip)",
-        "filename": "GrimKeep-Save-RU-v1.0.zip",
+        "label": "Стартовое сохранение v1.1 (.zip)",
+        "filename": "GrimKeep-Save-RU-v1.1.zip",
         "sha256": "319fb1caafb2a4be38991b7426cf8b317840bedbae94f5df04149f494b576164",
         "malicious": 0,
         "suspicious": 0,
@@ -3450,7 +3450,7 @@
         "scanned_at": "2026-12-02T08:58:26+00:00"
       },
       {
-        "label": "Таблица Cheat Engine v1.0 (.zip)",
+        "label": "Таблица Cheat Engine v1.1 (.zip)",
         "filename": "OrionBlue-CheatTable-RU-v1.0.zip",
         "sha256": "a8696a480de913151a774ecf524391ed11dbba9073d4d4cfb790c8c265032831",
         "malicious": 0,
@@ -3460,7 +3460,7 @@
         "scanned_at": "2026-12-02T09:01:06+00:00"
       },
       {
-        "label": "Таблица Cheat Engine v1.0 (.CT)",
+        "label": "Таблица Cheat Engine v1.1 (.CT)",
         "filename": "OrionBlue_RU_v1.0.CT",
         "sha256": "0870bcd395d57cb30d936de57f4eeb23f3974a527df6b78236b5b810213983b8",
         "malicious": 0,
@@ -3470,7 +3470,7 @@
         "scanned_at": "2026-12-02T09:02:26+00:00"
       },
       {
-        "label": "Стартовое сохранение v1.0 (.zip)",
+        "label": "Стартовое сохранение v1.1 (.zip)",
         "filename": "OrionBlue-Save-RU-v1.0.zip",
         "sha256": "1cbd0eaa8eb0edb67ee362b777a3c9be3173fd7931af45c2c5be779241b8ea37",
         "malicious": 0,
