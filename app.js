@@ -40,18 +40,18 @@
           const btn = card.querySelector(".btn-ea-accent, .btn-primary");
           if (btn) {
             btn.className = "btn btn-shelf";
-            btn.innerHTML = '<span class="btn-free-dot" aria-hidden="true"></span>Бесплатно на Boosty <span class="btn-shelf-arrow" aria-hidden="true">↗</span>';
+            btn.innerHTML = '<span class="btn-free-dot" aria-hidden="true"></span>Открыть и скачать <span class="btn-shelf-arrow" aria-hidden="true">↗</span>';
           }
         }
         const heroBox = node.closest(".game-cta-box");
         if (heroBox) {
           const heroBtn = heroBox.querySelector(".btn-primary");
-          if (heroBtn) heroBtn.textContent = "Скачать бесплатно на Boosty ↗";
+          if (heroBtn) heroBtn.textContent = "Открыть на Boosty ↗";
           const valNote = heroBox.querySelector(".ea-value-note");
           if (valNote) valNote.remove();
           heroBox.querySelectorAll("[data-ea-free-btn]").forEach((el) => el.remove());
           const eaHint = heroBox.querySelector("[data-ea-cta-hint]");
-          if (eaHint) eaHint.textContent = "Архивы открыты без оплаты.";
+          if (eaHint) eaHint.textContent = "Архивы открыты в каталоге.";
           heroBox.querySelectorAll("[data-ea-tg-remind]").forEach((el) => {
             el.removeAttribute("data-ea-tg-remind");
             el.setAttribute("data-open-tg-cta", "1");
@@ -61,7 +61,7 @@
           const mobBar = document.getElementById("mobile-cta-bar");
           if (mobBar) {
             const mobBtn = mobBar.querySelector(".btn-primary");
-            if (mobBtn) mobBtn.textContent = "Бесплатно на Boosty ↗";
+            if (mobBtn) mobBtn.textContent = "Открыть и скачать ↗";
             mobBar.querySelectorAll("[data-ea-free-btn]").forEach((el) => el.remove());
           }
         }
@@ -71,8 +71,8 @@
       const clock = node.querySelector(".ea-clock");
       if (clock) {
         clock.textContent = node.classList.contains("ea-inline")
-          ? `Ранний доступ · до открытия ${formatCardCountdown(diff)}`
-          : `Ранний доступ · ${formatCardCountdown(diff)}`;
+          ? `Откроется через ${formatCardCountdown(diff)}`
+          : `Скоро · ${formatCardCountdown(diff)}`;
       }
     });
   }
@@ -326,7 +326,7 @@
     const unlockMs = game.early_access_until ? Date.parse(game.early_access_until) : NaN;
     const isEarly = Number.isFinite(unlockMs) && unlockMs > Date.now();
     const eaPill = isEarly
-      ? `<span class="ea-pill" data-ea-until="${escapeHtml(String(unlockMs))}"><span class="ea-dot" aria-hidden="true"></span><span class="ea-clock">Ранний доступ · ${formatCardCountdown(unlockMs - Date.now())}</span></span>`
+      ? `<span class="ea-pill" data-ea-until="${escapeHtml(String(unlockMs))}"><span class="ea-dot" aria-hidden="true"></span><span class="ea-clock">Скоро · ${formatCardCountdown(unlockMs - Date.now())}</span></span>`
       : "";
     const boostyHref = cleanUrl(game.boosty_url);
     const pageHref = `games/${encodeURIComponent(game.slug)}/`;
@@ -336,8 +336,8 @@
     const pgUrl = pgCard ? escapeHtml(String(pgCard.url).trim()) : "";
     const freeHref = freeBoosty || (cleanGh ? `${cleanGh}/releases/latest` : pgUrl);
     const freeLabel = game.has_translation
-      ? "Русификатор · бесплатно ↗"
-      : (game.boosty_free_label && freeBoosty ? escapeHtml(String(game.boosty_free_label).trim()) : (game.has_ct ? ".CT и сейв · бесплатно ↗" : "Сохранение · бесплатно ↗"));
+      ? "Русификатор ↗"
+      : (game.boosty_free_label && freeBoosty ? escapeHtml(String(game.boosty_free_label).trim()) : (game.has_ct ? ".CT и сейв ↗" : "Сохранение ↗"));
     const slugAttr = escapeHtml(game.slug);
     const boostyEaTrack = `data-track-goal="click_boosty" data-track-slug="${slugAttr}" data-track-tier="ea"`;
     const boostyFreeTrack = `data-track-goal="click_boosty" data-track-slug="${slugAttr}" data-track-tier="free"`;
@@ -349,8 +349,8 @@
     const isFlagship = String(game.ea_tier || "").trim().toLowerCase() === "flagship";
     const flagshipPill = isFlagship ? '<span class="flagship-pill">Флагман</span>' : "";
     const eaBtnLabel = isFlagship
-      ? "Мод-меню · 290 ₽/мес ↗"
-      : "Мод-меню · 120 ₽/мес ↗";
+      ? "Открыть и скачать"
+      : "Открыть и скачать";
     const eaBoostyBtn = `<a class="btn btn-ea-accent" ${boostyEaTrack} href="${escapeHtml(boostyHref)}" target="_blank" rel="noopener">${eaBtnLabel}</a>`;
     const eaFreeBtn = freeHref
       ? (game.has_translation
@@ -359,7 +359,7 @@
       : `<a class="btn btn-secondary" href="${pageHref}">Кадры и детали</a>`;
     const openHref = boostyHref ? escapeHtml(boostyHref) : (cleanGh ? `${cleanGh}/releases/latest` : pgUrl);
     const openTrack = boostyHref ? boostyFreeTrack : (cleanGh ? ghTrack : "");
-    const openLabel = boostyHref ? "Бесплатно на Boosty" : "Бесплатно на GitHub";
+    const openLabel = boostyHref ? "Открыть и скачать" : "GitHub Releases";
     const ctaBtns = isEarly
       ? eaBoostyBtn + eaFreeBtn
       : `<a class="btn btn-shelf" ${openTrack} href="${openHref}" target="_blank" rel="noopener"><span class="btn-free-dot" aria-hidden="true"></span>${openLabel} <span class="btn-shelf-arrow" aria-hidden="true">↗</span></a>` +

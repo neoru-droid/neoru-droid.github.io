@@ -3448,7 +3448,7 @@
         "scanned_at": "2026-12-02T08:58:26+00:00"
       },
       {
-        "label": "Таблица Cheat Engine v1.1 (.zip)",
+        "label": "Таблица Cheat Engine v1.0 (.zip)",
         "filename": "OrionBlue-CheatTable-RU-v1.0.zip",
         "sha256": "a8696a480de913151a774ecf524391ed11dbba9073d4d4cfb790c8c265032831",
         "malicious": 0,
@@ -3458,7 +3458,7 @@
         "scanned_at": "2026-12-02T09:01:06+00:00"
       },
       {
-        "label": "Таблица Cheat Engine v1.1 (.CT)",
+        "label": "Таблица Cheat Engine v1.0 (.CT)",
         "filename": "OrionBlue_RU_v1.0.CT",
         "sha256": "0870bcd395d57cb30d936de57f4eeb23f3974a527df6b78236b5b810213983b8",
         "malicious": 0,
@@ -3468,7 +3468,7 @@
         "scanned_at": "2026-12-02T09:02:26+00:00"
       },
       {
-        "label": "Стартовое сохранение v1.1 (.zip)",
+        "label": "Стартовое сохранение v1.0 (.zip)",
         "filename": "OrionBlue-Save-RU-v1.0.zip",
         "sha256": "1cbd0eaa8eb0edb67ee362b777a3c9be3173fd7931af45c2c5be779241b8ea37",
         "malicious": 0,
