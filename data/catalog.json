@@ -1746,7 +1746,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.7",
+    "version": "1.8",
     "steam_build": "1.0.8 (27021442)",
     "early_access_until": "2026-12-05T16:30:00+10:00",
     "ea_badge_pos": "top-right",
@@ -1799,14 +1799,14 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.7",
-        "filename": "AmINima-RU-v1.7.zip",
-        "sha256": "9f758a6079b0d18f213e4dfa8a6b870a286a9594a9c02968872b167b30e4aad3",
-        "malicious": 1,
+        "label": "Русификатор v1.8",
+        "filename": "AmINima-RU-v1.8.zip",
+        "sha256": "af2c27d93ccf58584b3db85dcf763c74ce543571f1f923f3a77367e9f35a9b3f",
+        "malicious": 5,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/9f758a6079b0d18f213e4dfa8a6b870a286a9594a9c02968872b167b30e4aad3",
-        "scanned_at": "2026-11-30T21:54:40+00:00"
+        "url": "https://www.virustotal.com/gui/file/af2c27d93ccf58584b3db85dcf763c74ce543571f1f923f3a77367e9f35a9b3f",
+        "scanned_at": "2026-12-01T22:28:10+00:00"
       },
       {
         "label": "Мод-меню v1.1",
@@ -2452,14 +2452,14 @@
         "scanned_at": "2026-12-01T09:07:57.734922+00:00"
       },
       {
-        "label": "Таблица Cheat Engine (.zip)",
-        "filename": "WarhammerSurvivors-CheatTable-RU-v1.0.zip",
-        "sha256": "369e9347d76fc9b287362740b8b6d71a4e462a38a58b3da4a1501b79cb09d0fe",
+        "label": "Таблица Cheat Engine v1.1 (.zip)",
+        "filename": "WarhammerSurvivors-CheatTable-RU-v1.1.zip",
+        "sha256": "ed00801303c4a4f797fe5ca80c6708e6813a3b0245dbf87263887554ca73c18a",
         "malicious": 0,
         "suspicious": 0,
-        "total": 64,
-        "url": "https://www.virustotal.com/gui/file/369e9347d76fc9b287362740b8b6d71a4e462a38a58b3da4a1501b79cb09d0fe",
-        "scanned_at": "2026-12-01T07:14:29.273089+00:00"
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/ed00801303c4a4f797fe5ca80c6708e6813a3b0245dbf87263887554ca73c18a",
+        "scanned_at": "2026-12-01T22:24:54+00:00"
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/006a148c-7033-42a2-93fd-3deaae3f181b",
