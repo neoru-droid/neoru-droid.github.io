@@ -2989,7 +2989,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": false,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "26978849",
     "ea_tier": "flagship",
     "early_access_until": "2026-12-31T16:00:00+10:00",
@@ -3002,26 +3002,26 @@
     "ui_languages": [
       "ru"
     ],
-    "summary": "Нативный модуль «Тактический когитатор» (бесплатный Lite на 4 вкладки + Full с Песочницей и Режиссёром боя на 18 отрядов) и таблица .CT (5 скриптов).",
-    "summary_en": "Native Tactical Cogitator mod (free 4-tab Lite + Full Sandbox & Battle Director with 18 squads) and 5-script Cheat Engine .CT table for solo play.",
+    "summary": "Нативный модуль «Тактический когитатор» v1.1 (бесплатный Lite + Full с мгновенной стройкой и спавном 18 отрядов) и таблица .CT (5 скриптов).",
+    "summary_en": "Native Tactical Cogitator v1.1 (free 4-tab Lite + Full with instant build/units/upgrades & 18-squad spawner) and 5-script .CT table.",
     "features": [
-      "«Тактический когитатор Full» (ранний доступ): камера 3.0x, без тумана (Alt+8), без КД (Alt+6), технологии, неуязвимость, 4x стройка и спавн 18 отрядов 4 фракций",
-      "Бесплатный Lite (winhttp.dll, 0 .exe, Steam Deck): камера 3.0x, наклон, границы, без HUD (Alt+3), фоторежим, 0.25x-3x, покраска, бэкап сейвов, +2 500 ресурсов и лимит +100",
-      "Таблица Cheat Engine (.CT, Windows): 5 AOB-скриптов на Влияние +2 500, Энергию +2 500, лимит армии +100, отдаление камеры 2.0x и скорость боя 2x"
+      "Full v1.1 (ранний доступ): мгновенная стройка, найм и апгрейды (Alt+5) на 1x, камера 3.0x, без тумана (Alt+8), технологии, броня (Alt+7) и спавн 18 отрядов",
+      "Lite v1.1 (бесплатно, Steam Deck): +2 500 Влияния/Энергии, +100 очков командования, лимит +100, без КД (Alt+6), ветеранство +1, камера 3.0x и фоторежим",
+      "Таблица Cheat Engine (.CT v1.0, Windows): 5 AOB-скриптов на Влияние +2 500, Энергию +2 500, лимит армии +100, камеру 2.0x и скорость боя 2x"
     ],
     "features_en": [
-      "Tactical Cogitator Full (Early Access): 3.0x camera zoom, no fog of war (Alt+8), zero cooldowns (Alt+6), instant tech, god mode, 4x build speed, and 18-squad spawner across 4 factions",
-      "Free Lite (winhttp.dll, 0 .exe, Steam Deck): 3.0x camera, free tilt, map bounds off, hide HUD (Alt+3), photo mode, 0.25x-3x speed, unit painter, save backup, +2,500 resources, and +100 pop cap",
-      "Cheat Engine .CT table (Windows): 5 AOB scripts for +2,500 Requisition, +2,500 Power, +100 army cap, 2.0x camera zoom, and 2x battle speed"
+      "Full v1.1 (Early Access): instant build, units, upgrades & research (Alt+5) at 1x speed, 3.0x camera, no fog (Alt+8), tech unlock, god mode and 18-squad spawner",
+      "Free Lite v1.1 (0 .exe, Steam Deck): +2,500 Req/Power, +100 CP, +100 cap, zero CDs (Alt+6), +1 veterancy, 3.0x camera, hide HUD (Alt+3), photo mode and backups",
+      "Cheat Engine .CT v1.0 (Windows): 5 AOB scripts for +2,500 Requisition, +2,500 Power, +100 army cap, 2.0x camera zoom, and 2x battle speed"
     ],
     "install_steps": [
-      "Нативный модуль (Windows): распакуйте winhttp.dll из DawnOfWar4-Cogitator-Lite-RU-v1.0.zip (бесплатный Lite) или DawnOfWar4-Cogitator-Full-RU-v1.0.zip (Full) в корневую папку игры рядом с DawnOfWar4.exe.",
+      "Нативный модуль (Windows): распакуйте winhttp.dll из DawnOfWar4-Cogitator-Lite-RU-v1.1.zip (бесплатный Lite) или DawnOfWar4-Cogitator-Full-RU-v1.1.zip (Full) в корневую папку игры рядом с DawnOfWar4.exe.",
       "На Steam Deck / Linux добавьте в параметры запуска Steam строку WINEDLLOVERRIDES=\"winhttp=n,b\" %COMMAND%.",
       "В одиночной кампании или столкновении нажмите F1 (или L3 + R3 на геймпаде); в мультиплеере модуль отключается сам.",
       "Таблица .CT (Windows): откройте DawnOfWar4_RU_v1.0.CT в Cheat Engine 7.5+, выберите процесс DawnOfWar4.exe (игра снята с паузы) и включайте скрипты по одному (без Ctrl+A)."
     ],
     "install_steps_en": [
-      "Native module (Windows): extract winhttp.dll from DawnOfWar4-Cogitator-Lite-RU-v1.0.zip (free Lite) or DawnOfWar4-Cogitator-Full-RU-v1.0.zip (Full) into the game root folder next to DawnOfWar4.exe.",
+      "Native module (Windows): extract winhttp.dll from DawnOfWar4-Cogitator-Lite-RU-v1.1.zip (free Lite) or DawnOfWar4-Cogitator-Full-RU-v1.1.zip (Full) into the game root folder next to DawnOfWar4.exe.",
       "On Steam Deck / Linux, add WINEDLLOVERRIDES=\"winhttp=n,b\" %COMMAND% to Steam launch options.",
       "In single-player campaign or skirmish, press F1 (or L3 + R3 on gamepad); the module auto-disables in multiplayer.",
       "Cheat Engine .CT table (Windows): open DawnOfWar4_RU_v1.0.CT in Cheat Engine 7.5+, attach to DawnOfWar4.exe while unpaused, and enable scripts one by one (no Ctrl+A)."
@@ -3070,23 +3070,23 @@
     "vt_reports": [
       {
         "label": "Тактический когитатор Full (.zip)",
-        "filename": "DawnOfWar4-Cogitator-Full-RU-v1.0.zip",
-        "sha256": "49b8e59a20ea1438a5675514f376d6d43764991f9037a4eb1e7c85d5c04e10f0",
-        "malicious": 1,
-        "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/49b8e59a20ea1438a5675514f376d6d43764991f9037a4eb1e7c85d5c04e10f0",
-        "scanned_at": "2026-12-01T13:21:57+00:00"
-      },
-      {
-        "label": "Бесплатный Lite (.zip)",
-        "filename": "DawnOfWar4-Cogitator-Lite-RU-v1.0.zip",
-        "sha256": "29b9ce2f1d7cec893845cd3a2bc2922b1f5983ac9c9810cb6fc1dc3fd3fc8fe0",
+        "filename": "DawnOfWar4-Cogitator-Full-RU-v1.1.zip",
+        "sha256": "a6b33454527e1ce2a555683aeda278470aa0467319692af4cee8e956f53d394b",
         "malicious": 0,
         "suspicious": 0,
         "total": 66,
-        "url": "https://www.virustotal.com/gui/file/29b9ce2f1d7cec893845cd3a2bc2922b1f5983ac9c9810cb6fc1dc3fd3fc8fe0",
-        "scanned_at": "2026-12-01T13:20:55+00:00"
+        "url": "https://www.virustotal.com/gui/file/a6b33454527e1ce2a555683aeda278470aa0467319692af4cee8e956f53d394b",
+        "scanned_at": "2026-12-02T04:43:47+00:00"
+      },
+      {
+        "label": "Бесплатный Lite (.zip)",
+        "filename": "DawnOfWar4-Cogitator-Lite-RU-v1.1.zip",
+        "sha256": "b386f36ceb957173d6236b8cce65390dd496833d8cd5a21cb6aee620c43b05a9",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/b386f36ceb957173d6236b8cce65390dd496833d8cd5a21cb6aee620c43b05a9",
+        "scanned_at": "2026-12-02T04:41:13+00:00"
       },
       {
         "label": "Таблица Cheat Engine (.zip)",
