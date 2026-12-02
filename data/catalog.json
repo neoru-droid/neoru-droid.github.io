@@ -3411,5 +3411,152 @@
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/66ac900d-25a8-4ed9-9a1d-f9cb6d6c0602"
+  },
+  {
+    "slug": "orion-blue",
+    "title": "Orion Blue",
+    "appid": "4264000",
+    "track": "track2",
+    "owned_on_steam": false,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": true,
+    "version": "1.0",
+    "steam_build": "27062545",
+    "early_access_until": "2026-12-16T11:00:00+10:00",
+    "ea_badge_pos": "top-left",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "«Бортовой журнал Ориона» (RU / EN): рыбалка без обрыва, каталог 847 предметов и 30 рыб, шпаргалка подарков 14 жителей, флот, Lite, .CT и сейв.",
+    "summary_en": "Orion Captain's Log (EN / RU): no line snap, 847-item & 30-fish spawner, live 14-villager favorite gifts guide, fleet unlocks, free Lite, .CT & save.",
+    "features": [
+      "«Бортовой журнал Full» (ранний доступ, RU / EN): без обрыва, авторыбалка, каталог 847 и 30 рыб, подарки 14 жителей, 3 корабля, 3 моря и время",
+      "Бесплатный «Бортовой журнал Lite» (0 .exe, Steam Deck): без обрыва (Alt+1), авто-подсечка (Alt+2), наживка (Alt+3), катер x2 и подарки 14 жителей",
+      "Таблица Cheat Engine (.CT, 5 обратимых Unity Mono скриптов) и стартовое сохранение saveData_0.json (50 000 кредитов, топ-снасти и 3 моря)"
+    ],
+    "features_en": [
+      "Captain's Log Full (Early Access, EN / RU): no line snap, auto-fisher, 847-item & 30-fish spawner, 14 villager gifts, 3 ships, 3 seas & time",
+      "Free Captain's Log Lite (0 .exe, Steam Deck): no line snap (Alt+1), hookset (Alt+2), infinite bait (Alt+3), boat x2 & 14-villager gifts guide",
+      "Cheat Engine .CT table (5 reversible Unity Mono scripts) and Day-1 starter save (50,000 credits, top Fishing King gear & all 3 seas)"
+    ],
+    "install_steps": [
+      "Полная версия (Windows): закройте Orion Blue, распакуйте OrionBlue-Trainer-RU-v1.0.zip целиком и запустите OrionBlue-Trainer-Setup.exe. На Steam Deck: sh install-steamdeck.sh.",
+      "Бесплатная версия Lite: распакуйте OrionBlue-Lite-RU-v1.0.zip и запустите install-manual.bat (на Steam Deck: sh install-steamdeck.sh). Меню открывается по F1 или L3 + R3, язык RU / EN в шапке.",
+      "Таблица .CT и сейв: откройте OrionBlue_RU_v1.0.CT в Cheat Engine 7.5+ (процесс OrionBlue.exe); стартовый saveData_0.json копируется в %USERPROFILE%\\AppData\\LocalLow\\Exlix\\OrionBlue\\."
+    ],
+    "install_steps_en": [
+      "Full version (Windows): close Orion Blue, extract OrionBlue-Trainer-RU-v1.0.zip completely, and run OrionBlue-Trainer-Setup.exe. On Steam Deck: run sh install-steamdeck.sh.",
+      "Free Lite version: extract OrionBlue-Lite-RU-v1.0.zip and run install-manual.bat (on Steam Deck: sh install-steamdeck.sh). Press F1 or L3 + R3 in-game and toggle EN / RU in the header.",
+      "Cheat Engine .CT & save: open OrionBlue_RU_v1.0.CT in Cheat Engine 7.5+ (OrionBlue.exe); copy starter saveData_0.json to %USERPROFILE%\\AppData\\LocalLow\\Exlix\\OrionBlue\\."
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/ad442812-8987-4198-af5e-2f5c529e1e7c",
+    "boosty_free_url": "https://boosty.to/cd_tixo/posts/0ac8d3a6-c8c0-40d0-97d2-d3a4dd0951ec",
+    "boosty_free_label": "Lite-мод, .CT и сейв · бесплатно ↗",
+    "boosty_free_label_en": "Lite mod, .CT & save · free ↗",
+    "github_url": "https://github.com/neoru-droid/orion-blue-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "cover_color": "#374052",
+    "pg_cards": [
+      {
+        "id": "1895641",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/orion_blue/cheat/orion_blue_bortovoj_zhurnal_oriona_lite_mod_menyu_ru_en_rybalka_bez_obryva_podarki_14_zhitelej_i_bekap_sejva_v1_0-1895641"
+      },
+      {
+        "id": "1895644",
+        "kind": "ct",
+        "url": "https://www.playground.ru/orion_blue/cheat/orion_blue_tablitsa_dlya_cheat_engine_kredity_25_000_nazhivka_bez_obryva_leski_kater_x2_skorost_x2_v1_0-1895644"
+      },
+      {
+        "id": "1895667",
+        "kind": "save",
+        "url": "https://www.playground.ru/orion_blue/cheat/orion_blue_startovoe_sohranenie_50_000_kreditov_top_snasti_korol_rybalki_99_nazhivki_i_vse_3_morya_den_1-1895667"
+      }
+    ],
+    "keywords": [
+      "орион блю",
+      "orion blue",
+      "бортовой журнал",
+      "рыбалка",
+      "подарки жителей",
+      "каталог предметов",
+      "мод-меню",
+      "трейнер",
+      "cheat engine",
+      "сохранение",
+      "steam deck"
+    ],
+    "keywords_en": [
+      "orion blue mod menu",
+      "orion blue trainer",
+      "orion blue cheat engine table",
+      "orion blue villager gifts guide",
+      "orion blue item spawner",
+      "orion blue starter save",
+      "orion blue steam deck mod"
+    ],
+    "vt_reports": [
+      {
+        "label": "Бортовой журнал Full v1.0 (.zip)",
+        "filename": "OrionBlue-Trainer-RU-v1.0.zip",
+        "sha256": "d743251749aacbd87d215446cc77ed4c4dde0f126a33300de5ab6c76faec269c",
+        "malicious": 7,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/d743251749aacbd87d215446cc77ed4c4dde0f126a33300de5ab6c76faec269c",
+        "scanned_at": "2026-12-02T08:56:42+00:00",
+        "severity": "warning"
+      },
+      {
+        "label": "Бортовой журнал Lite v1.0 (.zip)",
+        "filename": "OrionBlue-Lite-RU-v1.0.zip",
+        "sha256": "eb60c4bb420ef30d71d5489dd298c513c4b11ac53c236621e2357b6d2d06650f",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/eb60c4bb420ef30d71d5489dd298c513c4b11ac53c236621e2357b6d2d06650f",
+        "scanned_at": "2026-12-02T08:58:26+00:00"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 (.zip)",
+        "filename": "OrionBlue-CheatTable-RU-v1.0.zip",
+        "sha256": "a8696a480de913151a774ecf524391ed11dbba9073d4d4cfb790c8c265032831",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/a8696a480de913151a774ecf524391ed11dbba9073d4d4cfb790c8c265032831",
+        "scanned_at": "2026-12-02T09:01:06+00:00"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 (.CT)",
+        "filename": "OrionBlue_RU_v1.0.CT",
+        "sha256": "0870bcd395d57cb30d936de57f4eeb23f3974a527df6b78236b5b810213983b8",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/0870bcd395d57cb30d936de57f4eeb23f3974a527df6b78236b5b810213983b8",
+        "scanned_at": "2026-12-02T09:02:26+00:00"
+      },
+      {
+        "label": "Стартовое сохранение v1.0 (.zip)",
+        "filename": "OrionBlue-Save-RU-v1.0.zip",
+        "sha256": "1cbd0eaa8eb0edb67ee362b777a3c9be3173fd7931af45c2c5be779241b8ea37",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 43,
+        "url": "https://www.virustotal.com/gui/file/1cbd0eaa8eb0edb67ee362b777a3c9be3173fd7931af45c2c5be779241b8ea37",
+        "scanned_at": "2026-12-02T09:03:30+00:00"
+      }
+    ],
+    "cover_cdn_url": "https://images.boosty.to/image/5ef7b9ab-9148-4ab8-b3b6-9e74c127d2f3"
   }
 ]
