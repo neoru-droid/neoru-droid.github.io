@@ -3260,5 +3260,156 @@
         "severity": "ok"
       }
     ]
+  },
+  {
+    "slug": "grimkeep",
+    "title": "GrimKeep",
+    "appid": "3509380",
+    "track": "track2",
+    "owned_on_steam": false,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": true,
+    "version": "1.0",
+    "steam_build": "27062720",
+    "early_access_until": "2026-12-16T11:00:00+10:00",
+    "ea_badge_pos": "top-left",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "ru"
+    ],
+    "summary": "«Чаша Костей» для GrimKeep: стол костей 1-6, 10 особых костей, русский Гримуар на 296 предметов, режиссёр боя и карты, бесплатный Lite, .CT и сейв.",
+    "summary_en": "Dice Cup mod menu for GrimKeep: 1-6 die face editor, 10 special dice, 296-item Grimoire spawner, combat & map director, free Lite, .CT table, and save.",
+    "features": [
+      "«Чаша Костей Full» (ранний доступ): стол костей 1-6, 4 пресета комбо, 10 видов особых костей, русский Гримуар (296 реликвий и навыков), подмена намерений врага и узлы карты",
+      "Бесплатная «Чаша Костей Lite» (0 .exe, Steam Deck): бессмертие (Alt+1), заморозка золота (Alt+2), бесконечные перебросы (Alt+3), враг 1 HP (Alt+4), множитель урона и бэкап сейва",
+      "Таблица Cheat Engine (.CT, 5 обратимых скриптов IL2CPP) и стартовое сохранение Profile1 (все 7 героев, 2 000 очков навыков, все навыки и чистый старт)"
+    ],
+    "features_en": [
+      "Dice Cup Full (Early Access): 1-6 die face editor, 4 one-click combo presets, 10 special dice, 296-item Grimoire spawner, enemy intent override, and map node unlock",
+      "Free Dice Cup Lite (0 .exe, Steam Deck): god mode (Alt+1), gold freeze (Alt+2), infinite rerolls (Alt+3), enemy 1 HP (Alt+4), 1x/2x/5x damage, and save backup",
+      "Cheat Engine .CT table (5 reversible IL2CPP scripts) and starter Profile1 save (all 7 heroes unlocked, 2,000 skill points, all skills unlocked, 0 achievements)"
+    ],
+    "install_steps": [
+      "Полная версия (Windows): закройте GrimKeep, распакуйте GrimKeep-Trainer-RU-v1.0.zip целиком и запустите GrimKeep-Trainer-Setup.exe (или install-manual.bat). Меню открывается по F1 или L3 + R3.",
+      "Бесплатная версия Lite: распакуйте GrimKeep-Lite-RU-v1.0.zip и запустите install-manual.bat (на Steam Deck / Linux: sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command%).",
+      "Таблица .CT и сейв: откройте GrimKeep_RU_v1.0.CT в Cheat Engine 7.5+ (процесс GrimKeep.exe); стартовый Profile1/PlayerSaveData.json копируется в %USERPROFILE%\\AppData\\LocalLow\\Resolution Games\\GrimKeep\\GrimKeepSaves\\."
+    ],
+    "install_steps_en": [
+      "Full version (Windows): close GrimKeep, extract GrimKeep-Trainer-RU-v1.0.zip completely, and run GrimKeep-Trainer-Setup.exe (or install-manual.bat). Press F1 or L3 + R3 in game.",
+      "Free Lite version: extract GrimKeep-Lite-RU-v1.0.zip and run install-manual.bat (on Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command%).",
+      "Cheat Engine .CT & save: open GrimKeep_RU_v1.0.CT in Cheat Engine 7.5+ (GrimKeep.exe); copy Profile1/PlayerSaveData.json to %USERPROFILE%\\AppData\\LocalLow\\Resolution Games\\GrimKeep\\GrimKeepSaves\\."
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/df614f99-f1d8-4de7-bbf2-9179d3002e81",
+    "boosty_free_url": "https://boosty.to/cd_tixo/posts/ac8b2b04-c136-4dc1-bd39-1ac0ff356d04",
+    "boosty_free_label": "Lite-мод, .CT и сейв · бесплатно ↗",
+    "boosty_free_label_en": "Lite mod, .CT & save · free ↗",
+    "github_url": "https://github.com/neoru-droid/grimkeep-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "cover_color": "#2d3327",
+    "pg_cards": [
+      {
+        "id": "1895578",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/grimkeep/cheat/grimkeep_chasha_kostej_lite_mod_menyu_na_russkom_bessmertie_zoloto_perebrosy_vrag_1_hp_i_bekap_sejva-1895578"
+      },
+      {
+        "id": "1895581",
+        "kind": "ct",
+        "url": "https://www.playground.ru/grimkeep/cheat/grimkeep_tablitsa_dlya_cheat_engine_bessmertie_zoloto_1_000_perebrosy_vrag_1_hp_i_skorost_x2-1895581"
+      },
+      {
+        "id": "1895584",
+        "kind": "save",
+        "url": "https://www.playground.ru/grimkeep/cheat/grimkeep_startovoe_sohranenie_vse_7_geroev_2_000_ochkov_navykov_i_otkrytye_navyki-1895584"
+      }
+    ],
+    "keywords": [
+      "гримкип",
+      "grimkeep",
+      "чаша костей",
+      "кости",
+      "гримуар",
+      "реликвии",
+      "рогалик",
+      "мод-меню",
+      "трейнер",
+      "cheat engine",
+      "сохранение",
+      "steam deck"
+    ],
+    "keywords_en": [
+      "grimkeep mod menu",
+      "grimkeep trainer",
+      "grimkeep cheat engine table",
+      "grimkeep dice editor",
+      "grimkeep relic spawner",
+      "grimkeep starter save",
+      "grimkeep steam deck mod"
+    ],
+    "vt_reports": [
+      {
+        "label": "Чаша Костей Full v1.0 (.zip)",
+        "filename": "GrimKeep-Trainer-RU-v1.0.zip",
+        "sha256": "74da6fa8741e4453d70bd59c4a513f11652dbde958dfce70298366fc32581755",
+        "malicious": 6,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/74da6fa8741e4453d70bd59c4a513f11652dbde958dfce70298366fc32581755",
+        "scanned_at": "2026-12-02T05:36:55.528913+00:00",
+        "severity": "warning"
+      },
+      {
+        "label": "Чаша Костей Lite v1.0 (.zip)",
+        "filename": "GrimKeep-Lite-RU-v1.0.zip",
+        "sha256": "ec4afbb2218aa031f44736fe2258c29d69756c2dd64b831a6f68cdbef70a0687",
+        "malicious": 1,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/ec4afbb2218aa031f44736fe2258c29d69756c2dd64b831a6f68cdbef70a0687",
+        "scanned_at": "2026-12-02T05:30:16.773014+00:00",
+        "severity": "warning"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 (.zip)",
+        "filename": "GrimKeep-CheatTable-RU-v1.0.zip",
+        "sha256": "71bd91c4db38bade0deaa372422257b583a7b21ef05dd82d063dd118b18aea23",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/71bd91c4db38bade0deaa372422257b583a7b21ef05dd82d063dd118b18aea23",
+        "scanned_at": "2026-12-02T05:30:18.383531+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 (.CT)",
+        "filename": "GrimKeep_RU_v1.0.CT",
+        "sha256": "e2bc457b7eab6248b95e8e16c91df5ee73e09cfa7cd7ef0eadb388a78a8a3d43",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 55,
+        "url": "https://www.virustotal.com/gui/file/e2bc457b7eab6248b95e8e16c91df5ee73e09cfa7cd7ef0eadb388a78a8a3d43",
+        "scanned_at": "2026-12-02T05:30:22.542236+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Стартовое сохранение v1.0 (.zip)",
+        "filename": "GrimKeep-Save-RU-v1.0.zip",
+        "sha256": "319fb1caafb2a4be38991b7426cf8b317840bedbae94f5df04149f494b576164",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/319fb1caafb2a4be38991b7426cf8b317840bedbae94f5df04149f494b576164",
+        "scanned_at": "2026-12-02T05:31:36.399050+00:00",
+        "severity": "ok"
+      }
+    ],
+    "cover_cdn_url": "https://images.boosty.to/image/66ac900d-25a8-4ed9-9a1d-f9cb6d6c0602"
   }
 ]
