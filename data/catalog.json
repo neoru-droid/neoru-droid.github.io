@@ -1,83 +1,5 @@
 [
   {
-    "slug": "graveyard-keeper-2",
-    "title": "Graveyard Keeper 2",
-    "appid": "4358690",
-    "track": "track2",
-    "owned_on_steam": false,
-    "has_translation": false,
-    "has_mod_menu": true,
-    "has_ct": false,
-    "has_save": false,
-    "version": "1.0",
-    "steam_build": "1.012.9",
-    "platforms": {
-      "windows": true,
-      "steamdeck": true,
-      "macos": false
-    },
-    "ui_languages": [
-      "en",
-      "ru"
-    ],
-    "summary": "«Фолиант Хранителя» v1.0 (RU | EN, Native Mod, 0 .exe): магнит лута и сфер, быстрый сон, Гримуар алхимии (29 формул), 3 слота бэкапа и песочница.",
-    "summary_en": "Keeper's Folio v1.0 (EN | RU, Native Mod, zero .exe): loot & tech orb magnet, fast sleep, 29-formula Alchemy Grimoire, 3-slot save backups & opt-in sandbox.",
-    "features": [
-      "Комфорт (Native Mod, 0 .exe): магнит лута и К/З/С сфер (x2/x3/Зона), быстрый сон (x2-x5), умные стаки (x2-x10), бережные инструменты, свободный перенос и HUD-календарь 6 дней",
-      "Живой Гримуар алхимии (29 формул из базы игры): поиск с ё -> е, фильтры рун (Красн./Зел./Син.) и режим «Без спойлеров»",
-      "Хозяйство и опциональная Песочница: ускорение станков и зомби, склад всей зоны, 3 слота бэкапа сейвов, каталог на 664 предмета, Steam Deck 80% и откат Alt+0"
-    ],
-    "features_en": [
-      "Pure Comfort (Native Mod, zero .exe): loot & R/G/B orb magnet (x2/x3/Zone), fast sleep (x2-x5), smart stacks (x2-x10), gentle tools, free building move & 6-day Calendar HUD",
-      "Live Alchemy Grimoire (29 formulas straight from GameBalance): search, Red/Green/Blue rune filters, and No Spoilers toggle",
-      "Homestead & opt-in Sandbox: workbench/zombie speed, zone-wide storage, 3-slot offline save backups, 664-item sanitized spawner, Steam Deck 80% & Alt+0 rollback"
-    ],
-    "boosty_url": "https://boosty.to/cd_tixo/posts/f7be0eaf-ac69-4626-95be-290de67a2ec6",
-    "github_url": "https://github.com/neoru-droid/graveyard-keeper-2-mod-ru",
-    "steam_guide_url": "",
-    "zog_url": "",
-    "cover_en_src": "/Users/konstantin/Documents/graveyard-keeper-2-mod-ru/public_repo/docs/screenshots/cover_wide_en.png",
-    "pg_cards": [
-      {
-        "id": "1895755",
-        "kind": "cheat_mod",
-        "url": "https://www.playground.ru/graveyard_keeper_2/cheat/graveyard_keeper_2_foliant_hranitelya_magnit_luta_bystryj_son_grimuar_alhimii_i_3_slota_bekapa-1895755"
-      }
-    ],
-    "keywords": [
-      "graveyard keeper 2",
-      "грейвярд кипер 2",
-      "фолиант хранителя",
-      "мод-меню",
-      "гримуар алхимии",
-      "бэкап сейвов",
-      "steam deck"
-    ],
-    "keywords_en": [
-      "graveyard keeper 2 mod",
-      "graveyard keeper 2 native mod",
-      "keepers folio",
-      "graveyard keeper 2 alchemy grimoire",
-      "graveyard keeper 2 comfort mod",
-      "graveyard keeper 2 steam deck"
-    ],
-    "vt_reports": [
-      {
-        "label": "Фолиант Хранителя v1.0 (Native Mod, 0 .exe, .zip)",
-        "filename": "GraveyardKeeper2-Folio-Nexus-v1.0.zip",
-        "sha256": "165d894686b3058ba8edc0f927ab77c054080504a2dc996b238d2c7047524728",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 65,
-        "url": "https://www.virustotal.com/gui/file/165d894686b3058ba8edc0f927ab77c054080504a2dc996b238d2c7047524728",
-        "scanned_at": "2026-12-02T16:11:42+00:00",
-        "severity": "ok"
-      }
-    ],
-    "cover_cdn_url": "https://images.boosty.to/image/06024f30-375a-4356-b42e-79bb393eb242",
-    "cover_color": "#38262f"
-  },
-  {
     "slug": "broken-reality",
     "title": "Broken Reality",
     "appid": "757480",
@@ -219,7 +141,7 @@
       "Мод-меню на 10 функций и таблица .CT v1.0"
     ],
     "features_en": [
-      "5 game fonts with full Cyrillic support and all 30 achievements translated",
+      "5 game fonts with complete Cyrillic support and all 30 achievements translated",
       "2-in-1 Russian translation and mod bundle with one-click uninstall",
       "10-feature in-game mod menu (gold, renown, speed) and Cheat Engine .CT table v1.0"
     ],
@@ -266,7 +188,7 @@
         "scanned_at": "2026-11-28T15:41:51+00:00"
       },
       {
-        "label": "Полное издание 2-в-1 v1.2",
+        "label": "Сборка 2-в-1 v1.2",
         "filename": "WeMarchAsOne-Full-RU-v1.2.zip",
         "sha256": "cd435c12cc9f102d7076f2715e89201d97019a78f369aa17ba9908e2faf115c5",
         "malicious": 3,
@@ -345,7 +267,7 @@
     "cover_color": "#39362f",
     "vt_reports": [
       {
-        "label": "Полное издание 2-в-1 v2.0",
+        "label": "Сборка 2-в-1 v2.0",
         "filename": "ZombiesArentReal-Full-RU-v2.0.zip",
         "sha256": "01537d47ddf667b6222fa0aa3a26de6aa3a025bf858cb2b20fd7ad1678869eb2",
         "malicious": 0,
@@ -468,7 +390,7 @@
     ],
     "features_en": [
       "3,039 Russian localization lines covering 631 catalog items, forum posts, rAIven lines, and smart Cyrillic search",
-      "Underdog font with full Cyrillic glyph coverage and all 29 achievements",
+      "Underdog font with complete Cyrillic glyph coverage and all 29 achievements",
       "In-game F1 mod menu, Cheat Engine .CT table v1.0, and Windows, Steam Deck, and macOS support"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/7446d8dd-7024-4e12-9a7e-9e93afa01ec7",
@@ -515,7 +437,7 @@
         "scanned_at": "2026-11-28T15:53:31+00:00"
       },
       {
-        "label": "Полное издание 2-в-1 v1.0",
+        "label": "Сборка 2-в-1 v1.0",
         "filename": "DeletedWiki-Full-RU-v1.0.zip",
         "sha256": "fe1138ec2839fc382ed13d6d67a138a2e1a75279d05d80fc6a70a5eb0cab4846",
         "malicious": 3,
@@ -881,7 +803,7 @@
     ],
     "features_en": [
       "2.5x mower speed, 4.4m wide deck, and instant 18x18m area mowing",
-      "Infinite fuel, full golf cart battery charge, and high jump",
+      "Infinite fuel, 100% golf cart battery charge, and high jump",
       "Cash injection, weather switching, time-of-day control, and Cheat Engine .CT table"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433",
@@ -1235,7 +1157,7 @@
         "scanned_at": "2026-11-28T16:19:48+00:00"
       },
       {
-        "label": "Полное издание 2-в-1 v1.0",
+        "label": "Сборка 2-в-1 v1.0",
         "filename": "TheMagusCircle-Full-RU-v1.0.zip",
         "sha256": "cda2614f679d8e7c5face2894951c067f18be9bfed7e997e1c7a6340036324aa",
         "malicious": 2,
@@ -1668,14 +1590,14 @@
       "ru"
     ],
     "summary": "«Картотека реставратора» на 16 функций, таблица .CT (7 скриптов) и сохранение с открытым каталогом «Винтажная классика».",
-    "summary_en": "Restorer's Index mod menu (16 options), 7-script Cheat Engine .CT table, and unlocked save for the full Vintage Classics catalog.",
+    "summary_en": "Restorer's Index mod menu (16 options), 7-script Cheat Engine .CT table, and unlocked save for the entire Vintage Classics catalog.",
     "features": [
       "Разборка, очистка, сборка и электролиз в 1 клик, снятие крепежа детали и открытие всего каталога",
       "Инструмент x2/x3, детектив грязи, мгновенная камера без качки, темп x1.5/x2, смена света и вызов кота",
       "Таблица Reshine_RU_v1.0.CT (7 скриптов) и сохранение с открытым каталогом «Винтажная классика»"
     ],
     "features_en": [
-      "1-click disassembly, cleaning, assembly, and electrolysis, instant fastener removal, and full catalog unlock",
+      "1-click disassembly, cleaning, assembly, and electrolysis, instant fastener removal, and entire catalog unlock",
       "2x/3x tool radius, dirt highlighter, instant sway-free camera, 1.5x/2x pace, lighting presets, and summon cat",
       "Reshine_RU_v1.0.CT table (7 scripts) and save file with the entire Vintage Classics catalog unlocked"
     ],
@@ -2213,7 +2135,6 @@
       "AmINima_RU_v1.1.CT table (5 core entries for v1.0.8) and collector save (224 story words and all 11 of 11 endings unlocked)"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323",
-    "boosty_free_url": "https://boosty.to/cd_tixo/posts/a1055e8c-2501-454c-81c1-c549c58d1aab",
     "github_url": "https://github.com/neoru-droid/am-i-nima-ru",
     "mod_github_url": "https://github.com/neoru-droid/am-i-nima-mod-ru",
     "steam_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847378430",
@@ -2386,7 +2307,6 @@
     "title": "Grand Theft Auto VI",
     "appid": "gta-6-recomp",
     "track": "track2",
-    "pinned": true,
     "owned_on_steam": false,
     "has_translation": false,
     "has_mod_menu": true,
@@ -2421,7 +2341,7 @@
       "Chaos Mod Pro v1.3 (33 effects, EN | RU): Anti-Gravity, Tornado, Explode Cars, Moon Gravity, Jumping Cars, Beyblade, Sky P-996 & Rhino drops, 0.25x Slow-Mo",
       "Chaos Mod Pro stream integration: 1-4 viewer voting in Twitch chat (no login needed), bilingual web dashboard (YouTube / VK Play), and OBS widget (/obs)",
       "Vehicles 2.0 (Mod Menu v1.3, EN | RU): 50 models across 7 categories, search, flip + repair, auto-repair, Bring My Car, and Teleport to My Car",
-      "Weapons 2.0: 24 guns with search, Full Arsenal, combat presets (Normal / Terminator / Chaos), 1x-100x damage, 3x fire rate, no recoil, and 20x impulse",
+      "Weapons 2.0: 24 guns with search, All Weapons unlock, combat presets (Normal / Terminator / Chaos), 1x-100x damage, 3x fire rate, no recoil, and 20x impulse",
       "World 2.0 & Teleport 2.0: 0.25x / 0.5x / 1x Slow-Mo, 16 weather modes, 12 districts with 10-step undo, waypoint teleport, NoClip, and gamepad support",
       "Bilingual VIctory Launcher v1.3 (EN | RU, 0 .exe, VT 0/65): DLSS / FSR 3 / D3D12 / MFG, auto-detect Mod Menu and Chaos Mod, and SARC save manager",
       "Cheat Engine .CT table v1.3 (EN/RU, 5 entries) and 34% save file (Jason & Lucia, 21 weapons, all 11 calibers, $60,000)"
@@ -2433,7 +2353,7 @@
       "Таблица .CT и сейв 34%: откройте GTA6_VIctory_RU_v1.3.CT в Cheat Engine 7.4+ (строки по одной); сейв SARC0015 ставится через менеджер сохранений в лаунчере."
     ],
     "install_steps_en": [
-      "Chaos Mod Pro v1.3: extract the full archive (keep GTA6-ChaosMod-RU.exe next to GTA6Bridge.dll), load into GTA VI, and run the mod (F5 panel, F6 pause, F7 instant effect, RU | EN switch).",
+      "Chaos Mod Pro v1.3: extract the entire archive (keep GTA6-ChaosMod-RU.exe next to GTA6Bridge.dll), load into GTA VI, and run the mod (F5 panel, F6 pause, F7 instant effect, RU | EN switch).",
       "Mod Menu v1.3: extract GTA6-ModMenu-RU-v1.3.zip completely, load into the world, and launch GTA6-ModMenu-RU.exe (F4 / Insert / RB+Left). Do not run Chaos Mod and Mod Menu at the same time.",
       "VIctory-NVIDIA Launcher v1.3: extract GTA6-Victory-Launcher-RU-v1.3.zip and run GTA6-Victory-Launcher-RU.bat for graphics, DLSS/FSR/D3D12, SARC saves, and auto-launching mods.",
       "Cheat Engine .CT & 34% save: open GTA6_VIctory_RU_v1.3.CT in Cheat Engine 7.4+ (toggle entries one by one); install SARC0015 via the launcher save manager."
@@ -2520,7 +2440,7 @@
         "severity": "warning"
       },
       {
-        "label": "Chaos Mod Lite v1.3 (.zip)",
+        "label": "Chaos Mod v1.3 (компактный, .zip)",
         "filename": "GTA6-ChaosMod-Lite-RU-v1.3.zip",
         "sha256": "230a7cb8db43efae0b6b3e90bde9dd0a04837042b5191ee16b83ce82fb6968dd",
         "malicious": 6,
@@ -2795,7 +2715,7 @@
     ],
     "vt_reports": [
       {
-        "label": "Пульт диспетчера Full v1.1 (.zip)",
+        "label": "Пульт диспетчера v1.1 (.zip)",
         "filename": "TransportFever3-Trainer-RU-v1.1.zip",
         "sha256": "3f9966184572e4fc3018abd3d9b03436d15b83c037d2c55372d266b2d0594707",
         "malicious": 0,
@@ -2806,7 +2726,7 @@
         "severity": "ok"
       },
       {
-        "label": "Пульт диспетчера Lite v1.1 (.zip)",
+        "label": "Пульт диспетчера v1.1 (компактный, .zip)",
         "filename": "TransportFever3-Lite-RU-v1.1.zip",
         "sha256": "68f52f6bdf0d39fd55ce006e88a64d54db95482775bc23fd7087b879ce365fd2",
         "malicious": 0,
@@ -2979,7 +2899,7 @@
     ],
     "vt_reports": [
       {
-        "label": "Когитатор Full v1.1 (.zip)",
+        "label": "Когитатор v1.1 (.zip)",
         "filename": "WarhammerSurvivors-Cogitator-Full-RU-v1.1.zip",
         "sha256": "13f8945aebf08577dbe75c0deef758cdf8e1c38cee1dbf7fc6be1b588750848b",
         "malicious": 8,
@@ -2990,7 +2910,7 @@
         "severity": "warning"
       },
       {
-        "label": "Когитатор Lite v1.1 (.zip)",
+        "label": "Когитатор v1.1 (0 .exe, .zip)",
         "filename": "WarhammerSurvivors-Helper-Lite-RU-v1.1.zip",
         "sha256": "7fbeeba9c78ff3487ed922bd7d3762445e9afa59bc63a4332722501217410929",
         "malicious": 2,
@@ -3178,7 +3098,7 @@
     ],
     "features_en": [
       "Book of the Parish (EN | RU, Steam Deck): keep loot on death, Oil Workshop (1-click oil removal, caliber swap), 1,781-recipe Cookbook & 14 biome teleports",
-      "Combat & QoL: god mode (Alt+1), infinite ammo (Alt+2), durability (Alt+3), Amulet charge, treasury, full item catalog & .sss save backup",
+      "Combat & QoL: god mode (Alt+1), infinite ammo (Alt+2), durability (Alt+3), Amulet charge, treasury, complete item catalog & .sss save backup",
       "Cheat Engine .CT table (5 reversible Unity Mono scripts) and post-prologue Church starter save (40,000 Sulfcoins, 50 Stamps & all 6 calibers)"
     ],
     "install_steps": [
@@ -3237,7 +3157,7 @@
     ],
     "vt_reports": [
       {
-        "label": "Книга Прихода Full v1.1 (.zip)",
+        "label": "Книга Прихода v1.1 (.zip)",
         "filename": "Sulfur-Trainer-RU-v1.1.zip",
         "sha256": "d68ccb84ad2cfe05a4a71219de7e1839e11f01526d70a34f757d2ec911d7a467",
         "malicious": 7,
@@ -3248,7 +3168,7 @@
         "severity": "warning"
       },
       {
-        "label": "Книга Прихода Lite v1.1 (.zip)",
+        "label": "Книга Прихода v1.1 (0 .exe, .zip)",
         "filename": "Sulfur-Lite-CheatMod-RU-v1.1.zip",
         "sha256": "36855a7e700975d8735191f99211c7d15affa8454afa957211404be091e6c4fd",
         "malicious": 0,
@@ -3316,13 +3236,13 @@
       "Combat & Map Director: enemy intent override, statuses, death-die revive, 1 HP enemy, Steam Deck 80%, L3+R3 gamepad, Alt+0 reset, .CT & save"
     ],
     "install_steps": [
-      "Мод-меню (Windows): закройте GrimKeep, распакуйте GrimKeep-Trainer-RU-v1.0.zip целиком и запустите Setup.exe (или install-manual.bat). Меню по F1 или L3 + R3.",
-      "Steam Deck / Linux: выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
+      "Мод-меню (Windows, 0 .exe): распакуйте payload\\files\\winhttp.dll из GrimKeep-DiceCup-Nexus-v1.1.zip рядом с GrimKeep.exe. В игре нажмите F1 или L3 + R3 (для удаления уберите winhttp.dll).",
+      "Steam Deck / Linux (Proton): выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
       "Таблица .CT и сейв: откройте GrimKeep_RU_v1.1.CT в Cheat Engine 7.5+ (GrimKeep.exe); стартовый Profile1/PlayerSaveData.json копируется в %USERPROFILE%\\AppData\\LocalLow\\Resolution Games\\GrimKeep\\GrimKeepSaves\\."
     ],
     "install_steps_en": [
-      "Mod Menu (Windows): close GrimKeep, extract GrimKeep-Trainer-RU-v1.0.zip completely, and run GrimKeep-Trainer-Setup.exe (or install-manual.bat). Press F1 or L3 + R3.",
-      "Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam launch options.",
+      "Mod Menu (Windows, zero .exe): extract payload\\files\\winhttp.dll from GrimKeep-DiceCup-Nexus-v1.1.zip next to GrimKeep.exe. Press F1 or L3 + R3 in-game (delete winhttp.dll to uninstall).",
+      "Steam Deck / Linux (Proton): run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam launch options.",
       "Cheat Engine .CT & save: open GrimKeep_RU_v1.1.CT in Cheat Engine 7.5+ (GrimKeep.exe); copy Profile1/PlayerSaveData.json to %USERPROFILE%\\AppData\\LocalLow\\Resolution Games\\GrimKeep\\GrimKeepSaves\\."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/df614f99-f1d8-4de7-bbf2-9179d3002e81",
@@ -3507,7 +3427,7 @@
     ],
     "vt_reports": [
       {
-        "label": "Бортовой журнал Full v1.0 (.zip)",
+        "label": "Бортовой журнал v1.0 (.zip)",
         "filename": "OrionBlue-Trainer-RU-v1.0.zip",
         "sha256": "d743251749aacbd87d215446cc77ed4c4dde0f126a33300de5ab6c76faec269c",
         "malicious": 7,
@@ -3518,7 +3438,7 @@
         "severity": "warning"
       },
       {
-        "label": "Бортовой журнал Lite v1.0 (.zip)",
+        "label": "Бортовой журнал v1.0 (0 .exe, .zip)",
         "filename": "OrionBlue-Lite-RU-v1.0.zip",
         "sha256": "eb60c4bb420ef30d71d5489dd298c513c4b11ac53c236621e2357b6d2d06650f",
         "malicious": 0,
@@ -3559,5 +3479,91 @@
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/5ef7b9ab-9148-4ab8-b3b6-9e74c127d2f3"
+  },
+  {
+    "slug": "graveyard-keeper-2",
+    "title": "Graveyard Keeper 2",
+    "appid": "4358690",
+    "track": "track2",
+    "owned_on_steam": false,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": false,
+    "has_save": false,
+    "version": "1.0",
+    "steam_build": "1.012.9",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "«Фолиант Хранителя» v1.0 (RU | EN, Native Mod, 0 .exe): магнит лута и сфер, быстрый сон, Гримуар алхимии (29 формул), 3 слота бэкапа и песочница.",
+    "summary_en": "Keeper's Folio v1.0 (EN | RU, Native Mod, zero .exe): loot & tech orb magnet, fast sleep, 29-formula Alchemy Grimoire, 3-slot save backups & opt-in sandbox.",
+    "features": [
+      "Комфорт (Native Mod, 0 .exe): магнит лута и К/З/С сфер (x2/x3/Зона), быстрый сон (x2-x5), умные стаки (x2-x10), бережные инструменты, свободный перенос и HUD-календарь 6 дней",
+      "Живой Гримуар алхимии (29 формул из базы игры): поиск с ё -> е, фильтры рун (Красн./Зел./Син.) и режим «Без спойлеров»",
+      "Хозяйство и опциональная Песочница: ускорение станков и зомби, склад всей зоны, 3 слота бэкапа сейвов, каталог на 664 предмета, Steam Deck 80% и откат Alt+0"
+    ],
+    "features_en": [
+      "Pure Comfort (Native Mod, zero .exe): loot & R/G/B orb magnet (x2/x3/Zone), fast sleep (x2-x5), smart stacks (x2-x10), gentle tools, free building move & 6-day Calendar HUD",
+      "Live Alchemy Grimoire (29 formulas straight from GameBalance): search, Red/Green/Blue rune filters, and No Spoilers toggle",
+      "Homestead & opt-in Sandbox: workbench/zombie speed, zone-wide storage, 3-slot offline save backups, 664-item sanitized spawner, Steam Deck 80% & Alt+0 rollback"
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/f7be0eaf-ac69-4626-95be-290de67a2ec6",
+    "github_url": "https://github.com/neoru-droid/graveyard-keeper-2-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "pg_cards": [
+      {
+        "id": "1895755",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/graveyard_keeper_2/cheat/graveyard_keeper_2_foliant_hranitelya_magnit_luta_bystryj_son_grimuar_alhimii_i_3_slota_bekapa-1895755"
+      }
+    ],
+    "keywords": [
+      "graveyard keeper 2",
+      "грейвярд кипер 2",
+      "фолиант хранителя",
+      "мод-меню",
+      "гримуар алхимии",
+      "бэкап сейвов",
+      "steam deck"
+    ],
+    "keywords_en": [
+      "graveyard keeper 2 mod",
+      "graveyard keeper 2 native mod",
+      "keepers folio",
+      "graveyard keeper 2 alchemy grimoire",
+      "graveyard keeper 2 comfort mod",
+      "graveyard keeper 2 steam deck"
+    ],
+    "vt_reports": [
+      {
+        "label": "Фолиант Хранителя v1.0 (Native Mod, 0 .exe, .zip)",
+        "filename": "GraveyardKeeper2-Folio-Nexus-v1.0.zip",
+        "sha256": "165d894686b3058ba8edc0f927ab77c054080504a2dc996b238d2c7047524728",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/165d894686b3058ba8edc0f927ab77c054080504a2dc996b238d2c7047524728",
+        "scanned_at": "2026-12-02T16:11:42+00:00",
+        "severity": "ok"
+      }
+    ],
+    "cover_color": "#38262f",
+    "install_steps": [
+      "Мод-меню (Windows, Native Mod, 0 .exe): распакуйте GraveyardKeeper2-Folio-Nexus-v1.0.zip и скопируйте папку GraveyardKeeper2Folio в %USERPROFILE%\\AppData\\LocalLow\\Lazy Bear Games\\Graveyard Keeper 2\\Mods\\Code\\.",
+      "Запустите игру и нажмите F1 или F2 (L3 + R3 на геймпаде); переключение языка RU | EN в шапке окна, откат режимов по Alt+0.",
+      "Steam Deck / Linux: скопируйте GraveyardKeeper2Folio в ~/.local/share/Steam/steamapps/compatdata/4358690/pfx/drive_c/users/steamuser/AppData/LocalLow/Lazy Bear Games/Graveyard Keeper 2/Mods/Code/ (параметры запуска Proton не нужны). Для удаления уберите эту папку."
+    ],
+    "install_steps_en": [
+      "Mod Menu (Windows, Native Mod, zero .exe): extract GraveyardKeeper2-Folio-Nexus-v1.0.zip and copy the GraveyardKeeper2Folio folder into %USERPROFILE%\\AppData\\LocalLow\\Lazy Bear Games\\Graveyard Keeper 2\\Mods\\Code\\.",
+      "Launch the game and press F1 or F2 (L3 + R3 on gamepad); switch EN | RU in the header, press Alt+0 to reset all modes.",
+      "Steam Deck / Linux: copy GraveyardKeeper2Folio into ~/.local/share/Steam/steamapps/compatdata/4358690/pfx/drive_c/users/steamuser/AppData/LocalLow/Lazy Bear Games/Graveyard Keeper 2/Mods/Code/ (no launch options needed). Delete the folder to uninstall."
+    ]
   }
 ]

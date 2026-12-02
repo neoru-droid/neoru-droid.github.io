@@ -2230,6 +2230,16 @@ p, li, dd { text-wrap: pretty; }
 }
 
 @media (hover: hover) {
+  .btn-source:hover, .btn-card-open:hover {
+    background: var(--color-bg-active);
+    border-color: var(--color-accent-edge);
+    color: var(--color-text-primary);
+  }
+  .download-extra-pg a:hover, .inline-support-link:hover {
+    color: var(--color-text-primary);
+    text-decoration-color: var(--color-accent-solid);
+  }
+
   .btn-primary:hover { background: linear-gradient(180deg, #f5be64 0%, #e5a23c 100%); }
   .nav-link-accent:hover {
     background: rgba(229, 162, 60, 0.22);
@@ -2471,4 +2481,99 @@ p, li, dd { text-wrap: pretty; }
   html { scroll-behavior: auto; }
   .btn, .ea-tg-remind, .vt-link, .game-ext-links a, .cat-pill, .tier-col, .media-tab, .chip, .lang-sw-link, .lang-hint-link, .lang-hint-close, .card.is-flagship, .card-cover, .spotlight-cover, .spotlight-play, .spotlight-title a, .mobile-cta-bar, .faq-item, .faq-q::after, .cmp-preview-cap, .shelf-note-link, .inline-jump-link, .demo-showcase, .demo-video, .demo-img, .filter-row-wrap::after { transition: none; }
   .btn:active:not(:disabled), .ea-tg-remind:active:not(:disabled), .tier-col:active, .chip:active:not(:disabled), .tab-btn:active:not(:disabled), .media-tab:active:not(:disabled), .spotlight-play:active:not(:disabled) { transform: none; }
+}
+
+
+.lightbox { overscroll-behavior: contain; }
+.lightbox:focus:not(:focus-visible) { outline: none; }
+.lightbox:focus-visible { outline: 2px solid var(--color-accent-solid); outline-offset: -2px; }
+.hero-stat, .card-ver, .card-kit, .pin-pill, .flagship-pill, .ea-pill, .ui-lang-badge { font-size: max(0.75rem, 12px); }
+.download-box {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border-subtle);
+}
+.download-box-label {
+  margin: 0 0 10px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-text-secondary);
+}
+.download-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.btn-source {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 9px 14px;
+  border-radius: 8px;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-text-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out, transform 150ms ease-out;
+}
+.btn-source:focus-visible, .btn-card-open:focus-visible, .inline-support-link:focus-visible {
+  outline: 2px solid var(--color-accent-solid);
+  outline-offset: 2px;
+}
+.download-extra-pg {
+  margin: 10px 0 0;
+  font-size: 0.84rem;
+  color: var(--color-text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+}
+.download-extra-pg a {
+  color: var(--color-text-secondary);
+  text-decoration: underline;
+  text-decoration-color: var(--color-border-strong);
+  text-underline-offset: 3px;
+}
+.download-meta-links {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 0.84rem;
+}
+.btn-card-open {
+  width: 100%;
+  justify-content: center;
+  min-height: 40px;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-text-primary);
+  font-weight: 600;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 150ms ease-out, border-color 150ms ease-out, transform 150ms ease-out;
+}
+.inline-support-link {
+  color: var(--color-text-muted);
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--color-border-strong);
+  text-underline-offset: 3px;
+  white-space: nowrap;
+  border-radius: 3px;
+  transition: color 150ms ease-out, text-decoration-color 150ms ease-out;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .btn-source:not(:disabled):active, .btn-card-open:not(:disabled):active {
+    transform: scale(0.96);
+  }
 }
