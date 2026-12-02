@@ -1245,7 +1245,6 @@
     ],
     "cover_cdn_url": "https://images.boosty.to/image/72dae576-3aa0-4afe-b257-581da5f7b886",
     "cover_color": "#232933",
-    "ea_badge_pos": "bottom-left",
     "vt_reports": [
       {
         "label": "Мод-меню .zip",
@@ -1329,7 +1328,6 @@
       "no asteroids macos mod",
       "no asteroids steam deck mod"
     ],
-    "ea_badge_pos": "top-right",
     "cover_cdn_url": "https://images.boosty.to/image/911fb3d3-730a-4744-975e-86c780917690",
     "cover_color": "#1e1f23",
     "vt_reports": [
@@ -1447,7 +1445,6 @@
       "slotbound starter save",
       "slotbound steam deck mod"
     ],
-    "ea_badge_pos": "top-right",
     "cover_color": "#312831",
     "cover_cdn_url": "https://images.boosty.to/image/ee7b5a86-1bdf-4bb5-9174-b807df5235e5",
     "vt_reports": [
@@ -1484,7 +1481,6 @@
     "has_ct": true,
     "version": "1.0",
     "steam_build": "26897379",
-    "ea_badge_pos": "top-right",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -1547,7 +1543,6 @@
       "rekindled starter save",
       "rekindled steam deck mod"
     ],
-    "early_access_until": "2026-12-04T15:00:00+10:00",
     "vt_reports": [
       {
         "label": "Русификатор .zip",
@@ -1586,8 +1581,6 @@
     "has_ct": true,
     "version": "1.0",
     "steam_build": "5173 (26976401)",
-    "early_access_until": "2026-12-04T16:00:00+10:00",
-    "ea_badge_pos": "top-right",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -1667,7 +1660,6 @@
     "has_ct": true,
     "version": "1.0",
     "steam_build": "26966361",
-    "ea_badge_pos": "top-right",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -1730,7 +1722,6 @@
       "harma save file",
       "harma steam deck mod"
     ],
-    "early_access_until": "2026-12-04T20:00:00+10:00",
     "vt_reports": [
       {
         "label": "Русификатор .zip",
@@ -1787,8 +1778,6 @@
     "has_save": true,
     "version": "1.0",
     "steam_build": "0.6.0 (26751478)",
-    "early_access_until": "2026-12-05T01:00:00+10:00",
-    "ea_badge_pos": "top-right",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -1880,8 +1869,6 @@
     "has_save": true,
     "version": "1.0",
     "steam_build": "EA V18.6 (26825799)",
-    "early_access_until": "2026-12-05T08:30:00+10:00",
-    "ea_badge_pos": "top-right",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -1964,8 +1951,6 @@
     "has_save": true,
     "version": "1.0",
     "steam_build": "2026-10-31 (26762380)",
-    "early_access_until": "2026-12-05T11:00:00+10:00",
-    "ea_badge_pos": "top-right",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -2047,8 +2032,6 @@
     "has_save": true,
     "version": "1.0",
     "steam_build": "1.0.8491 (26979838)",
-    "early_access_until": "2026-12-05T13:00:00+10:00",
-    "ea_badge_pos": "top-right",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -2131,8 +2114,6 @@
     "has_save": true,
     "version": "1.8",
     "steam_build": "1.0.8 (27021442)",
-    "early_access_until": "2026-12-05T16:30:00+10:00",
-    "ea_badge_pos": "top-right",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -2252,8 +2233,6 @@
     "has_save": true,
     "version": "1.0",
     "steam_build": "1.0.18 (26970256)",
-    "early_access_until": "2026-12-05T23:30:00+10:00",
-    "ea_badge_pos": "top-right",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -2340,8 +2319,6 @@
     "steam_build": "1.0.2.1 (VIctory / Kelvaroq)",
     "menu_hotkey": "F4 / Insert",
     "gamepad_hotkey": "RB + Влево",
-    "early_access_until": "2026-12-13T10:00:00+10:00",
-    "ea_badge_pos": "top-right",
     "platforms": {
       "windows": true,
       "steamdeck": false,
@@ -2351,41 +2328,37 @@
       "en",
       "ru"
     ],
-    "summary": "Chaos Mod Pro v1.0 (33 эффекта, Twitch/OBS) + бесплатный Lite, Мод-меню v1.2 (50 авто, 24 ствола, Slow-Mo 0.25x), лаунчер v1.2, .CT и сейв 34%.",
-    "summary_en": "Chaos Mod Pro v1.3 (33 effects, Twitch/OBS) + free Lite, Mod Menu v1.3 (50 vehicles, 24 guns, 0.25x Slow-Mo), VIctory Launcher v1.3, .CT table, and 34% save.",
+    "summary": "Chaos Mod Pro v1.3 (33 эффекта, Twitch/OBS), Мод-меню v1.3 (50 авто, 24 ствола, Slow-Mo 0.25x), лаунчер VIctory v1.3, .CT и сейв 34%.",
+    "summary_en": "Chaos Mod Pro v1.3 (33 effects, Twitch/OBS), Mod Menu v1.3 (50 vehicles, 24 guns, 0.25x Slow-Mo), VIctory Launcher v1.3, .CT & 34% save.",
     "features": [
       "Chaos Mod Pro v1.3 (33 эффекта, RU | EN): Антигравитация, Смерч, Взрыв машин, Луна, Прыжки авто, Бейблейд, P-996 и Rhino с неба, Слоумо 0.25x",
       "Стрим-интерактив Chaos Mod Pro: голосование зрителей 1-4 в чате Twitch (без пароля), веб-пульт (YouTube / VK Play) и двуязычный виджет OBS (/obs)",
-      "Бесплатный Chaos Mod Lite v1.3 (14 эффектов, RU | EN): авто-хаос каждые 20/30 с, пульт F5/F6/F7 и полоска таймера - открыто на Boosty и PlayGround",
       "Транспорт 2.0 (Мод-меню v1.3, RU | EN): 50 моделей в 7 категориях, поиск, переворот + ремонт, авторемонт, «Пригнать мою машину» и «К моей машине»",
       "Оружие 2.0: 24 ствола с поиском, «Весь арсенал», пресеты (Норма / Терминатор / Хаос), урон 1x-100x, 3x темп, без отдачи и импульс 20x",
       "Мир 2.0 и Телепорт 2.0: Slow-Mo 0.25x / 0.5x / 1x, 16 погод, 12 районов с откатом (10 точек), метка на карте, NoClip и геймпад",
-      "Двуязычный лаунчер VIctory v1.3 (RU | EN, 0 .exe, VT 0/65): DLSS / FSR 3 / D3D12 / MFG, автопоиск Мод-меню и Chaos Mod (Pro/Lite), сейвы SARC",
+      "Двуязычный лаунчер VIctory v1.3 (RU | EN, 0 .exe, VT 0/65): DLSS / FSR 3 / D3D12 / MFG, автопоиск Мод-меню и Chaos Mod, сейвы SARC",
       "Таблица Cheat Engine v1.3 (RU/EN, 5 строк) и сохранение 34% (Джейсон и Лусия, 21 ствол, все 11 калибров, $60 000)"
     ],
     "features_en": [
-      "Chaos Mod Pro v1.3 (33 effects, RU | EN): Anti-Gravity, Tornado, Explode Cars, Moon Gravity, Jumping Cars, Beyblade, Sky P-996 & Rhino drops, and 0.25x Slow-Mo",
-      "Chaos Mod Pro stream integration: 1-4 viewer voting in Twitch chat (no login needed), bilingual web dashboard (YouTube / VK Play), and OBS overlay widget (/obs)",
-      "Free Chaos Mod Lite v1.3 (14 effects, RU | EN): auto-chaos every 20/30s, F5/F6/F7 controls, and timer bar, open for free on Boosty and PlayGround",
-      "Vehicles 2.0 (Mod Menu v1.3, RU | EN): 50 models across 7 categories, search, flip + repair, auto-repair, Bring My Car, and Teleport to My Car",
+      "Chaos Mod Pro v1.3 (33 effects, EN | RU): Anti-Gravity, Tornado, Explode Cars, Moon Gravity, Jumping Cars, Beyblade, Sky P-996 & Rhino drops, 0.25x Slow-Mo",
+      "Chaos Mod Pro stream integration: 1-4 viewer voting in Twitch chat (no login needed), bilingual web dashboard (YouTube / VK Play), and OBS widget (/obs)",
+      "Vehicles 2.0 (Mod Menu v1.3, EN | RU): 50 models across 7 categories, search, flip + repair, auto-repair, Bring My Car, and Teleport to My Car",
       "Weapons 2.0: 24 guns with search, Full Arsenal, combat presets (Normal / Terminator / Chaos), 1x-100x damage, 3x fire rate, no recoil, and 20x impulse",
       "World 2.0 & Teleport 2.0: 0.25x / 0.5x / 1x Slow-Mo, 16 weather modes, 12 districts with 10-step undo, waypoint teleport, NoClip, and gamepad support",
-      "Bilingual VIctory Launcher v1.3 (RU | EN, 0 .exe, VT 0/65): DLSS / FSR 3 / D3D12 / MFG, auto-detect Mod Menu and Chaos Mod (Pro/Lite), and SARC save manager",
-      "Cheat Engine .CT table v1.3 (RU/EN, 5 entries) and 34% save file (Jason & Lucia, 21 weapons, all 11 calibers, $60,000)"
+      "Bilingual VIctory Launcher v1.3 (EN | RU, 0 .exe, VT 0/65): DLSS / FSR 3 / D3D12 / MFG, auto-detect Mod Menu and Chaos Mod, and SARC save manager",
+      "Cheat Engine .CT table v1.3 (EN/RU, 5 entries) and 34% save file (Jason & Lucia, 21 weapons, all 11 calibers, $60,000)"
     ],
     "install_steps": [
-      "Chaos Mod Pro / Lite v1.0: распакуйте архив целиком (GTA6-ChaosMod-RU.exe или GTA6-ChaosMod-Lite-RU.exe рядом с GTA6Bridge.dll), загрузите мир GTA VI и запустите мод (F5 - пульт, F6 - пауза, F7 - эффект сразу).",
-      "Мод-меню v1.2: распакуйте GTA6-ModMenu-RU-v1.2.zip целиком, загрузите мир и запустите GTA6-ModMenu-RU.exe (F4 / Insert / RB+Влево). Chaos Mod и Мод-меню не запускайте одновременно.",
-      "Лаунчер VIctory-NVIDIA v1.2: распакуйте GTA6-Victory-Launcher-RU-v1.2.zip и запустите GTA6-Victory-Launcher-RU.bat для графики, DLSS/FSR/D3D12, сейвов SARC и автозапуска Мод-меню или Chaos Mod.",
-      "Таблица .CT: откройте GTA6_VIctory_RU_v1.2.CT в Cheat Engine 7.4+, выберите процесс игры и включайте строки по одной (без Ctrl+A).",
-      "Сохранение 34%: установите через менеджер сохранений в лаунчере или скопируйте SARC0015~f3ad35e1a05a7da0 в папку сейвов VIctory."
+      "Chaos Mod Pro v1.3: распакуйте архив целиком (GTA6-ChaosMod-RU.exe рядом с GTA6Bridge.dll), загрузите мир GTA VI и запустите мод (F5 - пульт, F6 - пауза, F7 - эффект сразу).",
+      "Мод-меню v1.3: распакуйте GTA6-ModMenu-RU-v1.3.zip целиком, загрузите мир и запустите GTA6-ModMenu-RU.exe (F4 / Insert / RB+Влево). Chaos Mod и Мод-меню не запускайте одновременно.",
+      "Лаунчер VIctory-NVIDIA v1.3: распакуйте GTA6-Victory-Launcher-RU-v1.3.zip и запустите GTA6-Victory-Launcher-RU.bat для графики, DLSS/FSR/D3D12, сейвов SARC и автозапуска модов.",
+      "Таблица .CT и сейв 34%: откройте GTA6_VIctory_RU_v1.3.CT в Cheat Engine 7.4+ (строки по одной); сейв SARC0015 ставится через менеджер сохранений в лаунчере."
     ],
     "install_steps_en": [
-      "Chaos Mod Pro / Lite v1.3: extract the full archive (keep GTA6-ChaosMod-RU.exe or GTA6-ChaosMod-Lite-RU.exe next to GTA6Bridge.dll), load into GTA VI, and run the mod (F5 panel, F6 pause, F7 instant effect, RU | EN switch in header).",
+      "Chaos Mod Pro v1.3: extract the full archive (keep GTA6-ChaosMod-RU.exe next to GTA6Bridge.dll), load into GTA VI, and run the mod (F5 panel, F6 pause, F7 instant effect, RU | EN switch).",
       "Mod Menu v1.3: extract GTA6-ModMenu-RU-v1.3.zip completely, load into the world, and launch GTA6-ModMenu-RU.exe (F4 / Insert / RB+Left). Do not run Chaos Mod and Mod Menu at the same time.",
-      "VIctory-NVIDIA Launcher v1.3: extract GTA6-Victory-Launcher-RU-v1.3.zip and run GTA6-Victory-Launcher-RU.bat for graphics, DLSS/FSR/D3D12, SARC saves, and auto-launching Mod Menu or Chaos Mod.",
-      "Cheat Engine .CT table: open GTA6_VIctory_RU_v1.3.CT in Cheat Engine 7.4+, attach to the game process, and toggle entries one by one (do not use Ctrl+A).",
-      "34% save file: install via the launcher save manager or copy SARC0015~f3ad35e1a05a7da0 into your VIctory saves folder."
+      "VIctory-NVIDIA Launcher v1.3: extract GTA6-Victory-Launcher-RU-v1.3.zip and run GTA6-Victory-Launcher-RU.bat for graphics, DLSS/FSR/D3D12, SARC saves, and auto-launching mods.",
+      "Cheat Engine .CT & 34% save: open GTA6_VIctory_RU_v1.3.CT in Cheat Engine 7.4+ (toggle entries one by one); install SARC0015 via the launcher save manager."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/3125814a-d16f-400d-b965-01db6f48d97b",
     "github_url": "",
@@ -2524,9 +2497,6 @@
         "severity": "ok"
       }
     ],
-    "boosty_free_url": "https://boosty.to/cd_tixo/posts/358f1fbc-a534-4f10-8e45-151325b8cb32",
-    "boosty_free_label": "Chaos Mod Lite · бесплатно ↗",
-    "boosty_free_label_en": "Chaos Mod Lite · free ↗",
     "seo_title": "GTA 6 (VIctory) - Chaos Mod, мод-меню, лаунчер скачать | neoru-droid"
   },
   {
@@ -2541,8 +2511,6 @@
     "has_save": true,
     "version": "1.1",
     "steam_build": "26957174",
-    "early_access_until": "2026-12-14T11:00:00+10:00",
-    "ea_badge_pos": "top-left",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -2552,20 +2520,19 @@
       "en",
       "ru"
     ],
-    "summary": "«Стол Короля» (доска 5x5, 140 карт в руку, 145 указов, дипломатия, 10 королей ур. 99), таблица .CT (4 строки) и стартовое сохранение.",
-    "summary_en": "King's Table mod menu (5x5 board editor, 140 cards, 145 decrees, diplomacy, 10 kings Lv.99), free Lite version, 4-entry .CT table, and starter save.",
+    "summary": "«Стол Короля» (RU | EN): доска 5x5, 140 карт в руку, 145 указов, дипломатия, 10 королей ур. 99, таблица .CT и стартовый сейв.",
+    "summary_en": "King's Table mod menu (EN | RU): 5x5 board editor, 140 cards to hand, 145 decrees, diplomacy, 10 kings Lv.99, .CT table & starter save.",
     "features": [
-      "«Стол Короля» (доска 5x5): открытие всех 25 клеток, апгрейд +1 уровень, +5 бойцов и очистка любой клетки через карту-инспектор",
-      "Колода 140 русских карт (11 фильтров, выдача в руку), 145 королевских указов, дипломатия Враг/Союзник и все 10 королей (ур. 99)",
+      "«Стол Короля» (доска 5x5, RU | EN): открытие всех 25 клеток, апгрейд +1 уровень, +5 бойцов и очистка любой клетки через карту-инспектор",
+      "Колода 140 карт (11 фильтров, выдача в руку), 145 королевских указов, дипломатия Враг/Союзник и все 10 королей (ур. 99)",
       "12 печатей (+100/+1K золота, Замок и Армия бессмертны, Враги 1 ОЗ, Урон x3, Реролл 0, Торговец, x1..x6), таблица .CT и стартовый сейв"
     ],
     "features_en": [
-      "King's Table (5x5 board): unlock all 25 plots, +1 level upgrade, +5 units, and clear any tile via the board inspector",
+      "King's Table (5x5 board, EN | RU): unlock all 25 plots, +1 level upgrade, +5 units, and clear any tile via the live board inspector",
       "140-card deck spawner (11 filters, add straight to hand), 145 royal decrees, Enemy/Ally diplomacy, and all 10 kings (level 99)",
-      "12 seals (+100/+1K gold, invincible Castle and Army, 1 HP enemies, 3x damage, 0-cost rerolls, Merchant every year, 1x-6x speed), free Lite, .CT table, and starter save"
+      "12 seals (+100/+1K gold, invincible Castle & Army, 1 HP enemies, 3x damage, 0-cost rerolls, Merchant every year, 1x-6x speed), .CT & starter save"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a",
-    "boosty_free_url": "https://boosty.to/cd_tixo/posts/413f64d6-a5fd-4f2e-bba7-c50b3781a453",
     "github_url": "https://github.com/neoru-droid/9-kings-mod-ru",
     "steam_guide_url": "",
     "zog_url": "",
@@ -2653,9 +2620,7 @@
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/0e532034-48c2-41d5-a9b3-90c1cc1fdf4b",
-    "cover_color": "#1f1d1d",
-    "boosty_free_label": "Lite-мод, .CT и сейв · бесплатно ↗",
-    "boosty_free_label_en": "Lite mod, .CT & save · free ↗"
+    "cover_color": "#1f1d1d"
   },
   {
     "slug": "transport-fever-3",
@@ -2669,9 +2634,6 @@
     "has_save": false,
     "version": "1.1",
     "steam_build": "26643808",
-    "ea_tier": "flagship",
-    "early_access_until": "2026-12-31T10:00:00+10:00",
-    "ea_badge_pos": "top-left",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -2681,32 +2643,31 @@
       "en",
       "ru"
     ],
-    "summary": "Нативные Lua-моды «Пульт диспетчера» + «Конструктор карты» + бесплатный Lite + «Все эпохи (1850-2050)» и таблица .CT (5 скриптов).",
-    "summary_en": "Native Lua mods: Dispatcher Console + Map Builder + free Lite + All Eras (1850-2050) for Windows, Steam Deck, and macOS, plus 5-script .CT table.",
+    "summary": "Нативные Lua-моды «Пульт диспетчера», «Конструктор карты» и «Все эпохи (1850-2050)» (RU | EN) + таблица .CT (5 скриптов).",
+    "summary_en": "Native Lua mods: Dispatcher Console, Map Builder & All Eras (1850-2050) (EN | RU) for Windows, Steam Deck & macOS + 5-script .CT.",
     "features": [
-      "«Пульт диспетчера» (Full, ранний доступ): казна до +$1 млрд, бесплатная стройка, парк x1..x5 (0 дБ), города и Конструктор карты на лету, заводы x1..x10 и мини-HUD",
-      "Бесплатный «Пульт диспетчера Lite» + «Все эпохи»: +$1/+10 млн, займы, заморозка трат, казна >= $50 млн, x1..x8, стоп-календарь, свет, камера и весь транспорт",
-      "Таблица Cheat Engine (.CT): 5 AOB-скриптов на казну, заморозку трат, скорость x8 и стоп-календарь (Windows)"
+      "«Пульт диспетчера» (RU | EN): казна до +$1 млрд, бесплатная стройка, парк x1..x5 (0 дБ), города и Конструктор карты на лету, заводы x1..x10 и мини-HUD",
+      "«Все эпохи (1850-2050)» и управление миром: погашение займов, заморозка трат, скорость x1..x8, стоп-календарь, освещение, камера и весь транспорт",
+      "Таблица Cheat Engine (.CT, Windows): 5 AOB-скриптов на казну, заморозку трат, скорость x8 и стоп-календарь"
     ],
     "features_en": [
-      "Dispatcher Console Full (Early Access): treasury up to +$1B, free construction, 1x-5x fleet stats (0 dB), live city & Map Builder tools, 1x-10x industries, and mini-HUD",
-      "Free Dispatcher Console Lite + All Eras (1850-2050): +$1M/+$10M cash, loan payoff, spending freeze, $50M floor, 1x-8x speed, date freeze, lighting, camera, and all vehicles",
-      "Cheat Engine .CT table: 5 AOB scripts for treasury, spending freeze, 8x game speed, and calendar freeze (Windows)"
+      "Dispatcher Console (EN | RU): treasury up to +$1B, free construction, 1x-5x fleet stats (0 dB), live city & Map Builder tools, 1x-10x industries & mini-HUD",
+      "All Eras (1850-2050) & world control: loan payoff, spending freeze, $50M floor, 1x-8x speed, date freeze, lighting, camera & all vehicles unlocked",
+      "Cheat Engine .CT table (Windows): 5 AOB scripts for treasury, spending freeze, 8x game speed, and calendar freeze"
     ],
     "install_steps": [
-      "Нативные моды (Windows / Steam Deck / macOS): распакуй TransportFever3-Lite-RU-v1.0.zip (бесплатный Lite + Все эпохи) или TransportFever3-Trainer-RU-v1.0.zip (Full) в папку mods/release рядом с TransportFever3.exe.",
+      "Нативные моды (Windows / Steam Deck / macOS): распакуй TransportFever3-Trainer-RU-v1.1.zip в папку mods/release рядом с TransportFever3.exe.",
       "В игре открой «Свободная игра» или «Загрузить игру» -> «Добавить модификации» и отметь нужные модули.",
-      "После загрузки карты нажми кнопку «Пульт» или «Пульт Lite» на верхней панели (закрытие по ESC).",
-      "Таблица .CT: открой TransportFever3_RU_v1.0.CT в Cheat Engine 7.5+, выбери процесс TransportFever3.exe (игра снята с паузы) и отмечай строки по одной (без Ctrl+A)."
+      "После загрузки карты нажми кнопку «Пульт» на верхней панели (переключатель RU | EN в шапке, закрытие по ESC).",
+      "Таблица .CT: открой TransportFever3_RU_v1.1.CT в Cheat Engine 7.5+, выбери процесс TransportFever3.exe (не на паузе) и включай строки по одной."
     ],
     "install_steps_en": [
-      "Native mods (Windows / Steam Deck / macOS): extract TransportFever3-Lite-RU-v1.1.zip (free Lite + All Eras) or TransportFever3-Trainer-RU-v1.1.zip (Full) into mods/release next to TransportFever3.exe.",
+      "Native mods (Windows / Steam Deck / macOS): extract TransportFever3-Trainer-RU-v1.1.zip into mods/release next to TransportFever3.exe.",
       "In-game, open Free Game or Load Game -> Add Mods and enable the modules you want.",
       "Once the map loads, click the Console button on the top bar and switch RU | EN anytime in the header (press ESC to close).",
-      "Cheat Engine .CT table: open TransportFever3_RU_v1.1.CT in Cheat Engine 7.5+, attach to TransportFever3.exe while unpaused, and enable scripts one by one (no Ctrl+A)."
+      "Cheat Engine .CT table: open TransportFever3_RU_v1.1.CT in Cheat Engine 7.5+, attach to TransportFever3.exe while unpaused, and enable scripts one by one."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a",
-    "boosty_free_url": "https://boosty.to/cd_tixo/posts/66a24f35-468c-4463-a101-c706669d0dee",
     "github_url": "https://github.com/neoru-droid/transport-fever-3-mod-ru",
     "steam_guide_url": "",
     "zog_url": "",
@@ -2780,9 +2741,7 @@
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/83135899-71a5-4b10-afb9-f2530f780781",
-    "cover_color": "#2b2f2e",
-    "boosty_free_label": "Lite-мод и .CT · бесплатно ↗",
-    "boosty_free_label_en": "Lite mod & .CT · free ↗"
+    "cover_color": "#2b2f2e"
   },
   {
     "slug": "rage-in-peace",
@@ -2857,8 +2816,6 @@
     "has_save": true,
     "version": "1.1",
     "steam_build": "60192660478431275",
-    "early_access_until": "2026-12-15T11:00:00+10:00",
-    "ea_badge_pos": "top-left",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -2868,32 +2825,29 @@
       "en",
       "ru"
     ],
-    "summary": "Когитатор Оружейной (40K/AoS, RU | EN, граф эволюций, ДПС, 194 пушки, 20 Таро, 170 красок), бесплатный Lite с 6 боевыми режимами, .CT и сейв.",
-    "summary_en": "Armory Cogitator v1.1 (40K & AoS, RU | EN switcher, live evolutions, DPS, 194 weapons, 20 Tarot), free 6-mode Combat Lite, .CT table, and save.",
+    "summary": "Когитатор Оружейной (40K/AoS, RU | EN): граф эволюций, ДПС, 194 пушки, 20 Таро, 6 режимов боя, 170 красок, .CT и стартовый сейв.",
+    "summary_en": "Armory Cogitator (40K & AoS, EN | RU): live evolution graph, DPS meter, 194 weapons, 20 Tarot, 6 combat modes, 170 paints, .CT & save.",
     "features": [
-      "Бесплатный Lite v1.1 (0 .exe, RU | EN): граф эволюций, ДПС-метр, 6 боевых режимов (Alt+1..6: бессмертие, опыт/золото/урон x3, скорость x1.5, магнит карты), автопауза и бэкап",
-      "Арсенал и Таро (Full): выдача, прокачка и удаление 194 пушек и пассивок, 20 карт Таро с поиском, сборка эволюции в 1 клик и 12 слотов оружия",
-      "Поле боя и коллекция (Full): без перезарядки (Alt+7), Экстерминатус, Злая Луна, +100 000 золота, 51 герой, 16 арен, 170 красок Citadel + .CT и сейв"
+      "Бой и аналитика (RU | EN, Steam Deck): живой граф эволюций, ДПС-метр, 6 режимов (Alt+1..6: броня, опыт/золото/урон x3, скорость x1.5, магнит карты) и бэкап",
+      "Арсенал и Таро: выдача, прокачка и удаление 194 пушек и пассивок, 20 карт Таро с поиском, сборка эволюции в 1 клик и 12 слотов оружия",
+      "Поле боя и коллекция: без перезарядки (Alt+7), Экстерминатус, Злая Луна, +100 000 золота, 51 герой, 16 арен, 170 красок Citadel + .CT и сейв"
     ],
     "features_en": [
-      "Free Lite v1.1 (0 .exe, RU | EN): live evolution graph, DPS meter, 6 reversible combat modes (Alt+1..6: god mode, 3x XP/gold/damage, 1.5x speed, map magnet), auto-pause & save backup",
-      "Arsenal & Tarot (Full): spawn, level up, and remove 194 weapons and passives, 20 Tarot cards with instant search, 1-click evolution assembly, and 12 weapon slots",
-      "Battlefield & Collection (Full): No Cooldown (Alt+7), Exterminatus, Bad Moon, +100,000 gold, 51 heroes, 16 arenas, and 170 Citadel paints + .CT & starter save"
+      "Combat & HUD (EN | RU, Steam Deck): live evolution graph, DPS meter, 6 reversible modes (Alt+1..6: god mode, 3x XP/gold/damage, 1.5x speed, magnet) & backup",
+      "Arsenal & Tarot: spawn, level up, and remove 194 weapons & passives, 20 Tarot cards with instant search, 1-click evolution assembly, and 12 weapon slots",
+      "Battlefield & Collection: No Cooldown (Alt+7), Exterminatus, Bad Moon, +100,000 gold, 51 heroes, 16 arenas, 170 Citadel paints + .CT & starter save"
     ],
     "install_steps": [
-      "Windows (Full): закройте игру, распакуйте WarhammerSurvivors-Cogitator-Full-RU-v1.0.zip целиком и запустите WarhammerSurvivors-Cogitator-Setup.exe (или install-manual.bat). В игре меню открывается по F1 или L3 + R3.",
-      "Windows (бесплатный Lite без читов): распакуйте WarhammerSurvivors-Helper-Lite-RU-v1.0.zip и запустите install-manual.bat (или скопируйте payload\\files\\winhttp.dll в папку с WarhammerSurvivors.exe).",
+      "Мод-меню (Windows): закройте игру, распакуйте WarhammerSurvivors-Cogitator-Full-RU-v1.1.zip целиком и запустите Setup.exe (или install-manual.bat). Меню по F1 или L3 + R3.",
       "Steam Deck / Linux (Proton): выполните sh install-steamdeck.sh и добавьте в параметры запуска Steam: WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
-      "Таблица .CT и сейв: откройте WarhammerSurvivors_RU_v1.0.CT в Cheat Engine 7.5+ (процесс WarhammerSurvivors.exe); стартовый SaveData копируется в <Steam>\\userdata\\<ID>\\3669620\\remote\\ или %LOCALAPPDATA%\\GOG.com\\Galaxy\\Applications\\59520636985326232\\Storage\\Shared\\Files\\."
+      "Таблица .CT и сейв: откройте WarhammerSurvivors_RU_v1.1.CT в Cheat Engine 7.5+ (WarhammerSurvivors.exe); стартовый SaveData копируется в папку сохранений Steam или GOG."
     ],
     "install_steps_en": [
-      "Windows (Full): close the game, extract WarhammerSurvivors-Cogitator-Full-RU-v1.1.zip completely, and run WarhammerSurvivors-Cogitator-Setup.exe (or install-manual.bat). Open with F1 or L3 + R3 and switch RU | EN in the header.",
-      "Windows (free Lite with 6 combat modes, 0 .exe): extract WarhammerSurvivors-Helper-Lite-RU-v1.1.zip and run install-manual.bat (or copy payload\\files\\winhttp.dll next to WarhammerSurvivors.exe).",
+      "Mod Menu (Windows): close the game, extract WarhammerSurvivors-Cogitator-Full-RU-v1.1.zip completely, and run Setup.exe (or install-manual.bat). Open with F1 or L3 + R3.",
       "Steam Deck / Linux (Proton): run sh install-steamdeck.sh and set Steam launch options to: WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
-      "Cheat Engine .CT & save: open WarhammerSurvivors_RU_v1.1.CT in Cheat Engine 7.5+ (WarhammerSurvivors.exe); copy starter SaveData to <Steam>\\userdata\\<ID>\\3669620\\remote\\ or %LOCALAPPDATA%\\GOG.com\\Galaxy\\Applications\\59520636985326232\\Storage\\Shared\\Files\\."
+      "Cheat Engine .CT & save: open WarhammerSurvivors_RU_v1.1.CT in Cheat Engine 7.5+ (WarhammerSurvivors.exe); copy starter SaveData to your Steam or GOG saves folder."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24",
-    "boosty_free_url": "https://boosty.to/cd_tixo/posts/97e8e692-44d0-4ba6-9ccc-2c7f9003d1bf",
     "github_url": "https://github.com/neoru-droid/warhammer-survivors-mod-ru",
     "steam_guide_url": "",
     "zog_url": "",
@@ -2994,11 +2948,8 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": false,
-    "version": "1.3",
+    "version": "1.4",
     "steam_build": "26978849",
-    "ea_tier": "flagship",
-    "early_access_until": "2026-12-31T16:00:00+10:00",
-    "ea_badge_pos": "top-left",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -3008,34 +2959,31 @@
       "en",
       "ru"
     ],
-    "summary": "Тактический когитатор (RU | EN): бесплатный Lite v1.2, Full v1.3 (песочница, ваншот, контроль ИИ и спавн 74 отрядов 5 фракций) и таблица .CT v1.2.",
-    "summary_en": "Tactical Cogitator (RU | EN): free Lite v1.2, Full v1.3 (full sandbox, one-hit kill, AI drain & 74-unit Battle Director for 5 factions) and .CT v1.2.",
+    "summary": "Тактический когитатор v1.4 (RU | EN, 0 .exe): баланс 1x-10x, Некроны, песочница, 74 отряда 5 фракций, камера 3.0x и .CT v1.3.",
+    "summary_en": "Tactical Cogitator v1.4 (EN | RU, zero .exe): 1x-10x damage/armor lab, Necron Dominion, 74-squad Director, 3.0x camera & .CT v1.3.",
     "features": [
-      "Full v1.3 (ранний доступ, RU | EN): беск. ресурсы, броня армии и базы (Alt+7), ваншот (Alt+9), заморозка ИИ, мгн. стройка (Alt+5), захват точек, спавн 74 отрядов x1/x3/x5",
-      "Lite v1.2 (бесплатно, 0 .exe, Steam Deck, RU | EN): +2 500 Влияния/Энергии, +100 очков командования, лимит +100, без КД (Alt+6), ветеранство +1, камера 3.0x и фоторежим",
-      "Двуязычная таблица Cheat Engine (.CT v1.2, Windows): 5 AOB-скриптов на Влияние +2 500, Энергию +2 500, лимит армии +100, камеру 2.0x и скорость боя 2x"
+      "Баланс армии 1x-10x: ползунки урона и брони, ресурсы и Господство Некронов, броня Alt+7, ваншот Alt+9, заморозка ИИ, стройка Alt+5 и воскрешение",
+      "Режиссёр боя 2.0 (74 отряда 5 фракций): Лев, Кастелян, Дракон Пустоты, Рогал Дорн, поиск RU/EN, волны x1/x3/x5, телепорт и захват",
+      "Камера 3.0x, наклон Alt+1, без границ Alt+2, скрытие HUD Alt+3, фоторежим Alt+4, Steam Deck 80%, геймпад L3+R3 и откат Alt+0",
+      "Таблица .CT v1.3 (12 скриптов RU / EN): ресурсы всех фракций, Господство Некронов, без лимита 9999, броня, ваншот, найм, камера 2.0x и 2x темп"
     ],
     "features_en": [
-      "Full v1.3 (Early Access, RU | EN): inf. resources, army/base god mode (Alt+7), one-hit kill (Alt+9), AI drain, instant build/capture, 74-squad Director (5 factions, x1/x3/x5)",
-      "Free Lite v1.2 (0 .exe, Steam Deck, RU | EN): +2,500 Req/Power, +100 CP, +100 cap, zero CDs (Alt+6), +1 veterancy, 3.0x camera, hide HUD (Alt+3), photo mode and backups",
-      "Bilingual Cheat Engine .CT v1.2 (Windows): 5 AOB scripts for +2,500 Requisition, +2,500 Power, +100 army cap, 2.0x camera zoom, and 2x battle speed"
+      "Army Balance Lab (1x-10x): Damage/Armor sliders, Necron Dominion & Infinite Resources, God Mode, One-Hit Kill, AI drain, instant build & revive",
+      "Battle Director 2.0 (74 squads, 5 factions): Lion, Castellan, Void Dragon, Rogal Dorn, EN/RU search, x1/x3/x5 waves, teleport & convert",
+      "3.0x camera, FreeLook Alt+1, no bounds Alt+2, Hide HUD Alt+3, Photo Mode Alt+4, Steam Deck 80%, L3+R3 gamepad & Alt+0 reset",
+      "Cheat Engine .CT v1.3 (12 EN/RU scripts): all resources, Necron Dominion, no cap 9999, god mode, one-hit kill, instant recruit, zoom & speed"
     ],
     "install_steps": [
-      "Нативный модуль (Windows): распакуйте winhttp.dll из DawnOfWar4-Cogitator-Lite-RU-v1.2.zip (бесплатный Lite) или DawnOfWar4-Cogitator-Full-RU-v1.3.zip (Full) рядом с DawnOfWar4.exe.",
-      "На Steam Deck / Linux выполните sh install-steamdeck.sh и добавьте в параметры запуска Steam строку WINEDLLOVERRIDES=\"winhttp=n,b\" %COMMAND%.",
-      "В одиночной кампании или схватке нажмите F1 (или L3 + R3 на геймпаде), язык RU | EN меняется в шапке окна; в сетевой игре модуль отключается сам.",
-      "Таблица .CT (Windows): откройте DawnOfWar4_RU_v1.2.CT в Cheat Engine 7.5+, выберите процесс DawnOfWar4.exe (игра снята с паузы) и включайте скрипты по одному (без Ctrl+A)."
+      "Мод-меню (Windows): распакуйте DawnOfWar4\\winhttp.dll из DawnOfWar4-Cogitator-Full-RU-v1.4.zip рядом с DawnOfWar4.exe, в одиночном бою нажмите F1 или L3 + R3 (для удаления уберите winhttp.dll).",
+      "Steam Deck / Linux: запустите sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
+      "Таблица .CT (Windows): откройте DawnOfWar4_RU_v1.3.CT в Cheat Engine 7.5+, выберите процесс DawnOfWar4.exe (не на паузе) и включайте нужные скрипты по одному."
     ],
     "install_steps_en": [
-      "Native module (Windows): extract winhttp.dll from DawnOfWar4-Cogitator-Lite-RU-v1.2.zip (free Lite) or DawnOfWar4-Cogitator-Full-RU-v1.3.zip (Full) next to DawnOfWar4.exe.",
-      "On Steam Deck / Linux, run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %COMMAND% to Steam launch options.",
-      "In single-player campaign or skirmish, press F1 (or L3 + R3 on gamepad) and switch RU | EN anytime in the header; auto-disables in multiplayer.",
-      "Cheat Engine .CT table (Windows): open DawnOfWar4_RU_v1.2.CT in Cheat Engine 7.5+, attach to DawnOfWar4.exe while unpaused, and enable scripts one by one (no Ctrl+A)."
+      "Mod Menu (Windows): extract DawnOfWar4\\winhttp.dll from DawnOfWar4-Cogitator-Full-RU-v1.4.zip next to DawnOfWar4.exe and press F1 (or L3 + R3) in single-player. Delete winhttp.dll to uninstall.",
+      "Steam Deck / Linux: run sh install-steamdeck.sh --lang en and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam Launch Options.",
+      "Cheat Table .CT (Windows): open DawnOfWar4_RU_v1.3.CT in Cheat Engine 7.5+, attach to DawnOfWar4.exe while unpaused, and enable scripts one by one."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5",
-    "boosty_free_url": "https://boosty.to/cd_tixo/posts/98c747cf-f3f2-4575-b61c-28d4dfe98900",
-    "boosty_free_label": "Lite-мод и .CT · бесплатно ↗",
-    "boosty_free_label_en": "Lite mod & .CT · free ↗",
     "github_url": "https://github.com/neoru-droid/dawn-of-war-4-mod-ru",
     "steam_guide_url": "",
     "zog_url": "",
@@ -3075,52 +3023,42 @@
     ],
     "vt_reports": [
       {
-        "label": "Тактический когитатор Full v1.3 (.zip)",
-        "filename": "DawnOfWar4-Cogitator-Full-RU-v1.3.zip",
-        "sha256": "a36bbdc17471c24de642ba0b1f0e6aab341c80a6237bbeee4d83eae673e3955f",
+        "label": "Тактический когитатор v1.4 (.zip)",
+        "filename": "DawnOfWar4-Cogitator-Full-RU-v1.4.zip",
+        "sha256": "d3671e32db30e2d9f733887132060804e6ad601a9de0f7177e27889887db66bb",
         "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/a36bbdc17471c24de642ba0b1f0e6aab341c80a6237bbeee4d83eae673e3955f",
-        "scanned_at": "2026-12-02T07:20:32+00:00",
+        "url": "https://www.virustotal.com/gui/file/d3671e32db30e2d9f733887132060804e6ad601a9de0f7177e27889887db66bb",
+        "scanned_at": "2026-12-02T13:45:00+00:00",
         "severity": "ok"
       },
       {
-        "label": "Бесплатный Lite v1.2 (.zip)",
-        "filename": "DawnOfWar4-Cogitator-Lite-RU-v1.2.zip",
-        "sha256": "2ac77622856817d4fa4c71545307e1c1a8d952a92ec3dc0553355597b2dcb499",
+        "label": "Таблица Cheat Engine v1.3 (.zip)",
+        "filename": "DawnOfWar4-CheatTable-RU-v1.3.zip",
+        "sha256": "07aff3ccaa6a2504400d016721f7643e18c3a1aa19fe11f8277fcc9a9eb12f9f",
         "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/2ac77622856817d4fa4c71545307e1c1a8d952a92ec3dc0553355597b2dcb499",
-        "scanned_at": "2026-12-02T05:45:34+00:00",
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/07aff3ccaa6a2504400d016721f7643e18c3a1aa19fe11f8277fcc9a9eb12f9f",
+        "scanned_at": "2026-12-02T13:45:00+00:00",
         "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine v1.2 (.zip)",
-        "filename": "DawnOfWar4-CheatTable-RU-v1.2.zip",
-        "sha256": "64ed2e1d67e2fd52106a59b305482cc6cc34b8094fa018a7215a47802f990d8a",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 64,
-        "url": "https://www.virustotal.com/gui/file/64ed2e1d67e2fd52106a59b305482cc6cc34b8094fa018a7215a47802f990d8a",
-        "scanned_at": "2026-12-02T05:46:34+00:00",
-        "severity": "ok"
-      },
-      {
-        "label": "Таблица Cheat Engine v1.2 (.CT)",
-        "filename": "DawnOfWar4_RU_v1.2.CT",
-        "sha256": "493923a90abd925e1f551906c926a00a4b48048fe2d0d20a360a6bc10df3682b",
+        "label": "Таблица Cheat Engine v1.3 (.CT)",
+        "filename": "DawnOfWar4_RU_v1.3.CT",
+        "sha256": "d2c02e675068dc126909038cbad67c43667b545af968809e9f94e17728572a51",
         "malicious": 0,
         "suspicious": 0,
         "total": 61,
-        "url": "https://www.virustotal.com/gui/file/493923a90abd925e1f551906c926a00a4b48048fe2d0d20a360a6bc10df3682b",
-        "scanned_at": "2026-12-02T05:47:52+00:00",
+        "url": "https://www.virustotal.com/gui/file/d2c02e675068dc126909038cbad67c43667b545af968809e9f94e17728572a51",
+        "scanned_at": "2026-12-02T13:45:00+00:00",
         "severity": "ok"
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/5f3f866c-e627-452a-8b85-821cbcda8879",
-    "cover_color": "#554d47"
+    "cover_color": "#554d47",
+    "ct_version": "1.3"
   },
   {
     "slug": "sulfur",
@@ -3134,8 +3072,6 @@
     "has_save": true,
     "version": "1.1",
     "steam_build": "26756522",
-    "early_access_until": "2026-12-16T08:00:00+10:00",
-    "ea_badge_pos": "top-left",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -3145,32 +3081,29 @@
       "en",
       "ru"
     ],
-    "summary": "«Книга Прихода» для SULFUR 1.0: страховка лута, 1 781 рецепт Кулинарии, Мастерская масел, Каталог, 14 биомов, бесплатный Lite, .CT и сейв.",
-    "summary_en": "Book of the Parish for SULFUR 1.0: death loot insurance, 1,781-recipe Cookbook, Oil Workshop, item catalog, 14 biomes, free Lite, .CT table, and save.",
+    "summary": "«Книга Прихода» для SULFUR 1.0 (RU | EN): страховка лута, 1 781 рецепт Кулинарии, Мастерская масел, Каталог, 14 биомов, .CT и сейв.",
+    "summary_en": "Book of the Parish for SULFUR 1.0 (EN | RU): death loot insurance, 1,781-recipe Cookbook, Oil Workshop, item catalog, 14 biomes, .CT & save.",
     "features": [
-      "«Книга Прихода Full» (ранний доступ): страховка лута при смерти, Мастерская масел (снятие в 1 клик, смена калибра), Кулинария (1 781 рецепт), Каталог и 14 биомов",
-      "Бесплатная «Книга Прихода Lite» (0 .exe, Steam Deck): неуязвимость (Alt+1), патроны (Alt+2), прочность (Alt+3), Амулет, казна, бэкап (.sss) и Кулинария (1 781 рецепт)",
-      "Таблица Cheat Engine (.CT, 5 скриптов на Unity Mono с полным откатом) и стартовое сохранение в Церкви после пролога (40 000 Сульф-монет, 50 Марок и все 6 калибров)"
+      "«Книга Прихода» (RU | EN, Steam Deck): страховка лута при смерти, Мастерская масел (снятие в 1 клик, смена калибра), Кулинария (1 781 рецепт) и 14 биомов",
+      "Бой и удобство: неуязвимость (Alt+1), бесконечные патроны (Alt+2), прочность (Alt+3), заряд Амулета, казна, каталог предметов и бэкап сейвов (.sss)",
+      "Таблица Cheat Engine (.CT, 5 обратимых Unity Mono скриптов) и стартовое сохранение в Церкви (40 000 Сульф-монет, 50 Марок и все 6 калибров)"
     ],
     "features_en": [
-      "Book of the Parish Full (Early Access): keep loot on death, Oil Workshop (1-click oil removal, caliber swap), 1,781-recipe Cookbook, item catalog, and 14 biome teleports",
-      "Free Book of the Parish Lite (0 .exe, Steam Deck): god mode (Alt+1), infinite ammo (Alt+2), durability (Alt+3), Amulet charge, treasury, .sss save backup, and 1,781-recipe Cookbook",
-      "Cheat Engine .CT table (5 reversible Unity Mono scripts) and post-prologue Church starter save (40,000 Sulfcoins, 50 Stamps, and all 6 ammo calibers)"
+      "Book of the Parish (EN | RU, Steam Deck): keep loot on death, Oil Workshop (1-click oil removal, caliber swap), 1,781-recipe Cookbook & 14 biome teleports",
+      "Combat & QoL: god mode (Alt+1), infinite ammo (Alt+2), durability (Alt+3), Amulet charge, treasury, full item catalog & .sss save backup",
+      "Cheat Engine .CT table (5 reversible Unity Mono scripts) and post-prologue Church starter save (40,000 Sulfcoins, 50 Stamps & all 6 calibers)"
     ],
     "install_steps": [
-      "Полная версия (Windows): распакуйте Sulfur-Trainer-RU-v1.0.zip и запустите Setup.exe (или install-manual.bat). На Steam Deck / Linux выполните sh install-steamdeck.sh.",
-      "Бесплатная версия Lite: распакуйте Sulfur-Lite-CheatMod-RU-v1.0.zip и запустите install-manual.bat (на Steam Deck: sh install-steamdeck.sh). Меню в игре открывается по F1 или L3 + R3.",
-      "Таблица .CT и сейв: откройте Sulfur_RU_v1.0.CT в Cheat Engine 7.5+ (процесс Sulfur.exe); стартовый Sulfur_SaveSlot_1.sss копируется в %USERPROFILE%\\AppData\\LocalLow\\Perfect Random\\Sulfur\\."
+      "Мод-меню (Windows): распакуйте Sulfur-Trainer-RU-v1.1.zip и запустите Setup.exe (или install-manual.bat). На Steam Deck / Linux: sh install-steamdeck.sh.",
+      "В игре меню открывается по F1 или L3 + R3 на геймпаде, переключение языка RU | EN в шапке окна.",
+      "Таблица .CT и сейв: откройте Sulfur_RU_v1.1.CT в Cheat Engine 7.5+ (Sulfur.exe); стартовый Sulfur_SaveSlot_1.sss копируется в %USERPROFILE%\\AppData\\LocalLow\\Perfect Random\\Sulfur\\."
     ],
     "install_steps_en": [
-      "Full version (Windows): extract Sulfur-Trainer-RU-v1.1.zip and run Sulfur-Trainer-Setup.exe (or install-manual.bat). On Steam Deck / Linux, run sh install-steamdeck.sh.",
-      "Free Lite version: extract Sulfur-Lite-CheatMod-RU-v1.1.zip and run install-manual.bat (on Steam Deck: sh install-steamdeck.sh). Open with F1 or L3 + R3 and switch RU / EN in the header.",
+      "Mod Menu (Windows): extract Sulfur-Trainer-RU-v1.1.zip and run Sulfur-Trainer-Setup.exe (or install-manual.bat). On Steam Deck / Linux, run sh install-steamdeck.sh.",
+      "Press F1 or L3 + R3 in-game to open the overlay and toggle EN | RU in the header.",
       "Cheat Engine .CT & save: open Sulfur_RU_v1.1.CT in Cheat Engine 7.5+ (Sulfur.exe); copy starter Sulfur_SaveSlot_1.sss to %USERPROFILE%\\AppData\\LocalLow\\Perfect Random\\Sulfur\\."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4",
-    "boosty_free_url": "https://boosty.to/cd_tixo/posts/fc0bcdbf-e123-4eb6-a997-41e10d2db4e4",
-    "boosty_free_label": "Lite-мод, .CT и сейв · бесплатно ↗",
-    "boosty_free_label_en": "Lite mod, .CT & save · free ↗",
     "github_url": "https://github.com/neoru-droid/sulfur-mod-ru",
     "steam_guide_url": "",
     "zog_url": "",
@@ -3273,8 +3206,6 @@
     "has_save": true,
     "version": "1.0",
     "steam_build": "27062720",
-    "early_access_until": "2026-12-16T11:00:00+10:00",
-    "ea_badge_pos": "top-left",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -3283,32 +3214,29 @@
     "ui_languages": [
       "ru"
     ],
-    "summary": "«Чаша Костей» для GrimKeep: стол костей 1-6, 10 особых костей, русский Гримуар на 296 предметов, режиссёр боя и карты, бесплатный Lite, .CT и сейв.",
-    "summary_en": "Dice Cup mod menu for GrimKeep: 1-6 die face editor, 10 special dice, 296-item Grimoire spawner, combat & map director, free Lite, .CT table, and save.",
+    "summary": "«Чаша Костей» для GrimKeep: стол костей 1-6, 10 особых костей, Гримуар на 296 предметов, режиссёр боя и карты, .CT и стартовый сейв.",
+    "summary_en": "Dice Cup mod menu for GrimKeep: 1-6 die face editor, 10 special dice, 296-item Grimoire spawner, combat & map director, .CT & save.",
     "features": [
-      "«Чаша Костей Full» (ранний доступ): стол костей 1-6, 4 пресета комбо, 10 видов особых костей, русский Гримуар (296 реликвий и навыков), подмена намерений врага и узлы карты",
-      "Бесплатная «Чаша Костей Lite» (0 .exe, Steam Deck): бессмертие (Alt+1), заморозка золота (Alt+2), бесконечные перебросы (Alt+3), враг 1 HP (Alt+4), множитель урона и бэкап сейва",
-      "Таблица Cheat Engine (.CT, 5 обратимых скриптов IL2CPP) и стартовое сохранение Profile1 (все 7 героев, 2 000 очков навыков, все навыки и чистый старт)"
+      "«Чаша Костей»: стол костей 1-6, 4 пресета комбо, 10 видов особых костей, русский Гримуар (296 реликвий и навыков), подмена намерений врага и узлы карты",
+      "Бой и комфорт (Steam Deck): бессмертие (Alt+1), заморозка золота (Alt+2), бесконечные перебросы (Alt+3), враг 1 HP (Alt+4), множитель урона и бэкап сейва",
+      "Таблица Cheat Engine (.CT, 5 обратимых скриптов IL2CPP) и стартовое сохранение Profile1 (все 7 героев, 2 000 очков навыков, все навыки)"
     ],
     "features_en": [
-      "Dice Cup Full (Early Access): 1-6 die face editor, 4 one-click combo presets, 10 special dice, 296-item Grimoire spawner, enemy intent override, and map node unlock",
-      "Free Dice Cup Lite (0 .exe, Steam Deck): god mode (Alt+1), gold freeze (Alt+2), infinite rerolls (Alt+3), enemy 1 HP (Alt+4), 1x/2x/5x damage, and save backup",
-      "Cheat Engine .CT table (5 reversible IL2CPP scripts) and starter Profile1 save (all 7 heroes unlocked, 2,000 skill points, all skills unlocked, 0 achievements)"
+      "Dice Cup: 1-6 die face editor, 4 one-click combo presets, 10 special dice, 296-item Grimoire spawner, enemy intent override, and map node unlock",
+      "Combat & QoL (Steam Deck): god mode (Alt+1), gold freeze (Alt+2), infinite rerolls (Alt+3), enemy 1 HP (Alt+4), 1x/2x/5x damage, and save backup",
+      "Cheat Engine .CT table (5 reversible IL2CPP scripts) and starter Profile1 save (all 7 heroes unlocked, 2,000 skill points, all skills unlocked)"
     ],
     "install_steps": [
-      "Полная версия (Windows): закройте GrimKeep, распакуйте GrimKeep-Trainer-RU-v1.0.zip целиком и запустите GrimKeep-Trainer-Setup.exe (или install-manual.bat). Меню открывается по F1 или L3 + R3.",
-      "Бесплатная версия Lite: распакуйте GrimKeep-Lite-RU-v1.0.zip и запустите install-manual.bat (на Steam Deck / Linux: sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command%).",
-      "Таблица .CT и сейв: откройте GrimKeep_RU_v1.0.CT в Cheat Engine 7.5+ (процесс GrimKeep.exe); стартовый Profile1/PlayerSaveData.json копируется в %USERPROFILE%\\AppData\\LocalLow\\Resolution Games\\GrimKeep\\GrimKeepSaves\\."
+      "Мод-меню (Windows): закройте GrimKeep, распакуйте GrimKeep-Trainer-RU-v1.0.zip целиком и запустите Setup.exe (или install-manual.bat). Меню по F1 или L3 + R3.",
+      "Steam Deck / Linux: выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
+      "Таблица .CT и сейв: откройте GrimKeep_RU_v1.0.CT в Cheat Engine 7.5+ (GrimKeep.exe); стартовый Profile1/PlayerSaveData.json копируется в %USERPROFILE%\\AppData\\LocalLow\\Resolution Games\\GrimKeep\\GrimKeepSaves\\."
     ],
     "install_steps_en": [
-      "Full version (Windows): close GrimKeep, extract GrimKeep-Trainer-RU-v1.0.zip completely, and run GrimKeep-Trainer-Setup.exe (or install-manual.bat). Press F1 or L3 + R3 in game.",
-      "Free Lite version: extract GrimKeep-Lite-RU-v1.0.zip and run install-manual.bat (on Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command%).",
+      "Mod Menu (Windows): close GrimKeep, extract GrimKeep-Trainer-RU-v1.0.zip completely, and run GrimKeep-Trainer-Setup.exe (or install-manual.bat). Press F1 or L3 + R3.",
+      "Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam launch options.",
       "Cheat Engine .CT & save: open GrimKeep_RU_v1.0.CT in Cheat Engine 7.5+ (GrimKeep.exe); copy Profile1/PlayerSaveData.json to %USERPROFILE%\\AppData\\LocalLow\\Resolution Games\\GrimKeep\\GrimKeepSaves\\."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/df614f99-f1d8-4de7-bbf2-9179d3002e81",
-    "boosty_free_url": "https://boosty.to/cd_tixo/posts/ac8b2b04-c136-4dc1-bd39-1ac0ff356d04",
-    "boosty_free_label": "Lite-мод, .CT и сейв · бесплатно ↗",
-    "boosty_free_label_en": "Lite mod, .CT & save · free ↗",
     "github_url": "https://github.com/neoru-droid/grimkeep-mod-ru",
     "steam_guide_url": "",
     "zog_url": "",
@@ -3424,8 +3352,6 @@
     "has_save": true,
     "version": "1.0",
     "steam_build": "27062545",
-    "early_access_until": "2026-12-16T11:00:00+10:00",
-    "ea_badge_pos": "top-left",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -3435,32 +3361,29 @@
       "en",
       "ru"
     ],
-    "summary": "«Бортовой журнал Ориона» (RU / EN): рыбалка без обрыва, каталог 847 предметов и 30 рыб, шпаргалка подарков 14 жителей, флот, Lite, .CT и сейв.",
-    "summary_en": "Orion Captain's Log (EN / RU): no line snap, 847-item & 30-fish spawner, live 14-villager favorite gifts guide, fleet unlocks, free Lite, .CT & save.",
+    "summary": "«Бортовой журнал Ориона» (RU | EN): рыбалка без обрыва, каталог 847 предметов и 30 рыб, подарки 14 жителей, флот, .CT и сейв.",
+    "summary_en": "Orion Captain's Log (EN | RU): no line snap, 847-item & 30-fish spawner, live 14-villager favorite gifts guide, fleet unlocks, .CT & save.",
     "features": [
-      "«Бортовой журнал Full» (ранний доступ, RU / EN): без обрыва, авторыбалка, каталог 847 и 30 рыб, подарки 14 жителей, 3 корабля, 3 моря и время",
-      "Бесплатный «Бортовой журнал Lite» (0 .exe, Steam Deck): без обрыва (Alt+1), авто-подсечка (Alt+2), наживка (Alt+3), катер x2 и подарки 14 жителей",
+      "«Бортовой журнал Ориона» (RU | EN, Steam Deck): без обрыва, авторыбалка, каталог 847 предметов и 30 рыб, подарки 14 жителей, 3 корабля, 3 моря и время",
+      "Быстрые режимы: без обрыва (Alt+1), авто-подсечка (Alt+2), бесконечная наживка (Alt+3), катер x2, живая шпаргалка подарков и бэкап сохранений",
       "Таблица Cheat Engine (.CT, 5 обратимых Unity Mono скриптов) и стартовое сохранение saveData_0.json (50 000 кредитов, топ-снасти и 3 моря)"
     ],
     "features_en": [
-      "Captain's Log Full (Early Access, EN / RU): no line snap, auto-fisher, 847-item & 30-fish spawner, 14 villager gifts, 3 ships, 3 seas & time",
-      "Free Captain's Log Lite (0 .exe, Steam Deck): no line snap (Alt+1), hookset (Alt+2), infinite bait (Alt+3), boat x2 & 14-villager gifts guide",
+      "Orion Captain's Log (EN | RU, Steam Deck): no line snap, auto-fisher, 847-item & 30-fish spawner, 14 villager gifts, 3 ships, 3 seas & time control",
+      "Quick toggles: no line snap (Alt+1), auto hookset (Alt+2), infinite bait (Alt+3), 2x boat speed, live 14-villager gifts guide & save backup",
       "Cheat Engine .CT table (5 reversible Unity Mono scripts) and Day-1 starter save (50,000 credits, top Fishing King gear & all 3 seas)"
     ],
     "install_steps": [
-      "Полная версия (Windows): закройте Orion Blue, распакуйте OrionBlue-Trainer-RU-v1.0.zip целиком и запустите OrionBlue-Trainer-Setup.exe. На Steam Deck: sh install-steamdeck.sh.",
-      "Бесплатная версия Lite: распакуйте OrionBlue-Lite-RU-v1.0.zip и запустите install-manual.bat (на Steam Deck: sh install-steamdeck.sh). Меню открывается по F1 или L3 + R3, язык RU / EN в шапке.",
-      "Таблица .CT и сейв: откройте OrionBlue_RU_v1.0.CT в Cheat Engine 7.5+ (процесс OrionBlue.exe); стартовый saveData_0.json копируется в %USERPROFILE%\\AppData\\LocalLow\\Exlix\\OrionBlue\\."
+      "Мод-меню (Windows): закройте Orion Blue, распакуйте OrionBlue-Trainer-RU-v1.0.zip целиком и запустите OrionBlue-Trainer-Setup.exe (или install-manual.bat).",
+      "Steam Deck / Linux: выполните sh install-steamdeck.sh. Меню в игре открывается по F1 или L3 + R3, язык RU | EN в шапке.",
+      "Таблица .CT и сейв: откройте OrionBlue_RU_v1.0.CT в Cheat Engine 7.5+ (OrionBlue.exe); стартовый saveData_0.json копируется в %USERPROFILE%\\AppData\\LocalLow\\Exlix\\OrionBlue\\."
     ],
     "install_steps_en": [
-      "Full version (Windows): close Orion Blue, extract OrionBlue-Trainer-RU-v1.0.zip completely, and run OrionBlue-Trainer-Setup.exe. On Steam Deck: run sh install-steamdeck.sh.",
-      "Free Lite version: extract OrionBlue-Lite-RU-v1.0.zip and run install-manual.bat (on Steam Deck: sh install-steamdeck.sh). Press F1 or L3 + R3 in-game and toggle EN / RU in the header.",
+      "Mod Menu (Windows): close Orion Blue, extract OrionBlue-Trainer-RU-v1.0.zip completely, and run OrionBlue-Trainer-Setup.exe (or install-manual.bat).",
+      "Steam Deck / Linux: run sh install-steamdeck.sh. Press F1 or L3 + R3 in-game and switch EN | RU in the header.",
       "Cheat Engine .CT & save: open OrionBlue_RU_v1.0.CT in Cheat Engine 7.5+ (OrionBlue.exe); copy starter saveData_0.json to %USERPROFILE%\\AppData\\LocalLow\\Exlix\\OrionBlue\\."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/ad442812-8987-4198-af5e-2f5c529e1e7c",
-    "boosty_free_url": "https://boosty.to/cd_tixo/posts/0ac8d3a6-c8c0-40d0-97d2-d3a4dd0951ec",
-    "boosty_free_label": "Lite-мод, .CT и сейв · бесплатно ↗",
-    "boosty_free_label_en": "Lite mod, .CT & save · free ↗",
     "github_url": "https://github.com/neoru-droid/orion-blue-mod-ru",
     "steam_guide_url": "",
     "zog_url": "",
