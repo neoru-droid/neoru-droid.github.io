@@ -1268,27 +1268,28 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.5",
-    "steam_build": "1.0.12-d1d5ebadd (27037923)",
+    "version": "1.6",
+    "steam_build": "1.0.13 (27037923)",
     "platforms": {
       "windows": true,
       "steamdeck": true,
       "macos": true
     },
     "ui_languages": [
+      "en",
       "ru"
     ],
     "summary": "Бортовой терминал SX-19 (14 функций, дроны и апгрейды), таблица .CT на 10 скриптов и стартовое сохранение rev: 7 на 1 100 000 ₵.",
-    "summary_en": "SX-19 Onboard Terminal v1.5 (14 options, drones, upgrades), 10-script Cheat Engine .CT table, and rev: 7 starter save with 1,100,000 credits.",
+    "summary_en": "SX-19 Onboard Terminal v1.6 (EN/RU switcher, 14 options, drones, upgrades), 10-script .CT table, and rev: 7 starter save with 1,100,000 credits.",
     "features": [
-      "Кислород O2, джетпак H2O2, безлимитный трюм, заряды и спецсредства, скорость 1x-3x и телепорт к челноку (Q/E не крутят крен)",
-      "Мощность бура 1x-5x, все 8 инструментов, 6 слотов орудий, тяговый луч, навыки скафандра + новая карточка «Дроны и апгрейды» (4 дрона и макс. улучшения)",
-      "Комплект v1.5 проверен на 1.0.12: мод-меню SX-19, таблица .CT (10 скриптов с быстрым автопоиском) и стартовое сохранение rev: 7 на 1 100 000 ₵"
+      "Кислород O2, джетпак H2O2, безлимитный трюм, заряды и спецсредства, скорость 1x-3x, телепорт к челноку и мгновенный переключатель языка RU | EN",
+      "Мощность бура 1x-5x, все 8 инструментов, 6 слотов орудий, тяговый луч, навыки скафандра и карточка «Дроны и апгрейды» (4 дрона и макс. улучшения)",
+      "Комплект v1.6 проверен на 1.0.13: мод-меню SX-19 (Windows / Steam Deck / macOS), таблица .CT (10 скриптов) и стартовое сохранение rev: 7 на 1 100 000 ₵"
     ],
     "features_en": [
-      "Infinite O2 oxygen, H2O2 jetpack, unlimited cargo hold, charges and gadgets, 1x-3x speed, and shuttle teleport (Q/E roll locked while menu is open)",
+      "Infinite O2 oxygen, H2O2 jetpack, unlimited cargo hold, charges and gadgets, 1x-3x speed, shuttle teleport, and instant RU | EN interface switcher",
       "1x-5x drill power, all 8 tools, 6 tool slots, tractor beam, suit skills, plus Drones & Upgrades panel (4 drones and max upgrades)",
-      "v1.5 pack verified on patch 1.0.12: SX-19 Onboard Terminal, 10-script .CT table with fast auto-attach, and rev: 7 starter save (1,100,000 credits)"
+      "v1.6 pack verified on patch 1.0.13: SX-19 Onboard Terminal (Windows / Steam Deck / macOS), 10-script .CT table, and rev: 7 starter save (1,100,000 credits)"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea",
     "github_url": "https://github.com/neoru-droid/no-asteroids-mod-ru",
@@ -1333,45 +1334,48 @@
     "cover_color": "#1e1f23",
     "vt_reports": [
       {
-        "label": "Мод-меню v1.5",
-        "filename": "NoAsteroids-Trainer-RU-v1.5.zip",
-        "sha256": "dc9b36978047e3a678fc2da7023c727177cd72cdd68d59113bd00985eed9af90",
-        "malicious": 1,
+        "label": "Мод-меню SX-19 v1.6 (.zip)",
+        "filename": "NoAsteroids-Trainer-RU-v1.6.zip",
+        "sha256": "08d809d518ebec46c26a65f629d92461cd542e43aac6052da9391415dd847785",
+        "malicious": 7,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/dc9b36978047e3a678fc2da7023c727177cd72cdd68d59113bd00985eed9af90",
-        "scanned_at": "2026-11-30T07:36:30+00:00"
+        "url": "https://www.virustotal.com/gui/file/08d809d518ebec46c26a65f629d92461cd542e43aac6052da9391415dd847785",
+        "scanned_at": "2026-12-02T04:54:36+00:00",
+        "severity": "warning"
       },
       {
-        "label": "Чит-мод v1.5 (без .exe)",
-        "filename": "NoAsteroids-CheatMod-RU-v1.5.zip",
-        "sha256": "2f7ebf383b05ffd9db04adb24ed6f9e92fb528c25860517f5a720371d0e076a1",
+        "label": "Чит-мод SX-19 v1.6 (0 .exe, .zip)",
+        "filename": "NoAsteroids-CheatMod-RU-v1.6.zip",
+        "sha256": "86f23683670028227674a4a2d7c96f9c007e6905b791ed8884e3984cf6d14947",
         "malicious": 0,
         "suspicious": 0,
         "total": 64,
-        "url": "https://www.virustotal.com/gui/file/2f7ebf383b05ffd9db04adb24ed6f9e92fb528c25860517f5a720371d0e076a1",
-        "scanned_at": "2026-11-30T14:24:56+00:00",
+        "url": "https://www.virustotal.com/gui/file/86f23683670028227674a4a2d7c96f9c007e6905b791ed8884e3984cf6d14947",
+        "scanned_at": "2026-12-02T04:57:41+00:00",
         "severity": "ok"
       },
       {
-        "label": "Таблица .CT v1.5",
-        "filename": "NoAsteroids-CheatTable-RU-v1.5.zip",
-        "sha256": "dbe148b5850310ad484a9540497d212ead2173746e7b7d6da188773a0ba623ab",
+        "label": "Таблица Cheat Engine v1.6 (.zip)",
+        "filename": "NoAsteroids-CheatTable-RU-v1.6.zip",
+        "sha256": "3c3acea34895c1530251c67c01e911aad2b2949a29b02e77d0ab714c470895bc",
         "malicious": 0,
         "suspicious": 0,
-        "total": 63,
-        "url": "https://www.virustotal.com/gui/file/dbe148b5850310ad484a9540497d212ead2173746e7b7d6da188773a0ba623ab",
-        "scanned_at": "2026-11-30T07:36:30+00:00"
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/3c3acea34895c1530251c67c01e911aad2b2949a29b02e77d0ab714c470895bc",
+        "scanned_at": "2026-12-02T04:58:43+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Сохранение v1.5",
-        "filename": "NoAsteroids-Save-RU-v1.5.zip",
-        "sha256": "84b6983935ef22844a6f63b3601f4fe7a70444df6270680da15ccf13d950ca8b",
+        "label": "Стартовое сохранение v1.6 (.zip)",
+        "filename": "NoAsteroids-Save-RU-v1.6.zip",
+        "sha256": "9a185082bb4120344d47b186384d41cbe480628bb93f68f2ac3f5087176c36b4",
         "malicious": 0,
         "suspicious": 0,
         "total": 63,
-        "url": "https://www.virustotal.com/gui/file/84b6983935ef22844a6f63b3601f4fe7a70444df6270680da15ccf13d950ca8b",
-        "scanned_at": "2026-11-30T07:36:30+00:00"
+        "url": "https://www.virustotal.com/gui/file/9a185082bb4120344d47b186384d41cbe480628bb93f68f2ac3f5087176c36b4",
+        "scanned_at": "2026-12-02T05:00:16+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -2332,7 +2336,7 @@
     "has_launcher": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.2",
+    "version": "1.3",
     "steam_build": "1.0.2.1 (VIctory / Kelvaroq)",
     "menu_hotkey": "F4 / Insert",
     "gamepad_hotkey": "RB + Влево",
@@ -2344,29 +2348,30 @@
       "macos": false
     },
     "ui_languages": [
+      "en",
       "ru"
     ],
     "summary": "Chaos Mod Pro v1.0 (33 эффекта, Twitch/OBS) + бесплатный Lite, Мод-меню v1.2 (50 авто, 24 ствола, Slow-Mo 0.25x), лаунчер v1.2, .CT и сейв 34%.",
     "summary_en": "Chaos Mod Pro v1.0 (33 effects, Twitch/OBS) + free Lite, Mod Menu v1.2 (50 vehicles, 24 guns, 0.25x Slow-Mo), VIctory launcher v1.2, .CT table, and 34% save.",
     "features": [
-      "Chaos Mod Pro v1.0 (33 эффекта): Антигравитация, Смерч, Взрыв машин, Луна, Прыжки авто, Бейблейд, P-996 и Rhino с неба, Слоумо 0.25x",
-      "Стрим-интерактив Chaos Mod Pro: голосование зрителей 1-4 в чате Twitch (без пароля), веб-пульт (YouTube / VK Play) и виджет OBS (/obs)",
-      "Бесплатный Chaos Mod Lite v1.0 (14 эффектов): авто-хаос каждые 20/30 с, пульт F5/F6/F7 и полоска таймера - открыто на Boosty и PlayGround",
-      "Транспорт 2.0 (Мод-меню v1.2): 50 моделей в 7 категориях, поиск, переворот + ремонт, авторемонт, «Пригнать мою машину» и «К моей машине»",
+      "Chaos Mod Pro v1.3 (33 эффекта, RU | EN): Антигравитация, Смерч, Взрыв машин, Луна, Прыжки авто, Бейблейд, P-996 и Rhino с неба, Слоумо 0.25x",
+      "Стрим-интерактив Chaos Mod Pro: голосование зрителей 1-4 в чате Twitch (без пароля), веб-пульт (YouTube / VK Play) и двуязычный виджет OBS (/obs)",
+      "Бесплатный Chaos Mod Lite v1.3 (14 эффектов, RU | EN): авто-хаос каждые 20/30 с, пульт F5/F6/F7 и полоска таймера - открыто на Boosty и PlayGround",
+      "Транспорт 2.0 (Мод-меню v1.3, RU | EN): 50 моделей в 7 категориях, поиск, переворот + ремонт, авторемонт, «Пригнать мою машину» и «К моей машине»",
       "Оружие 2.0: 24 ствола с поиском, «Весь арсенал», пресеты (Норма / Терминатор / Хаос), урон 1x-100x, 3x темп, без отдачи и импульс 20x",
       "Мир 2.0 и Телепорт 2.0: Slow-Mo 0.25x / 0.5x / 1x, 16 погод, 12 районов с откатом (10 точек), метка на карте, NoClip и геймпад",
-      "Русский лаунчер VIctory v1.2 (0 .exe, VT 0/63): DLSS / FSR 3 / D3D12 / MFG, автопоиск Мод-меню и Chaos Mod (Pro/Lite), сейвы SARC",
-      "Таблица Cheat Engine v1.2 (5 строк) и сохранение 34% (Джейсон и Лусия, 21 ствол, все 11 калибров, $60 000)"
+      "Двуязычный лаунчер VIctory v1.3 (RU | EN, 0 .exe, VT 0/65): DLSS / FSR 3 / D3D12 / MFG, автопоиск Мод-меню и Chaos Mod (Pro/Lite), сейвы SARC",
+      "Таблица Cheat Engine v1.3 (RU/EN, 5 строк) и сохранение 34% (Джейсон и Лусия, 21 ствол, все 11 калибров, $60 000)"
     ],
     "features_en": [
-      "Chaos Mod Pro v1.0 (33 effects): Anti-Gravity, Tornado, Explode Cars, Moon Gravity, Jumping Cars, Beyblade, Sky P-996 & Rhino drops, and 0.25x Slow-Mo",
-      "Chaos Mod Pro stream integration: 1-4 viewer voting in Twitch chat (no login needed), web dashboard (YouTube / VK Play), and OBS overlay widget (/obs)",
-      "Free Chaos Mod Lite v1.0 (14 effects): auto-chaos every 20/30s, F5/F6/F7 controls, and timer bar, open for free on Boosty and PlayGround",
-      "Vehicles 2.0 (Mod Menu v1.2): 50 models across 7 categories, search, flip + repair, auto-repair, Bring My Car, and Teleport to My Car",
+      "Chaos Mod Pro v1.3 (33 effects, RU | EN): Anti-Gravity, Tornado, Explode Cars, Moon Gravity, Jumping Cars, Beyblade, Sky P-996 & Rhino drops, and 0.25x Slow-Mo",
+      "Chaos Mod Pro stream integration: 1-4 viewer voting in Twitch chat (no login needed), bilingual web dashboard (YouTube / VK Play), and OBS overlay widget (/obs)",
+      "Free Chaos Mod Lite v1.3 (14 effects, RU | EN): auto-chaos every 20/30s, F5/F6/F7 controls, and timer bar, open for free on Boosty and PlayGround",
+      "Vehicles 2.0 (Mod Menu v1.3, RU | EN): 50 models across 7 categories, search, flip + repair, auto-repair, Bring My Car, and Teleport to My Car",
       "Weapons 2.0: 24 guns with search, Full Arsenal, combat presets (Normal / Terminator / Chaos), 1x-100x damage, 3x fire rate, no recoil, and 20x impulse",
       "World 2.0 & Teleport 2.0: 0.25x / 0.5x / 1x Slow-Mo, 16 weather modes, 12 districts with 10-step undo, waypoint teleport, NoClip, and gamepad support",
-      "VIctory Launcher v1.2 (0 .exe, VT 0/63): DLSS / FSR 3 / D3D12 / MFG, auto-detect Mod Menu and Chaos Mod (Pro/Lite), and SARC save manager",
-      "Cheat Engine .CT table v1.2 (5 entries) and 34% save file (Jason & Lucia, 21 weapons, all 11 calibers, $60,000)"
+      "Bilingual VIctory Launcher v1.3 (RU | EN, 0 .exe, VT 0/65): DLSS / FSR 3 / D3D12 / MFG, auto-detect Mod Menu and Chaos Mod (Pro/Lite), and SARC save manager",
+      "Cheat Engine .CT table v1.3 (RU/EN, 5 entries) and 34% save file (Jason & Lucia, 21 weapons, all 11 calibers, $60,000)"
     ],
     "install_steps": [
       "Chaos Mod Pro / Lite v1.0: распакуйте архив целиком (GTA6-ChaosMod-RU.exe или GTA6-ChaosMod-Lite-RU.exe рядом с GTA6Bridge.dll), загрузите мир GTA VI и запустите мод (F5 - пульт, F6 - пауза, F7 - эффект сразу).",
@@ -2453,54 +2458,59 @@
     ],
     "vt_reports": [
       {
-        "label": "Chaos Mod Pro v1.0 .zip",
-        "filename": "GTA6-ChaosMod-Pro-RU-v1.0.zip",
-        "sha256": "5dc1e186c2965442b093e5d76fd0db392d59449dc9d89aa858d9b0a76ce94037",
+        "label": "Chaos Mod Pro v1.3 (.zip)",
+        "filename": "GTA6-ChaosMod-Pro-RU-v1.3.zip",
+        "sha256": "85a9b2b66310bfefd73eb2d6c7e27fc012e599545e36d64a288ee0afd8838a6a",
         "malicious": 5,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/5dc1e186c2965442b093e5d76fd0db392d59449dc9d89aa858d9b0a76ce94037",
-        "scanned_at": "2026-11-30T06:41:34+00:00"
+        "url": "https://www.virustotal.com/gui/file/85a9b2b66310bfefd73eb2d6c7e27fc012e599545e36d64a288ee0afd8838a6a",
+        "scanned_at": "2026-12-02T05:20:57+00:00",
+        "severity": "warning"
       },
       {
-        "label": "Chaos Mod Lite v1.0 .zip",
-        "filename": "GTA6-ChaosMod-Lite-RU-v1.0.zip",
-        "sha256": "48a8f7fd63222416e927d5cd44bf72a63ab4379b3da581376cacafd933c2188f",
-        "malicious": 5,
+        "label": "Chaos Mod Lite v1.3 (.zip)",
+        "filename": "GTA6-ChaosMod-Lite-RU-v1.3.zip",
+        "sha256": "230a7cb8db43efae0b6b3e90bde9dd0a04837042b5191ee16b83ce82fb6968dd",
+        "malicious": 6,
         "suspicious": 0,
         "total": 66,
-        "url": "https://www.virustotal.com/gui/file/48a8f7fd63222416e927d5cd44bf72a63ab4379b3da581376cacafd933c2188f",
-        "scanned_at": "2026-11-30T06:40:33+00:00"
+        "url": "https://www.virustotal.com/gui/file/230a7cb8db43efae0b6b3e90bde9dd0a04837042b5191ee16b83ce82fb6968dd",
+        "scanned_at": "2026-12-02T05:24:10+00:00",
+        "severity": "warning"
       },
       {
-        "label": "Мод-меню v1.2 .zip",
-        "filename": "GTA6-ModMenu-RU-v1.2.zip",
-        "sha256": "8830da654e6eb2223edcc42275d61f96442f9d83a6ca4dfbd5e89b846412c2b6",
-        "malicious": 4,
+        "label": "Мод-меню GTA VI v1.3 (.zip)",
+        "filename": "GTA6-ModMenu-RU-v1.3.zip",
+        "sha256": "168c9c7e856bb2870175c818d7711c5325ffb3a458861f4e42321702e006b2b2",
+        "malicious": 6,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/8830da654e6eb2223edcc42275d61f96442f9d83a6ca4dfbd5e89b846412c2b6",
-        "scanned_at": "2026-11-30T01:59:16+00:00"
+        "url": "https://www.virustotal.com/gui/file/168c9c7e856bb2870175c818d7711c5325ffb3a458861f4e42321702e006b2b2",
+        "scanned_at": "2026-12-02T05:19:38+00:00",
+        "severity": "warning"
       },
       {
-        "label": "Лаунчер VIctory v1.2 .zip",
-        "filename": "GTA6-Victory-Launcher-RU-v1.2.zip",
-        "sha256": "63325ba87191a1383fc9ead04e554a0822a5b8214ffafba4cf9a9aa15c63c2e0",
+        "label": "Лаунчер VIctory v1.3 (.zip)",
+        "filename": "GTA6-Victory-Launcher-RU-v1.3.zip",
+        "sha256": "6402649b858dd95c46dde8ff4ecbdc3f8880036bcf1baac848c2dced4ea0d111",
         "malicious": 0,
         "suspicious": 0,
-        "total": 63,
-        "url": "https://www.virustotal.com/gui/file/63325ba87191a1383fc9ead04e554a0822a5b8214ffafba4cf9a9aa15c63c2e0",
-        "scanned_at": "2026-11-30T04:02:44+00:00"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/6402649b858dd95c46dde8ff4ecbdc3f8880036bcf1baac848c2dced4ea0d111",
+        "scanned_at": "2026-12-02T05:25:13+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Таблица v1.2 .CT",
-        "filename": "GTA6_VIctory_RU_v1.2.CT",
-        "sha256": "4e3a541955430ecb967d018a472849179feabb9ab23d646a009e7dd4ee35269a",
+        "label": "Таблица v1.3 .CT",
+        "filename": "GTA6_VIctory_RU_v1.3.CT",
+        "sha256": "efd733a7ca69d86c543fcef16a5f4d3d599b275986bbadb2edc363d3e02fc8f5",
         "malicious": 0,
         "suspicious": 0,
         "total": 61,
-        "url": "https://www.virustotal.com/gui/file/4e3a541955430ecb967d018a472849179feabb9ab23d646a009e7dd4ee35269a",
-        "scanned_at": "2026-11-29T22:01:31+00:00"
+        "url": "https://www.virustotal.com/gui/file/efd733a7ca69d86c543fcef16a5f4d3d599b275986bbadb2edc363d3e02fc8f5",
+        "scanned_at": "2026-12-02T05:20:04+00:00",
+        "severity": "ok"
       },
       {
         "label": "Сохранение 34% .zip",
@@ -2510,7 +2520,8 @@
         "suspicious": 0,
         "total": 63,
         "url": "https://www.virustotal.com/gui/file/2358dfdcf4f1f4fdd9f29eb89bc705322c234f1626d9e5c7e7ecdccae84c1856",
-        "scanned_at": "2026-11-29T15:53:56+00:00"
+        "scanned_at": "2026-11-29T15:53:56+00:00",
+        "severity": "ok"
       }
     ],
     "boosty_free_url": "https://boosty.to/cd_tixo/posts/358f1fbc-a534-4f10-8e45-151325b8cb32",
@@ -2528,7 +2539,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "26957174",
     "early_access_until": "2026-12-14T11:00:00+10:00",
     "ea_badge_pos": "top-left",
@@ -2538,6 +2549,7 @@
       "macos": false
     },
     "ui_languages": [
+      "en",
       "ru"
     ],
     "summary": "«Стол Короля» (доска 5x5, 140 карт в руку, 145 указов, дипломатия, 10 королей ур. 99), таблица .CT (4 строки) и стартовое сохранение.",
@@ -2596,54 +2608,48 @@
     ],
     "vt_reports": [
       {
-        "label": "Мод-меню «Стол Короля» (.zip)",
-        "filename": "9Kings-Trainer-RU-v1.0.zip",
-        "sha256": "a2f1aa10a928ac499af0c159569e8b076e474d33bd6e9d01bfacd79c4b00c7d6",
-        "malicious": 9,
+        "label": "Стол Короля Full v1.1 (.zip)",
+        "filename": "9Kings-Trainer-RU-v1.1.zip",
+        "sha256": "1026d996723e0ba2576272a5f34fd90d6a052ffc45b369efe4c5356dc9feae8e",
+        "malicious": 7,
         "suspicious": 0,
-        "total": 72,
-        "url": "https://www.virustotal.com/gui/file/a2f1aa10a928ac499af0c159569e8b076e474d33bd6e9d01bfacd79c4b00c7d6",
-        "scanned_at": "2026-12-01T14:10:48+00:00"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/1026d996723e0ba2576272a5f34fd90d6a052ffc45b369efe4c5356dc9feae8e",
+        "scanned_at": "2026-12-02T05:01:37+00:00",
+        "severity": "warning"
       },
       {
-        "label": "Таблица Cheat Engine (.zip)",
-        "filename": "9Kings-CheatTable-RU-v1.0.zip",
-        "sha256": "e2bec28931b326fdfb2ba08a83facdc0807c698268215fc0081c520099cecac6",
+        "label": "Стол Короля Lite v1.1 (.zip)",
+        "filename": "9Kings-Lite-RU-v1.1.zip",
+        "sha256": "482fbbae17cd3b804e5aa10b02ba62cb1032871a0235f26e75caa1bdde379260",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/482fbbae17cd3b804e5aa10b02ba62cb1032871a0235f26e75caa1bdde379260",
+        "scanned_at": "2026-12-02T05:04:57+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.1 (.zip)",
+        "filename": "9Kings-CheatTable-RU-v1.1.zip",
+        "sha256": "6cc6de601dd47cdcad5345385b671021cde0c747c0d1b77737f3e1ba4758d97b",
         "malicious": 0,
         "suspicious": 0,
         "total": 64,
-        "url": "https://www.virustotal.com/gui/file/e2bec28931b326fdfb2ba08a83facdc0807c698268215fc0081c520099cecac6",
-        "scanned_at": "2026-11-30T00:33:58+00:00"
+        "url": "https://www.virustotal.com/gui/file/6cc6de601dd47cdcad5345385b671021cde0c747c0d1b77737f3e1ba4758d97b",
+        "scanned_at": "2026-12-02T05:05:57+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine (.CT)",
-        "filename": "9Kings_RU_v1.0.CT",
-        "sha256": "ad572e136f7aa1e8603341ba22c1ac523b2f3e3c6d944b14f41d650027cb7a0d",
+        "label": "Стартовое сохранение v1.1 (.zip)",
+        "filename": "9Kings-Save-10Kings-Lv99-RU-v1.1.zip",
+        "sha256": "e8df269ec06525f065fa9147e8b90260e853942cd242f37692d88d765ead269d",
         "malicious": 0,
         "suspicious": 0,
-        "total": 61,
-        "url": "https://www.virustotal.com/gui/file/ad572e136f7aa1e8603341ba22c1ac523b2f3e3c6d944b14f41d650027cb7a0d",
-        "scanned_at": "2026-11-30T00:33:15+00:00"
-      },
-      {
-        "label": "Стартовое сохранение (.zip)",
-        "filename": "9Kings-Save-10Kings-Lv99-RU-v1.0.zip",
-        "sha256": "ce8e440b8cbe90d4b4abeba84e2b7a1892a19ea6ae4afeafb91d49ef25b84c5f",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 63,
-        "url": "https://www.virustotal.com/gui/file/ce8e440b8cbe90d4b4abeba84e2b7a1892a19ea6ae4afeafb91d49ef25b84c5f",
-        "scanned_at": "2026-11-30T00:20:41+00:00"
-      },
-      {
-        "label": "Стол Короля Lite (.zip)",
-        "filename": "9Kings-Lite-RU-v1.0.zip",
-        "sha256": "23deeab25ab66c86425da7e126fff47c514a2593131c7693ac29189cca1b5e1a",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 72,
-        "url": "https://www.virustotal.com/gui/file/23deeab25ab66c86425da7e126fff47c514a2593131c7693ac29189cca1b5e1a",
-        "scanned_at": "2026-12-01T14:10:48+00:00"
+        "total": 62,
+        "url": "https://www.virustotal.com/gui/file/e8df269ec06525f065fa9147e8b90260e853942cd242f37692d88d765ead269d",
+        "scanned_at": "2026-12-02T05:06:59+00:00",
+        "severity": "ok"
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/0e532034-48c2-41d5-a9b3-90c1cc1fdf4b",
@@ -2661,7 +2667,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": false,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "26643808",
     "ea_tier": "flagship",
     "early_access_until": "2026-12-31T10:00:00+10:00",
@@ -2672,6 +2678,7 @@
       "macos": true
     },
     "ui_languages": [
+      "en",
       "ru"
     ],
     "summary": "Нативные Lua-моды «Пульт диспетчера» + «Конструктор карты» + бесплатный Lite + «Все эпохи (1850-2050)» и таблица .CT (5 скриптов).",
@@ -2693,10 +2700,10 @@
       "Таблица .CT: открой TransportFever3_RU_v1.0.CT в Cheat Engine 7.5+, выбери процесс TransportFever3.exe (игра снята с паузы) и отмечай строки по одной (без Ctrl+A)."
     ],
     "install_steps_en": [
-      "Native mods (Windows / Steam Deck / macOS): extract TransportFever3-Lite-RU-v1.0.zip (free Lite + All Eras) or TransportFever3-Trainer-RU-v1.0.zip (Full) into mods/release next to TransportFever3.exe.",
+      "Native mods (Windows / Steam Deck / macOS): extract TransportFever3-Lite-RU-v1.1.zip (free Lite + All Eras) or TransportFever3-Trainer-RU-v1.1.zip (Full) into mods/release next to TransportFever3.exe.",
       "In-game, open Free Game or Load Game -> Add Mods and enable the modules you want.",
-      "Once the map loads, click the console button on the top bar to open Dispatcher Console or Lite (press ESC to close).",
-      "Cheat Engine .CT table: open TransportFever3_RU_v1.0.CT in Cheat Engine 7.5+, attach to TransportFever3.exe while unpaused, and enable scripts one by one (no Ctrl+A)."
+      "Once the map loads, click the Console / Пульт button on the top bar and switch RU | EN anytime in the header (press ESC to close).",
+      "Cheat Engine .CT table: open TransportFever3_RU_v1.1.CT in Cheat Engine 7.5+, attach to TransportFever3.exe while unpaused, and enable scripts one by one (no Ctrl+A)."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a",
     "boosty_free_url": "https://boosty.to/cd_tixo/posts/66a24f35-468c-4463-a101-c706669d0dee",
@@ -2739,44 +2746,37 @@
     ],
     "vt_reports": [
       {
-        "label": "Мод-меню «Пульт диспетчера» + «Все эпохи» (.zip)",
-        "filename": "TransportFever3-Trainer-RU-v1.0.zip",
-        "sha256": "4ce44497c7217cb31331bebf69ee40aec5fd07591c90649bb34736b991384afc",
+        "label": "Пульт диспетчера Full v1.1 (.zip)",
+        "filename": "TransportFever3-Trainer-RU-v1.1.zip",
+        "sha256": "3f9966184572e4fc3018abd3d9b03436d15b83c037d2c55372d266b2d0594707",
         "malicious": 0,
         "suspicious": 0,
         "total": 65,
-        "url": "https://www.virustotal.com/gui/file/4ce44497c7217cb31331bebf69ee40aec5fd07591c90649bb34736b991384afc",
-        "scanned_at": "2026-11-30T20:38:44+00:00"
+        "url": "https://www.virustotal.com/gui/file/3f9966184572e4fc3018abd3d9b03436d15b83c037d2c55372d266b2d0594707",
+        "scanned_at": "2026-12-02T05:09:31+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Бесплатный Lite + Все эпохи (.zip)",
-        "filename": "TransportFever3-Lite-RU-v1.0.zip",
-        "sha256": "25f6ef0ad86b2cda2ca861f4b7f2cdefa37003ba84880f80d8446ab4b02428a7",
+        "label": "Пульт диспетчера Lite v1.1 (.zip)",
+        "filename": "TransportFever3-Lite-RU-v1.1.zip",
+        "sha256": "68f52f6bdf0d39fd55ce006e88a64d54db95482775bc23fd7087b879ce365fd2",
         "malicious": 0,
         "suspicious": 0,
-        "total": 62,
-        "url": "https://www.virustotal.com/gui/file/25f6ef0ad86b2cda2ca861f4b7f2cdefa37003ba84880f80d8446ab4b02428a7",
-        "scanned_at": "2026-12-01T11:52:01+00:00"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/68f52f6bdf0d39fd55ce006e88a64d54db95482775bc23fd7087b879ce365fd2",
+        "scanned_at": "2026-12-02T05:10:41+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine (.zip)",
-        "filename": "TransportFever3-CheatTable-RU-v1.0.zip",
-        "sha256": "ad6343c7f4fff0412c2b23fa2f4ea8a84023fc50bffd38ff9c7f305a84682c95",
+        "label": "Таблица Cheat Engine v1.1 (.zip)",
+        "filename": "TransportFever3-CheatTable-RU-v1.1.zip",
+        "sha256": "f38e936edc1c0862973f0e8415b07c620280a9c6ddca8d6bf95317eedcfa233f",
         "malicious": 0,
         "suspicious": 0,
         "total": 64,
-        "url": "https://www.virustotal.com/gui/file/ad6343c7f4fff0412c2b23fa2f4ea8a84023fc50bffd38ff9c7f305a84682c95",
-        "scanned_at": "2026-11-30T20:39:28+00:00"
-      },
-      {
-        "label": "Таблица Cheat Engine (.CT)",
-        "filename": "TransportFever3_RU_v1.0.CT",
-        "sha256": "d01dd81d80578fc5291570f6eabd1dc801818cee5cbb288ec1fcaf07f59d9f45",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 59,
-        "url": "https://www.virustotal.com/gui/file/d01dd81d80578fc5291570f6eabd1dc801818cee5cbb288ec1fcaf07f59d9f45",
-        "scanned_at": "2026-11-30T20:39:53+00:00"
+        "url": "https://www.virustotal.com/gui/file/f38e936edc1c0862973f0e8415b07c620280a9c6ddca8d6bf95317eedcfa233f",
+        "scanned_at": "2026-12-02T05:12:17+00:00",
+        "severity": "ok"
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/83135899-71a5-4b10-afb9-f2530f780781",
@@ -2855,7 +2855,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "60192660478431275",
     "early_access_until": "2026-12-15T11:00:00+10:00",
     "ea_badge_pos": "top-left",
@@ -2865,19 +2865,20 @@
       "macos": false
     },
     "ui_languages": [
+      "en",
       "ru"
     ],
-    "summary": "«Когитатор Оружейной» (40K и AoS, эволюции, ДПС, 194 оружия и 20 Таро, 170 красок Citadel), бесплатный Lite, таблица .CT и сейв.",
-    "summary_en": "Armory Cogitator mod menu (40K & AoS, live evolutions, DPS meter, 194 weapons, 20 Tarot, 170 Citadel paints), free Lite helper, .CT table, and save.",
+    "summary": "Когитатор Оружейной (40K/AoS, RU | EN, граф эволюций, ДПС, 194 пушки, 20 Таро, 170 красок), бесплатный Lite с 6 боевыми режимами, .CT и сейв.",
+    "summary_en": "Armory Cogitator v1.1 (40K & AoS, RU | EN switcher, live evolutions, DPS, 194 weapons, 20 Tarot), free 6-mode Combat Lite, .CT table, and save.",
     "features": [
-      "Эволюции и ДПС (также в бесплатном Lite): живой граф эволюций оружия, ДПС по слотам, автопауза, пропуск сундуков, бэкап SaveData и автотема 40K / AoS",
-      "Арсенал и Таро (Full): выдача, прокачка и удаление 194 пушек и пассивок, 20 карт Таро с русским поиском (ё = е), сборка эволюции в 1 клик и 12 слотов",
-      "Поле боя и коллекция: 7 режимов (Alt+1..7 / Alt+0), Экстерминатус, Злая Луна, +100 000 золота, 51 герой, 16 арен и 169 красок Citadel + .CT и сейв"
+      "Бесплатный Lite v1.1 (0 .exe, RU | EN): граф эволюций, ДПС-метр, 6 боевых режимов (Alt+1..6: бессмертие, опыт/золото/урон x3, скорость x1.5, магнит карты), автопауза и бэкап",
+      "Арсенал и Таро (Full): выдача, прокачка и удаление 194 пушек и пассивок, 20 карт Таро с поиском, сборка эволюции в 1 клик и 12 слотов оружия",
+      "Поле боя и коллекция (Full): без перезарядки (Alt+7), Экстерминатус, Злая Луна, +100 000 золота, 51 герой, 16 арен, 170 красок Citadel + .CT и сейв"
     ],
     "features_en": [
-      "Evolutions & DPS (included in free Lite): live weapon evolution graph, per-slot DPS meter, auto-pause, chest skip, SaveData backup, and 40K / AoS auto-theme",
-      "Arsenal & Tarot (Full): spawn, level up, and remove 194 weapons and passives, 20 Tarot cards with instant search, 1-click evolution assembly, and 12 slots",
-      "Battlefield & Collection: 7 combat toggles (Alt+1..7 / Alt+0), Exterminatus, Bad Moon, +100,000 gold, 51 heroes, 16 arenas, and 169 Citadel paints + .CT & save"
+      "Free Lite v1.1 (0 .exe, RU | EN): live evolution graph, DPS meter, 6 reversible combat modes (Alt+1..6: god mode, 3x XP/gold/damage, 1.5x speed, map magnet), auto-pause & save backup",
+      "Arsenal & Tarot (Full): spawn, level up, and remove 194 weapons and passives, 20 Tarot cards with instant search, 1-click evolution assembly, and 12 weapon slots",
+      "Battlefield & Collection (Full): No Cooldown (Alt+7), Exterminatus, Bad Moon, +100,000 gold, 51 heroes, 16 arenas, and 170 Citadel paints + .CT & starter save"
     ],
     "install_steps": [
       "Windows (Full): закройте игру, распакуйте WarhammerSurvivors-Cogitator-Full-RU-v1.0.zip целиком и запустите WarhammerSurvivors-Cogitator-Setup.exe (или install-manual.bat). В игре меню открывается по F1 или L3 + R3.",
@@ -2886,10 +2887,10 @@
       "Таблица .CT и сейв: откройте WarhammerSurvivors_RU_v1.0.CT в Cheat Engine 7.5+ (процесс WarhammerSurvivors.exe); стартовый SaveData копируется в <Steam>\\userdata\\<ID>\\3669620\\remote\\ или %LOCALAPPDATA%\\GOG.com\\Galaxy\\Applications\\59520636985326232\\Storage\\Shared\\Files\\."
     ],
     "install_steps_en": [
-      "Windows (Full): close the game, extract WarhammerSurvivors-Cogitator-Full-RU-v1.0.zip completely, and run WarhammerSurvivors-Cogitator-Setup.exe (or install-manual.bat). Open the menu in-game with F1 or L3 + R3.",
-      "Windows (free cheat-free Lite helper): extract WarhammerSurvivors-Helper-Lite-RU-v1.0.zip and run install-manual.bat (or copy payload\\files\\winhttp.dll next to WarhammerSurvivors.exe).",
+      "Windows (Full): close the game, extract WarhammerSurvivors-Cogitator-Full-RU-v1.1.zip completely, and run WarhammerSurvivors-Cogitator-Setup.exe (or install-manual.bat). Open with F1 or L3 + R3 and switch RU | EN in the header.",
+      "Windows (free Lite with 6 combat modes, 0 .exe): extract WarhammerSurvivors-Helper-Lite-RU-v1.1.zip and run install-manual.bat (or copy payload\\files\\winhttp.dll next to WarhammerSurvivors.exe).",
       "Steam Deck / Linux (Proton): run sh install-steamdeck.sh and set Steam launch options to: WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
-      "Cheat Engine .CT & save: open WarhammerSurvivors_RU_v1.0.CT in Cheat Engine 7.5+ (WarhammerSurvivors.exe); copy starter SaveData to <Steam>\\userdata\\<ID>\\3669620\\remote\\ or %LOCALAPPDATA%\\GOG.com\\Galaxy\\Applications\\59520636985326232\\Storage\\Shared\\Files\\."
+      "Cheat Engine .CT & save: open WarhammerSurvivors_RU_v1.1.CT in Cheat Engine 7.5+ (WarhammerSurvivors.exe); copy starter SaveData to <Steam>\\userdata\\<ID>\\3669620\\remote\\ or %LOCALAPPDATA%\\GOG.com\\Galaxy\\Applications\\59520636985326232\\Storage\\Shared\\Files\\."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24",
     "boosty_free_url": "https://boosty.to/cd_tixo/posts/97e8e692-44d0-4ba6-9ccc-2c7f9003d1bf",
@@ -2936,44 +2937,48 @@
     ],
     "vt_reports": [
       {
-        "label": "Помощник Lite (.zip)",
-        "filename": "WarhammerSurvivors-Helper-Lite-RU-v1.0.zip",
-        "sha256": "5c3d118232cee2183797214de1d43704aaff591e235ba87787806f7d4b4a59a6",
-        "malicious": 2,
-        "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/5c3d118232cee2183797214de1d43704aaff591e235ba87787806f7d4b4a59a6",
-        "scanned_at": "2026-12-01T09:04:59.430204+00:00"
-      },
-      {
-        "label": "Стартовое сохранение (.zip)",
-        "filename": "WarhammerSurvivors-StarterSave-RU-v1.0.zip",
-        "sha256": "84299961601ad6f7a989508d0b13b4bf9980c72929e1818ca3b6f3b3397a3b05",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 63,
-        "url": "https://www.virustotal.com/gui/file/84299961601ad6f7a989508d0b13b4bf9980c72929e1818ca3b6f3b3397a3b05",
-        "scanned_at": "2026-12-01T08:28:45.714384+00:00"
-      },
-      {
-        "label": "Когитатор Full (.zip)",
-        "filename": "WarhammerSurvivors-Cogitator-Full-RU-v1.0.zip",
-        "sha256": "4bb8788dd5cd670d732c6084cfed183aea2e5ee406671a69dbc3e8d8bbf72100",
-        "malicious": 3,
+        "label": "Когитатор Full v1.1 (.zip)",
+        "filename": "WarhammerSurvivors-Cogitator-Full-RU-v1.1.zip",
+        "sha256": "13f8945aebf08577dbe75c0deef758cdf8e1c38cee1dbf7fc6be1b588750848b",
+        "malicious": 8,
         "suspicious": 0,
         "total": 65,
-        "url": "https://www.virustotal.com/gui/file/4bb8788dd5cd670d732c6084cfed183aea2e5ee406671a69dbc3e8d8bbf72100",
-        "scanned_at": "2026-12-01T09:07:57.734922+00:00"
+        "url": "https://www.virustotal.com/gui/file/13f8945aebf08577dbe75c0deef758cdf8e1c38cee1dbf7fc6be1b588750848b",
+        "scanned_at": "2026-12-02T05:35:46+00:00",
+        "severity": "warning"
+      },
+      {
+        "label": "Когитатор Lite v1.1 (.zip)",
+        "filename": "WarhammerSurvivors-Helper-Lite-RU-v1.1.zip",
+        "sha256": "7fbeeba9c78ff3487ed922bd7d3762445e9afa59bc63a4332722501217410929",
+        "malicious": 2,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/7fbeeba9c78ff3487ed922bd7d3762445e9afa59bc63a4332722501217410929",
+        "scanned_at": "2026-12-02T05:40:39+00:00",
+        "severity": "warning"
       },
       {
         "label": "Таблица Cheat Engine v1.1 (.zip)",
         "filename": "WarhammerSurvivors-CheatTable-RU-v1.1.zip",
-        "sha256": "ed00801303c4a4f797fe5ca80c6708e6813a3b0245dbf87263887554ca73c18a",
+        "sha256": "0dbda875cb8513fb50a3fc49a3a80893406ae65e04995babd6ac9bcca851fa9f",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/0dbda875cb8513fb50a3fc49a3a80893406ae65e04995babd6ac9bcca851fa9f",
+        "scanned_at": "2026-12-02T05:41:59+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Стартовое сохранение v1.1 (.zip)",
+        "filename": "WarhammerSurvivors-StarterSave-RU-v1.1.zip",
+        "sha256": "906f813d13f06db104a6975ca8012d711fd8008f9619f11ad49455dcb86c4390",
         "malicious": 0,
         "suspicious": 0,
         "total": 63,
-        "url": "https://www.virustotal.com/gui/file/ed00801303c4a4f797fe5ca80c6708e6813a3b0245dbf87263887554ca73c18a",
-        "scanned_at": "2026-12-01T22:24:54+00:00"
+        "url": "https://www.virustotal.com/gui/file/906f813d13f06db104a6975ca8012d711fd8008f9619f11ad49455dcb86c4390",
+        "scanned_at": "2026-12-02T05:42:55+00:00",
+        "severity": "ok"
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/006a148c-7033-42a2-93fd-3deaae3f181b",
@@ -2989,7 +2994,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": false,
-    "version": "1.1",
+    "version": "1.2",
     "steam_build": "26978849",
     "ea_tier": "flagship",
     "early_access_until": "2026-12-31T16:00:00+10:00",
@@ -3000,19 +3005,20 @@
       "macos": false
     },
     "ui_languages": [
+      "en",
       "ru"
     ],
     "summary": "Нативный модуль «Тактический когитатор» v1.1 (бесплатный Lite + Full с мгновенной стройкой и спавном 18 отрядов) и таблица .CT (5 скриптов).",
-    "summary_en": "Native Tactical Cogitator v1.1 (free 4-tab Lite + Full with instant build/units/upgrades & 18-squad spawner) and 5-script .CT table.",
+    "summary_en": "Native Tactical Cogitator v1.2 (RU | EN switcher, free 4-tab Lite + Full Sandbox with instant build/units/upgrades & 18-squad Battle Director) and .CT table.",
     "features": [
-      "Full v1.1 (ранний доступ): мгновенная стройка, найм и апгрейды (Alt+5) на 1x, камера 3.0x, без тумана (Alt+8), технологии, броня (Alt+7) и спавн 18 отрядов",
-      "Lite v1.1 (бесплатно, Steam Deck): +2 500 Влияния/Энергии, +100 очков командования, лимит +100, без КД (Alt+6), ветеранство +1, камера 3.0x и фоторежим",
-      "Таблица Cheat Engine (.CT v1.0, Windows): 5 AOB-скриптов на Влияние +2 500, Энергию +2 500, лимит армии +100, камеру 2.0x и скорость боя 2x"
+      "Full v1.2 (ранний доступ, RU | EN): мгновенная стройка, найм и апгрейды (Alt+5) на 1x, камера 3.0x, без тумана (Alt+8), технологии, броня (Alt+7) и спавн 18 отрядов",
+      "Lite v1.2 (бесплатно, 0 .exe, Steam Deck, RU | EN): +2 500 Влияния/Энергии, +100 очков командования, лимит +100, без КД (Alt+6), ветеранство +1, камера 3.0x и фоторежим",
+      "Двуязычная таблица Cheat Engine (.CT v1.2, Windows): 5 AOB-скриптов на Влияние +2 500, Энергию +2 500, лимит армии +100, камеру 2.0x и скорость боя 2x"
     ],
     "features_en": [
-      "Full v1.1 (Early Access): instant build, units, upgrades & research (Alt+5) at 1x speed, 3.0x camera, no fog (Alt+8), tech unlock, god mode and 18-squad spawner",
-      "Free Lite v1.1 (0 .exe, Steam Deck): +2,500 Req/Power, +100 CP, +100 cap, zero CDs (Alt+6), +1 veterancy, 3.0x camera, hide HUD (Alt+3), photo mode and backups",
-      "Cheat Engine .CT v1.0 (Windows): 5 AOB scripts for +2,500 Requisition, +2,500 Power, +100 army cap, 2.0x camera zoom, and 2x battle speed"
+      "Full v1.2 (Early Access, RU | EN): instant build, units, upgrades & research (Alt+5) at 1x speed, 3.0x camera, no fog (Alt+8), tech unlock, god mode and 18-squad spawner",
+      "Free Lite v1.2 (0 .exe, Steam Deck, RU | EN): +2,500 Req/Power, +100 CP, +100 cap, zero CDs (Alt+6), +1 veterancy, 3.0x camera, hide HUD (Alt+3), photo mode and backups",
+      "Bilingual Cheat Engine .CT v1.2 (Windows): 5 AOB scripts for +2,500 Requisition, +2,500 Power, +100 army cap, 2.0x camera zoom, and 2x battle speed"
     ],
     "install_steps": [
       "Нативный модуль (Windows): распакуйте winhttp.dll из DawnOfWar4-Cogitator-Lite-RU-v1.1.zip (бесплатный Lite) или DawnOfWar4-Cogitator-Full-RU-v1.1.zip (Full) в корневую папку игры рядом с DawnOfWar4.exe.",
@@ -3021,10 +3027,10 @@
       "Таблица .CT (Windows): откройте DawnOfWar4_RU_v1.0.CT в Cheat Engine 7.5+, выберите процесс DawnOfWar4.exe (игра снята с паузы) и включайте скрипты по одному (без Ctrl+A)."
     ],
     "install_steps_en": [
-      "Native module (Windows): extract winhttp.dll from DawnOfWar4-Cogitator-Lite-RU-v1.1.zip (free Lite) or DawnOfWar4-Cogitator-Full-RU-v1.1.zip (Full) into the game root folder next to DawnOfWar4.exe.",
-      "On Steam Deck / Linux, add WINEDLLOVERRIDES=\"winhttp=n,b\" %COMMAND% to Steam launch options.",
-      "In single-player campaign or skirmish, press F1 (or L3 + R3 on gamepad); the module auto-disables in multiplayer.",
-      "Cheat Engine .CT table (Windows): open DawnOfWar4_RU_v1.0.CT in Cheat Engine 7.5+, attach to DawnOfWar4.exe while unpaused, and enable scripts one by one (no Ctrl+A)."
+      "Native module (Windows): extract winhttp.dll from DawnOfWar4-Cogitator-Lite-RU-v1.2.zip (free Lite) or DawnOfWar4-Cogitator-Full-RU-v1.2.zip (Full) into the game root folder next to DawnOfWar4.exe.",
+      "On Steam Deck / Linux, run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %COMMAND% to Steam launch options.",
+      "In single-player campaign or skirmish, press F1 (or L3 + R3 on gamepad) and switch RU | EN anytime in the header; auto-disables in multiplayer.",
+      "Cheat Engine .CT table (Windows): open DawnOfWar4_RU_v1.2.CT in Cheat Engine 7.5+, attach to DawnOfWar4.exe while unpaused, and enable scripts one by one (no Ctrl+A)."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5",
     "boosty_free_url": "https://boosty.to/cd_tixo/posts/98c747cf-f3f2-4575-b61c-28d4dfe98900",
@@ -3069,44 +3075,48 @@
     ],
     "vt_reports": [
       {
-        "label": "Тактический когитатор Full (.zip)",
-        "filename": "DawnOfWar4-Cogitator-Full-RU-v1.1.zip",
-        "sha256": "a6b33454527e1ce2a555683aeda278470aa0467319692af4cee8e956f53d394b",
+        "label": "Тактический когитатор Full v1.2 (.zip)",
+        "filename": "DawnOfWar4-Cogitator-Full-RU-v1.2.zip",
+        "sha256": "b9774eb0d0ec1d477a4ddbbd639a2cda09692dfdbb5c1cffcf8cd9e217b44a04",
         "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/a6b33454527e1ce2a555683aeda278470aa0467319692af4cee8e956f53d394b",
-        "scanned_at": "2026-12-02T04:43:47+00:00"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/b9774eb0d0ec1d477a4ddbbd639a2cda09692dfdbb5c1cffcf8cd9e217b44a04",
+        "scanned_at": "2026-12-02T05:44:33+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Бесплатный Lite (.zip)",
-        "filename": "DawnOfWar4-Cogitator-Lite-RU-v1.1.zip",
-        "sha256": "b386f36ceb957173d6236b8cce65390dd496833d8cd5a21cb6aee620c43b05a9",
+        "label": "Бесплатный Lite v1.2 (.zip)",
+        "filename": "DawnOfWar4-Cogitator-Lite-RU-v1.2.zip",
+        "sha256": "2ac77622856817d4fa4c71545307e1c1a8d952a92ec3dc0553355597b2dcb499",
         "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/b386f36ceb957173d6236b8cce65390dd496833d8cd5a21cb6aee620c43b05a9",
-        "scanned_at": "2026-12-02T04:41:13+00:00"
+        "url": "https://www.virustotal.com/gui/file/2ac77622856817d4fa4c71545307e1c1a8d952a92ec3dc0553355597b2dcb499",
+        "scanned_at": "2026-12-02T05:45:34+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine (.zip)",
-        "filename": "DawnOfWar4-CheatTable-RU-v1.0.zip",
-        "sha256": "f1759f12d1400a7e4c365334079a502362737475aa590e948a710e3a053d6040",
+        "label": "Таблица Cheat Engine v1.2 (.zip)",
+        "filename": "DawnOfWar4-CheatTable-RU-v1.2.zip",
+        "sha256": "64ed2e1d67e2fd52106a59b305482cc6cc34b8094fa018a7215a47802f990d8a",
         "malicious": 0,
         "suspicious": 0,
-        "total": 63,
-        "url": "https://www.virustotal.com/gui/file/f1759f12d1400a7e4c365334079a502362737475aa590e948a710e3a053d6040",
-        "scanned_at": "2026-12-01T14:13:41+00:00"
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/64ed2e1d67e2fd52106a59b305482cc6cc34b8094fa018a7215a47802f990d8a",
+        "scanned_at": "2026-12-02T05:46:34+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine (.CT)",
-        "filename": "DawnOfWar4_RU_v1.0.CT",
-        "sha256": "144f64fd38c2a75f44943e6b0d39f430f28cae2a0b1ba544cffa427097039d71",
+        "label": "Таблица Cheat Engine v1.2 (.CT)",
+        "filename": "DawnOfWar4_RU_v1.2.CT",
+        "sha256": "493923a90abd925e1f551906c926a00a4b48048fe2d0d20a360a6bc10df3682b",
         "malicious": 0,
         "suspicious": 0,
         "total": 61,
-        "url": "https://www.virustotal.com/gui/file/144f64fd38c2a75f44943e6b0d39f430f28cae2a0b1ba544cffa427097039d71",
-        "scanned_at": "2026-12-01T14:13:13+00:00"
+        "url": "https://www.virustotal.com/gui/file/493923a90abd925e1f551906c926a00a4b48048fe2d0d20a360a6bc10df3682b",
+        "scanned_at": "2026-12-02T05:47:52+00:00",
+        "severity": "ok"
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/5f3f866c-e627-452a-8b85-821cbcda8879",
@@ -3122,7 +3132,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "26756522",
     "early_access_until": "2026-12-16T08:00:00+10:00",
     "ea_badge_pos": "top-left",
@@ -3132,6 +3142,7 @@
       "macos": false
     },
     "ui_languages": [
+      "en",
       "ru"
     ],
     "summary": "«Книга Прихода» для SULFUR 1.0: страховка лута, 1 781 рецепт Кулинарии, Мастерская масел, Каталог, 14 биомов, бесплатный Lite, .CT и сейв.",
@@ -3152,9 +3163,9 @@
       "Таблица .CT и сейв: откройте Sulfur_RU_v1.0.CT в Cheat Engine 7.5+ (процесс Sulfur.exe); стартовый Sulfur_SaveSlot_1.sss копируется в %USERPROFILE%\\AppData\\LocalLow\\Perfect Random\\Sulfur\\."
     ],
     "install_steps_en": [
-      "Full version (Windows): extract Sulfur-Trainer-RU-v1.0.zip and run Setup.exe (or install-manual.bat). On Steam Deck / Linux, run sh install-steamdeck.sh.",
-      "Free Lite version: extract Sulfur-Lite-CheatMod-RU-v1.0.zip and run install-manual.bat (on Steam Deck: sh install-steamdeck.sh). Open the menu in-game with F1 or L3 + R3.",
-      "Cheat Engine .CT & save: open Sulfur_RU_v1.0.CT in Cheat Engine 7.5+ (Sulfur.exe); copy starter Sulfur_SaveSlot_1.sss to %USERPROFILE%\\AppData\\LocalLow\\Perfect Random\\Sulfur\\."
+      "Full version (Windows): extract Sulfur-Trainer-RU-v1.1.zip and run Sulfur-Trainer-Setup.exe (or install-manual.bat). On Steam Deck / Linux, run sh install-steamdeck.sh.",
+      "Free Lite version: extract Sulfur-Lite-CheatMod-RU-v1.1.zip and run install-manual.bat (on Steam Deck: sh install-steamdeck.sh). Open with F1 or L3 + R3 and switch RU / EN in the header.",
+      "Cheat Engine .CT & save: open Sulfur_RU_v1.1.CT in Cheat Engine 7.5+ (Sulfur.exe); copy starter Sulfur_SaveSlot_1.sss to %USERPROFILE%\\AppData\\LocalLow\\Perfect Random\\Sulfur\\."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4",
     "boosty_free_url": "https://boosty.to/cd_tixo/posts/fc0bcdbf-e123-4eb6-a997-41e10d2db4e4",
@@ -3205,47 +3216,47 @@
     ],
     "vt_reports": [
       {
-        "label": "Книга Прихода Full v1.0 (.zip)",
-        "filename": "Sulfur-Trainer-RU-v1.0.zip",
-        "sha256": "8e926c333914825d0e3a3d37c45ba74d5e1ee5b5739483d2e545af3969730e67",
-        "malicious": 1,
+        "label": "Книга Прихода Full v1.1 (.zip)",
+        "filename": "Sulfur-Trainer-RU-v1.1.zip",
+        "sha256": "d68ccb84ad2cfe05a4a71219de7e1839e11f01526d70a34f757d2ec911d7a467",
+        "malicious": 7,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/8e926c333914825d0e3a3d37c45ba74d5e1ee5b5739483d2e545af3969730e67",
-        "scanned_at": "2026-12-01T14:59:35+00:00",
+        "url": "https://www.virustotal.com/gui/file/d68ccb84ad2cfe05a4a71219de7e1839e11f01526d70a34f757d2ec911d7a467",
+        "scanned_at": "2026-12-02T05:27:29+00:00",
         "severity": "warning"
       },
       {
-        "label": "Книга Прихода Lite v1.0 (.zip)",
-        "filename": "Sulfur-Lite-CheatMod-RU-v1.0.zip",
-        "sha256": "d95f8449c64774d560f9af44cc71c24550672d13741d31220b279cb0f9f55eb2",
+        "label": "Книга Прихода Lite v1.1 (.zip)",
+        "filename": "Sulfur-Lite-CheatMod-RU-v1.1.zip",
+        "sha256": "36855a7e700975d8735191f99211c7d15affa8454afa957211404be091e6c4fd",
         "malicious": 0,
         "suspicious": 0,
         "total": 66,
-        "url": "https://www.virustotal.com/gui/file/d95f8449c64774d560f9af44cc71c24550672d13741d31220b279cb0f9f55eb2",
-        "scanned_at": "2026-12-01T15:01:26+00:00",
+        "url": "https://www.virustotal.com/gui/file/36855a7e700975d8735191f99211c7d15affa8454afa957211404be091e6c4fd",
+        "scanned_at": "2026-12-02T05:28:30+00:00",
         "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine v1.0 (.zip)",
-        "filename": "Sulfur-CheatTable-RU-v1.0.zip",
-        "sha256": "90c73fc437b5eb0f3d699651009133a4e420d20397d17e813eb593b158baa1ae",
+        "label": "Таблица Cheat Engine v1.1 (.zip)",
+        "filename": "Sulfur-CheatTable-RU-v1.1.zip",
+        "sha256": "54f6f55c1a677c299b2ad84203eaafb2419d43790c4b67586fe4af0449a587e2",
         "malicious": 0,
         "suspicious": 0,
         "total": 64,
-        "url": "https://www.virustotal.com/gui/file/90c73fc437b5eb0f3d699651009133a4e420d20397d17e813eb593b158baa1ae",
-        "scanned_at": "2026-12-01T14:49:53+00:00",
+        "url": "https://www.virustotal.com/gui/file/54f6f55c1a677c299b2ad84203eaafb2419d43790c4b67586fe4af0449a587e2",
+        "scanned_at": "2026-12-02T05:29:34+00:00",
         "severity": "ok"
       },
       {
-        "label": "Стартовое сохранение в Церкви v1.0 (.zip)",
-        "filename": "Sulfur-Save-Church-RU-v1.0.zip",
-        "sha256": "bc925521c838cea4d2accbf3cae7311d23a65a23ef52a1ff467962d0ce3c2c3e",
+        "label": "Стартовое сохранение в Церкви v1.1 (.zip)",
+        "filename": "Sulfur-Save-Church-RU-v1.1.zip",
+        "sha256": "e935476bd5e83934c3045e141e951c50d16ec3e10647fd2ace02b83af40331e6",
         "malicious": 0,
         "suspicious": 0,
-        "total": 63,
-        "url": "https://www.virustotal.com/gui/file/bc925521c838cea4d2accbf3cae7311d23a65a23ef52a1ff467962d0ce3c2c3e",
-        "scanned_at": "2026-12-01T14:53:23+00:00",
+        "total": 59,
+        "url": "https://www.virustotal.com/gui/file/e935476bd5e83934c3045e141e951c50d16ec3e10647fd2ace02b83af40331e6",
+        "scanned_at": "2026-12-02T05:30:36+00:00",
         "severity": "ok"
       }
     ]
