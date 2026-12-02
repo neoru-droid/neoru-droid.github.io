@@ -2352,7 +2352,7 @@
       "ru"
     ],
     "summary": "Chaos Mod Pro v1.0 (33 эффекта, Twitch/OBS) + бесплатный Lite, Мод-меню v1.2 (50 авто, 24 ствола, Slow-Mo 0.25x), лаунчер v1.2, .CT и сейв 34%.",
-    "summary_en": "Chaos Mod Pro v1.0 (33 effects, Twitch/OBS) + free Lite, Mod Menu v1.2 (50 vehicles, 24 guns, 0.25x Slow-Mo), VIctory launcher v1.2, .CT table, and 34% save.",
+    "summary_en": "Chaos Mod Pro v1.3 (33 effects, Twitch/OBS) + free Lite, Mod Menu v1.3 (50 vehicles, 24 guns, 0.25x Slow-Mo), VIctory Launcher v1.3, .CT table, and 34% save.",
     "features": [
       "Chaos Mod Pro v1.3 (33 эффекта, RU | EN): Антигравитация, Смерч, Взрыв машин, Луна, Прыжки авто, Бейблейд, P-996 и Rhino с неба, Слоумо 0.25x",
       "Стрим-интерактив Chaos Mod Pro: голосование зрителей 1-4 в чате Twitch (без пароля), веб-пульт (YouTube / VK Play) и двуязычный виджет OBS (/obs)",
@@ -2381,10 +2381,10 @@
       "Сохранение 34%: установите через менеджер сохранений в лаунчере или скопируйте SARC0015~f3ad35e1a05a7da0 в папку сейвов VIctory."
     ],
     "install_steps_en": [
-      "Chaos Mod Pro / Lite v1.0: extract the full archive (keep GTA6-ChaosMod-RU.exe or GTA6-ChaosMod-Lite-RU.exe next to GTA6Bridge.dll), load into GTA VI, and run the mod (F5 panel, F6 pause, F7 instant effect).",
-      "Mod Menu v1.2: extract GTA6-ModMenu-RU-v1.2.zip completely, load into the world, and launch GTA6-ModMenu-RU.exe (F4 / Insert / RB+Left). Do not run Chaos Mod and Mod Menu at the same time.",
-      "VIctory-NVIDIA Launcher v1.2: extract GTA6-Victory-Launcher-RU-v1.2.zip and run GTA6-Victory-Launcher-RU.bat for graphics, DLSS/FSR/D3D12, SARC saves, and auto-launching Mod Menu or Chaos Mod.",
-      "Cheat Engine .CT table: open GTA6_VIctory_RU_v1.2.CT in Cheat Engine 7.4+, attach to the game process, and toggle entries one by one (do not use Ctrl+A).",
+      "Chaos Mod Pro / Lite v1.3: extract the full archive (keep GTA6-ChaosMod-RU.exe or GTA6-ChaosMod-Lite-RU.exe next to GTA6Bridge.dll), load into GTA VI, and run the mod (F5 panel, F6 pause, F7 instant effect, RU | EN switch in header).",
+      "Mod Menu v1.3: extract GTA6-ModMenu-RU-v1.3.zip completely, load into the world, and launch GTA6-ModMenu-RU.exe (F4 / Insert / RB+Left). Do not run Chaos Mod and Mod Menu at the same time.",
+      "VIctory-NVIDIA Launcher v1.3: extract GTA6-Victory-Launcher-RU-v1.3.zip and run GTA6-Victory-Launcher-RU.bat for graphics, DLSS/FSR/D3D12, SARC saves, and auto-launching Mod Menu or Chaos Mod.",
+      "Cheat Engine .CT table: open GTA6_VIctory_RU_v1.3.CT in Cheat Engine 7.4+, attach to the game process, and toggle entries one by one (do not use Ctrl+A).",
       "34% save file: install via the launcher save manager or copy SARC0015~f3ad35e1a05a7da0 into your VIctory saves folder."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/3125814a-d16f-400d-b965-01db6f48d97b",
@@ -2702,7 +2702,7 @@
     "install_steps_en": [
       "Native mods (Windows / Steam Deck / macOS): extract TransportFever3-Lite-RU-v1.1.zip (free Lite + All Eras) or TransportFever3-Trainer-RU-v1.1.zip (Full) into mods/release next to TransportFever3.exe.",
       "In-game, open Free Game or Load Game -> Add Mods and enable the modules you want.",
-      "Once the map loads, click the Console / Пульт button on the top bar and switch RU | EN anytime in the header (press ESC to close).",
+      "Once the map loads, click the Console button on the top bar and switch RU | EN anytime in the header (press ESC to close).",
       "Cheat Engine .CT table: open TransportFever3_RU_v1.1.CT in Cheat Engine 7.5+, attach to TransportFever3.exe while unpaused, and enable scripts one by one (no Ctrl+A)."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a",
