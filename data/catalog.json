@@ -130,11 +130,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "Кампания на 50 уровней, древо навыков и все 30 достижений на 5 кириллических шрифтах игры плюс опции золота и славы.",
+    "summary_en": "In-game mod menu (10 options) and Cheat Engine .CT table v1.0 for gold and renown, plus the 50-level Russian localization pack and 30 achievements.",
     "features": [
       "5 игровых шрифтов с кириллицей и экран 30 достижений",
       "Сборка 2-в-1 с удалением в один клик",
       "Мод-меню на 10 функций и таблица .CT v1.0"
+    ],
+    "features_en": [
+      "5 game fonts with full Cyrillic support and all 30 achievements translated",
+      "2-in-1 Russian translation and mod bundle with one-click uninstall",
+      "10-feature in-game mod menu (gold, renown, speed) and Cheat Engine .CT table v1.0"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/73fae114-79d9-4305-99cc-8d8af1d157ce",
     "github_url": "https://github.com/neoru-droid/we-march-as-one-ru",
@@ -156,6 +165,14 @@
       "марш",
       "стратегия",
       "уровни"
+    ],
+    "keywords_en": [
+      "we march as one mod menu",
+      "we march as one trainer",
+      "we march as one cheat engine table",
+      "we march as one cheats",
+      "we march as one steam deck mod",
+      "we march as one gold renown"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/4a954841-3356-4376-b3c4-9f7bf3c3455f",
     "cover_color": "#474d52",
@@ -197,11 +214,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "3 104 строки кампании, редактора и кооператива под 0.45.1 с пиксельным шрифтом 8x8, мод-меню на 20 функций и таблицей .CT.",
+    "summary_en": "Defense HQ Terminal mod menu v2.0 (20 options, 4 presets, save snapshots) and .CT table for patch 0.45.1, plus 3,104-line Russian localization.",
     "features": [
       "3 104 строки под патч 0.45.1 (Update #3), пиксельный шрифт 8x8, Tactical HUD и открытые словари MIT",
       "Мод-меню «Штабной терминал Обороны» v2.0: 20 функций (живая подгрузка за 0.5с), 4 пресета, 8 перков и снимки сейвов",
       "Таблица Cheat Engine v2.0 (.CT) под 0.45.1, Windows и Steam Deck, сборка 2-в-1"
+    ],
+    "features_en": [
+      "3,104 Russian localization lines for patch 0.45.1 (Update #3), 8x8 pixel font, Tactical HUD, and open MIT glossaries",
+      "Defense HQ Terminal mod menu v2.0: 20 features (0.5s live reload), 4 presets, 8 perks, and save snapshots",
+      "Cheat Engine table v2.0 (.CT) for patch 0.45.1, Windows and Steam Deck support, 2-in-1 bundle"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/0ec0506b-063f-4be2-a788-40ebe320add7",
     "github_url": "https://github.com/neoru-droid/zombies-arent-real-ru",
@@ -228,6 +254,14 @@
       "зомби",
       "кооп",
       "пиксельный"
+    ],
+    "keywords_en": [
+      "zombies arent real mod menu",
+      "zombies arent real trainer",
+      "zombies arent real cheat engine table",
+      "zombies arent real cheats",
+      "zombies arent real steam deck mod",
+      "zombies arent real defense terminal"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/bed6f4da-3d74-4217-911d-5f6a36eecd07",
     "cover_color": "#39362f",
@@ -344,11 +378,20 @@
       "steamdeck": true,
       "macos": true
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "631 предмет каталога, 15 скриптов, форум и реплики вИИрона со шрифтом Underdog и умным поиском е/ё.",
+    "summary_en": "In-game mod menu and .CT table v1.0 (15 scripts, sort points, charge) plus Russian localization (631 catalog items, rAIven lines, Underdog font, macOS).",
     "features": [
       "3 039 переведённых строк, поиск с поддержкой е/ё",
       "Шрифт Underdog с полной кириллицей и 29 достижений",
       "Внутриигровое мод-меню, таблица .CT v1.0 и поддержка macOS"
+    ],
+    "features_en": [
+      "3,039 Russian localization lines covering 631 catalog items, forum posts, rAIven lines, and smart Cyrillic search",
+      "Underdog font with full Cyrillic glyph coverage and all 29 achievements",
+      "In-game F1 mod menu, Cheat Engine .CT table v1.0, and Windows, Steam Deck, and macOS support"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/7446d8dd-7024-4e12-9a7e-9e93afa01ec7",
     "github_url": "https://github.com/neoru-droid/deleted-wiki-ru",
@@ -371,6 +414,14 @@
       "удаленная вики",
       "удалённая вики",
       "корвид"
+    ],
+    "keywords_en": [
+      "deleted wiki mod menu",
+      "deleted wiki trainer",
+      "deleted wiki cheat engine table",
+      "deleted wiki cheats",
+      "deleted wiki macos mod",
+      "deleted wiki steam deck mod"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/46c534f1-7eab-45e3-9935-647c40087eae",
     "cover_color": "#23272d",
@@ -412,11 +463,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "Система Playrooms95, 177 реплик скрепки Балли, письма, телетекст и 4 шрифта игры плюс выносливость и фонарик.",
+    "summary_en": "In-game mod menu and Cheat Engine .CT table v1.0 for stamina, flashlight, speed, and skills, plus Russian localization of Playrooms95 and 177 Balli lines.",
     "features": [
       "Интерфейс Playrooms95, письма и описания навыков на русском",
       "4 кириллических шрифта без обрезки текста",
       "Внутриигровое мод-меню и таблица .CT v1.0"
+    ],
+    "features_en": [
+      "Russian translation of Playrooms95 UI, emails, teletext, skill descriptions, and 177 Balli lines",
+      "4 Cyrillic game fonts tuned to prevent text clipping",
+      "In-game F1 mod menu (stamina, flashlight, speed, free skills) and Cheat Engine .CT table v1.0"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/0008f686-0666-4398-a5c7-c8a5b6d26d69",
     "github_url": "https://github.com/neoru-droid/playrooms-ru",
@@ -439,6 +499,14 @@
       "скрепка",
       "балли",
       "русификатор"
+    ],
+    "keywords_en": [
+      "playrooms mod menu",
+      "playrooms trainer",
+      "playrooms cheat engine table",
+      "playrooms cheats",
+      "playrooms steam deck mod",
+      "playrooms infinite stamina"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/68b74efd-f3a5-4069-9727-9db9bfeaba26",
     "cover_color": "#323e35",
@@ -481,11 +549,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "Стена на 500 000 HP, быстрый призыв отрядов, бесплатная стройка, множители золота и душ и таланты за 1 душу.",
+    "summary_en": "In-game F1 mod menu and .CT table v1.1: 500,000 HP wall, fast unit summoning, free building, gold and soul multipliers, and 1-soul talents.",
     "features": [
       "Неуязвимая стена 500 000 HP, быстрый призыв и бесплатная стройка",
       "Множители золота и душ, таланты за 1 душу",
       "Работает на версии 1.2.0 и в демоверсии"
+    ],
+    "features_en": [
+      "Invincible 500,000 HP wall, fast unit summoning, and free building",
+      "Gold and soul multipliers plus all talents reduced to 1 soul",
+      "Compatible with game version 1.2.0 and the demo, plus Cheat Engine .CT table v1.1"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/b3cdcac4-e365-460f-9d19-4536f8c2df0c",
     "github_url": "https://github.com/neoru-droid/here-comes-the-horde-mod-ru",
@@ -508,6 +585,14 @@
       "орды",
       "стена",
       "души"
+    ],
+    "keywords_en": [
+      "here comes the horde mod menu",
+      "here comes the horde trainer",
+      "here comes the horde cheat engine table",
+      "here comes the horde cheats",
+      "here comes the horde steam deck mod",
+      "here comes the horde gold souls"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/fb78f8b2-c2d2-43a7-959e-4a308df0d6cf",
     "cover_color": "#262828",
@@ -540,11 +625,20 @@
       "steamdeck": true,
       "macos": true
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "Стартовый запас всех валют, неуязвимая башня, урон курсора, 100% фольгированные и гигантские карты в бустерах.",
+    "summary_en": "In-game mod menu, .CT table, and starter save: all 6 currencies, invincible tower, cursor damage, and 100% foil and giant cards in boosters.",
     "features": [
       "Монеты, мастерство, черепа, фолиум, космо и зенит",
       "Режим бога, бесконечный урон курсора, 100% фольгированные и гигантские карты",
       "Работает на Windows, Steam Deck и macOS"
+    ],
+    "features_en": [
+      "Coins, Mastery, Skulls, Folium, Cosmo, and Zenith currency controls plus starter save",
+      "God mode tower, infinite cursor damage, 100% foil cards, and giant cards in booster packs",
+      "Works on Windows, Steam Deck, and macOS, plus Cheat Engine .CT table v1.0"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/955a2671-c452-4955-b234-15400619ae78",
     "github_url": "https://github.com/neoru-droid/booster-pack-heroes-mod-ru",
@@ -567,6 +661,15 @@
       "карты",
       "герои",
       "фольга"
+    ],
+    "keywords_en": [
+      "booster pack heroes mod menu",
+      "booster pack heroes trainer",
+      "booster pack heroes cheat engine table",
+      "booster pack heroes cheats",
+      "booster pack heroes starter save",
+      "booster pack heroes macos mod",
+      "booster pack heroes steam deck mod"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/1cc69f12-3eb7-4916-a165-19fbc2b57056",
     "cover_color": "#202846",
@@ -598,11 +701,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "Скрижаль Зодчего v2.0: достройка ярусов, Золотой кирпич, казна, золото, ушабти, сушка x25, конвейеры x4, экипировка торговца и телепорты.",
+    "summary_en": "Architect's Tablet v2.0 mod menu, .CT table, and save: finish tiers, Golden Brick, treasury, shabti, x25 drying, x4 belts, merchant gear, and teleports.",
     "features": [
       "Достройка текущего яруса, призыв Золотого кирпича, казна +10 000, золотые слитки +50 и лагерь 10 уровня",
       "Сушка форм x25, турбо-конвейеры x4, турбо-ушабти, +5 золотых ушабти и обновление рынка",
       "Защита от жары, бег x1.9, лёгкая переноска, экипировка торговца, телепорты, 3 пресета и бэкап сейва"
+    ],
+    "features_en": [
+      "Complete current pyramid tier, spawn Golden Brick, +10,000 treasury, +50 gold ingots, and level 10 camp",
+      "x25 brick mold drying, x4 turbo conveyors, turbo shabti, +5 golden shabti, and market refresh",
+      "Heat immunity, 1.9x sprint, featherweight carry, merchant gear, teleports, 3 presets, and save backup"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a",
     "github_url": "https://github.com/neoru-droid/how-they-built-the-pyramids-mod-ru",
@@ -630,6 +742,14 @@
       "пирамид",
       "египет",
       "стройка"
+    ],
+    "keywords_en": [
+      "how they built the pyramids mod menu",
+      "how they built the pyramids trainer",
+      "how they built the pyramids cheat engine table",
+      "how they built the pyramids cheats",
+      "how they built the pyramids save",
+      "how they built the pyramids steam deck mod"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/a455e175-7be3-4e12-a684-04a67e0f0487",
     "cover_color": "#554b33",
@@ -671,11 +791,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "Скорость косилки x2.5, широкая дека 4.4 м, бесконечное топливо, покос участка 18x18 м, деньги и смена погоды.",
+    "summary_en": "In-game F1 mod menu and .CT table v1.0: 2.5x mower speed, 4.4m cutting deck, infinite fuel, 18x18m instant mow, cash, and weather control.",
     "features": [
       "Скорость косилки x2.5, дека 4.4 м и покос участка 18x18 м",
       "Бесконечное топливо, заряд гольф-каров и высокий прыжок",
       "Деньги на счёт, смена погоды и времени суток"
+    ],
+    "features_en": [
+      "2.5x mower speed, 4.4m wide deck, and instant 18x18m area mowing",
+      "Infinite fuel, full golf cart battery charge, and high jump",
+      "Cash injection, weather switching, time-of-day control, and Cheat Engine .CT table"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433",
     "github_url": "https://github.com/neoru-droid/one-more-lawn-mod-ru",
@@ -697,6 +826,14 @@
       "газон",
       "косилка",
       "трава"
+    ],
+    "keywords_en": [
+      "one more lawn mod menu",
+      "one more lawn trainer",
+      "one more lawn cheat engine table",
+      "one more lawn cheats",
+      "one more lawn steam deck mod",
+      "one more lawn infinite fuel"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/5a893431-56d5-442a-b726-4d56d460f2df",
     "cover_color": "#313628",
@@ -728,11 +865,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "10 000 000 $ на счету со старта, золотые слитки, очки навыков, все инструменты, магнит купюр и ускорение работы.",
+    "summary_en": "In-game mod menu, .CT table, and $10,000,000 starter save: gold bars, skill points, all tools unlocked, bill magnet, flight, and game speed.",
     "features": [
       "Деньги, золотые слитки, уровни, очки навыков и скидка 95% на улучшения",
       "Все инструменты со старта, магнит купюр, вечные бустеры и ускорение игры",
       "Полёт, проход сквозь стены и автосохранение выбранных настроек"
+    ],
+    "features_en": [
+      "Cash, gold bars, player levels, skill points, and 95% upgrade discount",
+      "All tools unlocked from start, bill magnet, infinite boosters, and game speed",
+      "Flight mode, noclip through walls, and automatic settings persistence"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/91615b98-617b-4e4e-8056-baf6eca9ae71",
     "github_url": "https://github.com/neoru-droid/shred-a-billion-mod-ru",
@@ -756,6 +902,14 @@
       "деньги",
       "баксы",
       "слитки"
+    ],
+    "keywords_en": [
+      "shred a billion mod menu",
+      "shred a billion trainer",
+      "shred a billion cheat engine table",
+      "shred a billion cheats",
+      "shred a billion starter save",
+      "shred a billion steam deck mod"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/aefdb84a-6da9-4c19-830c-0800ae17c89e",
     "cover_color": "#3e3f31",
@@ -787,11 +941,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "Сохранение на 4 уровень, прокачка всех 8 навыков, бесконечная выносливость, дальний захват x3 и автосортировка.",
+    "summary_en": "In-game F1 mod menu, .CT table, and level 4 starter save: max all 8 skills, infinite stamina, 3x grab range, auto-craft, and auto-sorting.",
     "features": [
       "+5 очков навыков, +1 уровень персонажа и прокачка всех 8 навыков до 5 уровня",
       "Бесконечная выносливость, без перезарядки, 100% крит сортировки и дальний захват x3",
       "Яркий фонарик x3, смена времени суток, защита от поимки, авто-крафт и автосортировка"
+    ],
+    "features_en": [
+      "+5 skill points, +1 character level, and upgrade all 8 skills to level 5",
+      "Infinite stamina, zero cooldowns, 100% sorting crit chance, and 3x reach",
+      "3x bright flashlight, time-of-day control, anti-capture shield, auto-craft, and auto-sort"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc",
     "github_url": "https://github.com/neoru-droid/dice-hoarder-mod-ru",
@@ -815,6 +978,14 @@
       "настолка",
       "магазин",
       "сортировка"
+    ],
+    "keywords_en": [
+      "dice hoarder mod menu",
+      "dice hoarder trainer",
+      "dice hoarder cheat engine table",
+      "dice hoarder cheats",
+      "dice hoarder save file",
+      "dice hoarder steam deck mod"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/e8697702-fd9d-4690-8020-926620e9e0bc",
     "cover_color": "#503c32",
@@ -846,11 +1017,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "Старт с бюджетом 5 000 000 $, заморозка счёта, репутация курорта, бесплатные снегопушки и быстрая камера.",
+    "summary_en": "In-game mod menu, .CT table, and $5,000,000 starter save: balance freeze, resort reputation, free 3x snow cannons, fast camera, and 4x sim speed.",
     "features": [
       "+100 000 $ и +1 000 000 $, баланс 50 000 000 $, заморозка счёта и погашение кредитов",
       "Репутация +1 000 опыта, повышение уровня курорта и бесплатные снегопушки x3",
       "Быстрая камера x3.5, ускорение симуляции x4.0, открытие сезона и лимит гостей 30 000"
+    ],
+    "features_en": [
+      "+$100,000 and +$1,000,000 grants, $50,000,000 balance preset, cash freeze, and instant loan payoff",
+      "+1,000 reputation XP, resort level up, and free 3x snow cannons",
+      "3.5x camera speed, 4.0x simulation speed, season unlock, and 30,000 guest cap"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9",
     "github_url": "https://github.com/neoru-droid/ski-e-o-mod-ru",
@@ -875,6 +1055,14 @@
       "тайкун",
       "снег",
       "подъёмник"
+    ],
+    "keywords_en": [
+      "ski-e-o mod menu",
+      "ski-e-o trainer",
+      "ski-e-o cheat engine table",
+      "ski-e-o ski resort tycoon cheats",
+      "ski-e-o starter save",
+      "ski-e-o steam deck mod"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/f277435c-6fd4-4c30-8046-071a18813b98",
     "cover_color": "#3d3a42",
@@ -907,11 +1095,20 @@
       "steamdeck": true,
       "macos": true
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "6 706 строк диалогов, заклинаний, 111 реликвий и 68 достижений с пиксельными шрифтами плюс гримуар настроек и .CT.",
+    "summary_en": "Two-page grimoire mod menu (8 options) and Cheat Engine .CT table v1.0, plus 6,706-line Russian localization for spells, 111 relics, and 68 achievements.",
     "features": [
       "6 706 строк перевода, пиксельные шрифты с кириллицей и экран 68 достижений",
       "Двухстраничный гримуар мод-меню на 8 функций и таблица .CT v1.0",
       "Установщик для Windows и скрипты для Steam Deck и macOS"
+    ],
+    "features_en": [
+      "6,706 Russian localization lines, custom Cyrillic pixel fonts, and all 68 achievements",
+      "Two-page grimoire mod menu with 8 options (god mode, mana, one-hit kill, anima, magnet) and .CT table v1.0",
+      "Windows installer plus native setup scripts for Steam Deck and macOS"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/1156f6fc-0f95-4945-845f-a1da765de3fe",
     "github_url": "https://github.com/neoru-droid/the-magus-circle-ru",
@@ -937,6 +1134,14 @@
       "гримуар",
       "заклинания",
       "рогалик"
+    ],
+    "keywords_en": [
+      "the magus circle mod menu",
+      "the magus circle trainer",
+      "the magus circle cheat engine table",
+      "the magus circle cheats",
+      "the magus circle macos mod",
+      "the magus circle steam deck mod"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/711fa663-835d-4712-8ec5-850c502a8469",
     "cover_color": "#1c2238",
@@ -992,11 +1197,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "Старт магазина с бюджетом 250 000 $ и 28 уровнем репутации, все навыки ремонта, очистка ПК от пыли и вирусов и 30 C.",
+    "summary_en": "StoreOS mod menu, .CT table v1.0, and $250,000 starter save (level 28): all repair skills, instant dust and virus cleanup, and 30 C cooling.",
     "features": [
       "+10 000 $ и +100 000 $, +5 000 репутации, все навыки ремонта и погашение аренды",
       "Мгновенная чистка пыли и вирусов на верстаке, охлаждение 30 C и ускорение бега",
       "Стартовое сохранение на 250 000 $ (28 уровень) и таблица .CT v1.0"
+    ],
+    "features_en": [
+      "+$10,000 and +$100,000 cash, +5,000 reputation, all repair skills unlocked, and rent payoff",
+      "Instant workbench dust and virus removal, 30 C stress-test cooling, and sprint speed boost",
+      "Starter save with $250,000 budget (reputation level 28) and Cheat Engine .CT table v1.0"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/6a6f1442-48c9-4107-94a0-0d108e2b061b",
     "github_url": "https://github.com/neoru-droid/pc-store-together-mod-ru",
@@ -1020,6 +1234,14 @@
       "ремонт пк",
       "компьютеры",
       "симулятор"
+    ],
+    "keywords_en": [
+      "pc store together mod menu",
+      "pc store together trainer",
+      "pc store together cheat engine table",
+      "pc store together cheats",
+      "pc store together starter save",
+      "pc store together steam deck mod"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/72dae576-3aa0-4afe-b257-581da5f7b886",
     "cover_color": "#232933",
@@ -1053,11 +1275,20 @@
       "steamdeck": true,
       "macos": true
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "Бортовой терминал SX-19 (14 функций, дроны и апгрейды), таблица .CT на 10 скриптов и стартовое сохранение rev: 7 на 1 100 000 ₵.",
+    "summary_en": "SX-19 Onboard Terminal v1.5 (14 options, drones, upgrades), 10-script Cheat Engine .CT table, and rev: 7 starter save with 1,100,000 credits.",
     "features": [
       "Кислород O2, джетпак H2O2, безлимитный трюм, заряды и спецсредства, скорость 1x-3x и телепорт к челноку (Q/E не крутят крен)",
       "Мощность бура 1x-5x, все 8 инструментов, 6 слотов орудий, тяговый луч, навыки скафандра + новая карточка «Дроны и апгрейды» (4 дрона и макс. улучшения)",
       "Комплект v1.5 проверен на 1.0.12: мод-меню SX-19, таблица .CT (10 скриптов с быстрым автопоиском) и стартовое сохранение rev: 7 на 1 100 000 ₵"
+    ],
+    "features_en": [
+      "Infinite O2 oxygen, H2O2 jetpack, unlimited cargo hold, charges and gadgets, 1x-3x speed, and shuttle teleport (Q/E roll locked while menu is open)",
+      "1x-5x drill power, all 8 tools, 6 tool slots, tractor beam, suit skills, plus Drones & Upgrades panel (4 drones and max upgrades)",
+      "v1.5 pack verified on patch 1.0.12: SX-19 Onboard Terminal, 10-script .CT table with fast auto-attach, and rev: 7 starter save (1,100,000 credits)"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea",
     "github_url": "https://github.com/neoru-droid/no-asteroids-mod-ru",
@@ -1087,6 +1318,15 @@
       "добыча",
       "скафандр",
       "корабль"
+    ],
+    "keywords_en": [
+      "no asteroids mod menu",
+      "no asteroids trainer",
+      "no asteroids cheat engine table",
+      "no asteroids cheats",
+      "no asteroids starter save",
+      "no asteroids macos mod",
+      "no asteroids steam deck mod"
     ],
     "ea_badge_pos": "top-right",
     "cover_cdn_url": "https://images.boosty.to/image/911fb3d3-730a-4744-975e-86c780917690",
@@ -1151,11 +1391,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "Панель «Механизм слота» на 15 функций, русская таблица .CT (12 скриптов) и стартовое сохранение на 10 000 оригинита и все 113 улучшений кузни.",
+    "summary_en": "Slot Mechanism mod menu (15 options), 12-script Cheat Engine .CT table, and starter save with 10,000 Originite and all 113 forge upgrades.",
     "features": [
       "Казна и слот: +1 000 золота, +50 эссенции, бесплатные спины, гарантия выигрыша, редкость юнитов до Призмы, рероллы ядер и Джокер",
       "Легион и бой: бессмертная база и армия, урон 1x-10x и с 1 удара, скорость 2x-5x, лимит отряда +5/+10 и автоблок лидерборда",
       "Кузня и мета: +1 000 оригинита, все 113 улучшений кузни, этапы, русская таблица .CT v1.0 и стартовое сохранение"
+    ],
+    "features_en": [
+      "Treasury & Slot: +1,000 gold, +50 essence, free spins, guaranteed wins, unit rarity up to Prism, core rerolls, and Joker",
+      "Legion & Combat: invincible base and army, 1x-10x and one-hit damage, 2x-5x speed, +5/+10 squad cap, and leaderboard auto-block",
+      "Forge & Meta: +1,000 Originite, all 113 forge upgrades, stage select, Cheat Engine .CT table v1.0, and starter save"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e",
     "github_url": "https://github.com/neoru-droid/slotbound-mod-ru",
@@ -1185,6 +1434,14 @@
       "башня",
       "кузня",
       "оригинит"
+    ],
+    "keywords_en": [
+      "slotbound mod menu",
+      "slotbound trainer",
+      "slotbound cheat engine table",
+      "slotbound cheats",
+      "slotbound starter save",
+      "slotbound steam deck mod"
     ],
     "ea_badge_pos": "top-right",
     "cover_color": "#312831",
@@ -1229,11 +1486,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "1 630 ключей текста, 4 кириллических шрифта, «Книга трактирщика» на 16 функций, таблица .CT и сохранение 1-го дня.",
+    "summary_en": "Innkeeper's Book mod menu (16 options), 8-script .CT table, and Day 1 starter save, plus 1,630-key Russian localization and 4 Cyrillic fonts.",
     "features": [
       "1 630 ключей перевода интерфейса, книги таверны, диалогов Драко и 4 шрифта (Alice, Lora, Balsamiq Sans, Bellota Text)",
       "«Книга трактирщика» на 16 функций: золото и сердца в HUD игры, уровень таверны, автопополнение, пауза дня, помощники и бег",
       "Таблица Rekindled_RU_v1.0.CT (8 функций) и стартовое сохранение 1-го дня (50 050 золота, 2 500 сердец, 10-й уровень)"
+    ],
+    "features_en": [
+      "1,630 Russian translation keys (UI, tavern book, Draco dialogue) and 4 Cyrillic fonts (Alice, Lora, Balsamiq Sans, Bellota Text)",
+      "Innkeeper's Book mod menu (16 options): live HUD gold and hearts, tavern level, auto-restock, day freeze, helpers, and sprint speed",
+      "Rekindled_RU_v1.0.CT table (8 scripts) and Day 1 starter save (50,050 gold, 2,500 hearts, level 10 tavern)"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976",
     "github_url": "https://github.com/neoru-droid/rekindled-ru",
@@ -1268,6 +1534,14 @@
       "симулятор таверны",
       "cozy tavern",
       "книга трактирщика"
+    ],
+    "keywords_en": [
+      "rekindled cozy tavern life mod menu",
+      "rekindled trainer",
+      "rekindled cheat engine table",
+      "rekindled cheats",
+      "rekindled starter save",
+      "rekindled steam deck mod"
     ],
     "early_access_until": "2026-12-04T15:00:00+10:00",
     "vt_reports": [
@@ -1315,11 +1589,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "«Картотека реставратора» на 16 функций, таблица .CT (7 скриптов) и сохранение с открытым каталогом «Винтажная классика».",
+    "summary_en": "Restorer's Index mod menu (16 options), 7-script Cheat Engine .CT table, and unlocked save for the full Vintage Classics catalog.",
     "features": [
       "Разборка, очистка, сборка и электролиз в 1 клик, снятие крепежа детали и открытие всего каталога",
       "Инструмент x2/x3, детектив грязи, мгновенная камера без качки, темп x1.5/x2, смена света и вызов кота",
       "Таблица Reshine_RU_v1.0.CT (7 скриптов) и сохранение с открытым каталогом «Винтажная классика»"
+    ],
+    "features_en": [
+      "1-click disassembly, cleaning, assembly, and electrolysis, instant fastener removal, and full catalog unlock",
+      "2x/3x tool radius, dirt highlighter, instant sway-free camera, 1.5x/2x pace, lighting presets, and summon cat",
+      "Reshine_RU_v1.0.CT table (7 scripts) and save file with the entire Vintage Classics catalog unlocked"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/01243865-3899-432b-a787-d2d7b1a0ac80",
     "github_url": "https://github.com/neoru-droid/reshine-mod-ru",
@@ -1345,6 +1628,14 @@
       "граммофон",
       "картотека реставратора",
       "винтажная классика"
+    ],
+    "keywords_en": [
+      "reshine mod menu",
+      "reshine trainer",
+      "reshine cheat engine table",
+      "reshine cheats",
+      "reshine save file",
+      "reshine steam deck mod"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/0592dc6a-cc43-4074-8dc7-be3cb6fb177d",
     "cover_color": "#372921",
@@ -1378,11 +1669,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "7 825 строк перевода, шрифт Alegreya HL и 52 спрайта кнопок, «Кодекс Хармы» (12 функций), таблица .CT и сохранение.",
+    "summary_en": "Codex of HARMA mod menu (12 options), 8-script .CT table, and save file, plus 7,825-line Russian localization with Alegreya HL and 52 button sprites.",
     "features": [
       "7 825 строк перевода (карты, артефакты, события, диалоги, 147 достижений), шрифт Alegreya HL и 52 спрайта кнопок меню",
       "«Кодекс Хармы» на 12 функций: бессмертие, безлимит Маны/Фокуса/Рун, Щит +100, ослабление врагов, золото, SP, скорость и живой HUD",
       "Таблица HARMA_RU_v1.0.CT (8 скриптов без оффсетов) и готовое сохранение (Хабена Белуа, Разлом измерений и 500 Камней мира)"
+    ],
+    "features_en": [
+      "7,825 Russian localization lines (cards, artifacts, events, dialogue, 147 achievements), Alegreya HL font, and 52 redrawn menu button sprites",
+      "Codex of HARMA mod menu (12 options): god mode, infinite MP/Focus/Runes, +100 Shield, 1 HP enemies, gold, SP, speed, and live HUD",
+      "Offset-free HARMA_RU_v1.0.CT table (8 scripts) and starter save (Habena Belua, Dimensional Rift, and 500 Worldstones)"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a",
     "github_url": "https://github.com/neoru-droid/harma-ru",
@@ -1417,6 +1717,14 @@
       "кодекс хармы",
       "хабена белуа",
       "камни мира"
+    ],
+    "keywords_en": [
+      "harma mod menu",
+      "harma trainer",
+      "harma cheat engine table",
+      "harma cheats",
+      "harma save file",
+      "harma steam deck mod"
     ],
     "early_access_until": "2026-12-04T20:00:00+10:00",
     "vt_reports": [
@@ -1482,11 +1790,20 @@
       "steamdeck": true,
       "macos": true
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "«Пульт фабрики» (17 функций: бесплатные технологии, 27 построек, всё снаряжение, 3 пресета), таблица .CT (5 строк) и сохранение.",
+    "summary_en": "Factory Console mod menu (17 options: free tech, 27 buildings, all gear, 3 presets), 5-entry .CT table, and starter save for Windows, Steam Deck, and macOS.",
     "features": [
       "«Пульт фабрики» (17 функций): золото, поточник, артефакты, энергия сети, бесплатные технологии, все 27 построек, 9 веток улучшений и всё снаряжение",
       "3 пресета (Комфорт, Песочница, Сброс), сохранение настроек, поддержка геймпада (L3 + R3), Steam Deck / Linux и macOS",
       "Таблица Sandustry_RU_v1.0.CT (5 базовых строк) и стартовое сохранение (250 000 золота, 15 000 поточника, 25 артефактов, фабрика 3-го ур.)"
+    ],
+    "features_en": [
+      "Factory Console (17 options): gold, Fluxite, artifacts, grid power, free tech, all 27 buildings, 9 upgrade trees, and all gear",
+      "3 presets (Comfort, Sandbox, Reset), saved settings, gamepad support (L3 + R3), Steam Deck / Linux, and macOS",
+      "Sandustry_RU_v1.0.CT table (5 core entries) and starter save (250,000 gold, 15,000 Fluxite, 25 artifacts, tier 3 factory)"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266",
     "github_url": "https://github.com/neoru-droid/sandustry-mod-ru",
@@ -1512,6 +1829,15 @@
       "песочница",
       "пульт фабрики",
       "поточник"
+    ],
+    "keywords_en": [
+      "sandustry mod menu",
+      "sandustry trainer",
+      "sandustry cheat engine table",
+      "sandustry cheats",
+      "sandustry starter save",
+      "sandustry steam deck mod",
+      "sandustry macos mod"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/0ae7b8b6-0959-4a84-af99-d6d3ce9c7faf",
     "cover_color": "#41423d",
@@ -1557,11 +1883,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "«Пульт ангара» (3D-сканер игл, телепорт, раскопка воронки, все 178 технологий, полёт, 3 пресета), таблица .CT (5 строк) и сохранение.",
+    "summary_en": "Hangar Console mod menu (3D needle scanner, teleport, crater dig, all 178 tech, flight, 3 presets), 5-entry .CT table, and starter save.",
     "features": [
       "«Пульт ангара»: 3D-сканер всех 24 игл сквозь стог с дистанцией, телепорт и раскопка воронки, деньги, все 178 технологий, 5 инструментов, запчасти, бесконечные силы и джетпак, полёт",
       "3 пресета (Комфорт, Максимум, Сброс), сохранение настроек, поддержка геймпада (L3 + R3), Windows и Steam Deck / Linux",
       "Таблица FindTheNeedle_RU_v1.0.CT (5 базовых строк) и стартовое сохранение ($250 000 без долга, 5 инструментов, 42 технологии / 66 уровней)"
+    ],
+    "features_en": [
+      "Hangar Console: 3D scanner for all 24 needles through hay with distance, teleport, crater dig, cash, all 178 tech, 5 tools, parts, infinite stamina, jetpack, and flight",
+      "3 presets (Comfort, Max, Reset), saved config, gamepad support (L3 + R3), Windows, and Steam Deck / Linux",
+      "FindTheNeedle_RU_v1.0.CT table (5 core entries) and starter save ($250,000 debt-free, 5 tools, 42 tech / 66 levels)"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/352a2330-0c2f-471b-aaa6-1936fe0dc091",
     "github_url": "https://github.com/neoru-droid/find-the-needle-mod-ru",
@@ -1588,6 +1923,15 @@
       "сканер игл",
       "автоматизация",
       "симулятор"
+    ],
+    "keywords_en": [
+      "find the needle mod menu",
+      "find the needle trainer",
+      "find the needle cheat engine table",
+      "find the needle cheats",
+      "find the needle scanner mod",
+      "find the needle starter save",
+      "find the needle steam deck mod"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/84fbfa5d-b1c5-4c5a-bb73-85e0c7424794",
     "cover_color": "#52402b",
@@ -1623,11 +1967,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "«Пульт цеха» (автосбор в фарш-машины, джекпот слота x999, сияющие и x3 банки, всё оружие, 3 пресета), таблица .CT (5 строк) и стартовое сохранение.",
+    "summary_en": "Workshop Console mod menu (auto-feed grinders, x999 slot jackpot, shiny x3 cans, all 10 weapons, 3 presets), 5-entry .CT table, and starter save.",
     "features": [
       "«Пульт цеха»: автосбор зверушек в активные фарш-машины, 100% сияющие и x3 банки (x4 цех, x2 $), пауза смены, ваншот, бесконечные патроны и выносливость, скорость x1.0..x2.5",
       "+$10 000 / +$100 000 в HUD, джекпот слота x999 (100% победа), открыть всё оружие (10 слотов), перерождение +50, 3 пресета, сохранение настроек, геймпад / Steam Deck (L3 + R3)",
       "Таблица CanEmAll_RU_v1.0.CT (5 базовых строк) и стартовое сохранение ($250 000, 50 очков перерождения, 3 фарш-машины, конвейер, робот, турель и 7 пушек)"
+    ],
+    "features_en": [
+      "Workshop Console: auto-collect critters into active grinders, 100% shiny and x3 cans (x4 output, x2 cash), shift pause, one-hit kill, infinite ammo and stamina, 1.0x-2.5x speed",
+      "+$10,000 / +$100,000 live HUD cash, x999 slot jackpot (100% win), unlock all 10 weapons, +50 rebirth points, 3 presets, saved settings, and gamepad / Steam Deck (L3 + R3)",
+      "CanEmAll_RU_v1.0.CT table (5 core entries) and starter save ($250,000, 50 rebirth points, 3 grinders, conveyor, robot, turret, and 7 guns)"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/2f0a9c54-63be-4659-a436-6e60c140fcfc",
     "github_url": "https://github.com/neoru-droid/can-em-all-mod-ru",
@@ -1654,6 +2007,14 @@
       "автосбор",
       "слот машина",
       "симулятор"
+    ],
+    "keywords_en": [
+      "can em all mod menu",
+      "can em all trainer",
+      "can em all cheat engine table",
+      "can em all cheats",
+      "can em all starter save",
+      "can em all steam deck mod"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/f07fdeeb-917c-45ea-95d5-77c8b94f517d",
     "cover_color": "#58432b",
@@ -1689,11 +2050,20 @@
       "steamdeck": true,
       "macos": true
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "«Органайзер ящиков» (автосортировка 120 деталей, навыки без отката, сборка MOC, 3 пресета), таблица .CT (5 строк) и сохранение.",
+    "summary_en": "Bin Organizer mod menu (auto-sort 120 bricks, zero skill cooldowns, MOC build, 3 presets), 5-entry .CT table, and starter save for Win, Deck, and macOS.",
     "features": [
       "«Органайзер ящиков»: автосортировка волны до 120 деталей в подписанные ящики с йенами, навыки без отката (Магнит, Глаз, Локатор), сборка MOC и укладка ящиков",
       "+10 000 / +100 000 йен, скорость x1.0..x3.0, дальность x1.0..x4.0, руки до 500, Шкаф 64, шар Катамари, 3 пресета, сохранение настроек, Steam Deck (L3 + R3) и macOS",
       "Таблица NeverSortByColor_RU_v1.0.CT (5 базовых строк) и стартовое сохранение (250 000 йен, все навыки на максимуме, Шкаф 64, шар Катамари и чистая Куча)"
+    ],
+    "features_en": [
+      "Bin Organizer: auto-sort waves up to 120 pieces into labeled bins with yen payout, zero cooldowns (Magnet, Eye, Locator), MOC assembly, and bin stacking",
+      "+10,000 / +100,000 yen, 1.0x-3.0x speed, 1.0x-4.0x reach, up to 500 hand capacity, Cabinet 64, Katamari ball, 3 presets, saved config, Steam Deck (L3 + R3), and macOS",
+      "NeverSortByColor_RU_v1.0.CT table (5 core entries) and starter save (250,000 yen, all skills maxed, Cabinet 64, Katamari ball, and clean Pile)"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8",
     "github_url": "https://github.com/neoru-droid/never-sort-by-color-mod-ru",
@@ -1720,6 +2090,15 @@
       "автосортировка",
       "катамари",
       "симулятор"
+    ],
+    "keywords_en": [
+      "never sort by color mod menu",
+      "never sort by color trainer",
+      "never sort by color cheat engine table",
+      "never sort by color cheats",
+      "never sort by color auto sort",
+      "never sort by color starter save",
+      "never sort by color macos mod"
     ],
     "cover_cdn_url": "https://images.boosty.to/image/4108de0d-7e07-4d8b-9a40-5f9ecae74200",
     "cover_color": "#302d2c",
@@ -1755,11 +2134,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "12 000+ строк, 9 шрифтов, 10 перерисованных текстур (дневник, доски, стол, дверь) и кириллический замок + «Тетрадь Нимы» v1.1, .CT и сейв.",
+    "summary_en": "Nima's Notebook v1.1 mod menu (merge hints, 449-word recipe index, 11 endings), .CT table, and collector save, plus 12,000+ lines of Russian text.",
     "features": [
       "11 000+ реплик и 1 145 выборов (v1.0.8, главы 1-5, 11+ концовок), 488 понятий, 9 шрифтов, кириллический замок и 10 перерисованных текстур",
       "«Тетрадь Нимы» v1.1: подсказки слияний «Положить в мозг», ответ маме, 4 правила, доверие, картотека 449 слов с рецептами, 11 концовок и настройки (F1 / L3+R3)",
       "Таблица AmINima_RU_v1.1.CT (5 базовых строк под v1.0.8) и коллекционное сохранение (224 сюжетных слова и галерея 11 из 11 концовок)"
+    ],
+    "features_en": [
+      "11,000+ Russian dialogue lines and 1,145 choices (v1.0.8, chapters 1-5, 11+ endings), 488 concepts, 9 fonts, Cyrillic padlock, and 10 redrawn textures",
+      "Nima's Notebook v1.1: merge hints with Place in Brain action, Mom answer helper, 4 rules, trust slider, 449-word recipe index, 11 endings, and settings (F1 / L3+R3)",
+      "AmINima_RU_v1.1.CT table (5 core entries for v1.0.8) and collector save (224 story words and all 11 of 11 endings unlocked)"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323",
     "boosty_free_url": "https://boosty.to/cd_tixo/posts/a1055e8c-2501-454c-81c1-c549c58d1aab",
@@ -1796,6 +2184,14 @@
       "визуальная новелла",
       "подсказки слияний",
       "слова"
+    ],
+    "keywords_en": [
+      "am i nima mod menu",
+      "am i nima trainer",
+      "am i nima cheat engine table",
+      "am i nima word recipes",
+      "am i nima all endings save",
+      "am i nima steam deck mod"
     ],
     "vt_reports": [
       {
@@ -1859,11 +2255,20 @@
       "steamdeck": true,
       "macos": true
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "«Гримуар Подземелий» (бессмертие, враги 1 ОЗ, золото, ОН/ОУ, легендарный комплект, 10 томов, 9 героев и 5 актов), .CT и сохранение.",
+    "summary_en": "Dungeon Grimoire solo mod menu (god mode, 1 HP enemies, gold, SP/UP, legendary set, 10 tomes, 9 heroes, 5 acts), .CT table, and starter save.",
     "features": [
       "«Гримуар Подземелий» (строго соло): бессмертие, непробиваемый блок (95%), враги 1 ОЗ и 0 блока, супер-атака x4 (крит 100%, уклонение 85%), 10 сердец PvE, скорость боя 1x..5x",
       "+1 000..+100 000 золота, опыт, ОН/ОУ, продажа x5, легендарный комплект, 10 томов, самоцветы, все ряды, 9 героев и 5 актов, 3 пресета, автосохранение, Deck (L3 + R3) и macOS",
       "Таблица Dungeonbound_RU_v1.0.CT (5 базовых строк) и стартовое сохранение (Воин 9 ур., 25 000 золота, 23 ОН, 10 ОУ, легендарный комплект, 9 героев и 5 актов)"
+    ],
+    "features_en": [
+      "Dungeon Grimoire (solo only): god mode, 95% block wall, 1 HP / 0 block enemies, 4x super attack (100% crit, 85% dodge), 10 PvE hearts, and 1x-5x combat speed",
+      "+1,000 to +100,000 gold, XP, SP/UP, 5x sell price, legendary set, 10 stat tomes, gems, all rows, 9 heroes, 5 acts, 3 presets, autosave, Steam Deck (L3 + R3), and macOS",
+      "Dungeonbound_RU_v1.0.CT table (5 core entries) and starter save (Level 9 Warrior, 25,000 gold, 23 SP, 10 UP, legendary set, 9 heroes, and 5 acts)"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/82d718e0-5d01-4b43-8c8f-48d55df602ca",
     "github_url": "https://github.com/neoru-droid/dungeonbound-mod-ru",
@@ -1892,6 +2297,15 @@
       "инвентарь",
       "сборка",
       "соло"
+    ],
+    "keywords_en": [
+      "dungeonbound mod menu",
+      "dungeonbound trainer",
+      "dungeonbound cheat engine table",
+      "dungeonbound cheats",
+      "dungeonbound starter save",
+      "dungeonbound steam deck mod",
+      "dungeonbound macos mod"
     ],
     "vt_reports": [
       {
@@ -1929,7 +2343,11 @@
       "steamdeck": false,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "Chaos Mod Pro v1.0 (33 эффекта, Twitch/OBS) + бесплатный Lite, Мод-меню v1.2 (50 авто, 24 ствола, Slow-Mo 0.25x), лаунчер v1.2, .CT и сейв 34%.",
+    "summary_en": "Chaos Mod Pro v1.0 (33 effects, Twitch/OBS) + free Lite, Mod Menu v1.2 (50 vehicles, 24 guns, 0.25x Slow-Mo), VIctory launcher v1.2, .CT table, and 34% save.",
     "features": [
       "Chaos Mod Pro v1.0 (33 эффекта): Антигравитация, Смерч, Взрыв машин, Луна, Прыжки авто, Бейблейд, P-996 и Rhino с неба, Слоумо 0.25x",
       "Стрим-интерактив Chaos Mod Pro: голосование зрителей 1-4 в чате Twitch (без пароля), веб-пульт (YouTube / VK Play) и виджет OBS (/obs)",
@@ -1940,12 +2358,29 @@
       "Русский лаунчер VIctory v1.2 (0 .exe, VT 0/63): DLSS / FSR 3 / D3D12 / MFG, автопоиск Мод-меню и Chaos Mod (Pro/Lite), сейвы SARC",
       "Таблица Cheat Engine v1.2 (5 строк) и сохранение 34% (Джейсон и Лусия, 21 ствол, все 11 калибров, $60 000)"
     ],
+    "features_en": [
+      "Chaos Mod Pro v1.0 (33 effects): Anti-Gravity, Tornado, Explode Cars, Moon Gravity, Jumping Cars, Beyblade, Sky P-996 & Rhino drops, and 0.25x Slow-Mo",
+      "Chaos Mod Pro stream integration: 1-4 viewer voting in Twitch chat (no login needed), web dashboard (YouTube / VK Play), and OBS overlay widget (/obs)",
+      "Free Chaos Mod Lite v1.0 (14 effects): auto-chaos every 20/30s, F5/F6/F7 controls, and timer bar, open for free on Boosty and PlayGround",
+      "Vehicles 2.0 (Mod Menu v1.2): 50 models across 7 categories, search, flip + repair, auto-repair, Bring My Car, and Teleport to My Car",
+      "Weapons 2.0: 24 guns with search, Full Arsenal, combat presets (Normal / Terminator / Chaos), 1x-100x damage, 3x fire rate, no recoil, and 20x impulse",
+      "World 2.0 & Teleport 2.0: 0.25x / 0.5x / 1x Slow-Mo, 16 weather modes, 12 districts with 10-step undo, waypoint teleport, NoClip, and gamepad support",
+      "VIctory Launcher v1.2 (0 .exe, VT 0/63): DLSS / FSR 3 / D3D12 / MFG, auto-detect Mod Menu and Chaos Mod (Pro/Lite), and SARC save manager",
+      "Cheat Engine .CT table v1.2 (5 entries) and 34% save file (Jason & Lucia, 21 weapons, all 11 calibers, $60,000)"
+    ],
     "install_steps": [
       "Chaos Mod Pro / Lite v1.0: распакуйте архив целиком (GTA6-ChaosMod-RU.exe или GTA6-ChaosMod-Lite-RU.exe рядом с GTA6Bridge.dll), загрузите мир GTA VI и запустите мод (F5 - пульт, F6 - пауза, F7 - эффект сразу).",
       "Мод-меню v1.2: распакуйте GTA6-ModMenu-RU-v1.2.zip целиком, загрузите мир и запустите GTA6-ModMenu-RU.exe (F4 / Insert / RB+Влево). Chaos Mod и Мод-меню не запускайте одновременно.",
       "Лаунчер VIctory-NVIDIA v1.2: распакуйте GTA6-Victory-Launcher-RU-v1.2.zip и запустите GTA6-Victory-Launcher-RU.bat для графики, DLSS/FSR/D3D12, сейвов SARC и автозапуска Мод-меню или Chaos Mod.",
       "Таблица .CT: откройте GTA6_VIctory_RU_v1.2.CT в Cheat Engine 7.4+, выберите процесс игры и включайте строки по одной (без Ctrl+A).",
       "Сохранение 34%: установите через менеджер сохранений в лаунчере или скопируйте SARC0015~f3ad35e1a05a7da0 в папку сейвов VIctory."
+    ],
+    "install_steps_en": [
+      "Chaos Mod Pro / Lite v1.0: extract the full archive (keep GTA6-ChaosMod-RU.exe or GTA6-ChaosMod-Lite-RU.exe next to GTA6Bridge.dll), load into GTA VI, and run the mod (F5 panel, F6 pause, F7 instant effect).",
+      "Mod Menu v1.2: extract GTA6-ModMenu-RU-v1.2.zip completely, load into the world, and launch GTA6-ModMenu-RU.exe (F4 / Insert / RB+Left). Do not run Chaos Mod and Mod Menu at the same time.",
+      "VIctory-NVIDIA Launcher v1.2: extract GTA6-Victory-Launcher-RU-v1.2.zip and run GTA6-Victory-Launcher-RU.bat for graphics, DLSS/FSR/D3D12, SARC saves, and auto-launching Mod Menu or Chaos Mod.",
+      "Cheat Engine .CT table: open GTA6_VIctory_RU_v1.2.CT in Cheat Engine 7.4+, attach to the game process, and toggle entries one by one (do not use Ctrl+A).",
+      "34% save file: install via the launcher save manager or copy SARC0015~f3ad35e1a05a7da0 into your VIctory saves folder."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/3125814a-d16f-400d-b965-01db6f48d97b",
     "github_url": "",
@@ -2005,6 +2440,16 @@
       "хаос-мод",
       "twitch",
       "obs"
+    ],
+    "keywords_en": [
+      "gta 6 mod menu",
+      "gta 6 chaos mod",
+      "gta 6 trainer",
+      "gta 6 cheat engine table",
+      "gta 6 victory launcher",
+      "gta 6 twitch chaos mod",
+      "gta 6 save file",
+      "gta vi cheats"
     ],
     "vt_reports": [
       {
@@ -2070,6 +2515,7 @@
     ],
     "boosty_free_url": "https://boosty.to/cd_tixo/posts/358f1fbc-a534-4f10-8e45-151325b8cb32",
     "boosty_free_label": "Chaos Mod Lite · бесплатно ↗",
+    "boosty_free_label_en": "Chaos Mod Lite · free ↗",
     "seo_title": "GTA 6 (VIctory) - Chaos Mod, мод-меню, лаунчер скачать | neoru-droid"
   },
   {
@@ -2091,11 +2537,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "«Стол Короля» (доска 5x5, 140 карт в руку, 145 указов, дипломатия, 10 королей ур. 99), таблица .CT (4 строки) и стартовое сохранение.",
+    "summary_en": "King's Table mod menu (5x5 board editor, 140 cards, 145 decrees, diplomacy, 10 kings Lv.99), free Lite version, 4-entry .CT table, and starter save.",
     "features": [
       "«Стол Короля» (доска 5x5): открытие всех 25 клеток, апгрейд +1 уровень, +5 бойцов и очистка любой клетки через карту-инспектор",
       "Колода 140 русских карт (11 фильтров, выдача в руку), 145 королевских указов, дипломатия Враг/Союзник и все 10 королей (ур. 99)",
       "12 печатей (+100/+1K золота, Замок и Армия бессмертны, Враги 1 ОЗ, Урон x3, Реролл 0, Торговец, x1..x6), таблица .CT и стартовый сейв"
+    ],
+    "features_en": [
+      "King's Table (5x5 board): unlock all 25 plots, +1 level upgrade, +5 units, and clear any tile via the board inspector",
+      "140-card deck spawner (11 filters, add straight to hand), 145 royal decrees, Enemy/Ally diplomacy, and all 10 kings (level 99)",
+      "12 seals (+100/+1K gold, invincible Castle and Army, 1 HP enemies, 3x damage, 0-cost rerolls, Merchant every year, 1x-6x speed), free Lite, .CT table, and starter save"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a",
     "boosty_free_url": "https://boosty.to/cd_tixo/posts/413f64d6-a5fd-4f2e-bba7-c50b3781a453",
@@ -2129,6 +2584,15 @@
       "рогалик",
       "стратегия",
       "gog"
+    ],
+    "keywords_en": [
+      "9 kings mod menu",
+      "9 kings trainer",
+      "9 kings cheat engine table",
+      "9 kings cheats",
+      "9 kings card spawner",
+      "9 kings starter save",
+      "9 kings steam deck mod"
     ],
     "vt_reports": [
       {
@@ -2184,7 +2648,8 @@
     ],
     "cover_cdn_url": "https://images.boosty.to/image/0e532034-48c2-41d5-a9b3-90c1cc1fdf4b",
     "cover_color": "#1f1d1d",
-    "boosty_free_label": "Lite-мод, .CT и сейв · бесплатно ↗"
+    "boosty_free_label": "Lite-мод, .CT и сейв · бесплатно ↗",
+    "boosty_free_label_en": "Lite mod, .CT & save · free ↗"
   },
   {
     "slug": "transport-fever-3",
@@ -2206,17 +2671,32 @@
       "steamdeck": true,
       "macos": true
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "Нативные Lua-моды «Пульт диспетчера» + «Конструктор карты» + бесплатный Lite + «Все эпохи (1850-2050)» и таблица .CT (5 скриптов).",
+    "summary_en": "Native Lua mods: Dispatcher Console + Map Builder + free Lite + All Eras (1850-2050) for Windows, Steam Deck, and macOS, plus 5-script .CT table.",
     "features": [
       "«Пульт диспетчера» (Full, ранний доступ): казна до +$1 млрд, бесплатная стройка, парк x1..x5 (0 дБ), города и Конструктор карты на лету, заводы x1..x10 и мини-HUD",
       "Бесплатный «Пульт диспетчера Lite» + «Все эпохи»: +$1/+10 млн, займы, заморозка трат, казна >= $50 млн, x1..x8, стоп-календарь, свет, камера и весь транспорт",
       "Таблица Cheat Engine (.CT): 5 AOB-скриптов на казну, заморозку трат, скорость x8 и стоп-календарь (Windows)"
+    ],
+    "features_en": [
+      "Dispatcher Console Full (Early Access): treasury up to +$1B, free construction, 1x-5x fleet stats (0 dB), live city & Map Builder tools, 1x-10x industries, and mini-HUD",
+      "Free Dispatcher Console Lite + All Eras (1850-2050): +$1M/+$10M cash, loan payoff, spending freeze, $50M floor, 1x-8x speed, date freeze, lighting, camera, and all vehicles",
+      "Cheat Engine .CT table: 5 AOB scripts for treasury, spending freeze, 8x game speed, and calendar freeze (Windows)"
     ],
     "install_steps": [
       "Нативные моды (Windows / Steam Deck / macOS): распакуй TransportFever3-Lite-RU-v1.0.zip (бесплатный Lite + Все эпохи) или TransportFever3-Trainer-RU-v1.0.zip (Full) в папку mods/release рядом с TransportFever3.exe.",
       "В игре открой «Свободная игра» или «Загрузить игру» -> «Добавить модификации» и отметь нужные модули.",
       "После загрузки карты нажми кнопку «Пульт» или «Пульт Lite» на верхней панели (закрытие по ESC).",
       "Таблица .CT: открой TransportFever3_RU_v1.0.CT в Cheat Engine 7.5+, выбери процесс TransportFever3.exe (игра снята с паузы) и отмечай строки по одной (без Ctrl+A)."
+    ],
+    "install_steps_en": [
+      "Native mods (Windows / Steam Deck / macOS): extract TransportFever3-Lite-RU-v1.0.zip (free Lite + All Eras) or TransportFever3-Trainer-RU-v1.0.zip (Full) into mods/release next to TransportFever3.exe.",
+      "In-game, open Free Game or Load Game -> Add Mods and enable the modules you want.",
+      "Once the map loads, click the console button on the top bar to open Dispatcher Console or Lite (press ESC to close).",
+      "Cheat Engine .CT table: open TransportFever3_RU_v1.0.CT in Cheat Engine 7.5+, attach to TransportFever3.exe while unpaused, and enable scripts one by one (no Ctrl+A)."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a",
     "boosty_free_url": "https://boosty.to/cd_tixo/posts/66a24f35-468c-4463-a101-c706669d0dee",
@@ -2247,6 +2727,15 @@
       "экономическая стратегия",
       "steam deck",
       "macos"
+    ],
+    "keywords_en": [
+      "transport fever 3 mod menu",
+      "transport fever 3 trainer",
+      "transport fever 3 cheat engine table",
+      "transport fever 3 all eras mod",
+      "transport fever 3 sandbox lua mod",
+      "transport fever 3 macos mod",
+      "transport fever 3 steam deck mod"
     ],
     "vt_reports": [
       {
@@ -2292,7 +2781,8 @@
     ],
     "cover_cdn_url": "https://images.boosty.to/image/83135899-71a5-4b10-afb9-f2530f780781",
     "cover_color": "#2b2f2e",
-    "boosty_free_label": "Lite-мод и .CT · бесплатно ↗"
+    "boosty_free_label": "Lite-мод и .CT · бесплатно ↗",
+    "boosty_free_label_en": "Lite mod & .CT · free ↗"
   },
   {
     "slug": "rage-in-peace",
@@ -2374,17 +2864,32 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "«Когитатор Оружейной» (40K и AoS, эволюции, ДПС, 194 оружия и 20 Таро, 170 красок Citadel), бесплатный Lite, таблица .CT и сейв.",
+    "summary_en": "Armory Cogitator mod menu (40K & AoS, live evolutions, DPS meter, 194 weapons, 20 Tarot, 170 Citadel paints), free Lite helper, .CT table, and save.",
     "features": [
       "Эволюции и ДПС (также в бесплатном Lite): живой граф эволюций оружия, ДПС по слотам, автопауза, пропуск сундуков, бэкап SaveData и автотема 40K / AoS",
       "Арсенал и Таро (Full): выдача, прокачка и удаление 194 пушек и пассивок, 20 карт Таро с русским поиском (ё = е), сборка эволюции в 1 клик и 12 слотов",
       "Поле боя и коллекция: 7 режимов (Alt+1..7 / Alt+0), Экстерминатус, Злая Луна, +100 000 золота, 51 герой, 16 арен и 169 красок Citadel + .CT и сейв"
+    ],
+    "features_en": [
+      "Evolutions & DPS (included in free Lite): live weapon evolution graph, per-slot DPS meter, auto-pause, chest skip, SaveData backup, and 40K / AoS auto-theme",
+      "Arsenal & Tarot (Full): spawn, level up, and remove 194 weapons and passives, 20 Tarot cards with instant search, 1-click evolution assembly, and 12 slots",
+      "Battlefield & Collection: 7 combat toggles (Alt+1..7 / Alt+0), Exterminatus, Bad Moon, +100,000 gold, 51 heroes, 16 arenas, and 169 Citadel paints + .CT & save"
     ],
     "install_steps": [
       "Windows (Full): закройте игру, распакуйте WarhammerSurvivors-Cogitator-Full-RU-v1.0.zip целиком и запустите WarhammerSurvivors-Cogitator-Setup.exe (или install-manual.bat). В игре меню открывается по F1 или L3 + R3.",
       "Windows (бесплатный Lite без читов): распакуйте WarhammerSurvivors-Helper-Lite-RU-v1.0.zip и запустите install-manual.bat (или скопируйте payload\\files\\winhttp.dll в папку с WarhammerSurvivors.exe).",
       "Steam Deck / Linux (Proton): выполните sh install-steamdeck.sh и добавьте в параметры запуска Steam: WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
       "Таблица .CT и сейв: откройте WarhammerSurvivors_RU_v1.0.CT в Cheat Engine 7.5+ (процесс WarhammerSurvivors.exe); стартовый SaveData копируется в <Steam>\\userdata\\<ID>\\3669620\\remote\\ или %LOCALAPPDATA%\\GOG.com\\Galaxy\\Applications\\59520636985326232\\Storage\\Shared\\Files\\."
+    ],
+    "install_steps_en": [
+      "Windows (Full): close the game, extract WarhammerSurvivors-Cogitator-Full-RU-v1.0.zip completely, and run WarhammerSurvivors-Cogitator-Setup.exe (or install-manual.bat). Open the menu in-game with F1 or L3 + R3.",
+      "Windows (free cheat-free Lite helper): extract WarhammerSurvivors-Helper-Lite-RU-v1.0.zip and run install-manual.bat (or copy payload\\files\\winhttp.dll next to WarhammerSurvivors.exe).",
+      "Steam Deck / Linux (Proton): run sh install-steamdeck.sh and set Steam launch options to: WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
+      "Cheat Engine .CT & save: open WarhammerSurvivors_RU_v1.0.CT in Cheat Engine 7.5+ (WarhammerSurvivors.exe); copy starter SaveData to <Steam>\\userdata\\<ID>\\3669620\\remote\\ or %LOCALAPPDATA%\\GOG.com\\Galaxy\\Applications\\59520636985326232\\Storage\\Shared\\Files\\."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24",
     "boosty_free_url": "https://boosty.to/cd_tixo/posts/97e8e692-44d0-4ba6-9ccc-2c7f9003d1bf",
@@ -2419,6 +2924,15 @@
       "экстерминатус",
       "citadel",
       "gog"
+    ],
+    "keywords_en": [
+      "warhammer survivors mod menu",
+      "warhammer survivors trainer",
+      "warhammer survivors cheat engine table",
+      "warhammer survivors dps meter",
+      "warhammer survivors evolution helper",
+      "warhammer survivors starter save",
+      "warhammer survivors steam deck mod"
     ],
     "vt_reports": [
       {
@@ -2485,11 +2999,20 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "Нативный модуль «Тактический когитатор» (бесплатный Lite на 4 вкладки + Full с Песочницей и Режиссёром боя на 18 отрядов) и таблица .CT (5 скриптов).",
+    "summary_en": "Native Tactical Cogitator mod (free 4-tab Lite + Full Sandbox & Battle Director with 18 squads) and 5-script Cheat Engine .CT table for solo play.",
     "features": [
       "«Тактический когитатор Full» (ранний доступ): камера 3.0x, без тумана (Alt+8), без КД (Alt+6), технологии, неуязвимость, 4x стройка и спавн 18 отрядов 4 фракций",
       "Бесплатный Lite (winhttp.dll, 0 .exe, Steam Deck): камера 3.0x, наклон, границы, без HUD (Alt+3), фоторежим, 0.25x-3x, покраска, бэкап сейвов, +2 500 ресурсов и лимит +100",
       "Таблица Cheat Engine (.CT, Windows): 5 AOB-скриптов на Влияние +2 500, Энергию +2 500, лимит армии +100, отдаление камеры 2.0x и скорость боя 2x"
+    ],
+    "features_en": [
+      "Tactical Cogitator Full (Early Access): 3.0x camera zoom, no fog of war (Alt+8), zero cooldowns (Alt+6), instant tech, god mode, 4x build speed, and 18-squad spawner across 4 factions",
+      "Free Lite (winhttp.dll, 0 .exe, Steam Deck): 3.0x camera, free tilt, map bounds off, hide HUD (Alt+3), photo mode, 0.25x-3x speed, unit painter, save backup, +2,500 resources, and +100 pop cap",
+      "Cheat Engine .CT table (Windows): 5 AOB scripts for +2,500 Requisition, +2,500 Power, +100 army cap, 2.0x camera zoom, and 2x battle speed"
     ],
     "install_steps": [
       "Нативный модуль (Windows): распакуйте winhttp.dll из DawnOfWar4-Cogitator-Lite-RU-v1.0.zip (бесплатный Lite) или DawnOfWar4-Cogitator-Full-RU-v1.0.zip (Full) в корневую папку игры рядом с DawnOfWar4.exe.",
@@ -2497,9 +3020,16 @@
       "В одиночной кампании или столкновении нажмите F1 (или L3 + R3 на геймпаде); в мультиплеере модуль отключается сам.",
       "Таблица .CT (Windows): откройте DawnOfWar4_RU_v1.0.CT в Cheat Engine 7.5+, выберите процесс DawnOfWar4.exe (игра снята с паузы) и включайте скрипты по одному (без Ctrl+A)."
     ],
+    "install_steps_en": [
+      "Native module (Windows): extract winhttp.dll from DawnOfWar4-Cogitator-Lite-RU-v1.0.zip (free Lite) or DawnOfWar4-Cogitator-Full-RU-v1.0.zip (Full) into the game root folder next to DawnOfWar4.exe.",
+      "On Steam Deck / Linux, add WINEDLLOVERRIDES=\"winhttp=n,b\" %COMMAND% to Steam launch options.",
+      "In single-player campaign or skirmish, press F1 (or L3 + R3 on gamepad); the module auto-disables in multiplayer.",
+      "Cheat Engine .CT table (Windows): open DawnOfWar4_RU_v1.0.CT in Cheat Engine 7.5+, attach to DawnOfWar4.exe while unpaused, and enable scripts one by one (no Ctrl+A)."
+    ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5",
     "boosty_free_url": "https://boosty.to/cd_tixo/posts/98c747cf-f3f2-4575-b61c-28d4dfe98900",
     "boosty_free_label": "Lite-мод и .CT · бесплатно ↗",
+    "boosty_free_label_en": "Lite mod & .CT · free ↗",
     "github_url": "https://github.com/neoru-droid/dawn-of-war-4-mod-ru",
     "steam_guide_url": "",
     "zog_url": "",
@@ -2527,6 +3057,15 @@
       "стратегия",
       "rts",
       "steam deck"
+    ],
+    "keywords_en": [
+      "dawn of war 4 mod menu",
+      "dawn of war iv trainer",
+      "dawn of war 4 cheat engine table",
+      "dawn of war 4 camera mod",
+      "dawn of war 4 unit spawner",
+      "dawn of war 4 steam deck mod",
+      "warhammer 40000 dawn of war 4 cheats"
     ],
     "vt_reports": [
       {
@@ -2592,20 +3131,35 @@
       "steamdeck": true,
       "macos": false
     },
+    "ui_languages": [
+      "ru"
+    ],
     "summary": "«Книга Прихода» для SULFUR 1.0: страховка лута, 1 781 рецепт Кулинарии, Мастерская масел, Каталог, 14 биомов, бесплатный Lite, .CT и сейв.",
+    "summary_en": "Book of the Parish for SULFUR 1.0: death loot insurance, 1,781-recipe Cookbook, Oil Workshop, item catalog, 14 biomes, free Lite, .CT table, and save.",
     "features": [
       "«Книга Прихода Full» (ранний доступ): страховка лута при смерти, Мастерская масел (снятие в 1 клик, смена калибра), Кулинария (1 781 рецепт), Каталог и 14 биомов",
       "Бесплатная «Книга Прихода Lite» (0 .exe, Steam Deck): неуязвимость (Alt+1), патроны (Alt+2), прочность (Alt+3), Амулет, казна, бэкап (.sss) и Кулинария (1 781 рецепт)",
       "Таблица Cheat Engine (.CT, 5 скриптов на Unity Mono с полным откатом) и стартовое сохранение в Церкви после пролога (40 000 Сульф-монет, 50 Марок и все 6 калибров)"
+    ],
+    "features_en": [
+      "Book of the Parish Full (Early Access): keep loot on death, Oil Workshop (1-click oil removal, caliber swap), 1,781-recipe Cookbook, item catalog, and 14 biome teleports",
+      "Free Book of the Parish Lite (0 .exe, Steam Deck): god mode (Alt+1), infinite ammo (Alt+2), durability (Alt+3), Amulet charge, treasury, .sss save backup, and 1,781-recipe Cookbook",
+      "Cheat Engine .CT table (5 reversible Unity Mono scripts) and post-prologue Church starter save (40,000 Sulfcoins, 50 Stamps, and all 6 ammo calibers)"
     ],
     "install_steps": [
       "Полная версия (Windows): распакуйте Sulfur-Trainer-RU-v1.0.zip и запустите Setup.exe (или install-manual.bat). На Steam Deck / Linux выполните sh install-steamdeck.sh.",
       "Бесплатная версия Lite: распакуйте Sulfur-Lite-CheatMod-RU-v1.0.zip и запустите install-manual.bat (на Steam Deck: sh install-steamdeck.sh). Меню в игре открывается по F1 или L3 + R3.",
       "Таблица .CT и сейв: откройте Sulfur_RU_v1.0.CT в Cheat Engine 7.5+ (процесс Sulfur.exe); стартовый Sulfur_SaveSlot_1.sss копируется в %USERPROFILE%\\AppData\\LocalLow\\Perfect Random\\Sulfur\\."
     ],
+    "install_steps_en": [
+      "Full version (Windows): extract Sulfur-Trainer-RU-v1.0.zip and run Setup.exe (or install-manual.bat). On Steam Deck / Linux, run sh install-steamdeck.sh.",
+      "Free Lite version: extract Sulfur-Lite-CheatMod-RU-v1.0.zip and run install-manual.bat (on Steam Deck: sh install-steamdeck.sh). Open the menu in-game with F1 or L3 + R3.",
+      "Cheat Engine .CT & save: open Sulfur_RU_v1.0.CT in Cheat Engine 7.5+ (Sulfur.exe); copy starter Sulfur_SaveSlot_1.sss to %USERPROFILE%\\AppData\\LocalLow\\Perfect Random\\Sulfur\\."
+    ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4",
     "boosty_free_url": "https://boosty.to/cd_tixo/posts/fc0bcdbf-e123-4eb6-a997-41e10d2db4e4",
     "boosty_free_label": "Lite-мод, .CT и сейв · бесплатно ↗",
+    "boosty_free_label_en": "Lite mod, .CT & save · free ↗",
     "github_url": "https://github.com/neoru-droid/sulfur-mod-ru",
     "steam_guide_url": "",
     "zog_url": "",
@@ -2639,6 +3193,15 @@
       "рогалик",
       "шутер",
       "steam deck"
+    ],
+    "keywords_en": [
+      "sulfur mod menu",
+      "sulfur trainer",
+      "sulfur cheat engine table",
+      "sulfur cookbook mod",
+      "sulfur loot insurance mod",
+      "sulfur starter save",
+      "sulfur steam deck mod"
     ],
     "vt_reports": [
       {
