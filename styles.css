@@ -2484,6 +2484,8 @@ p, li, dd { text-wrap: pretty; }
 }
 
 
+.details-grid, .detail-col, .tab-panel, .feature-list, .install-steps { min-width: 0; }
+.feature-list li, .install-steps li, .faq-a, .install-steps code { min-width: 0; overflow-wrap: anywhere; }
 .lightbox { overscroll-behavior: contain; }
 .lightbox:focus:not(:focus-visible) { outline: none; }
 .lightbox:focus-visible { outline: 2px solid var(--color-accent-solid); outline-offset: -2px; }
