@@ -3575,7 +3575,7 @@
     "owned_on_steam": true,
     "has_translation": false,
     "has_mod_menu": true,
-    "has_ct": false,
+    "has_ct": true,
     "has_save": false,
     "version": "1.0",
     "steam_build": "25143593",
@@ -3588,17 +3588,19 @@
       "en",
       "ru"
     ],
-    "summary": "«Лаборатория доктора Бини» (+23): спавн Isaac/Edmund, +500 монет, хаос в бою, 3 колбы инбридинга и Реаниматор.",
-    "summary_en": "Dr. Beanies' Live Lab (+23) [v1.0]: spawn Isaac/Edmund, +500 Coins, combat chaos, 3-Vat inbreeding lab & Reanimator.",
+    "summary": "«Лаборатория доктора Бини» (+23) и таблица Cheat Engine (+44): спавн Isaac/Edmund, бессмертие, 1 удар, 3 колбы инбридинга и Реаниматор.",
+    "summary_en": "Dr. Beanies' Live Lab (+23) & Cheat Engine Table (+44) [v1.0]: God Mode, One-Hit Kill, Isaac/Edmund strays, 3-Vat inbreeding lab & Reanimator.",
     "features": [
       "Дом (9): спавн секретных котов (Isaac, Edmund, Mothman и др.), +500 монет, +200 еды, лут, апгрейд комнат, NPC 100%, Босс-раш, погода, весь контент",
       "Бой (9): мутация кота, топ-шмот, захват врагов и боссов, режим 999, Хаос WTF, врагам 1 HP, зачистка комнаты, мгновенная победа, фото без HUD",
-      "3 колбы и сейв (5): расчёт инбридинга (%) и прогноз 7 статов, пара на чердак, бафф Элита 7+, лечение дома, Реаниматор павших котов (+ бэкапы и Alt+0)"
+      "3 колбы и сейв (5): расчёт инбридинга (%) и прогноз 7 статов, пара на чердак, бафф Элита 7+, лечение дома, Реаниматор павших котов (+ бэкапы и Alt+0)",
+      "Таблица Cheat Engine (+44): бессмертие котов, 1 удар, бесконечная мана/ходы/атаки, живые статы кота и монеты/еда дома, все 10 секретных котов и 12 команд хаоса"
     ],
     "features_en": [
       "Live House (9): spawn secret strays (Isaac, Edmund, Mothman, etc.), +500 Coins, +200 Food, Loot Drop, Upgrade Rooms, Max NPC, Boss Rush, Weather, Unlock All",
       "Battle Chaos (9): Mutate Cat, Swag Out top gear, Takeover Enemies & Bosses, 999 God Mode, Chaos WTF, Enemies 1 HP, Kill All, Instant Win, Photo Mode",
-      "3 Vat Lab & Saves (5): real Wright inbreeding % & 7-stat forecast, Attic move, Elite 7+ boost, Cure House, Graveyard Reanimator (+ 3 backups & Alt+0)"
+      "3 Vat Lab & Saves (5): real Wright inbreeding % & 7-stat forecast, Attic move, Elite 7+ boost, Cure House, Graveyard Reanimator (+ 3 backups & Alt+0)",
+      "Cheat Engine Table (+44): Unlimited HP, One-Hit Kill, Unlimited Mana/Moves/Actions, live Active Cat & House pointers, all 10 secret strays & 12 chaos commands"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/8fb89d6d-0b76-487c-90c8-7f8bb467784e",
     "github_url": "https://github.com/neoru-droid/mewgenics-mod-ru",
@@ -3609,6 +3611,11 @@
         "id": "1895899",
         "kind": "cheat_mod",
         "url": "https://www.playground.ru/mewgenics/cheat/mewgenics_zhivaya_laboratoriya_doktora_bini_spavn_isaac_edmund_haos_v_boyu_3_kolby_inbridinga_i_reanimator-1895899"
+      },
+      {
+        "id": "1895945",
+        "kind": "ct",
+        "url": "https://www.playground.ru/mewgenics/cheat/mewgenics_tablitsa_dlya_cheat_engine_44_1_0_neoru_droid-1895945"
       }
     ],
     "keywords": [
@@ -3660,6 +3667,28 @@
         "total": 50,
         "url": "https://www.virustotal.com/gui/file/8971610a1879d0688e875d828955b89d2d82ebaa17a817e3b8c4c73f1fb8ef6f",
         "scanned_at": "2026-12-03T07:56:11+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 (EN, +44)",
+        "filename": "Mewgenics_v1.0.CT",
+        "sha256": "56b10cfe9b469df7a942b3169a176998aa0ca7ac65d252ca1e7a86b73c230902",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 54,
+        "url": "https://www.virustotal.com/gui/file/56b10cfe9b469df7a942b3169a176998aa0ca7ac65d252ca1e7a86b73c230902",
+        "scanned_at": "2026-12-03T11:04:05+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 (RU, +44)",
+        "filename": "Mewgenics_RU_v1.0.CT",
+        "sha256": "58e38f17a968ae6c86477c092749e831a3410506ae6eeb18ade25396edf1ff79",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/58e38f17a968ae6c86477c092749e831a3410506ae6eeb18ade25396edf1ff79",
+        "scanned_at": "2026-12-03T11:06:39+00:00",
         "severity": "ok"
       }
     ],
