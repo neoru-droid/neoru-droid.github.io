@@ -3588,17 +3588,17 @@
       "en",
       "ru"
     ],
-    "summary": "«Лаборатория доктора Бини» v1.0 (RU | EN, 0 .exe): живой спавн Isaac/Edmund, +500 монет, хаос в бою, 3 колбы инбридинга и Реаниматор.",
-    "summary_en": "Dr. Beanies' Live Lab v1.0 (zero .exe): live Isaac/Edmund strays, +500 Coins, combat mutate/swagout/999, real Wright inbreeding % 3-Vat Lab & Reanimator.",
+    "summary": "«Лаборатория доктора Бини» (+23): спавн Isaac/Edmund, +500 монет, хаос в бою, 3 колбы инбридинга и Реаниматор.",
+    "summary_en": "Dr. Beanies' Live Lab (+23) [v1.0]: spawn Isaac/Edmund, +500 Coins, combat chaos, 3-Vat inbreeding lab & Reanimator.",
     "features": [
-      "Живой дом без перезапуска: колба секретных гостей (Isaac, Edmund, Mothman и др.), +500 монет, +200 еды, лут, апгрейд комнат, NPC 100%, Босс-раш",
-      "Хаос в бою на арене: мутация кота (mutate), Swag-шмот (swagout), захват врагов и боссов (takeover), режим 999, врагам 1 HP, победа и фото без HUD",
-      "3 колбы и Реаниматор: расчёт инбридинга (%) по родословной, прогноз 7 статов, чердак, бафф Элита 7+, лечение дома, 3 бэкапа, Alt+0 и Steam Deck 80%"
+      "Дом (9): спавн секретных котов (Isaac, Edmund, Mothman и др.), +500 монет, +200 еды, лут, апгрейд комнат, NPC 100%, Босс-раш, погода, весь контент",
+      "Бой (9): мутация кота, топ-шмот, захват врагов и боссов, режим 999, Хаос WTF, врагам 1 HP, зачистка комнаты, мгновенная победа, фото без HUD",
+      "3 колбы и сейв (5): расчёт инбридинга (%) и прогноз 7 статов, пара на чердак, бафф Элита 7+, лечение дома, Реаниматор павших котов (+ бэкапы и Alt+0)"
     ],
     "features_en": [
-      "Live House (no restart): Secret Special Stray Vat (Isaac, Edmund, Mothman, etc.), +500 Coins, +200 Food, Loot Drop, Upgrade Rooms, Max NPC & Boss Rush",
-      "Battle Chaos (live arena): Mutate Cat, Swag Out top gear, Takeover Enemies & Bosses, 999 God Mode, Chaos WTF, Enemies 1 HP, Instant Win & Photo Mode",
-      "3 Vat Lab & Reanimator: real Wright inbreeding % from pedigree, 7-stat forecast, Attic move, Elite 7+ boost, Cure House, 3 backups, Alt+0 & Deck 80%"
+      "Live House (9): spawn secret strays (Isaac, Edmund, Mothman, etc.), +500 Coins, +200 Food, Loot Drop, Upgrade Rooms, Max NPC, Boss Rush, Weather, Unlock All",
+      "Battle Chaos (9): Mutate Cat, Swag Out top gear, Takeover Enemies & Bosses, 999 God Mode, Chaos WTF, Enemies 1 HP, Kill All, Instant Win, Photo Mode",
+      "3 Vat Lab & Saves (5): real Wright inbreeding % & 7-stat forecast, Attic move, Elite 7+ boost, Cure House, Graveyard Reanimator (+ 3 backups & Alt+0)"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/8fb89d6d-0b76-487c-90c8-7f8bb467784e",
     "github_url": "https://github.com/neoru-droid/mewgenics-mod-ru",
@@ -3630,14 +3630,14 @@
       "mewgenics steam deck"
     ],
     "install_steps": [
-      "Windows (0 .exe): распакуйте Mewgenics-GeneticsLab-RU-v1.0.zip и скопируйте version.dll рядом с Mewgenics.exe.",
-      "Запустите игру и нажмите F1 или F2 (ESC закрывает окно, Alt+0 откатывает правки сейва, RU | EN переключается в шапке).",
-      "Steam Deck / Linux (Proton): выполните sh install-steamdeck.sh и добавьте в параметры запуска Steam: WINEDLLOVERRIDES=\"version=n,b\" %command%. Для удаления уберите version.dll."
+      "Windows: скопируйте version.dll из архива в папку с Mewgenics.exe и нажмите F1 / F2 в игре.",
+      "Steam Deck / Linux: выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"version=n,b\" %command% в параметры запуска Steam.",
+      "Удаление: уберите version.dll из папки с игрой."
     ],
     "install_steps_en": [
-      "Windows (zero .exe): extract Mewgenics-GeneticsLab-v1.0.zip (EN) or Mewgenics-GeneticsLab-RU-v1.0.zip (RU | EN) and copy version.dll next to Mewgenics.exe.",
-      "Launch the game and press F1 or F2 (ESC closes, Alt+0 rolls back save edits to the automatic pre-edit backup).",
-      "Steam Deck / Linux (Proton): run sh install-steamdeck.sh and add Steam launch options: WINEDLLOVERRIDES=\"version=n,b\" %command%. Delete version.dll to uninstall."
+      "Windows: copy version.dll next to Mewgenics.exe and press F1 / F2 in-game.",
+      "Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"version=n,b\" %command% to Steam launch options.",
+      "Uninstall: delete version.dll from the Mewgenics folder."
     ],
     "vt_reports": [
       {
