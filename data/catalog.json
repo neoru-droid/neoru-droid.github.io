@@ -2856,7 +2856,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": false,
-    "version": "1.4",
+    "version": "2.0",
     "steam_build": "26978849",
     "platforms": {
       "windows": true,
@@ -2867,28 +2867,28 @@
       "en",
       "ru"
     ],
-    "summary": "Тактический когитатор v1.4 (RU | EN, 0 .exe): баланс 1x-10x, Некроны, песочница, 74 отряда 5 фракций, камера 3.0x и .CT v1.3.",
-    "summary_en": "Tactical Cogitator v1.4 (EN | RU, zero .exe): 1x-10x damage/armor lab, Necron Dominion, 74-squad Director, 3.0x camera & .CT v1.3.",
+    "summary": "Когитатор Империума и Обелиск Некронов v2.0 (+26): без лагов, бессмертие отряда, 74 отряда, камера 3.0x и .CT (+12).",
+    "summary_en": "Imperium Cogitator & Necron Monolith v2.0 (+26): zero-lag, full-squad god mode, 74-squad Drop Bay, 3.0x camera & .CT (+12).",
     "features": [
-      "Баланс армии 1x-10x: ползунки урона и брони, ресурсы и Господство Некронов, броня Alt+7, ваншот Alt+9, заморозка ИИ, стройка Alt+5 и воскрешение",
-      "Режиссёр боя 2.0 (74 отряда 5 фракций): Лев, Кастелян, Дракон Пустоты, Рогал Дорн, поиск RU/EN, волны x1/x3/x5, телепорт и захват",
-      "Камера 3.0x, наклон Alt+1, без границ Alt+2, скрытие HUD Alt+3, фоторежим Alt+4, Steam Deck 80%, геймпад L3+R3 и откат Alt+0",
-      "Таблица .CT v1.3 (12 скриптов RU / EN): ресурсы всех фракций, Господство Некронов, без лимита 9999, броня, ваншот, найм, камера 2.0x и 2x темп"
+      "Ресурсы и армия (8): +2 500 Влияния/Энергии, +100 КО, +1 000 Господства Некронов / Waaagh!, автопополнение, лимит (+50/+100/9999), ранг +1 и захват точек",
+      "Бой и ИИ (10): бессмертие отряда (Alt+7), пополнение 100%, воскрешение, урон/броня 1x..10x, ваншот (Alt+9), стройка (Alt+5), 0 КД (Alt+6), туман и заморозка ИИ",
+      "Десант и камера (8): 4 ударные группы, 74 отряда 5 фракций (x1/x3/x5), телепорт, камера 3.0x, наклон (Alt+1), без границ (Alt+2), фоторежим и скорость 0.25x..4x",
+      "Таблица Cheat Engine v1.3 (+12): Влияние, Энергия, Господство Некронов, КО, автопополнение, лимит 9999, бессмертие, ваншот, быстрый найм, камера 2.0x и 2x темп"
     ],
     "features_en": [
-      "Army Balance Lab (1x-10x): Damage/Armor sliders, Necron Dominion & Infinite Resources, God Mode, One-Hit Kill, AI drain, instant build & revive",
-      "Battle Director 2.0 (74 squads, 5 factions): Lion, Castellan, Void Dragon, Rogal Dorn, EN/RU search, x1/x3/x5 waves, teleport & convert",
-      "3.0x camera, FreeLook Alt+1, no bounds Alt+2, Hide HUD Alt+3, Photo Mode Alt+4, Steam Deck 80%, L3+R3 gamepad & Alt+0 reset",
-      "Cheat Engine .CT v1.3 (12 EN/RU scripts): all resources, Necron Dominion, no cap 9999, god mode, one-hit kill, instant recruit, zoom & speed"
+      "Resources & Army (8): +2,500 Requisition/Power, +100 CP, +1,000 Necron Dominion / Waaagh!, auto-refill, Army Cap (+50/+100/9999), Rank +1, Capture Points",
+      "Combat & AI (10): Full-Squad God Mode (Alt+7), Replenish 100%, Revive, 1x..10x Damage/Armor, One-Hit Kill (Alt+9), Instant Build (Alt+5), No CD, No Fog, Freeze AI",
+      "Drop Bay & Camera (8): 4 Strike Forces, 74 squads (5 factions, x1/x3/x5), Teleport & Convert, 3.0x camera, FreeLook (Alt+1), No Bounds (Alt+2), Photo Mode, 4x speed",
+      "Cheat Engine Table v1.3 (+12): all resources, Necron Dominion, no cap 9999, god mode, one-hit kill, instant recruit, 2.0x zoom & 2x speed"
     ],
     "install_steps": [
-      "Мод-меню (Windows): распакуйте DawnOfWar4\\winhttp.dll из DawnOfWar4-Cogitator-Full-RU-v1.4.zip рядом с DawnOfWar4.exe, в одиночном бою нажмите F1 или L3 + R3 (для удаления уберите winhttp.dll).",
+      "Windows: скопируйте DawnOfWar4\\winhttp.dll из DawnOfWar4-Cogitator-RU-v2.0.zip рядом с DawnOfWar4.exe и нажмите F1 (или L3 + R3) в бою. Для удаления уберите winhttp.dll.",
       "Steam Deck / Linux: запустите sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
-      "Таблица .CT (Windows): откройте DawnOfWar4_RU_v1.3.CT в Cheat Engine 7.5+, выберите процесс DawnOfWar4.exe (не на паузе) и включайте нужные скрипты по одному."
+      "Таблица .CT (Windows): откройте DawnOfWar4_RU_v1.3.CT в Cheat Engine 7.5+, выберите DawnOfWar4.exe (не на паузе) и включайте скрипты по одному."
     ],
     "install_steps_en": [
-      "Mod Menu (Windows): extract DawnOfWar4\\winhttp.dll from DawnOfWar4-Cogitator-Full-RU-v1.4.zip next to DawnOfWar4.exe and press F1 (or L3 + R3) in single-player. Delete winhttp.dll to uninstall.",
-      "Steam Deck / Linux: run sh install-steamdeck.sh --lang en and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam Launch Options.",
+      "Windows: copy DawnOfWar4\\winhttp.dll from DawnOfWar4-Cogitator-v2.0.zip next to DawnOfWar4.exe and press F1 (or L3 + R3) in single-player. Delete winhttp.dll to uninstall.",
+      "Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam Launch Options.",
       "Cheat Table .CT (Windows): open DawnOfWar4_RU_v1.3.CT in Cheat Engine 7.5+, attach to DawnOfWar4.exe while unpaused, and enable scripts one by one."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5",
@@ -2899,7 +2899,7 @@
       {
         "id": "1895401",
         "kind": "cheat_mod",
-        "url": "https://www.playground.ru/warhammer_40000_dawn_of_war_4/cheat/warhammer_40_000_dawn_of_war_iv_takticheskij_kogitator_pesochnitsa_balans_1x_10x_rezhissyor_boya_74_i_kamera_3_0x-1895401"
+        "url": "https://www.playground.ru/warhammer_40000_dawn_of_war_4/cheat/warhammer_40_000_dawn_of_war_iv_mod_menyu_26_2_0_neoru_droid-1895401"
       },
       {
         "id": "1895407",
@@ -2931,13 +2931,35 @@
     ],
     "vt_reports": [
       {
-        "label": "Тактический когитатор v1.4 (.zip)",
-        "filename": "DawnOfWar4-Cogitator-Full-RU-v1.4.zip",
-        "sha256": "d3671e32db30e2d9f733887132060804e6ad601a9de0f7177e27889887db66bb",
+        "label": "Когитатор Империума v2.0 RU|EN (.zip)",
+        "filename": "DawnOfWar4-Cogitator-RU-v2.0.zip",
+        "sha256": "10255c3cfda00022801bc94518997474880bc5ba51849ce69c3b5cc4cba95696",
         "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/d3671e32db30e2d9f733887132060804e6ad601a9de0f7177e27889887db66bb",
+        "url": "https://www.virustotal.com/gui/file/10255c3cfda00022801bc94518997474880bc5ba51849ce69c3b5cc4cba95696",
+        "scanned_at": "2026-12-03T06:57:38+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Imperium Cogitator v2.0 EN (.zip)",
+        "filename": "DawnOfWar4-Cogitator-v2.0.zip",
+        "sha256": "dbc2b00630a69bc296a8c8caf9204925f99cfc4e5403673ca48cc43d50bfec4c",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/dbc2b00630a69bc296a8c8caf9204925f99cfc4e5403673ca48cc43d50bfec4c",
+        "scanned_at": "2026-12-03T06:56:32+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.3 (.CT)",
+        "filename": "DawnOfWar4_RU_v1.3.CT",
+        "sha256": "d2c02e675068dc126909038cbad67c43667b545af968809e9f94e17728572a51",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/d2c02e675068dc126909038cbad67c43667b545af968809e9f94e17728572a51",
         "scanned_at": "2026-12-02T13:45:00+00:00",
         "severity": "ok"
       },
@@ -2951,20 +2973,9 @@
         "url": "https://www.virustotal.com/gui/file/07aff3ccaa6a2504400d016721f7643e18c3a1aa19fe11f8277fcc9a9eb12f9f",
         "scanned_at": "2026-12-02T13:45:00+00:00",
         "severity": "ok"
-      },
-      {
-        "label": "Таблица Cheat Engine v1.3 (.CT)",
-        "filename": "DawnOfWar4_RU_v1.3.CT",
-        "sha256": "d2c02e675068dc126909038cbad67c43667b545af968809e9f94e17728572a51",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 61,
-        "url": "https://www.virustotal.com/gui/file/d2c02e675068dc126909038cbad67c43667b545af968809e9f94e17728572a51",
-        "scanned_at": "2026-12-02T13:45:00+00:00",
-        "severity": "ok"
       }
     ],
-    "cover_cdn_url": "https://images.boosty.to/image/5f3f866c-e627-452a-8b85-821cbcda8879",
+    "cover_cdn_url": "https://images.boosty.to/image/fc4613f9-3926-47f0-9dad-fe515ea24f16",
     "cover_color": "#554d47",
     "ct_version": "1.3"
   },
