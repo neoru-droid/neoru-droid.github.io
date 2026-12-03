@@ -2230,10 +2230,18 @@ p, li, dd { text-wrap: pretty; }
 }
 
 @media (hover: hover) {
-  .btn-source:hover, .btn-card-open:hover {
+  .btn-source:hover {
     background: var(--color-bg-active);
     border-color: var(--color-accent-edge);
     color: var(--color-text-primary);
+  }
+  .card.card--open:hover {
+    border-color: var(--color-accent-edge);
+    background: var(--color-bg-elevated);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.36);
+  }
+  .card.card--open:hover .card-title-link {
+    color: var(--color-accent-solid);
   }
   .download-extra-pg a:hover, .inline-support-link:hover {
     color: var(--color-text-primary);
@@ -2321,6 +2329,9 @@ p, li, dd { text-wrap: pretty; }
 }
 
 @media (max-width: 767px) {
+  .site-nav--open .nav-links a { display: inline-flex; }
+  .site-nav--open .nav-links a.nav-link-shelf { display: none; }
+
   :root { --sticky-offset: 16px; }
   body.has-mobile-bar { padding-block-end: 80px; }
   .site-nav-inner { flex-wrap: nowrap; gap: 8px 10px; padding-block: 7px; }
@@ -2419,6 +2430,13 @@ p, li, dd { text-wrap: pretty; }
 }
 
 @media (max-width: 640px) {
+  .card.card--open {
+    display: flex;
+    flex-direction: column;
+    grid-row: auto;
+    margin-block-end: 0;
+  }
+
   .games-grid, .games-grid[data-cols="2"], .shots-grid, .demos-grid, .related-grid { grid-template-columns: 1fr; }
   .games-grid { gap: 28px; }
   .card {
@@ -2478,6 +2496,9 @@ p, li, dd { text-wrap: pretty; }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .btn-source, .btn-source-primary, .card.card--open, .inline-support-link { transition: none; }
+  .btn-source:not(:disabled):active, .btn-source-primary:not(:disabled):active { transform: none; }
+
   html { scroll-behavior: auto; }
   .btn, .ea-tg-remind, .vt-link, .game-ext-links a, .cat-pill, .tier-col, .media-tab, .chip, .lang-sw-link, .lang-hint-link, .lang-hint-close, .card.is-flagship, .card-cover, .spotlight-cover, .spotlight-play, .spotlight-title a, .mobile-cta-bar, .faq-item, .faq-q::after, .cmp-preview-cap, .shelf-note-link, .inline-jump-link, .demo-showcase, .demo-video, .demo-img, .filter-row-wrap::after { transition: none; }
   .btn:active:not(:disabled), .ea-tg-remind:active:not(:disabled), .tier-col:active, .chip:active:not(:disabled), .tab-btn:active:not(:disabled), .media-tab:active:not(:disabled), .spotlight-play:active:not(:disabled) { transform: none; }
@@ -2490,6 +2511,21 @@ p, li, dd { text-wrap: pretty; }
 .lightbox:focus:not(:focus-visible) { outline: none; }
 .lightbox:focus-visible { outline: 2px solid var(--color-accent-solid); outline-offset: -2px; }
 .hero-stat, .card-ver, .card-kit, .pin-pill, .flagship-pill, .ea-pill, .ui-lang-badge { font-size: max(0.75rem, 12px); }
+.card-cover, .spotlight-cover, .game-cover-img, .shot-card img, .related-card img, .cmp-preview-img {
+  outline: 1px solid oklch(1 0 0 / 0.1);
+  outline-offset: -1px;
+}
+.home-hero--open {
+  padding: 22px 24px;
+  border-radius: 14px;
+}
+.home-hero--open .home-hero-title {
+  font-size: clamp(1.375rem, 2.5vw, 1.8rem);
+  letter-spacing: -0.025em;
+}
+.home-hero--open .home-hero-sub {
+  max-width: 62ch;
+}
 .download-box {
   margin-top: 18px;
   padding: 14px 16px;
@@ -2508,25 +2544,38 @@ p, li, dd { text-wrap: pretty; }
   flex-wrap: wrap;
   gap: 10px;
 }
-.btn-source {
+.src-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+.btn-source, .btn-source-primary {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
+  gap: 7px;
   min-height: 40px;
-  padding: 9px 14px;
+  padding: 9px 14px 9px 12px;
   border-radius: 8px;
-  background: var(--color-bg-surface);
-  border: 1px solid var(--color-border-strong);
-  color: var(--color-text-primary);
   font-size: 0.9rem;
-  font-weight: 600;
   line-height: 1.2;
   text-decoration: none;
   -webkit-tap-highlight-color: transparent;
-  transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out, transform 150ms ease-out;
+  transition-property: background-color, border-color, color, transform;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
 }
-.btn-source:focus-visible, .btn-card-open:focus-visible, .inline-support-link:focus-visible {
+.btn-source {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+.btn-source-primary {
+  font-weight: 700;
+  padding: 9px 16px 9px 14px;
+}
+.btn-source:focus-visible, .btn-source-primary:focus-visible, .inline-support-link:focus-visible {
   outline: 2px solid var(--color-accent-solid);
   outline-offset: 2px;
 }
@@ -2552,16 +2601,38 @@ p, li, dd { text-wrap: pretty; }
   gap: 8px 16px;
   font-size: 0.84rem;
 }
-.btn-card-open {
-  width: 100%;
-  justify-content: center;
-  min-height: 40px;
+.card.card--open {
+  position: relative;
+  grid-row: span 5;
+  padding: 10px 10px 12px;
+  margin-block-end: 20px;
+  border-radius: 16px;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-subtle);
+  transition-property: border-color, background-color, box-shadow;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+}
+.card.card--open .card-title-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: 16px;
+}
+.card.card--open .card-summary {
+  margin-block-end: 10px;
+}
+.card.card--open .card-links {
+  position: relative;
+  z-index: 2;
+  padding-block: 8px 0;
+  border-block-start: 1px solid var(--color-border-subtle);
+}
+.ui-lang-badge--ru {
+  color: var(--color-text-muted);
+  border-color: var(--color-border-strong);
   background: var(--color-bg-elevated);
-  border: 1px solid var(--color-border-strong);
-  color: var(--color-text-primary);
-  font-weight: 600;
-  -webkit-tap-highlight-color: transparent;
-  transition: background-color 150ms ease-out, border-color 150ms ease-out, transform 150ms ease-out;
 }
 .inline-support-link {
   color: var(--color-text-muted);
@@ -2572,10 +2643,12 @@ p, li, dd { text-wrap: pretty; }
   text-underline-offset: 3px;
   white-space: nowrap;
   border-radius: 3px;
-  transition: color 150ms ease-out, text-decoration-color 150ms ease-out;
+  transition-property: color, text-decoration-color;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .btn-source:not(:disabled):active, .btn-card-open:not(:disabled):active {
+  .btn-source:not(:disabled):active, .btn-source-primary:not(:disabled):active {
     transform: scale(0.96);
   }
 }
