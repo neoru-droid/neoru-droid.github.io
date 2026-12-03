@@ -8,7 +8,7 @@
     "has_translation": true,
     "has_mod_menu": false,
     "has_ct": false,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "v1.0 (Steam)",
     "platforms": {
       "windows": true,
@@ -40,14 +40,15 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.0",
-        "filename": "BrokenReality-RU-v1.0.zip",
-        "sha256": "92e3cbafbaeced34ada20cfdfb8548407897cf6688eb9ce49166b6de3e7cb77c",
-        "malicious": 3,
+        "label": "Русификатор v1.1 (0 .exe, .zip)",
+        "filename": "BrokenReality-RU-v1.1.zip",
+        "sha256": "3a53e97189123965119abbd8b48c0f3fc0a4d98da40a39f94281ac3d5895856f",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/92e3cbafbaeced34ada20cfdfb8548407897cf6688eb9ce49166b6de3e7cb77c",
-        "scanned_at": "2026-12-01T07:22:13+00:00"
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/3a53e97189123965119abbd8b48c0f3fc0a4d98da40a39f94281ac3d5895856f",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       }
     ],
     "steam_discussion_url": "https://steamcommunity.com/app/757480/discussions/0/569304523156291627/",
@@ -63,7 +64,7 @@
     "has_translation": true,
     "has_mod_menu": false,
     "has_ct": false,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "v1.0.20260820 (Steam)",
     "platforms": {
       "windows": true,
@@ -101,14 +102,15 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.0",
-        "filename": "GrimTrials-RU-v1.0.zip",
-        "sha256": "5f79b1eda5a5282681c85661cfb56435be28f8a3a83547aac57006836458de38",
-        "malicious": 3,
+        "label": "Русификатор v1.1 (0 .exe, .zip)",
+        "filename": "GrimTrials-RU-v1.1.zip",
+        "sha256": "ea2a69d3550aefec6597d72d3b81b95b86aa4e97c5a57ea53dfe2675e5b33d82",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/5f79b1eda5a5282681c85661cfb56435be28f8a3a83547aac57006836458de38",
-        "scanned_at": "2026-12-01T06:59:52+00:00"
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/ea2a69d3550aefec6597d72d3b81b95b86aa4e97c5a57ea53dfe2675e5b33d82",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       }
     ],
     "steam_discussion_url": "https://steamcommunity.com/app/2621930/discussions/0/568178626846065371/",
@@ -123,7 +125,7 @@
     "has_translation": true,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.2",
+    "version": "1.3",
     "steam_build": "26651298",
     "platforms": {
       "windows": true,
@@ -137,7 +139,7 @@
     "summary_en": "In-game mod menu (10 options) and Cheat Engine .CT table v1.0 for gold and renown, plus the 50-level Russian localization pack and 30 achievements.",
     "features": [
       "5 игровых шрифтов с кириллицей и экран 30 достижений",
-      "Сборка 2-в-1 с удалением в один клик",
+      "Открытые 0-.exe пакеты русификатора и мод-меню с откатом в один клик",
       "Мод-меню на 10 функций и таблица .CT v1.0"
     ],
     "features_en": [
@@ -178,26 +180,29 @@
     "cover_color": "#474d52",
     "vt_reports": [
       {
-        "label": "Русификатор .zip",
-        "filename": "WeMarchAsOne-RU-v1.2.zip",
-        "sha256": "fa57cf447481f233319493ad1165966cfc87c5f076eef49624fc4e9e92b2b3de",
-        "malicious": 3,
+        "label": "Русификатор v1.3 (0 .exe, .zip)",
+        "filename": "WeMarchAsOne-RU-v1.3.zip",
+        "sha256": "5192c4ea05279f4d139ae23550d9c727d34b34ef34665a401295bb47f0d6c879",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/fa57cf447481f233319493ad1165966cfc87c5f076eef49624fc4e9e92b2b3de",
-        "scanned_at": "2026-11-28T15:41:51+00:00"
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/5192c4ea05279f4d139ae23550d9c727d34b34ef34665a401295bb47f0d6c879",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Сборка 2-в-1 v1.2",
-        "filename": "WeMarchAsOne-Full-RU-v1.2.zip",
-        "sha256": "cd435c12cc9f102d7076f2715e89201d97019a78f369aa17ba9908e2faf115c5",
-        "malicious": 3,
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "WeMarchAsOne-ModMenu-RU-v1.1.zip",
+        "sha256": "dcef9662aa99723ccd80bc38a7d72ff1d190be587b67941b9e4be16b0d7e2a18",
+        "malicious": 0,
         "suspicious": 0,
         "total": 66,
-        "url": "https://www.virustotal.com/gui/file/cd435c12cc9f102d7076f2715e89201d97019a78f369aa17ba9908e2faf115c5",
-        "scanned_at": "2026-11-29T04:52:05+00:00"
+        "url": "https://www.virustotal.com/gui/file/dcef9662aa99723ccd80bc38a7d72ff1d190be587b67941b9e4be16b0d7e2a18",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       }
-    ]
+    ],
+    "mod_github_url": "https://github.com/neoru-droid/we-march-as-one-trainer-ru"
   },
   {
     "slug": "zombies-arent-real",
@@ -207,7 +212,7 @@
     "has_translation": true,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "2.0",
+    "version": "2.1",
     "steam_build": "0.45.1 (26920962)",
     "platforms": {
       "windows": true,
@@ -222,7 +227,7 @@
     "features": [
       "3 104 строки под патч 0.45.1 (Update #3), пиксельный шрифт 8x8, Tactical HUD и открытые словари MIT",
       "Мод-меню «Штабной терминал Обороны» v2.0: 20 функций (живая подгрузка за 0.5с), 4 пресета, 8 перков и снимки сейвов",
-      "Таблица Cheat Engine v2.0 (.CT) под 0.45.1, Windows и Steam Deck, сборка 2-в-1"
+      "Таблица Cheat Engine v2.0 (.CT) под 0.45.1, Windows и Steam Deck"
     ],
     "features_en": [
       "3,104 Russian localization lines for patch 0.45.1 (Update #3), 8x8 pixel font, Tactical HUD, and open MIT glossaries",
@@ -267,34 +272,26 @@
     "cover_color": "#39362f",
     "vt_reports": [
       {
-        "label": "Сборка 2-в-1 v2.0",
-        "filename": "ZombiesArentReal-Full-RU-v2.0.zip",
-        "sha256": "01537d47ddf667b6222fa0aa3a26de6aa3a025bf858cb2b20fd7ad1678869eb2",
+        "label": "Русификатор v2.1 (0 .exe, .zip)",
+        "filename": "ZombiesArentReal-RU-v2.1.zip",
+        "sha256": "26d7826d5b81864f59faa7d2c03ecb1dbf89f9d06fbb8bd1cc90920fce823057",
         "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/01537d47ddf667b6222fa0aa3a26de6aa3a025bf858cb2b20fd7ad1678869eb2",
-        "scanned_at": "2026-11-30T23:48:03+00:00"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/26d7826d5b81864f59faa7d2c03ecb1dbf89f9d06fbb8bd1cc90920fce823057",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Русификатор .zip",
-        "filename": "ZombiesArentReal-RU-v2.0.zip",
-        "sha256": "e0f26700a68500c9746112ff6f77bb75316f1100632ed32401397c85f48e1759",
-        "malicious": 1,
-        "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/e0f26700a68500c9746112ff6f77bb75316f1100632ed32401397c85f48e1759",
-        "scanned_at": "2026-11-30T22:16:42+00:00"
-      },
-      {
-        "label": "Мод-меню v2.0 (.bat + PS1)",
-        "filename": "ZombiesArentReal-CheatMod-RU-v2.0.zip",
-        "sha256": "559b4a7a2804e87eb669847c77ec5398351951f69c72f91228f2b1f78304c226",
+        "label": "Мод-меню v2.1 (0 .exe, .zip)",
+        "filename": "ZombiesArentReal-ModMenu-RU-v2.1.zip",
+        "sha256": "76c04937b3950f509247f572e342928b63a59d75327d81dc4dd7bd29b66cde4b",
         "malicious": 0,
         "suspicious": 0,
-        "total": 64,
-        "url": "https://www.virustotal.com/gui/file/559b4a7a2804e87eb669847c77ec5398351951f69c72f91228f2b1f78304c226",
-        "scanned_at": "2026-11-30T23:46:46+00:00"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/76c04937b3950f509247f572e342928b63a59d75327d81dc4dd7bd29b66cde4b",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       },
       {
         "label": "Таблица Cheat Engine v2.0 (.CT)",
@@ -306,7 +303,8 @@
         "url": "https://www.virustotal.com/gui/file/1648bfac016871dcf37bf330b85cc993bda76080ae07b604499f59605a80e6bf",
         "scanned_at": "2026-11-30T22:14:04+00:00"
       }
-    ]
+    ],
+    "mod_github_url": "https://github.com/neoru-droid/zombies-arent-real-trainer-ru"
   },
   {
     "slug": "frontier-tale",
@@ -316,7 +314,7 @@
     "has_translation": true,
     "has_mod_menu": false,
     "has_ct": false,
-    "version": "1.5",
+    "version": "1.6",
     "steam_build": "2.2.1 (26968919)",
     "platforms": {
       "windows": true,
@@ -349,14 +347,15 @@
     "cover_color": "#443e35",
     "vt_reports": [
       {
-        "label": "Русификатор v1.5",
-        "filename": "FrontierTale-RU-v1.5.zip",
-        "sha256": "ccf377f40a223ee430a22cedf3d91498a52fd53f2245ff5dd6c59d282f29d73d",
-        "malicious": 2,
+        "label": "Русификатор v1.6 (0 .exe, .zip)",
+        "filename": "FrontierTale-RU-v1.6.zip",
+        "sha256": "33d4a69dedf4fcd32157bab7283e6fa63583265f94ed110230e32f7ecfd0869c",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/ccf377f40a223ee430a22cedf3d91498a52fd53f2245ff5dd6c59d282f29d73d",
-        "scanned_at": "2026-11-29T04:09:42+00:00"
+        "total": 58,
+        "url": "https://www.virustotal.com/gui/file/33d4a69dedf4fcd32157bab7283e6fa63583265f94ed110230e32f7ecfd0869c",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       }
     ],
     "waived_gaps": [
@@ -371,7 +370,7 @@
     "has_translation": true,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "1.0.24 (26304123)",
     "platforms": {
       "windows": true,
@@ -427,26 +426,29 @@
     "cover_color": "#23272d",
     "vt_reports": [
       {
-        "label": "Русификатор .zip",
-        "filename": "DeletedWiki-RU-v1.0.zip",
-        "sha256": "224fc03366343c478ebe615ead9a5f0c1a6aa7fcb85790946cad776300046d85",
-        "malicious": 1,
+        "label": "Русификатор v1.1 (0 .exe, .zip)",
+        "filename": "DeletedWiki-RU-v1.1.zip",
+        "sha256": "ed5f031bc893ec32b08c2c8ee7c727f60d53c63a4509120d8a55e74b11ec18bc",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/224fc03366343c478ebe615ead9a5f0c1a6aa7fcb85790946cad776300046d85",
-        "scanned_at": "2026-11-28T15:53:31+00:00"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/ed5f031bc893ec32b08c2c8ee7c727f60d53c63a4509120d8a55e74b11ec18bc",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Сборка 2-в-1 v1.0",
-        "filename": "DeletedWiki-Full-RU-v1.0.zip",
-        "sha256": "fe1138ec2839fc382ed13d6d67a138a2e1a75279d05d80fc6a70a5eb0cab4846",
-        "malicious": 3,
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "DeletedWiki-ModMenu-RU-v1.1.zip",
+        "sha256": "e3cffcff013de8c09b556426bd533da48c0f2d8f0c5069bc17bbac95fa853dbc",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/fe1138ec2839fc382ed13d6d67a138a2e1a75279d05d80fc6a70a5eb0cab4846",
-        "scanned_at": "2026-11-29T04:03:44+00:00"
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/e3cffcff013de8c09b556426bd533da48c0f2d8f0c5069bc17bbac95fa853dbc",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       }
-    ]
+    ],
+    "mod_github_url": "https://github.com/neoru-droid/deleted-wiki-trainer-ru"
   },
   {
     "slug": "playrooms",
@@ -456,7 +458,7 @@
     "has_translation": true,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "1.0.2 (26787924 / 26705387)",
     "platforms": {
       "windows": true,
@@ -512,27 +514,29 @@
     "cover_color": "#323e35",
     "vt_reports": [
       {
-        "label": "Русификатор .zip",
-        "filename": "Playrooms-RU-v1.0.zip",
-        "sha256": "12dca05bbe4b94380dc125a29e557c8a6cf7e6268068f3677cd3c81a7973a73a",
-        "malicious": 1,
+        "label": "Русификатор v1.1 (0 .exe, .zip)",
+        "filename": "Playrooms-RU-v1.1.zip",
+        "sha256": "4b9fab800dc5879abc78e0a6fbd26742f531c04138fba644ef5d2107ec4922ab",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/12dca05bbe4b94380dc125a29e557c8a6cf7e6268068f3677cd3c81a7973a73a",
-        "scanned_at": "2026-11-28T15:55:35+00:00"
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/4b9fab800dc5879abc78e0a6fbd26742f531c04138fba644ef5d2107ec4922ab",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Сборка 2-в-1 .zip",
-        "filename": "Playrooms-Full-RU-v1.0.zip",
-        "sha256": "add4d8282d5a1881a0f85eeb0d16492b695dbb26bbf6f54d95e93c3d6f7e875f",
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "Playrooms-ModMenu-RU-v1.1.zip",
+        "sha256": "a269923ac524c985ce3d2bc61c462e54018ef220fd70a4d8d613bdffc8b3b6c4",
         "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/add4d8282d5a1881a0f85eeb0d16492b695dbb26bbf6f54d95e93c3d6f7e875f",
-        "scanned_at": "2026-11-29T02:12:29+00:00",
+        "url": "https://www.virustotal.com/gui/file/a269923ac524c985ce3d2bc61c462e54018ef220fd70a4d8d613bdffc8b3b6c4",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
         "severity": "ok"
       }
-    ]
+    ],
+    "mod_github_url": "https://github.com/neoru-droid/playrooms-trainer-ru"
   },
   {
     "slug": "here-comes-the-horde",
@@ -542,7 +546,7 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.1",
+    "version": "1.2",
     "steam_build": "1.2.0 (26864614)",
     "platforms": {
       "windows": true,
@@ -598,14 +602,14 @@
     "cover_color": "#262828",
     "vt_reports": [
       {
-        "label": "Мод-меню .zip",
-        "filename": "HereComesTheHorde-Trainer-RU-v1.1.zip",
-        "sha256": "3239b8905a0cfab17a7d50639dc512e444af7f660728f004cdf5913820827b48",
+        "label": "Мод-меню v1.2 (0 .exe, .zip)",
+        "filename": "HereComesTheHorde-Trainer-RU-v1.2.zip",
+        "sha256": "bcf8f7c06cf2db9e48fb9869a2e84bd3a54ecb365dd41825ea2e8769156cd0fc",
         "malicious": 0,
         "suspicious": 0,
         "total": 65,
-        "url": "https://www.virustotal.com/gui/file/3239b8905a0cfab17a7d50639dc512e444af7f660728f004cdf5913820827b48",
-        "scanned_at": "2026-11-29T02:19:46+00:00",
+        "url": "https://www.virustotal.com/gui/file/bcf8f7c06cf2db9e48fb9869a2e84bd3a54ecb365dd41825ea2e8769156cd0fc",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
         "severity": "ok"
       }
     ]
@@ -618,7 +622,7 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "1.0.30d (26793681)",
     "platforms": {
       "windows": true,
@@ -675,14 +679,15 @@
     "cover_color": "#202846",
     "vt_reports": [
       {
-        "label": "Мод-меню .zip",
-        "filename": "BoosterPackHeroes-Trainer-RU-v1.0.zip",
-        "sha256": "469d88b6250f68f96236d045b1818d5941086d2e731170fe46338da117879cf7",
-        "malicious": 1,
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "BoosterPackHeroes-ModMenu-RU-v1.1.zip",
+        "sha256": "8dc977a0336814290ece7d21beed38c95a1f789be1a2b3030e74731f7bedfb1f",
+        "malicious": 0,
         "suspicious": 0,
         "total": 66,
-        "url": "https://www.virustotal.com/gui/file/469d88b6250f68f96236d045b1818d5941086d2e731170fe46338da117879cf7",
-        "scanned_at": "2026-11-28T16:01:44+00:00"
+        "url": "https://www.virustotal.com/gui/file/8dc977a0336814290ece7d21beed38c95a1f789be1a2b3030e74731f7bedfb1f",
+        "scanned_at": "2026-12-03T12:47:02+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -694,7 +699,7 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "2.0",
+    "version": "2.1",
     "steam_build": "0.43.0 (26807962)",
     "platforms": {
       "windows": true,
@@ -755,24 +760,15 @@
     "cover_color": "#554b33",
     "vt_reports": [
       {
-        "label": "Скрижаль Зодчего v2.0 (.bat + DLL)",
-        "filename": "HowTheyBuiltThePyramids-CheatMod-RU-v2.0.zip",
-        "sha256": "762a6527314075d71883e7c41ca5161d72165a9fc891c19a0e31ad303992dfe6",
+        "label": "Мод-меню v2.1 (0 .exe, .zip)",
+        "filename": "HowTheyBuiltThePyramids-ModMenu-RU-v2.1.zip",
+        "sha256": "caa606baaae6e603acde5f9fd3ec30cbcddc276cc4bf040a54d9243f55561d68",
         "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/762a6527314075d71883e7c41ca5161d72165a9fc891c19a0e31ad303992dfe6",
-        "scanned_at": "2026-11-30T16:08:31+00:00"
-      },
-      {
-        "label": "Мод-меню .zip",
-        "filename": "HowTheyBuiltThePyramids-Trainer-RU-v2.0.zip",
-        "sha256": "0de6a6514013085256f003125ab0217a81c48a102a4f5613368e39a72c0310b4",
-        "malicious": 5,
-        "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/0de6a6514013085256f003125ab0217a81c48a102a4f5613368e39a72c0310b4",
-        "scanned_at": "2026-11-30T16:10:38+00:00"
+        "url": "https://www.virustotal.com/gui/file/caa606baaae6e603acde5f9fd3ec30cbcddc276cc4bf040a54d9243f55561d68",
+        "scanned_at": "2026-12-03T12:46:30+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -784,7 +780,7 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "1.0.3 (26952109)",
     "platforms": {
       "windows": true,
@@ -839,14 +835,15 @@
     "cover_color": "#313628",
     "vt_reports": [
       {
-        "label": "Мод-меню .zip",
-        "filename": "OneMoreLawn-Trainer-RU-v1.0.zip",
-        "sha256": "e71f50bf086d9c1f948da29a3110cd027486da34e2ac05abe2ad28eedbcb8a72",
-        "malicious": 1,
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "OneMoreLawn-ModMenu-RU-v1.1.zip",
+        "sha256": "64a8f9ea864020d71043ed7d13b8224e67478759c7a3efd4a5173276e03b051d",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/e71f50bf086d9c1f948da29a3110cd027486da34e2ac05abe2ad28eedbcb8a72",
-        "scanned_at": "2026-11-28T16:06:38+00:00"
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/64a8f9ea864020d71043ed7d13b8224e67478759c7a3efd4a5173276e03b051d",
+        "scanned_at": "2026-12-03T12:47:34+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -858,7 +855,7 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "1.0.23 (26910091)",
     "platforms": {
       "windows": true,
@@ -915,14 +912,15 @@
     "cover_color": "#3e3f31",
     "vt_reports": [
       {
-        "label": "Мод-меню .zip",
-        "filename": "ShredABillion-Trainer-RU-v1.0.zip",
-        "sha256": "2c02de08c8a34283b02619d239aafa9c7bef6ab15f061d4b5c22712e332d1906",
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "ShredABillion-Trainer-RU-v1.1.zip",
+        "sha256": "f8b2f76759fc46d86e86c3ae46f0e7682ac02f0ab19cc408b36630c8bcaac06c",
         "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/2c02de08c8a34283b02619d239aafa9c7bef6ab15f061d4b5c22712e332d1906",
-        "scanned_at": "2026-11-28T16:08:44+00:00"
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/f8b2f76759fc46d86e86c3ae46f0e7682ac02f0ab19cc408b36630c8bcaac06c",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -934,7 +932,7 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "1.0 (26832478)",
     "platforms": {
       "windows": true,
@@ -991,14 +989,15 @@
     "cover_color": "#503c32",
     "vt_reports": [
       {
-        "label": "Мод-меню .zip",
-        "filename": "DiceHoarder-Trainer-RU-v1.0.zip",
-        "sha256": "86e159407d2054a5fc7f86db019a904a5062d934a8e368261ec4e9fccdfc16ab",
-        "malicious": 1,
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "DiceHoarder-ModMenu-RU-v1.1.zip",
+        "sha256": "c0a527b5e79cd78c8b4ded6f79ef18be1bffb3b035b36a3af111e345d44aefe3",
+        "malicious": 0,
         "suspicious": 0,
         "total": 66,
-        "url": "https://www.virustotal.com/gui/file/86e159407d2054a5fc7f86db019a904a5062d934a8e368261ec4e9fccdfc16ab",
-        "scanned_at": "2026-11-28T16:12:03+00:00"
+        "url": "https://www.virustotal.com/gui/file/c0a527b5e79cd78c8b4ded6f79ef18be1bffb3b035b36a3af111e345d44aefe3",
+        "scanned_at": "2026-12-03T12:50:14+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -1010,7 +1009,7 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "CL7848 (26843479)",
     "platforms": {
       "windows": true,
@@ -1068,14 +1067,15 @@
     "cover_color": "#3d3a42",
     "vt_reports": [
       {
-        "label": "Мод-меню .zip",
-        "filename": "SkiEO-Trainer-RU-v1.0.zip",
-        "sha256": "569f771330041977c46eaeeabf09dd5cf4a12c23c8c79fb6f10f65f9ffcd84fc",
-        "malicious": 1,
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "SkiEO-ModMenu-RU-v1.1.zip",
+        "sha256": "c3bb0b5143043fce37ed6c673f832e8c55d057566198a35295296ce52e936f6b",
+        "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/569f771330041977c46eaeeabf09dd5cf4a12c23c8c79fb6f10f65f9ffcd84fc",
-        "scanned_at": "2026-11-28T16:14:24+00:00"
+        "url": "https://www.virustotal.com/gui/file/c3bb0b5143043fce37ed6c673f832e8c55d057566198a35295296ce52e936f6b",
+        "scanned_at": "2026-12-03T12:50:46+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -1088,7 +1088,7 @@
     "has_translation": true,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "26344172",
     "platforms": {
       "windows": true,
@@ -1147,34 +1147,26 @@
     "cover_color": "#1c2238",
     "vt_reports": [
       {
-        "label": "Русификатор .zip",
-        "filename": "TheMagusCircle-RU-v1.0.zip",
-        "sha256": "5940b297cee5d48c0f4c28561371b0d7a3c5425f1375fb3b9a337ff87aa619cd",
-        "malicious": 2,
+        "label": "Русификатор v1.1 (0 .exe, .zip)",
+        "filename": "TheMagusCircle-RU-v1.1.zip",
+        "sha256": "00639747a2345bd5565dbe7be44e64beb7b7cddc8d5e6f0268bbc4da69ce1a70",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/5940b297cee5d48c0f4c28561371b0d7a3c5425f1375fb3b9a337ff87aa619cd",
-        "scanned_at": "2026-11-28T16:19:48+00:00"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/00639747a2345bd5565dbe7be44e64beb7b7cddc8d5e6f0268bbc4da69ce1a70",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Сборка 2-в-1 v1.0",
-        "filename": "TheMagusCircle-Full-RU-v1.0.zip",
-        "sha256": "cda2614f679d8e7c5face2894951c067f18be9bfed7e997e1c7a6340036324aa",
-        "malicious": 2,
-        "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/cda2614f679d8e7c5face2894951c067f18be9bfed7e997e1c7a6340036324aa",
-        "scanned_at": "2026-11-29T04:53:21+00:00"
-      },
-      {
-        "label": "Мод-меню v1.0",
-        "filename": "TheMagusCircle-Trainer-RU-v1.0.zip",
-        "sha256": "3e51d9ebeff74da2ff4c3951e719b25e753df9906430387bd29909cd04041388",
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "TheMagusCircle-ModMenu-RU-v1.1.zip",
+        "sha256": "a6baa17e95bb56ad2125e3bf0d4eb7004180c01ebd9f55f1f9826c6756d23082",
         "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/3e51d9ebeff74da2ff4c3951e719b25e753df9906430387bd29909cd04041388",
-        "scanned_at": "2026-11-29T04:54:44+00:00"
+        "url": "https://www.virustotal.com/gui/file/a6baa17e95bb56ad2125e3bf0d4eb7004180c01ebd9f55f1f9826c6756d23082",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       }
     ],
     "waived_gaps": [
@@ -1190,7 +1182,7 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "26903133",
     "platforms": {
       "windows": true,
@@ -1247,14 +1239,15 @@
     "cover_color": "#232933",
     "vt_reports": [
       {
-        "label": "Мод-меню .zip",
-        "filename": "PCStoreTogether-Trainer-RU-v1.0.zip",
-        "sha256": "f53907d1a8c59c8c2e41066153a427595b11f3203a9ba6769feaf2670ee3c50c",
-        "malicious": 1,
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "PCStoreTogether-ModMenu-RU-v1.1.zip",
+        "sha256": "1f7abd33ad4c53d1c67ec99e5797375888d5e5a3ed5731d7be676566b923b2d1",
+        "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/f53907d1a8c59c8c2e41066153a427595b11f3203a9ba6769feaf2670ee3c50c",
-        "scanned_at": "2026-11-28T16:25:23+00:00"
+        "url": "https://www.virustotal.com/gui/file/1f7abd33ad4c53d1c67ec99e5797375888d5e5a3ed5731d7be676566b923b2d1",
+        "scanned_at": "2026-12-03T12:49:11+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -1267,7 +1260,7 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.6",
+    "version": "1.7",
     "steam_build": "1.0.13 (27037923)",
     "platforms": {
       "windows": true,
@@ -1332,25 +1325,14 @@
     "cover_color": "#1e1f23",
     "vt_reports": [
       {
-        "label": "Мод-меню SX-19 v1.6 (.zip)",
-        "filename": "NoAsteroids-Trainer-RU-v1.6.zip",
-        "sha256": "08d809d518ebec46c26a65f629d92461cd542e43aac6052da9391415dd847785",
-        "malicious": 7,
-        "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/08d809d518ebec46c26a65f629d92461cd542e43aac6052da9391415dd847785",
-        "scanned_at": "2026-12-02T04:54:36+00:00",
-        "severity": "warning"
-      },
-      {
-        "label": "Чит-мод SX-19 v1.6 (0 .exe, .zip)",
-        "filename": "NoAsteroids-CheatMod-RU-v1.6.zip",
-        "sha256": "86f23683670028227674a4a2d7c96f9c007e6905b791ed8884e3984cf6d14947",
+        "label": "Мод-меню v1.7 (0 .exe, .zip)",
+        "filename": "NoAsteroids-ModMenu-RU-v1.7.zip",
+        "sha256": "721bf7ce1b5c516b89f912b5f4b1d7d9e730862ddda7a43f3ae687a5acdd2ac4",
         "malicious": 0,
         "suspicious": 0,
         "total": 64,
-        "url": "https://www.virustotal.com/gui/file/86f23683670028227674a4a2d7c96f9c007e6905b791ed8884e3984cf6d14947",
-        "scanned_at": "2026-12-02T04:57:41+00:00",
+        "url": "https://www.virustotal.com/gui/file/721bf7ce1b5c516b89f912b5f4b1d7d9e730862ddda7a43f3ae687a5acdd2ac4",
+        "scanned_at": "2026-12-03T12:33:05+00:00",
         "severity": "ok"
       },
       {
@@ -1386,7 +1368,7 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "1.0.0 (9) (26926096)",
     "platforms": {
       "windows": true,
@@ -1449,24 +1431,15 @@
     "cover_cdn_url": "https://images.boosty.to/image/ee7b5a86-1bdf-4bb5-9174-b807df5235e5",
     "vt_reports": [
       {
-        "label": "Мод-меню .zip",
-        "filename": "Slotbound-Trainer-RU-v1.0.zip",
-        "sha256": "aaf2d1a1f83756645556d0ae0a8738d1f3fd4173392cbd49662ed0ce6c5e5fd9",
-        "malicious": 1,
-        "suspicious": 0,
-        "total": 62,
-        "url": "https://www.virustotal.com/gui/file/aaf2d1a1f83756645556d0ae0a8738d1f3fd4173392cbd49662ed0ce6c5e5fd9",
-        "scanned_at": "2026-11-28T16:33:40+00:00"
-      },
-      {
-        "label": "Чит-мод .zip",
-        "filename": "Slotbound-CheatMod-RU-v1.0.zip",
-        "sha256": "09501a37332210d143a849be03d3a250c77f38c570e9122ce34e14392f0b4657",
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "Slotbound-ModMenu-RU-v1.1.zip",
+        "sha256": "f422a6420dbfbe6c8fda9173cf8cb08b2419e257555b1fa37f84979c37192768",
         "malicious": 0,
         "suspicious": 0,
-        "total": 72,
-        "url": "https://www.virustotal.com/gui/file/09501a37332210d143a849be03d3a250c77f38c570e9122ce34e14392f0b4657",
-        "scanned_at": "2026-12-01T12:53:48+00:00"
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/f422a6420dbfbe6c8fda9173cf8cb08b2419e257555b1fa37f84979c37192768",
+        "scanned_at": "2026-12-03T12:45:00+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -1479,7 +1452,7 @@
     "has_translation": true,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "26897379",
     "platforms": {
       "windows": true,
@@ -1545,25 +1518,26 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор .zip",
-        "filename": "Rekindled-RU-v1.0.zip",
-        "sha256": "d4431115596fc941b29fed119f042e4526b005bb1a3d9cb38647860d72389667",
-        "malicious": 2,
+        "label": "Русификатор v1.1 (0 .exe, .zip)",
+        "filename": "Rekindled-RU-v1.1.zip",
+        "sha256": "8387032e51137a92bf1f87a1d31af0cad6ad01f6ffc5c84d8148b0ce9a83fb26",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/d4431115596fc941b29fed119f042e4526b005bb1a3d9cb38647860d72389667",
-        "scanned_at": "2026-11-28T06:41:16+00:00"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/8387032e51137a92bf1f87a1d31af0cad6ad01f6ffc5c84d8148b0ce9a83fb26",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Сборка 2-в-1 .zip",
-        "filename": "Rekindled-Full-RU-v1.0.zip",
-        "sha256": "338dc68885dd9513d6a3a97a65cdfc925fdde9ec8373d33764800d04123e56b3",
-        "malicious": 1,
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "Rekindled-ModMenu-RU-v1.1.zip",
+        "sha256": "e73f0b0225020d6552d80f6d41d9e71e27df9c7bfb5ee3497e6ec277d923c8f0",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/338dc68885dd9513d6a3a97a65cdfc925fdde9ec8373d33764800d04123e56b3",
-        "scanned_at": "2026-11-29T02:14:02+00:00",
-        "severity": "warning"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/e73f0b0225020d6552d80f6d41d9e71e27df9c7bfb5ee3497e6ec277d923c8f0",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       }
     ],
     "waived_gaps": [
@@ -1579,7 +1553,7 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "5173 (26976401)",
     "platforms": {
       "windows": true,
@@ -1638,14 +1612,15 @@
     "cover_color": "#372921",
     "vt_reports": [
       {
-        "label": "Мод-меню .zip",
-        "filename": "Reshine-Trainer-RU-v1.0.zip",
-        "sha256": "9cd5b02f769b3fc3d101ab83d25c5e4fed1b9cc63299c150db779b36d7d41f71",
-        "malicious": 3,
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "Reshine-ModMenu-RU-v1.1.zip",
+        "sha256": "1b53bbd5177757c83a2cc22d516d96f48650083be810c0f669e96b3bc4c270ed",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/9cd5b02f769b3fc3d101ab83d25c5e4fed1b9cc63299c150db779b36d7d41f71",
-        "scanned_at": "2026-11-28T16:41:56+00:00"
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/1b53bbd5177757c83a2cc22d516d96f48650083be810c0f669e96b3bc4c270ed",
+        "scanned_at": "2026-12-03T12:51:18+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -1658,7 +1633,7 @@
     "has_translation": true,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "26966361",
     "platforms": {
       "windows": true,
@@ -1724,45 +1699,26 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор .zip",
-        "filename": "HARMA-RU-v1.0.zip",
-        "sha256": "38d1fc7ec0a1d3d2048d94db70db8cb79bbf840e636e20990b8eeb3689af8dd8",
-        "malicious": 3,
-        "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/38d1fc7ec0a1d3d2048d94db70db8cb79bbf840e636e20990b8eeb3689af8dd8",
-        "scanned_at": "2026-11-28T06:42:16+00:00"
-      },
-      {
-        "label": "Сборка 2-в-1 .zip",
-        "filename": "HARMA-Full-RU-v1.0.zip",
-        "sha256": "8891ce814073832239134ecbec8267d542350df26093e63430b116e279034264",
-        "malicious": 2,
-        "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/8891ce814073832239134ecbec8267d542350df26093e63430b116e279034264",
-        "scanned_at": "2026-11-29T02:20:36+00:00",
-        "severity": "warning"
-      },
-      {
-        "label": "Мод-меню .zip",
-        "filename": "HARMA-Trainer-RU-v1.0.zip",
-        "sha256": "bac43ce0f27b9826ba863fda49a668528ffb1ea3bf88dd3812a00907a7d6c5c7",
-        "malicious": 1,
-        "suspicious": 0,
-        "total": 72,
-        "url": "https://www.virustotal.com/gui/file/bac43ce0f27b9826ba863fda49a668528ffb1ea3bf88dd3812a00907a7d6c5c7",
-        "scanned_at": "2026-12-01T14:10:48+00:00"
-      },
-      {
-        "label": "Чит-мод .zip",
-        "filename": "HARMA-CheatMod-RU-v1.0.zip",
-        "sha256": "61ba4638a6f54e6f442b0dd1e0de5abbf77b1524c3e2985e9e2fede1ffd53ae2",
+        "label": "Русификатор v1.1 (0 .exe, .zip)",
+        "filename": "HARMA-RU-v1.1.zip",
+        "sha256": "5cb0025403bb0fb1254abf47adf69a01a6c7c941da965e8cc986d14582983233",
         "malicious": 0,
         "suspicious": 0,
-        "total": 72,
-        "url": "https://www.virustotal.com/gui/file/61ba4638a6f54e6f442b0dd1e0de5abbf77b1524c3e2985e9e2fede1ffd53ae2",
-        "scanned_at": "2026-12-01T14:10:48+00:00"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/5cb0025403bb0fb1254abf47adf69a01a6c7c941da965e8cc986d14582983233",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "HARMA-ModMenu-RU-v1.1.zip",
+        "sha256": "3a02857d7d2f87070737f2daaa30ac3f62ee573e0bb5c0be4ea677ff19ad5bc6",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/3a02857d7d2f87070737f2daaa30ac3f62ee573e0bb5c0be4ea677ff19ad5bc6",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -1776,7 +1732,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "0.6.0 (26751478)",
     "platforms": {
       "windows": true,
@@ -1836,24 +1792,15 @@
     "cover_color": "#41423d",
     "vt_reports": [
       {
-        "label": "Мод-меню .zip",
-        "filename": "Sandustry-Trainer-RU-v1.0.zip",
-        "sha256": "f330b4ef646b368573dfdf1ed918e4e45ac1012ea805ea8b7ebcab4d4d9660b0",
-        "malicious": 2,
-        "suspicious": 0,
-        "total": 72,
-        "url": "https://www.virustotal.com/gui/file/f330b4ef646b368573dfdf1ed918e4e45ac1012ea805ea8b7ebcab4d4d9660b0",
-        "scanned_at": "2026-12-01T14:10:48+00:00"
-      },
-      {
-        "label": "Чит-мод .zip",
-        "filename": "Sandustry-CheatMod-RU-v1.0.zip",
-        "sha256": "a6594c16c5b7b2838185a4943702ca0aae703ebaa86057f386a73242014c7755",
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "Sandustry-ModMenu-RU-v1.1.zip",
+        "sha256": "3887fbfd5236501bd13198c9c25964cff0b74d0172efcf2c7a8935d6c5867046",
         "malicious": 0,
         "suspicious": 0,
-        "total": 72,
-        "url": "https://www.virustotal.com/gui/file/a6594c16c5b7b2838185a4943702ca0aae703ebaa86057f386a73242014c7755",
-        "scanned_at": "2026-12-01T14:10:48+00:00"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/3887fbfd5236501bd13198c9c25964cff0b74d0172efcf2c7a8935d6c5867046",
+        "scanned_at": "2026-12-03T12:45:58+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -1867,7 +1814,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "EA V18.6 (26825799)",
     "platforms": {
       "windows": true,
@@ -1928,14 +1875,15 @@
     "cover_color": "#52402b",
     "vt_reports": [
       {
-        "label": "Мод-меню .zip",
-        "filename": "FindTheNeedle-Trainer-RU-v1.0.zip",
-        "sha256": "2748508c8c734817b2c3373024729f4d0ba0a3a5f56154144a65301ee8bbaf70",
-        "malicious": 1,
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "FindTheNeedle-ModMenu-RU-v1.1.zip",
+        "sha256": "e01cda416c0c715c053a312423b574f7227e6fc7a00cbd72e694a0be4f85ef14",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/2748508c8c734817b2c3373024729f4d0ba0a3a5f56154144a65301ee8bbaf70",
-        "scanned_at": "2026-11-28T16:50:58+00:00"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/e01cda416c0c715c053a312423b574f7227e6fc7a00cbd72e694a0be4f85ef14",
+        "scanned_at": "2026-12-03T12:48:06+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -1949,7 +1897,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "2026-10-31 (26762380)",
     "platforms": {
       "windows": true,
@@ -2009,14 +1957,15 @@
     "cover_color": "#58432b",
     "vt_reports": [
       {
-        "label": "Мод-меню .zip",
-        "filename": "CanEmAll-Trainer-RU-v1.0.zip",
-        "sha256": "1102d39711bf5717d1010ae712783d6b6cb34e884a67b16ef16f6df0fe30fbda",
-        "malicious": 3,
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "CanEmAll-ModMenu-RU-v1.1.zip",
+        "sha256": "5529f5a23d3295cdcd1c7e402657db310cdc799d684a9d0d778ff9064c388ed1",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/1102d39711bf5717d1010ae712783d6b6cb34e884a67b16ef16f6df0fe30fbda",
-        "scanned_at": "2026-11-28T16:54:06+00:00"
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/5529f5a23d3295cdcd1c7e402657db310cdc799d684a9d0d778ff9064c388ed1",
+        "scanned_at": "2026-12-03T12:51:50+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -2030,7 +1979,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "1.0.8491 (26979838)",
     "platforms": {
       "windows": true,
@@ -2091,14 +2040,15 @@
     "cover_color": "#302d2c",
     "vt_reports": [
       {
-        "label": "Мод-меню .zip",
-        "filename": "NeverSortByColor-Trainer-RU-v1.0.zip",
-        "sha256": "5e3a53d80da0bc9d0e0b72c2248c7ab49817f8c2c19d2a3faee7f33be76b7b0a",
-        "malicious": 3,
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "NeverSortByColor-ModMenu-RU-v1.1.zip",
+        "sha256": "57e15e7f85f0ee822d2deeb67c67c9f15afb7f200bc6fe4101d3d18a5f392ec4",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/5e3a53d80da0bc9d0e0b72c2248c7ab49817f8c2c19d2a3faee7f33be76b7b0a",
-        "scanned_at": "2026-11-28T16:57:27+00:00"
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/57e15e7f85f0ee822d2deeb67c67c9f15afb7f200bc6fe4101d3d18a5f392ec4",
+        "scanned_at": "2026-12-03T12:49:42+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -2112,7 +2062,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.8",
+    "version": "1.9",
     "steam_build": "1.0.8 (27021442)",
     "platforms": {
       "windows": true,
@@ -2179,24 +2129,26 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.8",
-        "filename": "AmINima-RU-v1.8.zip",
-        "sha256": "af2c27d93ccf58584b3db85dcf763c74ce543571f1f923f3a77367e9f35a9b3f",
-        "malicious": 5,
+        "label": "Русификатор v1.9 (0 .exe, .zip)",
+        "filename": "AmINima-RU-v1.9.zip",
+        "sha256": "b96790e4936cf902feabd1ad092a0df85eec7ed059ba5516ea4c3ea3edff62f2",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/af2c27d93ccf58584b3db85dcf763c74ce543571f1f923f3a77367e9f35a9b3f",
-        "scanned_at": "2026-12-01T22:28:10+00:00"
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/b96790e4936cf902feabd1ad092a0df85eec7ed059ba5516ea4c3ea3edff62f2",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Мод-меню v1.1",
-        "filename": "AmINima-Trainer-RU-v1.1.zip",
-        "sha256": "b996515ea86072d0156afef7307f84d652caa6b3da5df09f3806eb6213eb83fa",
-        "malicious": 1,
+        "label": "Мод-меню v1.2 (0 .exe, .zip)",
+        "filename": "AmINima-ModMenu-RU-v1.2.zip",
+        "sha256": "3e96a68521e8eddae2bf7805dea3b89a83eb5a9b094a9a5e73f1b65399f25c24",
+        "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/b996515ea86072d0156afef7307f84d652caa6b3da5df09f3806eb6213eb83fa",
-        "scanned_at": "2026-11-30T16:44:13+00:00"
+        "url": "https://www.virustotal.com/gui/file/3e96a68521e8eddae2bf7805dea3b89a83eb5a9b094a9a5e73f1b65399f25c24",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       },
       {
         "label": "Таблица .CT v1.1",
@@ -2207,16 +2159,6 @@
         "total": 64,
         "url": "https://www.virustotal.com/gui/file/19cbe9f1fe8dd3ab06326bd7db760f4368df3256be9cdda21bcae899f7338ed8",
         "scanned_at": "2026-11-30T07:58:17+00:00"
-      },
-      {
-        "label": "Чит-мод v1.1",
-        "filename": "AmINima-CheatMod-RU-v1.1.zip",
-        "sha256": "0778775111f5e25739f14e062300c00abe63459ec39a66cc85b99e2789999b81",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 72,
-        "url": "https://www.virustotal.com/gui/file/0778775111f5e25739f14e062300c00abe63459ec39a66cc85b99e2789999b81",
-        "scanned_at": "2026-12-01T14:10:48+00:00"
       }
     ]
   },
@@ -2230,7 +2172,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "1.0.18 (26970256)",
     "platforms": {
       "windows": true,
@@ -2291,14 +2233,15 @@
     ],
     "vt_reports": [
       {
-        "label": "Мод-меню .zip",
-        "filename": "Dungeonbound-Trainer-RU-v1.0.zip",
-        "sha256": "a9b5e7d35359202b387bd10487d9ae64e20252424157b3c591a7e563eaf15e5a",
-        "malicious": 1,
+        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "filename": "Dungeonbound-ModMenu-RU-v1.1.zip",
+        "sha256": "d23c0807adc9783ea2875f581efc78dc9d75dbea5cb67f76d0af6f39bbcd2c27",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/a9b5e7d35359202b387bd10487d9ae64e20252424157b3c591a7e563eaf15e5a",
-        "scanned_at": "2026-11-28T15:38:53+00:00"
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/d23c0807adc9783ea2875f581efc78dc9d75dbea5cb67f76d0af6f39bbcd2c27",
+        "scanned_at": "2026-12-03T12:48:38+00:00",
+        "severity": "ok"
       }
     ]
   },
@@ -2368,7 +2311,7 @@
       {
         "id": "1895010",
         "kind": "cheat_mod",
-        "url": "https://www.playground.ru/gta_6/cheat/grand_theft_auto_6_chaos_mod_lite_na_russkom_14_effektov_avto_haos_victory_kelvaroq_v1_0-1895010"
+        "url": "https://www.playground.ru/gta_6/cheat/grand_theft_auto_6_chaos_mod_33_effekta_golosovanie_chata_twitch_1_4_veb_pult_obs_i_avto_haos_victory_kelvaroq-1895010"
       },
       {
         "id": "1894845",
@@ -2429,37 +2372,15 @@
     ],
     "vt_reports": [
       {
-        "label": "Chaos Mod Pro v1.3 (.zip)",
-        "filename": "GTA6-ChaosMod-Pro-RU-v1.3.zip",
-        "sha256": "85a9b2b66310bfefd73eb2d6c7e27fc012e599545e36d64a288ee0afd8838a6a",
-        "malicious": 5,
-        "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/85a9b2b66310bfefd73eb2d6c7e27fc012e599545e36d64a288ee0afd8838a6a",
-        "scanned_at": "2026-12-02T05:20:57+00:00",
-        "severity": "warning"
-      },
-      {
-        "label": "Chaos Mod v1.3 (компактный, .zip)",
-        "filename": "GTA6-ChaosMod-Lite-RU-v1.3.zip",
-        "sha256": "230a7cb8db43efae0b6b3e90bde9dd0a04837042b5191ee16b83ce82fb6968dd",
-        "malicious": 6,
+        "label": "Chaos Mod v1.3 (0 .exe, .zip)",
+        "filename": "GTA6-ChaosMod-RU-v1.3.zip",
+        "sha256": "855b3942d404ff8a98aaab0274cdf13f4ec677744078f59bd83d42a69f5d1974",
+        "malicious": 4,
         "suspicious": 0,
         "total": 66,
-        "url": "https://www.virustotal.com/gui/file/230a7cb8db43efae0b6b3e90bde9dd0a04837042b5191ee16b83ce82fb6968dd",
-        "scanned_at": "2026-12-02T05:24:10+00:00",
-        "severity": "warning"
-      },
-      {
-        "label": "Мод-меню GTA VI v1.3 (.zip)",
-        "filename": "GTA6-ModMenu-RU-v1.3.zip",
-        "sha256": "168c9c7e856bb2870175c818d7711c5325ffb3a458861f4e42321702e006b2b2",
-        "malicious": 6,
-        "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/168c9c7e856bb2870175c818d7711c5325ffb3a458861f4e42321702e006b2b2",
-        "scanned_at": "2026-12-02T05:19:38+00:00",
-        "severity": "warning"
+        "url": "https://www.virustotal.com/gui/file/855b3942d404ff8a98aaab0274cdf13f4ec677744078f59bd83d42a69f5d1974",
+        "scanned_at": "2026-12-02T22:36:49+00:00",
+        "severity": "low"
       },
       {
         "label": "Лаунчер VIctory v1.3 (.zip)",
@@ -2538,7 +2459,7 @@
       {
         "id": "1895385",
         "kind": "cheat_mod",
-        "url": "https://www.playground.ru/9_kings/cheat/9_kings_stol_korolya_lite_zoloto_bessmertie_zamka_besplatnye_rerolly_torgovets_i_skorost_boya-1895385"
+        "url": "https://www.playground.ru/9_kings/cheat/9_kings_stol_korolya_arhitektor_5x5_konstruktor_ruki_140_kart_145_ukazov_i_mnozhiteli_armii-1895385"
       },
       {
         "id": "1894961",
@@ -2683,7 +2604,7 @@
       {
         "id": "1895355",
         "kind": "cheat_mod",
-        "url": "https://www.playground.ru/transport_fever_3/cheat/transport_fever_3_pult_dispetchera_lite_i_vse_epohi_1850_2050_kazna_zamorozka_trat_skorost_x8_i_osveschenie-1895355"
+        "url": "https://www.playground.ru/transport_fever_3/cheat/transport_fever_3_pult_dispetchera_i_vse_epohi_1850_2050_kazna_1_mlrd_flot_x5_konstruktor_karty_i_mashina_vremeni-1895355"
       },
       {
         "id": "1895216",
@@ -2715,25 +2636,14 @@
     ],
     "vt_reports": [
       {
-        "label": "Пульт диспетчера v1.1 (.zip)",
-        "filename": "TransportFever3-Trainer-RU-v1.1.zip",
-        "sha256": "3f9966184572e4fc3018abd3d9b03436d15b83c037d2c55372d266b2d0594707",
+        "label": "Пульт диспетчера v1.1 (0 .exe, .zip)",
+        "filename": "TransportFever3-Dispatcher-Nexus-v1.1.zip",
+        "sha256": "b31b1403f264d21de8cb1c3c996d15bc0a64eb02b3fe4f289d2781ecd863467b",
         "malicious": 0,
         "suspicious": 0,
-        "total": 65,
-        "url": "https://www.virustotal.com/gui/file/3f9966184572e4fc3018abd3d9b03436d15b83c037d2c55372d266b2d0594707",
-        "scanned_at": "2026-12-02T05:09:31+00:00",
-        "severity": "ok"
-      },
-      {
-        "label": "Пульт диспетчера v1.1 (компактный, .zip)",
-        "filename": "TransportFever3-Lite-RU-v1.1.zip",
-        "sha256": "68f52f6bdf0d39fd55ce006e88a64d54db95482775bc23fd7087b879ce365fd2",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 65,
-        "url": "https://www.virustotal.com/gui/file/68f52f6bdf0d39fd55ce006e88a64d54db95482775bc23fd7087b879ce365fd2",
-        "scanned_at": "2026-12-02T05:10:41+00:00",
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/b31b1403f264d21de8cb1c3c996d15bc0a64eb02b3fe4f289d2781ecd863467b",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
         "severity": "ok"
       },
       {
@@ -2760,7 +2670,7 @@
     "has_translation": true,
     "has_mod_menu": false,
     "has_ct": false,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "v1.0 (Steam / GOG)",
     "platforms": {
       "windows": true,
@@ -2798,14 +2708,15 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.0",
-        "filename": "RageInPeace-RU-v1.0.zip",
-        "sha256": "5a8bd46bd28b01934a171cba26c7a2b00e0e7d7ae1d8eb9ab37a0d1165a77e81",
-        "malicious": 2,
+        "label": "Русификатор v1.1 (0 .exe, .zip)",
+        "filename": "RageInPeace-RU-v1.1.zip",
+        "sha256": "33aa28e66dd8137db8d25b1fd9d8c3bf6ca33223cf5f3d69b1610a641bff7745",
+        "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/5a8bd46bd28b01934a171cba26c7a2b00e0e7d7ae1d8eb9ab37a0d1165a77e81",
-        "scanned_at": "2026-12-01T04:53:30+00:00"
+        "url": "https://www.virustotal.com/gui/file/33aa28e66dd8137db8d25b1fd9d8c3bf6ca33223cf5f3d69b1610a641bff7745",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       }
     ],
     "steam_discussion_url": "https://steamcommunity.com/app/658690/discussions/0/562549124100069359/",
@@ -2822,7 +2733,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.1",
+    "version": "1.2",
     "steam_build": "60192660478431275",
     "platforms": {
       "windows": true,
@@ -2846,14 +2757,14 @@
       "Battlefield & Collection: No Cooldown (Alt+7), Exterminatus, Bad Moon, +100,000 gold, 51 heroes, 16 arenas, 170 Citadel paints + .CT & starter save"
     ],
     "install_steps": [
-      "Мод-меню (Windows): закройте игру, распакуйте WarhammerSurvivors-Cogitator-Full-RU-v1.1.zip целиком и запустите Setup.exe (или install-manual.bat). Меню по F1 или L3 + R3.",
-      "Steam Deck / Linux (Proton): выполните sh install-steamdeck.sh и добавьте в параметры запуска Steam: WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
-      "Таблица .CT и сейв: откройте WarhammerSurvivors_RU_v1.1.CT в Cheat Engine 7.5+ (WarhammerSurvivors.exe); стартовый SaveData копируется в папку сохранений Steam или GOG."
+      "Мод-меню (Windows, 0 .exe): закройте игру, распакуйте WarhammerSurvivors-Cogitator-Nexus-v1.2.zip и скопируйте winhttp.dll рядом с WarhammerSurvivors.exe. Меню по F1 или L3 + R3.",
+      "Steam Deck / Linux: выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
+      "Таблица .CT и сохранение: для .CT откройте .CT в Cheat Engine 7.5+ (галочки по одной без Ctrl+A)."
     ],
     "install_steps_en": [
-      "Mod Menu (Windows): close the game, extract WarhammerSurvivors-Cogitator-Full-RU-v1.1.zip completely, and run Setup.exe (or install-manual.bat). Open with F1 or L3 + R3.",
-      "Steam Deck / Linux (Proton): run sh install-steamdeck.sh and set Steam launch options to: WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
-      "Cheat Engine .CT & save: open WarhammerSurvivors_RU_v1.1.CT in Cheat Engine 7.5+ (WarhammerSurvivors.exe); copy starter SaveData to your Steam or GOG saves folder."
+      "Mod Menu (Windows, 0 .exe): close the game, extract WarhammerSurvivors-Cogitator-Nexus-v1.2.zip, and copy winhttp.dll next to WarhammerSurvivors.exe. Open with F1 or L3 + R3.",
+      "Steam Deck / Linux: run sh install-steamdeck.sh and set Steam launch option WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
+      "Cheat Engine .CT & Save: open the .CT in Cheat Engine 7.5+ (toggle rows one by one without Ctrl+A)."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24",
     "github_url": "https://github.com/neoru-droid/warhammer-survivors-mod-ru",
@@ -2863,7 +2774,7 @@
       {
         "id": "1895341",
         "kind": "cheat_mod",
-        "url": "https://www.playground.ru/warhammer_survivors/file/warhammer_survivors_kogitator_oruzhejnoj_lite_graf_evolyutsij_dps_metr_i_avtopauza-1895341"
+        "url": "https://www.playground.ru/warhammer_survivors/cheat/warhammer_survivors_kogitator_oruzhejnoj_194_oruzhiya_20_kart_taro_7_rezhimov_boya_eksterminatus_i_evolyutsii-1895341"
       },
       {
         "id": "1895343",
@@ -2899,26 +2810,15 @@
     ],
     "vt_reports": [
       {
-        "label": "Когитатор v1.1 (.zip)",
-        "filename": "WarhammerSurvivors-Cogitator-Full-RU-v1.1.zip",
-        "sha256": "13f8945aebf08577dbe75c0deef758cdf8e1c38cee1dbf7fc6be1b588750848b",
-        "malicious": 8,
-        "suspicious": 0,
-        "total": 65,
-        "url": "https://www.virustotal.com/gui/file/13f8945aebf08577dbe75c0deef758cdf8e1c38cee1dbf7fc6be1b588750848b",
-        "scanned_at": "2026-12-02T05:35:46+00:00",
-        "severity": "warning"
-      },
-      {
-        "label": "Когитатор v1.1 (0 .exe, .zip)",
-        "filename": "WarhammerSurvivors-Helper-Lite-RU-v1.1.zip",
-        "sha256": "7fbeeba9c78ff3487ed922bd7d3762445e9afa59bc63a4332722501217410929",
-        "malicious": 2,
+        "label": "Когитатор v1.2 (0 .exe, .zip)",
+        "filename": "WarhammerSurvivors-Cogitator-Nexus-v1.2.zip",
+        "sha256": "9948e16dff906873ec0b6d7d394eeefb9660eb6b1faf10f75d1e1fabf200378e",
+        "malicious": 1,
         "suspicious": 0,
         "total": 66,
-        "url": "https://www.virustotal.com/gui/file/7fbeeba9c78ff3487ed922bd7d3762445e9afa59bc63a4332722501217410929",
-        "scanned_at": "2026-12-02T05:40:39+00:00",
-        "severity": "warning"
+        "url": "https://www.virustotal.com/gui/file/9948e16dff906873ec0b6d7d394eeefb9660eb6b1faf10f75d1e1fabf200378e",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "low"
       },
       {
         "label": "Таблица Cheat Engine v1.1 (.zip)",
@@ -2999,7 +2899,7 @@
       {
         "id": "1895401",
         "kind": "cheat_mod",
-        "url": "https://www.playground.ru/warhammer_40000_dawn_of_war_4/cheat/warhammer_40_000_dawn_of_war_iv_takticheskij_kogitator_lite_kamera_3_0x_resursy_limit_armii_100_i_fotorezhim-1895401"
+        "url": "https://www.playground.ru/warhammer_40000_dawn_of_war_4/cheat/warhammer_40_000_dawn_of_war_iv_takticheskij_kogitator_pesochnitsa_balans_1x_10x_rezhissyor_boya_74_i_kamera_3_0x-1895401"
       },
       {
         "id": "1895407",
@@ -3078,7 +2978,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.1",
+    "version": "1.2",
     "steam_build": "26756522",
     "platforms": {
       "windows": true,
@@ -3102,14 +3002,14 @@
       "Cheat Engine .CT table (5 reversible Unity Mono scripts) and post-prologue Church starter save (40,000 Sulfcoins, 50 Stamps & all 6 calibers)"
     ],
     "install_steps": [
-      "Мод-меню (Windows): распакуйте Sulfur-Trainer-RU-v1.1.zip и запустите Setup.exe (или install-manual.bat). На Steam Deck / Linux: sh install-steamdeck.sh.",
-      "В игре меню открывается по F1 или L3 + R3 на геймпаде, переключение языка RU | EN в шапке окна.",
-      "Таблица .CT и сейв: откройте Sulfur_RU_v1.1.CT в Cheat Engine 7.5+ (Sulfur.exe); стартовый Sulfur_SaveSlot_1.sss копируется в %USERPROFILE%\\AppData\\LocalLow\\Perfect Random\\Sulfur\\."
+      "Мод-меню (Windows, 0 .exe): закройте SULFUR, распакуйте Sulfur-BookOfParish-Nexus-v1.2.zip и скопируйте winhttp.dll и папку BookOfParish рядом с Sulfur.exe. Меню по F1 или L3 + R3.",
+      "Steam Deck / Linux: распакуйте архив и выполните sh install-steamdeck.sh (параметры запуска Steam не требуются).",
+      "Таблица .CT и сохранение: откройте .CT в Cheat Engine 7.5+ (галочки по одной без Ctrl+A)."
     ],
     "install_steps_en": [
-      "Mod Menu (Windows): extract Sulfur-Trainer-RU-v1.1.zip and run Sulfur-Trainer-Setup.exe (or install-manual.bat). On Steam Deck / Linux, run sh install-steamdeck.sh.",
-      "Press F1 or L3 + R3 in-game to open the overlay and toggle EN | RU in the header.",
-      "Cheat Engine .CT & save: open Sulfur_RU_v1.1.CT in Cheat Engine 7.5+ (Sulfur.exe); copy starter Sulfur_SaveSlot_1.sss to %USERPROFILE%\\AppData\\LocalLow\\Perfect Random\\Sulfur\\."
+      "Mod Menu (Windows, 0 .exe): close SULFUR, extract Sulfur-BookOfParish-Nexus-v1.2.zip, and copy winhttp.dll and BookOfParish next to Sulfur.exe. Open with F1 or L3 + R3.",
+      "Steam Deck / Linux: extract the archive and run sh install-steamdeck.sh (no Steam launch options needed).",
+      "Cheat Engine .CT & Save: open the .CT in Cheat Engine 7.5+ (toggle rows one by one without Ctrl+A)."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4",
     "github_url": "https://github.com/neoru-droid/sulfur-mod-ru",
@@ -3121,7 +3021,7 @@
       {
         "id": "1895530",
         "kind": "cheat_mod",
-        "url": "https://www.playground.ru/sulfur/cheat/sulfur_kniga_prihoda_lite_na_zdorove_patrony_prochnost_monety_bekap_sejva_i_kulinariyu-1895530"
+        "url": "https://www.playground.ru/sulfur/cheat/sulfur_kniga_prihoda_strahovka_luta_kulinariya_1_781_masterskaya_masel_katalog_i_14_biomov-1895530"
       },
       {
         "id": "1895533",
@@ -3157,25 +3057,14 @@
     ],
     "vt_reports": [
       {
-        "label": "Книга Прихода v1.1 (.zip)",
-        "filename": "Sulfur-Trainer-RU-v1.1.zip",
-        "sha256": "d68ccb84ad2cfe05a4a71219de7e1839e11f01526d70a34f757d2ec911d7a467",
-        "malicious": 7,
-        "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/d68ccb84ad2cfe05a4a71219de7e1839e11f01526d70a34f757d2ec911d7a467",
-        "scanned_at": "2026-12-02T05:27:29+00:00",
-        "severity": "warning"
-      },
-      {
-        "label": "Книга Прихода v1.1 (0 .exe, .zip)",
-        "filename": "Sulfur-Lite-CheatMod-RU-v1.1.zip",
-        "sha256": "36855a7e700975d8735191f99211c7d15affa8454afa957211404be091e6c4fd",
+        "label": "Книга Прихода v1.2 (0 .exe, .zip)",
+        "filename": "Sulfur-BookOfParish-Nexus-v1.2.zip",
+        "sha256": "5044b2c5c7a12a0403f6cdd2cd911eb504ff26c6b8dd547b9138e222bbf7869a",
         "malicious": 0,
         "suspicious": 0,
         "total": 66,
-        "url": "https://www.virustotal.com/gui/file/36855a7e700975d8735191f99211c7d15affa8454afa957211404be091e6c4fd",
-        "scanned_at": "2026-12-02T05:28:30+00:00",
+        "url": "https://www.virustotal.com/gui/file/5044b2c5c7a12a0403f6cdd2cd911eb504ff26c6b8dd547b9138e222bbf7869a",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
         "severity": "ok"
       },
       {
@@ -3254,7 +3143,7 @@
       {
         "id": "1895578",
         "kind": "cheat_mod",
-        "url": "https://www.playground.ru/grimkeep/cheat/grimkeep_chasha_kostej_lite_mod_menyu_na_russkom_bessmertie_zoloto_perebrosy_vrag_1_hp_i_bekap_sejva-1895578"
+        "url": "https://www.playground.ru/grimkeep/cheat/grimkeep_chasha_kostej_stol_kostej_1_6_kalkulyator_kombo_grimuar_296_i_rezhissyor_boya-1895578"
       },
       {
         "id": "1895581",
@@ -3348,7 +3237,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.0",
+    "version": "1.1",
     "steam_build": "27062545",
     "platforms": {
       "windows": true,
@@ -3372,14 +3261,14 @@
       "Cheat Engine .CT table (5 reversible Unity Mono scripts) and Day-1 starter save (50,000 credits, top Fishing King gear & all 3 seas)"
     ],
     "install_steps": [
-      "Мод-меню (Windows): закройте Orion Blue, распакуйте OrionBlue-Trainer-RU-v1.0.zip целиком и запустите OrionBlue-Trainer-Setup.exe (или install-manual.bat).",
-      "Steam Deck / Linux: выполните sh install-steamdeck.sh. Меню в игре открывается по F1 или L3 + R3, язык RU | EN в шапке.",
-      "Таблица .CT и сейв: откройте OrionBlue_RU_v1.0.CT в Cheat Engine 7.5+ (OrionBlue.exe); стартовый saveData_0.json копируется в %USERPROFILE%\\AppData\\LocalLow\\Exlix\\OrionBlue\\."
+      "Мод-меню (Windows, 0 .exe): закройте Orion Blue, распакуйте OrionBlue-CaptainsLog-Nexus-v1.1.zip и скопируйте winhttp.dll и папку CaptainsLog рядом с OrionBlue.exe. Меню по F1 или L3 + R3.",
+      "Steam Deck / Linux: распакуйте архив и выполните sh install-steamdeck.sh (параметры запуска Steam не требуются).",
+      "Таблица .CT и сохранение: откройте .CT в Cheat Engine 7.5+ (галочки по одной без Ctrl+A)."
     ],
     "install_steps_en": [
-      "Mod Menu (Windows): close Orion Blue, extract OrionBlue-Trainer-RU-v1.0.zip completely, and run OrionBlue-Trainer-Setup.exe (or install-manual.bat).",
-      "Steam Deck / Linux: run sh install-steamdeck.sh. Press F1 or L3 + R3 in-game and switch EN | RU in the header.",
-      "Cheat Engine .CT & save: open OrionBlue_RU_v1.0.CT in Cheat Engine 7.5+ (OrionBlue.exe); copy starter saveData_0.json to %USERPROFILE%\\AppData\\LocalLow\\Exlix\\OrionBlue\\."
+      "Mod Menu (Windows, 0 .exe): close Orion Blue, extract OrionBlue-CaptainsLog-Nexus-v1.1.zip, and copy winhttp.dll and CaptainsLog next to OrionBlue.exe. Open with F1 or L3 + R3.",
+      "Steam Deck / Linux: extract the archive and run sh install-steamdeck.sh (no Steam launch options needed).",
+      "Cheat Engine .CT & Save: open the .CT in Cheat Engine 7.5+ (toggle rows one by one without Ctrl+A)."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/ad442812-8987-4198-af5e-2f5c529e1e7c",
     "github_url": "https://github.com/neoru-droid/orion-blue-mod-ru",
@@ -3390,7 +3279,7 @@
       {
         "id": "1895641",
         "kind": "cheat_mod",
-        "url": "https://www.playground.ru/orion_blue/cheat/orion_blue_bortovoj_zhurnal_oriona_lite_mod_menyu_ru_en_rybalka_bez_obryva_podarki_14_zhitelej_i_bekap_sejva_v1_0-1895641"
+        "url": "https://www.playground.ru/orion_blue/cheat/orion_blue_bortovoj_zhurnal_oriona_rybalka_katalog_847_predmetov_i_30_ryb_podarki_14_zhitelej_i_flot-1895641"
       },
       {
         "id": "1895644",
@@ -3427,25 +3316,15 @@
     ],
     "vt_reports": [
       {
-        "label": "Бортовой журнал v1.0 (.zip)",
-        "filename": "OrionBlue-Trainer-RU-v1.0.zip",
-        "sha256": "d743251749aacbd87d215446cc77ed4c4dde0f126a33300de5ab6c76faec269c",
-        "malicious": 7,
-        "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/d743251749aacbd87d215446cc77ed4c4dde0f126a33300de5ab6c76faec269c",
-        "scanned_at": "2026-12-02T08:56:42+00:00",
-        "severity": "warning"
-      },
-      {
-        "label": "Бортовой журнал v1.0 (0 .exe, .zip)",
-        "filename": "OrionBlue-Lite-RU-v1.0.zip",
-        "sha256": "eb60c4bb420ef30d71d5489dd298c513c4b11ac53c236621e2357b6d2d06650f",
+        "label": "Бортовой журнал v1.1 (0 .exe, .zip)",
+        "filename": "OrionBlue-CaptainsLog-Nexus-v1.1.zip",
+        "sha256": "2fe797105b47330de2ec483c37012bb04aee4db5fd1cab3668ad2ece4dc9e2ed",
         "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/eb60c4bb420ef30d71d5489dd298c513c4b11ac53c236621e2357b6d2d06650f",
-        "scanned_at": "2026-12-02T08:58:26+00:00"
+        "url": "https://www.virustotal.com/gui/file/2fe797105b47330de2ec483c37012bb04aee4db5fd1cab3668ad2ece4dc9e2ed",
+        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "severity": "ok"
       },
       {
         "label": "Таблица Cheat Engine v1.0 (.zip)",
