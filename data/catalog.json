@@ -2428,7 +2428,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.2",
+    "version": "1.3",
     "steam_build": "26957174",
     "platforms": {
       "windows": true,
@@ -2439,17 +2439,17 @@
       "en",
       "ru"
     ],
-    "summary": "«Стол Короля» v1.2 (RU | EN, 0 .exe): Архитектор 5x5 (Swap Tile), Конструктор руки с пресетами, урон/ОЗ армии 1x-10x, 145 указов, .CT и сейв.",
-    "summary_en": "King's Table v1.2 (EN | RU, zero .exe): 5x5 Architect (Swap Tile), Hand Deck Builder with presets, 1x-10x army dmg/HP, 145 decrees, .CT & save.",
+    "summary": "«Стол Короля» v1.3 (RU | EN, 0 .exe): Архитектор 5x5, Конструктор руки, рероллы 0 золота, урон/ОЗ 1x-10x, 145 указов, .CT и сейв.",
+    "summary_en": "King's Table v1.3 (EN | RU, zero .exe): 5x5 Architect, Hand Deck Builder, 0-gold rerolls, 1x-10x army dmg/HP, 145 decrees, .CT & save.",
     "features": [
       "Архитектор 5x5 (RU | EN): открытие 25 клеток, обмен клеток Swap Tile, прямая установка карт на доску, +1/-1 уровень, +5/-5 бойцов и очистка",
       "Конструктор руки: полоса текущих карт с удалением [x], 3 сохраняемых пресета руки, 140 карт (11 фильтров), 145 указов, дипломатия и 10 королей",
-      "Множители урона и ОЗ армии (1x-10x), 12 печатей, Steam Deck 80%, геймпад L3+R3, откат Alt+0, таблица .CT v1.2 и стартовый сейв"
+      "Бесплатные рероллы (0 золота на всех 7 экранах), множители урона и ОЗ армии (1x-10x), 12 печатей, Steam Deck 80%, геймпад L3+R3, откат Alt+0, таблица .CT v1.3 и стартовый сейв"
     ],
     "features_en": [
       "5x5 Architect (EN | RU): unlock all 25 tiles, live Swap Tile, direct card placement onto board, +1/-1 level, +5/-5 troops & clear tile",
       "Hand Deck Builder: live hand strip with 1-click [x] remove, 3 saved hand presets, 140 cards (11 filters), 145 decrees, diplomacy & 10 kings",
-      "Army Damage & HP multipliers (1x-10x), 12 quick seals, Steam Deck 80%, L3+R3 gamepad, Alt+0 reset, .CT v1.2 & starter save"
+      "Free rerolls (0 gold across all 7 screens), Army Damage & HP multipliers (1x-10x), 12 quick seals, Steam Deck 80%, L3+R3 gamepad, Alt+0 reset, .CT v1.3 & starter save"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a",
     "github_url": "https://github.com/neoru-droid/9-kings-mod-ru",
@@ -2494,61 +2494,61 @@
     ],
     "vt_reports": [
       {
-        "label": "Стол Короля v1.2 (.zip, 0 .exe)",
-        "filename": "9Kings-ModMenu-Nexus-v1.2.zip",
-        "sha256": "278576eb4858beebdddfdc19dd6b45fd34092f99bc7914bb3d51593e9e193d92",
-        "malicious": 1,
+        "label": "Стол Короля v1.3 (.zip, 0 .exe)",
+        "filename": "9Kings-ModMenu-RU-v1.3.zip",
+        "sha256": "47a1e82c71821aa3fabef16d6e4fa8aa5fc983105f73bb261f6173761922722b",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/278576eb4858beebdddfdc19dd6b45fd34092f99bc7914bb3d51593e9e193d92",
-        "scanned_at": "2026-12-02T15:05:32+00:00",
-        "severity": "warning"
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/47a1e82c71821aa3fabef16d6e4fa8aa5fc983105f73bb261f6173761922722b",
+        "scanned_at": "2026-12-03T15:02:19+00:00",
+        "severity": "ok"
       },
       {
-        "label": "Таблица .CT v1.2 (.zip)",
-        "filename": "9Kings-CheatTable-RU-v1.2.zip",
-        "sha256": "98828dce9299d08ae071438139ec15e4d80782131493c5f0e24def06137f456a",
+        "label": "Таблица .CT v1.3 (.zip)",
+        "filename": "9Kings-CheatTable-RU-v1.3.zip",
+        "sha256": "8b1d139e38ee2fccab6c4079566272e4b40ae3a87b5fe8a66fee26c2233e7dbc",
         "malicious": 0,
         "suspicious": 0,
         "total": 64,
-        "url": "https://www.virustotal.com/gui/file/98828dce9299d08ae071438139ec15e4d80782131493c5f0e24def06137f456a",
-        "scanned_at": "2026-12-02T15:06:31+00:00",
+        "url": "https://www.virustotal.com/gui/file/8b1d139e38ee2fccab6c4079566272e4b40ae3a87b5fe8a66fee26c2233e7dbc",
+        "scanned_at": "2026-12-03T15:04:23+00:00",
         "severity": "ok"
       },
       {
-        "label": "Таблица .CT v1.2 (.CT)",
-        "filename": "9Kings_RU_v1.2.CT",
-        "sha256": "e0eca7cfa373cee8d73266249e2f3ef8210253f98fce9a334c7edcf1294b0063",
+        "label": "Таблица .CT v1.3 (.CT)",
+        "filename": "9Kings_RU_v1.3.CT",
+        "sha256": "6ca33c7950de88cf82c4692ead81991bc59ff24513d5f46b24abbe0e465fb947",
         "malicious": 0,
         "suspicious": 0,
-        "total": 60,
-        "url": "https://www.virustotal.com/gui/file/e0eca7cfa373cee8d73266249e2f3ef8210253f98fce9a334c7edcf1294b0063",
-        "scanned_at": "2026-12-02T05:04:16+00:00",
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/6ca33c7950de88cf82c4692ead81991bc59ff24513d5f46b24abbe0e465fb947",
+        "scanned_at": "2026-12-03T15:05:25+00:00",
         "severity": "ok"
       },
       {
-        "label": "Стартовое сохранение v1.2 (.zip)",
-        "filename": "9Kings-Save-10Kings-Lv99-RU-v1.2.zip",
-        "sha256": "d1b6f228a2b0a62166d0b17cde63e06a57e7ca0f884609f16f8207a3d5d48f20",
+        "label": "Стартовое сохранение v1.3 (.zip)",
+        "filename": "9Kings-Save-10Kings-Lv99-RU-v1.3.zip",
+        "sha256": "d8d7e7abe3ce34dfe0fb31cb2428a55c00249f9752dd58631f40377ae1247093",
         "malicious": 0,
         "suspicious": 0,
-        "total": 63,
-        "url": "https://www.virustotal.com/gui/file/d1b6f228a2b0a62166d0b17cde63e06a57e7ca0f884609f16f8207a3d5d48f20",
-        "scanned_at": "2026-12-02T15:08:34+00:00",
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/d8d7e7abe3ce34dfe0fb31cb2428a55c00249f9752dd58631f40377ae1247093",
+        "scanned_at": "2026-12-03T15:06:27+00:00",
         "severity": "ok"
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/0e532034-48c2-41d5-a9b3-90c1cc1fdf4b",
     "cover_color": "#1f1d1d",
     "install_steps": [
-      "Мод-меню (Windows Steam/GOG): распакуйте payload\\files\\winhttp.dll из 9Kings-ModMenu-Nexus-v1.2.zip рядом с 9Kings.exe, в игре нажмите F1 или L3 + R3.",
+      "Мод-меню (Windows Steam/GOG): распакуйте payload\\files\\winhttp.dll из 9Kings-ModMenu-RU-v1.3.zip рядом с 9Kings.exe, в игре нажмите F1 или L3 + R3.",
       "Steam Deck / Linux (Proton): выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
-      "Таблица .CT и сейв: откройте 9Kings_RU_v1.2.CT в Cheat Engine 7.5+ (9Kings.exe); скопируйте 9KingsSettings.json в %USERPROFILE%\\AppData\\LocalLow\\SadSocket\\9Kings\\."
+      "Таблица .CT и сейв: откройте 9Kings_RU_v1.3.CT в Cheat Engine 7.5+ (9Kings.exe); скопируйте 9KingsSettings.json в %USERPROFILE%\\AppData\\LocalLow\\SadSocket\\9Kings\\."
     ],
     "install_steps_en": [
-      "Mod Menu (Windows Steam/GOG): extract payload\\files\\winhttp.dll from 9Kings-ModMenu-Nexus-v1.2.zip next to 9Kings.exe and press F1 or L3 + R3.",
+      "Mod Menu (Windows Steam/GOG): extract payload\\files\\winhttp.dll from 9Kings-ModMenu-RU-v1.3.zip next to 9Kings.exe and press F1 or L3 + R3.",
       "Steam Deck / Linux (Proton): run sh install-steamdeck.sh --lang en and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam Launch Options.",
-      "Cheat Engine .CT & save: open 9Kings_RU_v1.2.CT in Cheat Engine 7.5+ (9Kings.exe); copy 9KingsSettings.json into %USERPROFILE%\\AppData\\LocalLow\\SadSocket\\9Kings\\."
+      "Cheat Engine .CT & save: open 9Kings_RU_v1.3.CT in Cheat Engine 7.5+ (9Kings.exe); copy 9KingsSettings.json into %USERPROFILE%\\AppData\\LocalLow\\SadSocket\\9Kings\\."
     ]
   },
   {
@@ -2733,7 +2733,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.2",
+    "version": "1.3",
     "steam_build": "60192660478431275",
     "platforms": {
       "windows": true,
@@ -2757,12 +2757,12 @@
       "Battlefield & Collection: No Cooldown (Alt+7), Exterminatus, Bad Moon, +100,000 gold, 51 heroes, 16 arenas, 170 Citadel paints + .CT & starter save"
     ],
     "install_steps": [
-      "Мод-меню (Windows, 0 .exe): закройте игру, распакуйте WarhammerSurvivors-Cogitator-Nexus-v1.2.zip и скопируйте winhttp.dll рядом с WarhammerSurvivors.exe. Меню по F1 или L3 + R3.",
+      "Мод-меню (Windows, 0 .exe): закройте игру, распакуйте WarhammerSurvivors-Cogitator-v1.3.zip и скопируйте winhttp.dll рядом с WarhammerSurvivors.exe. Меню по F1 или L3 + R3.",
       "Steam Deck / Linux: выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
       "Таблица .CT и сохранение: для .CT откройте .CT в Cheat Engine 7.5+ (галочки по одной без Ctrl+A)."
     ],
     "install_steps_en": [
-      "Mod Menu (Windows, 0 .exe): close the game, extract WarhammerSurvivors-Cogitator-Nexus-v1.2.zip, and copy winhttp.dll next to WarhammerSurvivors.exe. Open with F1 or L3 + R3.",
+      "Mod Menu (Windows, 0 .exe): close the game, extract WarhammerSurvivors-Cogitator-v1.3.zip, and copy winhttp.dll next to WarhammerSurvivors.exe. Open with F1 or L3 + R3.",
       "Steam Deck / Linux: run sh install-steamdeck.sh and set Steam launch option WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
       "Cheat Engine .CT & Save: open the .CT in Cheat Engine 7.5+ (toggle rows one by one without Ctrl+A)."
     ],
@@ -2810,15 +2810,15 @@
     ],
     "vt_reports": [
       {
-        "label": "Когитатор v1.2 (0 .exe, .zip)",
-        "filename": "WarhammerSurvivors-Cogitator-Nexus-v1.2.zip",
-        "sha256": "9948e16dff906873ec0b6d7d394eeefb9660eb6b1faf10f75d1e1fabf200378e",
-        "malicious": 1,
+        "label": "Когитатор v1.3 (0 .exe, .zip)",
+        "filename": "WarhammerSurvivors-Cogitator-v1.3.zip",
+        "sha256": "b3fc53bea7df42972dde44089aca7824cc3d61cba4a8a80d636845a9fba43bb3",
+        "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/9948e16dff906873ec0b6d7d394eeefb9660eb6b1faf10f75d1e1fabf200378e",
-        "scanned_at": "2026-12-03T12:30:00+00:00",
-        "severity": "low"
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/b3fc53bea7df42972dde44089aca7824cc3d61cba4a8a80d636845a9fba43bb3",
+        "scanned_at": "2026-12-03T15:28:32+00:00",
+        "severity": "ok"
       },
       {
         "label": "Таблица Cheat Engine v1.1 (.zip)",
@@ -2844,7 +2844,8 @@
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/006a148c-7033-42a2-93fd-3deaae3f181b",
-    "cover_color": "#343230"
+    "cover_color": "#343230",
+    "ct_version": "1.1"
   },
   {
     "slug": "dawn-of-war-4",
@@ -3446,12 +3447,12 @@
     ],
     "cover_color": "#38262f",
     "install_steps": [
-      "Мод-меню (Windows, Native Mod, 0 .exe): распакуйте GraveyardKeeper2-Folio-Nexus-v1.0.zip и скопируйте папку GraveyardKeeper2Folio в %USERPROFILE%\\AppData\\LocalLow\\Lazy Bear Games\\Graveyard Keeper 2\\Mods\\Code\\.",
+      "Мод-меню (Windows Steam / GOG / Epic, 0 .exe): нажмите Win+R, откройте %USERPROFILE%\\AppData\\LocalLow\\Lazy Bear Games\\Graveyard Keeper 2, создайте там Mods\\Code (игра сама её не создаёт) и скопируйте туда папку GraveyardKeeper2Folio из GraveyardKeeper2-Folio-Nexus-v1.0.zip.",
       "Запустите игру и нажмите F1 или F2 (L3 + R3 на геймпаде); переключение языка RU | EN в шапке окна, откат режимов по Alt+0.",
       "Steam Deck / Linux: скопируйте GraveyardKeeper2Folio в ~/.local/share/Steam/steamapps/compatdata/4358690/pfx/drive_c/users/steamuser/AppData/LocalLow/Lazy Bear Games/Graveyard Keeper 2/Mods/Code/ (параметры запуска Proton не нужны). Для удаления уберите эту папку."
     ],
     "install_steps_en": [
-      "Mod Menu (Windows, Native Mod, zero .exe): extract GraveyardKeeper2-Folio-Nexus-v1.0.zip and copy the GraveyardKeeper2Folio folder into %USERPROFILE%\\AppData\\LocalLow\\Lazy Bear Games\\Graveyard Keeper 2\\Mods\\Code\\.",
+      "Mod Menu (Windows Steam / GOG / Epic, zero .exe): press Win+R, open %USERPROFILE%\\AppData\\LocalLow\\Lazy Bear Games\\Graveyard Keeper 2, create Mods\\Code inside if missing, and copy the GraveyardKeeper2Folio folder from GraveyardKeeper2-Folio-Nexus-v1.0.zip there.",
       "Launch the game and press F1 or F2 (L3 + R3 on gamepad); switch EN | RU in the header, press Alt+0 to reset all modes.",
       "Steam Deck / Linux: copy GraveyardKeeper2Folio into ~/.local/share/Steam/steamapps/compatdata/4358690/pfx/drive_c/users/steamuser/AppData/LocalLow/Lazy Bear Games/Graveyard Keeper 2/Mods/Code/ (no launch options needed). Delete the folder to uninstall."
     ],
