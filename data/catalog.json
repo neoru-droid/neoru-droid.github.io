@@ -3591,5 +3591,70 @@
     "nexus_url": "https://www.nexusmods.com/mewgenics/mods/591",
     "nexus_mod_id": 591,
     "nexus_file_id": 1882
+  },
+  {
+    "slug": "thief-remastered",
+    "title": "Thief: The Dark Project Remastered",
+    "appid": "4200960",
+    "track": "track1",
+    "owned_on_steam": true,
+    "has_translation": true,
+    "has_mod_menu": false,
+    "has_ct": false,
+    "version": "1.0",
+    "steam_build": "build 27108750",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "summary": "Обе кампании целиком (Thief Gold и «Тусклое зеркало»): весь текст, книги, субтитры в роликах, кириллические шрифты и все карты миссий.",
+    "features": [
+      "Обе кампании целиком: классический Thief Gold и новая «Тусклое зеркало»",
+      "Весь интерфейс, цели миссий, магазин, достижения, книги, записки и субтитры в игре и видеороликах",
+      "Все карты миссий и указатели в шахтах Крэгсклефта перерисованы на русский, английские подписи при входе в комнаты не возвращаются",
+      "Подобраны кириллические шрифты для меню, книг и пергаментов",
+      "Музей «Хранилище» (сканы журналов 1998 года) остался на английском, как и в других локализациях; кнопки его меню переведены"
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/dbe332a7-cc30-4a99-807e-0db97b700c33",
+    "github_url": "https://github.com/neoru-droid/thief-remastered-ru",
+    "steam_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850479662",
+    "steam_discussion_url": "https://steamcommunity.com/app/4200960/discussions/0/562549249178561624/",
+    "zog_url": "https://forum.zoneofgames.ru/topic/84768-thief-the-dark-project-remastered/",
+    "pg_cards": [
+      {
+        "id": "1896265",
+        "kind": "localization",
+        "url": "https://www.playground.ru/thief_the_dark_project/file/thief_the_dark_project_remastered_rusifikator_teksta_i_vseh_kart-1896265"
+      }
+    ],
+    "cover_cdn_url": "https://images.boosty.to/image/e7b66acb-5c29-4b78-9364-9e03ef26fd0c",
+    "cover_color": "#1a2233",
+    "keywords": [
+      "thief",
+      "thief remastered",
+      "thief the dark project",
+      "вор",
+      "вор ремастер",
+      "гарретт",
+      "тусклое зеркало",
+      "the tarnished mirror",
+      "русификатор",
+      "стелс"
+    ],
+    "vt_reports": [
+      {
+        "label": "Русификатор v1.0 (.zip)",
+        "filename": "ThiefRemastered-RU-v1.0.zip",
+        "sha256": "b455e1b149f2ba02a45124b4be0f719ae5e72e02fe45c8c6d0d12363e3563c35",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/b455e1b149f2ba02a45124b4be0f719ae5e72e02fe45c8c6d0d12363e3563c35",
+        "scanned_at": "2026-12-04T06:37:52+00:00",
+        "severity": "ok"
+      }
+    ],
+    "released_at": "2026-12-04"
   }
 ]
