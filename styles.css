@@ -2240,6 +2240,11 @@ p, li, dd { text-wrap: pretty; }
     background: var(--color-bg-elevated);
     box-shadow: 0 12px 28px rgba(0, 0, 0, 0.36);
   }
+  .card.card--open.card--featured:hover {
+    border-color: var(--color-accent-edge);
+    background: linear-gradient(180deg, rgba(229, 162, 60, 0.1) 0%, var(--color-bg-elevated) 136px);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.42);
+  }
   .card.card--open:hover .card-title-link {
     color: var(--color-accent-solid);
   }
@@ -2430,7 +2435,7 @@ p, li, dd { text-wrap: pretty; }
 }
 
 @media (max-width: 640px) {
-  .card.card--open {
+  .card.card--open:not([hidden]) {
     display: flex;
     flex-direction: column;
     grid-row: auto;
@@ -2510,7 +2515,7 @@ p, li, dd { text-wrap: pretty; }
 .lightbox { overscroll-behavior: contain; }
 .lightbox:focus:not(:focus-visible) { outline: none; }
 .lightbox:focus-visible { outline: 2px solid var(--color-accent-solid); outline-offset: -2px; }
-.hero-stat, .card-ver, .card-kit, .pin-pill, .flagship-pill, .ea-pill, .ui-lang-badge { font-size: max(0.75rem, 12px); }
+.hero-stat, .card-ver, .card-kit, .pin-pill, .flagship-pill, .featured-pill, .ea-pill, .ui-lang-badge { font-size: max(0.75rem, 12px); }
 .card-cover, .spotlight-cover, .game-cover-img, .shot-card img, .related-card img, .cmp-preview-img {
   outline: 1px solid oklch(1 0 0 / 0.1);
   outline-offset: -1px;
@@ -2628,6 +2633,32 @@ p, li, dd { text-wrap: pretty; }
   z-index: 2;
   padding-block: 8px 0;
   border-block-start: 1px solid var(--color-border-subtle);
+}
+.shelf-count--featured {
+  color: var(--color-accent-hover);
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent-edge);
+}
+.featured-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-edge);
+  color: var(--color-accent-hover);
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.card.card--open.card--featured {
+  border-color: rgba(229, 162, 60, 0.26);
+  background: linear-gradient(180deg, rgba(229, 162, 60, 0.06) 0%, var(--color-bg-surface) 136px);
+}
+.shelf-section--free:has(#games-grid:empty) {
+  margin-block-start: 0;
+  padding-block-start: 0;
+  border-block-start: 0;
 }
 .ui-lang-badge--ru {
   color: var(--color-text-muted);
