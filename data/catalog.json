@@ -2062,7 +2062,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.9",
+    "version": "1.10",
     "steam_build": "1.0.8 (27021442)",
     "platforms": {
       "windows": true,
@@ -2072,15 +2072,15 @@
     "ui_languages": [
       "ru"
     ],
-    "summary": "12 000+ строк, 9 шрифтов, 10 перерисованных текстур (дневник, доски, стол, дверь) и кириллический замок + «Тетрадь Нимы» v1.1, .CT и сейв.",
+    "summary": "12 000+ строк, 9 шрифтов, 16 перерисованных текстур (дневник, доски, стол, дверь) и кириллический замок + «Тетрадь Нимы» v1.1, .CT и сейв.",
     "summary_en": "Nima's Notebook v1.1 mod menu (merge hints, 449-word recipe index, 11 endings), .CT table, and collector save, plus 12,000+ lines of Russian text.",
     "features": [
-      "11 000+ реплик и 1 145 выборов (v1.0.8, главы 1-5, 11+ концовок), 488 понятий, 9 шрифтов, кириллический замок и 10 перерисованных текстур",
+      "11 000+ реплик и 1 145 выборов (v1.0.8, главы 1-5, 11+ концовок), 488 понятий, 9 шрифтов, кириллический замок и 16 перерисованных текстур",
       "«Тетрадь Нимы» v1.1: подсказки слияний «Положить в мозг», ответ маме, 4 правила, доверие, картотека 449 слов с рецептами, 11 концовок и настройки (F1 / L3+R3)",
       "Таблица AmINima_RU_v1.1.CT (5 базовых строк под v1.0.8) и коллекционное сохранение (224 сюжетных слова и галерея 11 из 11 концовок)"
     ],
     "features_en": [
-      "11,000+ Russian dialogue lines and 1,145 choices (v1.0.8, chapters 1-5, 11+ endings), 488 concepts, 9 fonts, Cyrillic padlock, and 10 redrawn textures",
+      "11,000+ Russian dialogue lines and 1,145 choices (v1.0.8, chapters 1-5, 11+ endings), 488 concepts, 9 fonts, Cyrillic padlock, and 16 redrawn textures",
       "Nima's Notebook v1.1: merge hints with Place in Brain action, Mom answer helper, 4 rules, trust slider, 449-word recipe index, 11 endings, and settings (F1 / L3+R3)",
       "AmINima_RU_v1.1.CT table (5 core entries for v1.0.8) and collector save (224 story words and all 11 of 11 endings unlocked)"
     ],
@@ -2129,18 +2129,18 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.9 (0 .exe, .zip)",
-        "filename": "AmINima-RU-v1.9.zip",
-        "sha256": "b96790e4936cf902feabd1ad092a0df85eec7ed059ba5516ea4c3ea3edff62f2",
+        "label": "Русификатор v1.10 (.zip)",
+        "filename": "AmINima-RU-v1.10.zip",
+        "sha256": "8fcbb2aa2d6c9bed41bf1f844cccfde5f1234934471965b52a00be65c6d06bbf",
         "malicious": 0,
         "suspicious": 0,
         "total": 66,
-        "url": "https://www.virustotal.com/gui/file/b96790e4936cf902feabd1ad092a0df85eec7ed059ba5516ea4c3ea3edff62f2",
-        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "url": "https://www.virustotal.com/gui/file/8fcbb2aa2d6c9bed41bf1f844cccfde5f1234934471965b52a00be65c6d06bbf",
+        "scanned_at": "2026-12-03T23:11:15+00:00",
         "severity": "ok"
       },
       {
-        "label": "Мод-меню v1.2 (0 .exe, .zip)",
+        "label": "Мод-меню v1.2 (.zip)",
         "filename": "AmINima-ModMenu-RU-v1.2.zip",
         "sha256": "3e96a68521e8eddae2bf7805dea3b89a83eb5a9b094a9a5e73f1b65399f25c24",
         "malicious": 0,
@@ -2160,7 +2160,9 @@
         "url": "https://www.virustotal.com/gui/file/19cbe9f1fe8dd3ab06326bd7db760f4368df3256be9cdda21bcae899f7338ed8",
         "scanned_at": "2026-11-30T07:58:17+00:00"
       }
-    ]
+    ],
+    "install_steps": [],
+    "install_steps_en": []
   },
   {
     "slug": "dungeonbound",
@@ -2439,8 +2441,8 @@
       "en",
       "ru"
     ],
-    "summary": "«Стол Короля» v1.3 (RU | EN, 0 .exe): Архитектор 5x5, Конструктор руки, рероллы 0 золота, урон/ОЗ 1x-10x, 145 указов, .CT и сейв.",
-    "summary_en": "King's Table v1.3 (EN | RU, zero .exe): 5x5 Architect, Hand Deck Builder, 0-gold rerolls, 1x-10x army dmg/HP, 145 decrees, .CT & save.",
+    "summary": "«Стол Короля» v1.3 (RU | EN): Архитектор 5x5, Конструктор руки, рероллы 0 золота, урон/ОЗ 1x-10x, 145 указов, .CT и сейв.",
+    "summary_en": "King's Table v1.3 (EN | RU): 5x5 Architect, Hand Deck Builder, 0-gold rerolls, 1x-10x army dmg/HP, 145 decrees, .CT & save.",
     "features": [
       "Архитектор 5x5 (RU | EN): открытие 25 клеток, обмен клеток Swap Tile, прямая установка карт на доску, +1/-1 уровень, +5/-5 бойцов и очистка",
       "Конструктор руки: полоса текущих карт с удалением [x], 3 сохраняемых пресета руки, 140 карт (11 фильтров), 145 указов, дипломатия и 10 королей",
@@ -2494,7 +2496,7 @@
     ],
     "vt_reports": [
       {
-        "label": "Стол Короля v1.3 (.zip, 0 .exe)",
+        "label": "Стол Короля v1.3 (.zip)",
         "filename": "9Kings-ModMenu-RU-v1.3.zip",
         "sha256": "47a1e82c71821aa3fabef16d6e4fa8aa5fc983105f73bb261f6173761922722b",
         "malicious": 0,
@@ -2757,12 +2759,12 @@
       "Battlefield & Collection: No Cooldown (Alt+7), Exterminatus, Bad Moon, +100,000 gold, 51 heroes, 16 arenas, 170 Citadel paints + .CT & starter save"
     ],
     "install_steps": [
-      "Мод-меню (Windows, 0 .exe): закройте игру, распакуйте WarhammerSurvivors-Cogitator-v1.3.zip и скопируйте winhttp.dll рядом с WarhammerSurvivors.exe. Меню по F1 или L3 + R3.",
+      "Мод-меню (Windows): закройте игру, распакуйте WarhammerSurvivors-Cogitator-v1.3.zip и скопируйте winhttp.dll рядом с WarhammerSurvivors.exe. Меню по F1 или L3 + R3.",
       "Steam Deck / Linux: выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
       "Таблица .CT и сохранение: для .CT откройте .CT в Cheat Engine 7.5+ (галочки по одной без Ctrl+A)."
     ],
     "install_steps_en": [
-      "Mod Menu (Windows, 0 .exe): close the game, extract WarhammerSurvivors-Cogitator-v1.3.zip, and copy winhttp.dll next to WarhammerSurvivors.exe. Open with F1 or L3 + R3.",
+      "Mod Menu (Windows): close the game, extract WarhammerSurvivors-Cogitator-v1.3.zip, and copy winhttp.dll next to WarhammerSurvivors.exe. Open with F1 or L3 + R3.",
       "Steam Deck / Linux: run sh install-steamdeck.sh and set Steam launch option WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
       "Cheat Engine .CT & Save: open the .CT in Cheat Engine 7.5+ (toggle rows one by one without Ctrl+A)."
     ],
@@ -2810,7 +2812,7 @@
     ],
     "vt_reports": [
       {
-        "label": "Когитатор v1.3 (0 .exe, .zip)",
+        "label": "Когитатор v1.3 (.zip)",
         "filename": "WarhammerSurvivors-Cogitator-v1.3.zip",
         "sha256": "b3fc53bea7df42972dde44089aca7824cc3d61cba4a8a80d636845a9fba43bb3",
         "malicious": 0,
@@ -2857,7 +2859,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": false,
-    "version": "2.0",
+    "version": "2.1",
     "steam_build": "26978849",
     "platforms": {
       "windows": true,
@@ -2868,8 +2870,8 @@
       "en",
       "ru"
     ],
-    "summary": "Когитатор Империума и Обелиск Некронов v2.0 (+26): без лагов, бессмертие отряда, 74 отряда, камера 3.0x и .CT (+12).",
-    "summary_en": "Imperium Cogitator & Necron Monolith v2.0 (+26): zero-lag, full-squad god mode, 74-squad Drop Bay, 3.0x camera & .CT (+12).",
+    "summary": "Когитатор Империума и Обелиск Некронов v2.1 (+26): без лагов, бессмертие отряда, 74 отряда, камера 3.0x и .CT (+12).",
+    "summary_en": "Imperium Cogitator & Necron Monolith v2.1 (+26): zero-lag, full-squad god mode, 74-squad Drop Bay, 3.0x camera & .CT (+12).",
     "features": [
       "Ресурсы и армия (8): +2 500 Влияния/Энергии, +100 КО, +1 000 Господства Некронов / Waaagh!, автопополнение, лимит (+50/+100/9999), ранг +1 и захват точек",
       "Бой и ИИ (10): бессмертие отряда (Alt+7), пополнение 100%, воскрешение, урон/броня 1x..10x, ваншот (Alt+9), стройка (Alt+5), 0 КД (Alt+6), туман и заморозка ИИ",
@@ -2883,12 +2885,12 @@
       "Cheat Engine Table v1.3 (+12): all resources, Necron Dominion, no cap 9999, god mode, one-hit kill, instant recruit, 2.0x zoom & 2x speed"
     ],
     "install_steps": [
-      "Windows: скопируйте DawnOfWar4\\winhttp.dll из DawnOfWar4-Cogitator-RU-v2.0.zip рядом с DawnOfWar4.exe и нажмите F1 (или L3 + R3) в бою. Для удаления уберите winhttp.dll.",
+      "Windows: скопируйте DawnOfWar4\\winhttp.dll из DawnOfWar4-Cogitator-RU-v2.1.zip рядом с DawnOfWar4.exe и нажмите F1 (или L3 + R3) в бою. Для удаления уберите winhttp.dll.",
       "Steam Deck / Linux: запустите sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
       "Таблица .CT (Windows): откройте DawnOfWar4_RU_v1.3.CT в Cheat Engine 7.5+, выберите DawnOfWar4.exe (не на паузе) и включайте скрипты по одному."
     ],
     "install_steps_en": [
-      "Windows: copy DawnOfWar4\\winhttp.dll from DawnOfWar4-Cogitator-v2.0.zip next to DawnOfWar4.exe and press F1 (or L3 + R3) in single-player. Delete winhttp.dll to uninstall.",
+      "Windows: copy DawnOfWar4\\winhttp.dll from DawnOfWar4-Cogitator-v2.1.zip next to DawnOfWar4.exe and press F1 (or L3 + R3) in single-player. Delete winhttp.dll to uninstall.",
       "Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam Launch Options.",
       "Cheat Table .CT (Windows): open DawnOfWar4_RU_v1.3.CT in Cheat Engine 7.5+, attach to DawnOfWar4.exe while unpaused, and enable scripts one by one."
     ],
@@ -2932,25 +2934,25 @@
     ],
     "vt_reports": [
       {
-        "label": "Когитатор Империума v2.0 RU|EN (.zip)",
-        "filename": "DawnOfWar4-Cogitator-RU-v2.0.zip",
-        "sha256": "10255c3cfda00022801bc94518997474880bc5ba51849ce69c3b5cc4cba95696",
+        "label": "Когитатор Империума v2.1 RU|EN (.zip)",
+        "filename": "DawnOfWar4-Cogitator-RU-v2.1.zip",
+        "sha256": "55180b476e314bcbcf57a745dc8b7b0281df96c6186ddca5d2391d06f822949e",
         "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/10255c3cfda00022801bc94518997474880bc5ba51849ce69c3b5cc4cba95696",
-        "scanned_at": "2026-12-03T06:57:38+00:00",
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/55180b476e314bcbcf57a745dc8b7b0281df96c6186ddca5d2391d06f822949e",
+        "scanned_at": "2026-12-04T00:34:58+00:00",
         "severity": "ok"
       },
       {
-        "label": "Imperium Cogitator v2.0 EN (.zip)",
-        "filename": "DawnOfWar4-Cogitator-v2.0.zip",
-        "sha256": "dbc2b00630a69bc296a8c8caf9204925f99cfc4e5403673ca48cc43d50bfec4c",
+        "label": "Imperium Cogitator v2.1 EN (.zip)",
+        "filename": "DawnOfWar4-Cogitator-v2.1.zip",
+        "sha256": "b2e246e153fb92d9d30a4508bb26388b80d1e86391155ac544059a5cf05455ca",
         "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/dbc2b00630a69bc296a8c8caf9204925f99cfc4e5403673ca48cc43d50bfec4c",
-        "scanned_at": "2026-12-03T06:56:32+00:00",
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/b2e246e153fb92d9d30a4508bb26388b80d1e86391155ac544059a5cf05455ca",
+        "scanned_at": "2026-12-04T00:33:24+00:00",
         "severity": "ok"
       },
       {
@@ -3392,15 +3394,15 @@
       "en",
       "ru"
     ],
-    "summary": "«Фолиант Хранителя» v1.0 (RU | EN, Native Mod, 0 .exe): магнит лута и сфер, быстрый сон, Гримуар алхимии (29 формул), 3 слота бэкапа и песочница.",
-    "summary_en": "Keeper's Folio v1.0 (EN | RU, Native Mod, zero .exe): loot & tech orb magnet, fast sleep, 29-formula Alchemy Grimoire, 3-slot save backups & opt-in sandbox.",
+    "summary": "«Фолиант Хранителя» v1.0 (RU | EN, Native Mod): магнит лута и сфер, быстрый сон, Гримуар алхимии (29 формул), 3 слота бэкапа и песочница.",
+    "summary_en": "Keeper's Folio v1.0 (EN | RU, Native Mod): loot & tech orb magnet, fast sleep, 29-formula Alchemy Grimoire, 3-slot save backups & opt-in sandbox.",
     "features": [
-      "Комфорт (Native Mod, 0 .exe): магнит лута и К/З/С сфер (x2/x3/Зона), быстрый сон (x2-x5), умные стаки (x2-x10), бережные инструменты, свободный перенос и HUD-календарь 6 дней",
+      "Комфорт (Native Mod): магнит лута и К/З/С сфер (x2/x3/Зона), быстрый сон (x2-x5), умные стаки (x2-x10), бережные инструменты, свободный перенос и HUD-календарь 6 дней",
       "Живой Гримуар алхимии (29 формул из базы игры): поиск с ё -> е, фильтры рун (Красн./Зел./Син.) и режим «Без спойлеров»",
       "Хозяйство и опциональная Песочница: ускорение станков и зомби, склад всей зоны, 3 слота бэкапа сейвов, каталог на 664 предмета, Steam Deck 80% и откат Alt+0"
     ],
     "features_en": [
-      "Pure Comfort (Native Mod, zero .exe): loot & R/G/B orb magnet (x2/x3/Zone), fast sleep (x2-x5), smart stacks (x2-x10), gentle tools, free building move & 6-day Calendar HUD",
+      "Pure Comfort (Native Mod): loot & R/G/B orb magnet (x2/x3/Zone), fast sleep (x2-x5), smart stacks (x2-x10), gentle tools, free building move & 6-day Calendar HUD",
       "Live Alchemy Grimoire (29 formulas straight from GameBalance): search, Red/Green/Blue rune filters, and No Spoilers toggle",
       "Homestead & opt-in Sandbox: workbench/zombie speed, zone-wide storage, 3-slot offline save backups, 664-item sanitized spawner, Steam Deck 80% & Alt+0 rollback"
     ],
@@ -3434,7 +3436,7 @@
     ],
     "vt_reports": [
       {
-        "label": "Фолиант Хранителя v1.0 (Native Mod, 0 .exe, .zip)",
+        "label": "Фолиант Хранителя v1.0 (Native Mod, .zip)",
         "filename": "GraveyardKeeper2-Folio-Nexus-v1.0.zip",
         "sha256": "165d894686b3058ba8edc0f927ab77c054080504a2dc996b238d2c7047524728",
         "malicious": 0,
@@ -3447,12 +3449,12 @@
     ],
     "cover_color": "#38262f",
     "install_steps": [
-      "Мод-меню (Windows Steam / GOG / Epic, 0 .exe): нажмите Win+R, откройте %USERPROFILE%\\AppData\\LocalLow\\Lazy Bear Games\\Graveyard Keeper 2, создайте там Mods\\Code (игра сама её не создаёт) и скопируйте туда папку GraveyardKeeper2Folio из GraveyardKeeper2-Folio-Nexus-v1.0.zip.",
+      "Мод-меню (Windows Steam / GOG / Epic): нажмите Win+R, откройте %USERPROFILE%\\AppData\\LocalLow\\Lazy Bear Games\\Graveyard Keeper 2, создайте там Mods\\Code (игра сама её не создаёт) и скопируйте туда папку GraveyardKeeper2Folio из GraveyardKeeper2-Folio-Nexus-v1.0.zip.",
       "Запустите игру и нажмите F1 или F2 (L3 + R3 на геймпаде); переключение языка RU | EN в шапке окна, откат режимов по Alt+0.",
       "Steam Deck / Linux: скопируйте GraveyardKeeper2Folio в ~/.local/share/Steam/steamapps/compatdata/4358690/pfx/drive_c/users/steamuser/AppData/LocalLow/Lazy Bear Games/Graveyard Keeper 2/Mods/Code/ (параметры запуска Proton не нужны). Для удаления уберите эту папку."
     ],
     "install_steps_en": [
-      "Mod Menu (Windows Steam / GOG / Epic, zero .exe): press Win+R, open %USERPROFILE%\\AppData\\LocalLow\\Lazy Bear Games\\Graveyard Keeper 2, create Mods\\Code inside if missing, and copy the GraveyardKeeper2Folio folder from GraveyardKeeper2-Folio-Nexus-v1.0.zip there.",
+      "Mod Menu (Windows Steam / GOG / Epic): press Win+R, open %USERPROFILE%\\AppData\\LocalLow\\Lazy Bear Games\\Graveyard Keeper 2, create Mods\\Code inside if missing, and copy the GraveyardKeeper2Folio folder from GraveyardKeeper2-Folio-Nexus-v1.0.zip there.",
       "Launch the game and press F1 or F2 (L3 + R3 on gamepad); switch EN | RU in the header, press Alt+0 to reset all modes.",
       "Steam Deck / Linux: copy GraveyardKeeper2Folio into ~/.local/share/Steam/steamapps/compatdata/4358690/pfx/drive_c/users/steamuser/AppData/LocalLow/Lazy Bear Games/Graveyard Keeper 2/Mods/Code/ (no launch options needed). Delete the folder to uninstall."
     ],
