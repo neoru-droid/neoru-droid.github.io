@@ -3635,25 +3635,52 @@
     "track": "track1",
     "owned_on_steam": true,
     "has_translation": true,
-    "has_mod_menu": false,
-    "has_ct": false,
-    "version": "1.1",
+    "has_mod_menu": true,
+    "has_ct": true,
+    "version": "1.2",
+    "mod_version": "1.0",
+    "ct_version": "1.0",
     "steam_build": "build 27108750",
     "platforms": {
       "windows": true,
       "steamdeck": true,
       "macos": false
     },
-    "summary": "Обе кампании целиком (Thief Gold и «Тусклое зеркало») плюс музей «Хранилище»: весь текст, рукописные шрифты свитков, компактные субтитры и все карты миссий.",
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "menu_hotkey": "F1",
+    "gamepad_hotkey": "L3 + R3",
+    "seo_title": "Thief Remastered - Русификатор, мод-меню, .CT",
+    "summary": "Полный перевод Thief Gold, «Тусклого зеркала», «Хранилища» и кампании The Black Parade, плюс отдельное мод-меню «Тайник Гарретта» и таблица .CT.",
+    "summary_en": "Garrett's Stash in-game mod menu (+24 tools) and standalone Cheat Engine .CT table (+17) with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons.",
     "features": [
-      "Обе кампании целиком: классический Thief Gold и новая «Тусклое зеркало»",
-      "Музей «Хранилище»: разделы, описания концепт-артов, архивных скриншотов, заметок разработчиков и редких неиспользованных реплик",
-      "Весь интерфейс, цели миссий, магазин, достижения, книги, записки и субтитры в игре и видеороликах",
-      "Все карты миссий и указатели в шахтах Крэгсклефта перерисованы на русский, английские подписи при входе в комнаты не возвращаются",
-      "Рукописные и каллиграфические шрифты для свитков, писем и дневников, плюс аккуратные компактные субтитры (размер легко поменять в res/intrface/TEXTFONT.FON)"
+      "Русификатор v1.2: Thief Gold, «Тусклое зеркало», музей «Хранилище», субтитры, рукописные шрифты и перерисованные карты",
+      "Перевод кампании The Black Parade v1.0 (Remaster 1.1.1): все 10 миссий, книги, субтитры, карты и страницы книг",
+      "Мод-меню «Тайник Гарретта» v1.0 (EN / RU): тень 0%, тихие шаги, заморозка стражи, бессмертие, полёт, лавка, выдача стрел и 3 маяка",
+      "Отдельная таблица Cheat Engine (.CT, +17) под Steam-версию без установки DLL"
+    ],
+    "features_en": [
+      "Stealth & AI: 0% Light Gem or 30% twilight cap, quiet footsteps, reset alert, freeze guards, God Mode, infinite air, and Noclip",
+      "Quiver & Gear: infinite arrows and tools, instant lockpicking, free shop, loot highlight/collect, +500 gold, and full item spawner",
+      "Beacons & Sandbox: 3 teleport beacons with undo, unstuck, world/run speed, jump boost, damage multiplier, one-hit kill, and Alt+0 reset",
+      "Standalone Cheat Engine .CT table (+17) plus separate Russian localization packs for the base game and The Black Parade"
+    ],
+    "install_steps": [
+      "Русификатор основной игры v1.2: распакуйте ThiefRemastered-RU-v1.2.zip и запустите ThiefRemastered-RU-Install.bat (на Steam Deck: sh ./install-steamdeck.sh).",
+      "Русификатор The Black Parade v1.0: подпишитесь на кампанию в Мастерской Steam (3850240513), распакуйте ThiefBlackParade-RU-v1.0.zip и запустите ThiefBlackParade-RU-Install.bat (на Steam Deck: sh ./install-steamdeck.sh).",
+      "Мод-меню «Тайник Гарретта» v1.0: скопируйте version.dll рядом с Thief1Remastered.exe и нажмите F1 в игре (на Steam Deck добавьте WINEDLLOVERRIDES=\"version=n,b\" %command%).",
+      "Таблица .CT: откройте файл в Cheat Engine 7.5+, выберите Thief1Remastered.exe и включайте нужные пункты по одному."
+    ],
+    "install_steps_en": [
+      "Mod Menu (Windows): extract version.dll from Thief_Remastered_ModMenu_v1.0.zip next to Thief1Remastered.exe and press F1 (or L3 + R3 on gamepad) in-game.",
+      "Mod Menu (Steam Deck / Linux): add WINEDLLOVERRIDES=\"version=n,b\" %command% to Steam Launch Options.",
+      "Cheat Table (.CT): open Thief_The_Dark_Project_Remastered_v1.0.CT in Cheat Engine 7.5+, attach to Thief1Remastered.exe, and enable scripts one by one."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/dbe332a7-cc30-4a99-807e-0db97b700c33",
     "github_url": "https://github.com/neoru-droid/thief-remastered-ru",
+    "mod_github_url": "https://github.com/neoru-droid/thief-remastered-mod",
     "steam_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850479662",
     "steam_discussion_url": "https://steamcommunity.com/app/4200960/discussions/0/562549249178561624/",
     "zog_url": "https://forum.zoneofgames.ru/topic/84768-thief-the-dark-project-remastered/",
@@ -3662,6 +3689,16 @@
         "id": "1896265",
         "kind": "localization",
         "url": "https://www.playground.ru/thief_the_dark_project/file/thief_the_dark_project_remastered_rusifikator_teksta_i_vseh_kart-1896265"
+      },
+      {
+        "id": "1896594",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/thief_the_dark_project/cheat/thief_the_dark_project_remastered_mod_menyu_24_1_0_neoru_droid-1896594"
+      },
+      {
+        "id": "1896592",
+        "kind": "ct",
+        "url": "https://www.playground.ru/thief_the_dark_project/cheat/thief_the_dark_project_remastered_tablitsa_dlya_cheat_engine_17_1_0_neoru_droid-1896592"
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/e7b66acb-5c29-4b78-9364-9e03ef26fd0c",
@@ -3670,24 +3707,71 @@
       "thief",
       "thief remastered",
       "thief the dark project",
+      "the black parade",
+      "чёрный парад",
       "вор",
       "вор ремастер",
       "гарретт",
+      "тайник гарретта",
       "тусклое зеркало",
       "the tarnished mirror",
       "русификатор",
+      "мод-меню",
+      "трейнер",
+      "cheat engine",
       "стелс"
+    ],
+    "keywords_en": [
+      "thief remastered mod menu",
+      "thief the dark project remastered trainer",
+      "thief remastered cheat engine table",
+      "thief remastered cheats",
+      "garrett stash mod menu",
+      "thief remastered steam deck mod"
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.1 (.zip)",
-        "filename": "ThiefRemastered-RU-v1.1.zip",
-        "sha256": "6985d16d02124bc449efb7318ffd917b1cd777a24e404a6a428308806d253533",
+        "label": "Русификатор v1.2 (.zip)",
+        "filename": "ThiefRemastered-RU-v1.2.zip",
+        "sha256": "42115b56f9ade9c8e8e419bad3a2606589d58cff6d51d10c6fd0005155e8dabd",
         "malicious": 0,
         "suspicious": 0,
         "total": 64,
-        "url": "https://www.virustotal.com/gui/file/6985d16d02124bc449efb7318ffd917b1cd777a24e404a6a428308806d253533",
-        "scanned_at": "2026-12-04T16:37:09+00:00",
+        "url": "https://www.virustotal.com/gui/file/42115b56f9ade9c8e8e419bad3a2606589d58cff6d51d10c6fd0005155e8dabd",
+        "scanned_at": "2026-12-05T09:44:10+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "The Black Parade RU v1.0 (.zip)",
+        "filename": "ThiefBlackParade-RU-v1.0.zip",
+        "sha256": "beecd6faafb78ef3b27577f127c65f82c652e5d60ad7a8f665502fb2c23f7fc4",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/beecd6faafb78ef3b27577f127c65f82c652e5d60ad7a8f665502fb2c23f7fc4",
+        "scanned_at": "2026-12-05T09:46:57+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Мод-меню v1.0 (.zip)",
+        "filename": "Thief_Remastered_ModMenu_v1.0.zip",
+        "sha256": "5688a9ed93bfc8d58bd20d450334b2e5c70848f7930a2e925ff6af210f88d10d",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/5688a9ed93bfc8d58bd20d450334b2e5c70848f7930a2e925ff6af210f88d10d",
+        "scanned_at": "2026-12-05T04:05:00+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT v1.0",
+        "filename": "Thief_The_Dark_Project_Remastered_v1.0.CT",
+        "sha256": "9b117ba402fa49ac23eee983e0e56a7ee9886e3aca759267c49ac2c15e3c3ae1",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/9b117ba402fa49ac23eee983e0e56a7ee9886e3aca759267c49ac2c15e3c3ae1",
+        "scanned_at": "2026-12-05T04:05:00+00:00",
         "severity": "ok"
       }
     ],
