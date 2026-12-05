@@ -2891,8 +2891,8 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": false,
-    "version": "2.1",
-    "steam_build": "26978849",
+    "version": "2.2",
+    "steam_build": "27144697",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -2917,14 +2917,14 @@
       "Cheat Engine .CT table: all resources, Necron Dominion, no army cap, god mode, one-hit kill, instant recruit, camera zoom, and game speed"
     ],
     "install_steps": [
-      "Windows: скопируйте DawnOfWar4\\winhttp.dll из DawnOfWar4-Cogitator-RU-v2.1.zip рядом с DawnOfWar4.exe и нажмите F1 (или L3 + R3) в бою. Для удаления уберите winhttp.dll.",
+      "Windows: скопируйте DawnOfWar4\\winhttp.dll из DawnOfWar4-Cogitator-RU-v2.2.zip рядом с DawnOfWar4.exe и нажмите F1 (или L3 + R3) в бою. Для удаления уберите winhttp.dll.",
       "Steam Deck / Linux: запустите sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
-      "Таблица .CT (Windows): откройте DawnOfWar4_RU_v1.3.CT в Cheat Engine 7.5+, выберите DawnOfWar4.exe (не на паузе) и включайте скрипты по одному."
+      "Таблица .CT (Windows): откройте DawnOfWar4_RU_v1.4.CT в Cheat Engine 7.5+, выберите DawnOfWar4.exe (не на паузе) и включайте скрипты по одному."
     ],
     "install_steps_en": [
-      "Windows: copy DawnOfWar4\\winhttp.dll from DawnOfWar4-Cogitator-v2.1.zip next to DawnOfWar4.exe and press F1 (or L3 + R3) in single-player. Delete winhttp.dll to uninstall.",
+      "Windows: copy DawnOfWar4\\winhttp.dll from DawnOfWar4-Cogitator-v2.2.zip next to DawnOfWar4.exe and press F1 (or L3 + R3) in single-player. Delete winhttp.dll to uninstall.",
       "Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam Launch Options.",
-      "Cheat Table .CT (Windows): open DawnOfWar4_RU_v1.3.CT in Cheat Engine 7.5+, attach to DawnOfWar4.exe while unpaused, and enable scripts one by one."
+      "Cheat Table .CT (Windows): open DawnOfWar4_RU_v1.4.CT in Cheat Engine 7.5+, attach to DawnOfWar4.exe while unpaused, and enable scripts one by one."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5",
     "github_url": "https://github.com/neoru-droid/dawn-of-war-4-mod-ru",
@@ -2966,53 +2966,53 @@
     ],
     "vt_reports": [
       {
-        "label": "Когитатор Империума v2.1 RU|EN (.zip)",
-        "filename": "DawnOfWar4-Cogitator-RU-v2.1.zip",
-        "sha256": "55180b476e314bcbcf57a745dc8b7b0281df96c6186ddca5d2391d06f822949e",
+        "label": "Когитатор Империума v2.2 RU|EN (.zip)",
+        "filename": "DawnOfWar4-Cogitator-RU-v2.2.zip",
+        "sha256": "396be3caee81ead9aaba535ad64a90148a5f0711f736ab2d474d245c87460665",
         "malicious": 0,
         "suspicious": 0,
-        "total": 63,
-        "url": "https://www.virustotal.com/gui/file/55180b476e314bcbcf57a745dc8b7b0281df96c6186ddca5d2391d06f822949e",
-        "scanned_at": "2026-12-04T00:34:58+00:00",
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/396be3caee81ead9aaba535ad64a90148a5f0711f736ab2d474d245c87460665",
+        "scanned_at": "2026-12-05T02:03:53+00:00",
         "severity": "ok"
       },
       {
-        "label": "Imperium Cogitator v2.1 EN (.zip)",
-        "filename": "DawnOfWar4-Cogitator-v2.1.zip",
-        "sha256": "b2e246e153fb92d9d30a4508bb26388b80d1e86391155ac544059a5cf05455ca",
+        "label": "Imperium Cogitator v2.2 EN (.zip)",
+        "filename": "DawnOfWar4-Cogitator-v2.2.zip",
+        "sha256": "6d8fbd484d67fc55287d75cd382b5354b691040c7945b90f27a0ab3431ce379b",
         "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/b2e246e153fb92d9d30a4508bb26388b80d1e86391155ac544059a5cf05455ca",
-        "scanned_at": "2026-12-04T00:33:24+00:00",
+        "url": "https://www.virustotal.com/gui/file/6d8fbd484d67fc55287d75cd382b5354b691040c7945b90f27a0ab3431ce379b",
+        "scanned_at": "2026-12-05T02:05:15+00:00",
         "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine v1.3 (.CT)",
-        "filename": "DawnOfWar4_RU_v1.3.CT",
-        "sha256": "d2c02e675068dc126909038cbad67c43667b545af968809e9f94e17728572a51",
+        "label": "Таблица Cheat Engine v1.4 (.CT)",
+        "filename": "DawnOfWar4_RU_v1.4.CT",
+        "sha256": "0f0a45d02918f40be201c85f0b56562bcec530c84c5ec9d8d24e32ba001be8c7",
         "malicious": 0,
         "suspicious": 0,
         "total": 61,
-        "url": "https://www.virustotal.com/gui/file/d2c02e675068dc126909038cbad67c43667b545af968809e9f94e17728572a51",
-        "scanned_at": "2026-12-02T13:45:00+00:00",
+        "url": "https://www.virustotal.com/gui/file/0f0a45d02918f40be201c85f0b56562bcec530c84c5ec9d8d24e32ba001be8c7",
+        "scanned_at": "2026-12-05T02:06:16+00:00",
         "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine v1.3 (.zip)",
-        "filename": "DawnOfWar4-CheatTable-RU-v1.3.zip",
-        "sha256": "07aff3ccaa6a2504400d016721f7643e18c3a1aa19fe11f8277fcc9a9eb12f9f",
+        "label": "Таблица Cheat Engine v1.4 (.zip)",
+        "filename": "DawnOfWar4-CheatTable-RU-v1.4.zip",
+        "sha256": "2ea895aafc4f21208ebf28b6d672a6df8d85b49b69d0485a227ee8e337976b89",
         "malicious": 0,
         "suspicious": 0,
-        "total": 63,
-        "url": "https://www.virustotal.com/gui/file/07aff3ccaa6a2504400d016721f7643e18c3a1aa19fe11f8277fcc9a9eb12f9f",
-        "scanned_at": "2026-12-02T13:45:00+00:00",
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/2ea895aafc4f21208ebf28b6d672a6df8d85b49b69d0485a227ee8e337976b89",
+        "scanned_at": "2026-12-05T02:07:03+00:00",
         "severity": "ok"
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/fc4613f9-3926-47f0-9dad-fe515ea24f16",
     "cover_color": "#554d47",
-    "ct_version": "1.3",
+    "ct_version": "1.4",
     "downloads": 1124
   },
   {
