@@ -1276,8 +1276,8 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.7",
-    "steam_build": "1.0.13 (27037923)",
+    "version": "1.8",
+    "steam_build": "1.0.15 (27142596)",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -1287,17 +1287,17 @@
       "en",
       "ru"
     ],
-    "summary": "Бортовой терминал SX-19: бесконечный кислород и джетпак, безлимитный трюм, дроны и апгрейды. Плюс таблица .CT и стартовое сохранение.",
-    "summary_en": "SX-19 Onboard Terminal: infinite O2 and jetpack, unlimited cargo hold, drones, and upgrades, plus a .CT table and starter save.",
+    "summary": "Бортовой терминал SX-19: кислород, джетпак, безлимитный трюм, батарея орудий корабля, дроны и апгрейды. Плюс таблица .CT и сохранение.",
+    "summary_en": "SX-19 Onboard Terminal: infinite O2 and jetpack, unlimited cargo, ship gun battery, drones, and upgrades, plus a .CT table and starter save.",
     "features": [
-      "Кислород O2, джетпак H2O2, безлимитный трюм, заряды и спецсредства, скорость 1x-3x, телепорт к челноку и переключение языка в шапке",
-      "Сила бура 1x-5x, все инструменты и слоты орудий, тяговый луч, навыки скафандра и панель «Дроны и апгрейды»",
-      "Комплект под патч 1.0.13: мод-меню SX-19 (Windows, Steam Deck, macOS), таблица .CT и стартовое сохранение rev: 7"
+      "Кислород O2, джетпак H2O2, безлимитный трюм, заряды, тяжёлая взрывчатка и ускорители, скорость 1x-3x и возврат к челноку",
+      "Сила бура 1x-5x, весь арсенал и слоты, навыки скафандра, дроны и солнечные панели, батарея орудий корабля и дрон-уборщик",
+      "Проверено на патче 1.0.15: мод-меню SX-19 (Windows, Steam Deck, macOS), таблица .CT v1.7 и стартовое сохранение rev: 7"
     ],
     "features_en": [
-      "Infinite O2 oxygen, H2O2 jetpack, unlimited cargo hold, charges and gadgets, 1x-3x speed, shuttle teleport, and language switch in the header",
-      "1x-5x drill power, all tools and slots, tractor beam, suit skills, plus the Drones & Upgrades panel",
-      "Verified on patch 1.0.13: SX-19 Onboard Terminal (Windows, Steam Deck, macOS), Cheat Engine .CT table, and rev: 7 starter save"
+      "Infinite O2 oxygen, H2O2 jetpack, unlimited cargo hold, heavy charges and boosters, 1x-3x speed, and lander teleport",
+      "1x-5x drill power, all tools and slots, max suit skills, drones and solar panels, ship gun battery, and cleaning drone",
+      "Verified on patch 1.0.15: SX-19 Onboard Terminal (Windows, Steam Deck, macOS), Cheat Engine .CT v1.7, and rev: 7 starter save"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea",
     "github_url": "https://github.com/neoru-droid/no-asteroids-mod-ru",
@@ -1341,36 +1341,36 @@
     "cover_color": "#1e1f23",
     "vt_reports": [
       {
-        "label": "Мод-меню v1.7 (0 .exe, .zip)",
-        "filename": "NoAsteroids-ModMenu-RU-v1.7.zip",
-        "sha256": "721bf7ce1b5c516b89f912b5f4b1d7d9e730862ddda7a43f3ae687a5acdd2ac4",
+        "label": "Мод-меню SX-19 v1.8 (.zip)",
+        "filename": "NoAsteroids-ModMenu-RU-v1.8.zip",
+        "sha256": "8bb8851d29238cfe708552a3269e279ce4c4e3bc0e91a885b7c3718e22c984e7",
         "malicious": 0,
         "suspicious": 0,
         "total": 64,
-        "url": "https://www.virustotal.com/gui/file/721bf7ce1b5c516b89f912b5f4b1d7d9e730862ddda7a43f3ae687a5acdd2ac4",
-        "scanned_at": "2026-12-03T12:33:05+00:00",
+        "url": "https://www.virustotal.com/gui/file/8bb8851d29238cfe708552a3269e279ce4c4e3bc0e91a885b7c3718e22c984e7",
+        "scanned_at": "2026-12-05T05:09:10+00:00",
         "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine v1.6 (.zip)",
-        "filename": "NoAsteroids-CheatTable-RU-v1.6.zip",
-        "sha256": "3c3acea34895c1530251c67c01e911aad2b2949a29b02e77d0ab714c470895bc",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 64,
-        "url": "https://www.virustotal.com/gui/file/3c3acea34895c1530251c67c01e911aad2b2949a29b02e77d0ab714c470895bc",
-        "scanned_at": "2026-12-02T04:58:43+00:00",
-        "severity": "ok"
-      },
-      {
-        "label": "Стартовое сохранение v1.6 (.zip)",
-        "filename": "NoAsteroids-Save-RU-v1.6.zip",
-        "sha256": "9a185082bb4120344d47b186384d41cbe480628bb93f68f2ac3f5087176c36b4",
+        "label": "Таблица Cheat Engine v1.7 (.zip)",
+        "filename": "NoAsteroids-CheatTable-RU-v1.7.zip",
+        "sha256": "2edf09be077be0f16e42d33a41d78a1fd683e5750b63a320d734c7fa19274261",
         "malicious": 0,
         "suspicious": 0,
         "total": 63,
-        "url": "https://www.virustotal.com/gui/file/9a185082bb4120344d47b186384d41cbe480628bb93f68f2ac3f5087176c36b4",
-        "scanned_at": "2026-12-02T05:00:16+00:00",
+        "url": "https://www.virustotal.com/gui/file/2edf09be077be0f16e42d33a41d78a1fd683e5750b63a320d734c7fa19274261",
+        "scanned_at": "2026-12-05T03:53:06+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.7 (.CT)",
+        "filename": "NoAsteroids_RU_v1.7.CT",
+        "sha256": "33b07d2dfd7b6ee9ea88b468c151e08da953a13e3d691a73d8d6cf926597ed90",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/33b07d2dfd7b6ee9ea88b468c151e08da953a13e3d691a73d8d6cf926597ed90",
+        "scanned_at": "2026-12-05T03:55:12+00:00",
         "severity": "ok"
       }
     ],
@@ -2891,7 +2891,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": false,
-    "version": "2.2",
+    "version": "2.3",
     "steam_build": "27144697",
     "platforms": {
       "windows": true,
@@ -2917,12 +2917,12 @@
       "Cheat Engine .CT table: all resources, Necron Dominion, no army cap, god mode, one-hit kill, instant recruit, camera zoom, and game speed"
     ],
     "install_steps": [
-      "Windows: скопируйте DawnOfWar4\\winhttp.dll из DawnOfWar4-Cogitator-RU-v2.2.zip рядом с DawnOfWar4.exe и нажмите F1 (или L3 + R3) в бою. Для удаления уберите winhttp.dll.",
+      "Windows: скопируйте DawnOfWar4\\winhttp.dll из DawnOfWar4-Cogitator-RU-v2.3.zip рядом с DawnOfWar4.exe и нажмите F1 (или L3 + R3) в бою. Для удаления уберите winhttp.dll.",
       "Steam Deck / Linux: запустите sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
       "Таблица .CT (Windows): откройте DawnOfWar4_RU_v1.4.CT в Cheat Engine 7.5+, выберите DawnOfWar4.exe (не на паузе) и включайте скрипты по одному."
     ],
     "install_steps_en": [
-      "Windows: copy DawnOfWar4\\winhttp.dll from DawnOfWar4-Cogitator-v2.2.zip next to DawnOfWar4.exe and press F1 (or L3 + R3) in single-player. Delete winhttp.dll to uninstall.",
+      "Windows: copy DawnOfWar4\\winhttp.dll from DawnOfWar4-Cogitator-v2.3.zip next to DawnOfWar4.exe and press F1 (or L3 + R3) in single-player. Delete winhttp.dll to uninstall.",
       "Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam Launch Options.",
       "Cheat Table .CT (Windows): open DawnOfWar4_RU_v1.4.CT in Cheat Engine 7.5+, attach to DawnOfWar4.exe while unpaused, and enable scripts one by one."
     ],
@@ -2934,7 +2934,7 @@
       {
         "id": "1895401",
         "kind": "cheat_mod",
-        "url": "https://www.playground.ru/warhammer_40000_dawn_of_war_4/cheat/warhammer_40_000_dawn_of_war_iv_mod_menyu_26_2_0_neoru_droid-1895401"
+        "url": "https://www.playground.ru/warhammer_40000_dawn_of_war_4/cheat/warhammer_40_000_dawn_of_war_iv_mod_menyu_26_2_3_neoru_droid-1895401"
       },
       {
         "id": "1895407",
@@ -2966,25 +2966,25 @@
     ],
     "vt_reports": [
       {
-        "label": "Когитатор Империума v2.2 RU|EN (.zip)",
-        "filename": "DawnOfWar4-Cogitator-RU-v2.2.zip",
-        "sha256": "396be3caee81ead9aaba535ad64a90148a5f0711f736ab2d474d245c87460665",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/396be3caee81ead9aaba535ad64a90148a5f0711f736ab2d474d245c87460665",
-        "scanned_at": "2026-12-05T02:03:53+00:00",
-        "severity": "ok"
-      },
-      {
-        "label": "Imperium Cogitator v2.2 EN (.zip)",
-        "filename": "DawnOfWar4-Cogitator-v2.2.zip",
-        "sha256": "6d8fbd484d67fc55287d75cd382b5354b691040c7945b90f27a0ab3431ce379b",
+        "label": "Когитатор Империума v2.3 RU|EN (.zip)",
+        "filename": "DawnOfWar4-Cogitator-RU-v2.3.zip",
+        "sha256": "7ecb4c4fcd36c8afa4f8d2b4bc2dda126dcdb6a7d4b1183cbc07456c972df777",
         "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/6d8fbd484d67fc55287d75cd382b5354b691040c7945b90f27a0ab3431ce379b",
-        "scanned_at": "2026-12-05T02:05:15+00:00",
+        "url": "https://www.virustotal.com/gui/file/7ecb4c4fcd36c8afa4f8d2b4bc2dda126dcdb6a7d4b1183cbc07456c972df777",
+        "scanned_at": "2026-12-05T07:13:11+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Imperium Cogitator v2.3 EN (.zip)",
+        "filename": "DawnOfWar4-Cogitator-v2.3.zip",
+        "sha256": "78eb6e6fe6ddf442cf0825be920734e9de03e8f2a998776f58c7394d44ef2ff5",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/78eb6e6fe6ddf442cf0825be920734e9de03e8f2a998776f58c7394d44ef2ff5",
+        "scanned_at": "2026-12-05T07:14:29+00:00",
         "severity": "ok"
       },
       {
@@ -3013,7 +3013,8 @@
     "cover_cdn_url": "https://images.boosty.to/image/fc4613f9-3926-47f0-9dad-fe515ea24f16",
     "cover_color": "#554d47",
     "ct_version": "1.4",
-    "downloads": 1124
+    "downloads": 1124,
+    "updated_at": "2026-12-05"
   },
   {
     "slug": "sulfur",
