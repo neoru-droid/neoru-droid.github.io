@@ -4024,5 +4024,182 @@
     ],
     "updated_at": "2026-12-06",
     "cover_cdn_url": "https://images.boosty.to/image/8f9a3204-c611-448d-9418-4ddfd3967583"
+  },
+  {
+    "slug": "hollow-knight-silksong",
+    "title": "Hollow Knight: Silksong",
+    "appid": "1030300",
+    "track": "track2",
+    "owned_on_steam": true,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": true,
+    "version": "1.0",
+    "steam_build": "22479045",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "«Скрижаль Ткача»: Шёлковый якорь для боссов без пробежек, мини-HUD, колесо 9 Знаков и 65 инструментов без скамейки, Атлас 12 путей, .CT (+18) и сейв Акта 1.",
+    "summary_en": "Weaver's Tablet: Silk Anchor boss retries, live Boss Mini-HUD, benchless 9-Crest & 65-Tool Wheel, 12 Bellways Atlas, +18 .CT, and Act 1 Save.",
+    "features": [
+      "Шёлковый якорь и мини-HUD босса (F6 / Alt+R): 3 точки возврата с мгновенным рестартом и пополнением, плюс полоска с HP босса, таймером и ударами",
+      "Колесо Знаков и Арсенал: смена всех 9 Знаков (включая Охотницу II и III) и 65 инструментов с иконками без скамейки, поиск, 0 расхода и 3 билда",
+      "Атлас Фарлума и трекер 100%: переходы к 12 Колокольным путям, вся карта, метки блох, навыки движения, маски, катушка, 27 блох, 230 врагов и 82 желания",
+      "Бой, .CT (+18) и сейв Акта 1: неуязвимость, 1 HP, шёлк, урон иглы, платформинг, 3 бэкапа, Alt+0, .CT (RU/EN) и чистый сейв (50 000 бусин, 7 масок)"
+    ],
+    "features_en": [
+      "Silk Anchor & Boss Mini-HUD (F6 / Alt+R): 3 arena return points with 1-key full refill retry, plus floating Boss HP bar, timer, and hit counter",
+      "Live Crest & Tool Wheel: benchless swap across all 9 Crests (Hunter II/III) and 65 Tools with native icons, search, Infinite Tools, and 3 loadouts",
+      "Pharloom Atlas & 100% Tracker: 12 Bellway warps, full map & flea pins, movement unlocks, live Masks, Spool, 27 Fleas, 230 Journal entries, 82 Wishes",
+      "Combat, +18 .CT & Act 1 Save: Invincibility, 1 HP, Infinite Silk, Needle Damage, Air Jump/0-CD Dash, 3 backups, Alt+0, dual .CT, clean Act 1 Save"
+    ],
+    "install_steps": [
+      "Мод-меню (Windows): распакуйте winhttp.dll и папку SilksongCodex из HollowKnightSilksong-WeaverTablet-v1.0.zip рядом с Hollow Knight Silksong.exe и нажмите F1 или F2 (L3 + R3 на геймпаде). Для удаления уберите winhttp.dll и папку SilksongCodex.",
+      "Steam Deck / Linux: выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
+      "Таблица .CT и сейв: откройте HollowKnightSilksong_RU_v1.0.CT в Cheat Engine 7.5+ (Hollow Knight Silksong.exe); для сохранения Акта 1 нажмите Win+R, откройте %USERPROFILE%\\AppData\\LocalLow\\Team Cherry\\Hollow Knight Silksong (подпапку со своим SteamID; если папки нет, создайте её) и скопируйте user1.dat."
+    ],
+    "install_steps_en": [
+      "Mod Menu (Windows): extract winhttp.dll and the SilksongCodex folder from HollowKnightSilksong-WeaverTablet-v1.0.zip next to Hollow Knight Silksong.exe and press F1 or F2 (L3 + R3 on gamepad). Remove winhttp.dll and SilksongCodex to uninstall.",
+      "Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam Launch Options.",
+      "Cheat Table .CT & Save: open HollowKnightSilksong_EN_v1.0.CT in Cheat Engine 7.5+ (Hollow Knight Silksong.exe); for the Act 1 Save press Win+R, open %USERPROFILE%\\AppData\\LocalLow\\Team Cherry\\Hollow Knight Silksong (your SteamID subfolder; create it if missing), and copy user1.dat."
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/4be8359b-9fcb-4543-857b-d613a5b1bc82",
+    "github_url": "https://github.com/neoru-droid/hollow-knight-silksong-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "cover_color": "#462823",
+    "pg_cards": [
+      {
+        "id": "1896900",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/hollow_knight_silksong/cheat/hollow_knight_silksong_mod_menyu_skrizhal_tkacha_30_1_0_neoru_droid-1896900"
+      },
+      {
+        "id": "1896901",
+        "kind": "ct",
+        "url": "https://www.playground.ru/hollow_knight_silksong/cheat/hollow_knight_silksong_tablitsa_dlya_cheat_engine_18_1_0_neoru_droid-1896901"
+      },
+      {
+        "id": "1896905",
+        "kind": "save",
+        "url": "https://www.playground.ru/hollow_knight_silksong/cheat/hollow_knight_silksong_startovoe_sohranenie_akt_1_50_000_busin_7_masok_1_0_neoru_droid-1896905"
+      }
+    ],
+    "keywords": [
+      "hollow knight silksong",
+      "silksong",
+      "силксонг",
+      "скрижаль ткача",
+      "weaver tablet",
+      "шёлковый якорь",
+      "колесо знаков",
+      "мод-меню",
+      "трейнер",
+      "cheat engine",
+      "таблица",
+      "сохранение",
+      "steam deck"
+    ],
+    "keywords_en": [
+      "hollow knight silksong",
+      "silksong",
+      "weaver tablet",
+      "silk anchor",
+      "crest wheel",
+      "boss mini hud",
+      "mod menu",
+      "trainer",
+      "cheat engine table",
+      "starter save",
+      "steam deck"
+    ],
+    "vt_reports": [
+      {
+        "label": "Мод-меню «Скрижаль Ткача» v1.0 (.zip)",
+        "filename": "HollowKnightSilksong-WeaverTablet-v1.0.zip",
+        "sha256": "49fdd14f89a02a47189f6f48beb1a5290de1a48cee35d3b58757e1c85f53024f",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/49fdd14f89a02a47189f6f48beb1a5290de1a48cee35d3b58757e1c85f53024f",
+        "scanned_at": "2026-12-06T09:01:50+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "SilksongCodex.dll (внутри .zip)",
+        "filename": "SilksongCodex.dll",
+        "sha256": "54f320dc757778b9942d30f70174c68156e52d0654428554e9f040119fd49427",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 68,
+        "url": "https://www.virustotal.com/gui/file/54f320dc757778b9942d30f70174c68156e52d0654428554e9f040119fd49427",
+        "scanned_at": "2026-12-06T08:58:59+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "winhttp.dll (внутри .zip)",
+        "filename": "winhttp.dll",
+        "sha256": "89c2531d1552013101a9375e4629a409a8adaa5bf148259b921ed5d337fdde54",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 68,
+        "url": "https://www.virustotal.com/gui/file/89c2531d1552013101a9375e4629a409a8adaa5bf148259b921ed5d337fdde54",
+        "scanned_at": "2026-12-06T08:03:31+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 (.zip)",
+        "filename": "HollowKnightSilksong-CheatTable-v1.0.zip",
+        "sha256": "339388fbee4fa36993349f55acca031b7e1e5d1ba9cc2031f8afb06e3641012c",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/339388fbee4fa36993349f55acca031b7e1e5d1ba9cc2031f8afb06e3641012c",
+        "scanned_at": "2026-12-06T08:05:10+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 RU (.CT)",
+        "filename": "HollowKnightSilksong_RU_v1.0.CT",
+        "sha256": "f217987c01ac23f74adfa59ced0bda4b0bfa2a99741377b90c580d427fd3b2d0",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/f217987c01ac23f74adfa59ced0bda4b0bfa2a99741377b90c580d427fd3b2d0",
+        "scanned_at": "2026-12-06T08:06:15+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 EN (.CT)",
+        "filename": "HollowKnightSilksong_EN_v1.0.CT",
+        "sha256": "2078be366144511225e95a87e4a3c2fbc8ecef7c6af4c3dc0629f1b663648e18",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/2078be366144511225e95a87e4a3c2fbc8ecef7c6af4c3dc0629f1b663648e18",
+        "scanned_at": "2026-12-06T08:07:20+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Стартовое сохранение Акта 1 v1.0 (.zip)",
+        "filename": "HollowKnightSilksong-StarterSave-Act1-v1.0.zip",
+        "sha256": "bf308cc599d891f3d676d1042c36c3842090860732d6194f02dba3947ef736a1",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/bf308cc599d891f3d676d1042c36c3842090860732d6194f02dba3947ef736a1",
+        "scanned_at": "2026-12-06T08:08:25+00:00",
+        "severity": "ok"
+      }
+    ],
+    "updated_at": "2026-12-06",
+    "cover_cdn_url": "https://images.boosty.to/image/f31cc228-c80d-422f-b60a-e3e6f893173c"
   }
 ]
