@@ -1,0 +1,418 @@
+{
+  "schema": "NEORU_VERSIONS_V1",
+  "generated_at": "2026-12-06T11:09:15Z",
+  "site_url": "https://neoru-droid.github.io/",
+  "telegram_url": "https://t.me/neoru_droid",
+  "games": {
+    "9-kings": {
+      "title": "9 Kings",
+      "version": "1.3",
+      "updated_at": "",
+      "steam_build": "26957174",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/9-kings/",
+      "en_url": "https://neoru-droid.github.io/en/games/9-kings/",
+      "github_url": "https://github.com/neoru-droid/9-kings-mod-ru"
+    },
+    "am-i-nima": {
+      "title": "Am I Nima",
+      "version": "1.10",
+      "updated_at": "",
+      "steam_build": "1.0.8 (27021442)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/am-i-nima/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/am-i-nima-ru"
+    },
+    "booster-pack-heroes": {
+      "title": "Booster Pack Heroes",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "1.0.30d (26793681)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/booster-pack-heroes/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/booster-pack-heroes-mod-ru"
+    },
+    "broken-reality": {
+      "title": "Broken Reality",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "v1.0 (Steam)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/broken-reality/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/broken-reality-ru"
+    },
+    "can-em-all": {
+      "title": "Can 'Em All",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "2026-10-31 (26762380)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/can-em-all/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/can-em-all-mod-ru"
+    },
+    "cult-of-the-lamb": {
+      "title": "Cult of the Lamb",
+      "version": "1.0",
+      "updated_at": "2026-12-06",
+      "steam_build": "27132732",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/cult-of-the-lamb/",
+      "en_url": "https://neoru-droid.github.io/en/games/cult-of-the-lamb/",
+      "github_url": "https://github.com/neoru-droid/cult-of-the-lamb-mod-ru"
+    },
+    "dawn-of-war-4": {
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "version": "2.3.1",
+      "updated_at": "2026-12-06",
+      "steam_build": "27144697",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/dawn-of-war-4/",
+      "en_url": "https://neoru-droid.github.io/en/games/dawn-of-war-4/",
+      "github_url": "https://github.com/neoru-droid/dawn-of-war-4-mod-ru"
+    },
+    "deleted-wiki": {
+      "title": "Deleted Wiki: Clean Up the Lost Files",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "1.0.24 (26304123)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/deleted-wiki/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/deleted-wiki-ru"
+    },
+    "dice-hoarder": {
+      "title": "Dice Hoarder",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "1.0 (26832478)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/dice-hoarder/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/dice-hoarder-mod-ru"
+    },
+    "dungeonbound": {
+      "title": "Dungeonbound",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "1.0.18 (26970256)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/dungeonbound/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/dungeonbound-mod-ru"
+    },
+    "find-the-needle": {
+      "title": "Find The Needle",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "EA V18.6 (26825799)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/find-the-needle/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/find-the-needle-mod-ru"
+    },
+    "frontier-tale": {
+      "title": "Frontier Tale",
+      "version": "1.6",
+      "updated_at": "",
+      "steam_build": "2.2.1 (26968919)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/frontier-tale/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/frontier-tale-ru"
+    },
+    "graveyard-keeper-2": {
+      "title": "Graveyard Keeper 2",
+      "version": "1.0",
+      "updated_at": "",
+      "steam_build": "1.012.9",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/graveyard-keeper-2/",
+      "en_url": "https://neoru-droid.github.io/en/games/graveyard-keeper-2/",
+      "github_url": "https://github.com/neoru-droid/graveyard-keeper-2-mod-ru"
+    },
+    "grim-trials": {
+      "title": "Grim Trials",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "v1.0.20260820 (Steam)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/grim-trials/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/grim-trials-ru"
+    },
+    "grimkeep": {
+      "title": "GrimKeep",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "27062720",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/grimkeep/",
+      "en_url": "https://neoru-droid.github.io/en/games/grimkeep/",
+      "github_url": "https://github.com/neoru-droid/grimkeep-mod-ru"
+    },
+    "gta-6": {
+      "title": "Grand Theft Auto VI",
+      "version": "2.0",
+      "updated_at": "",
+      "steam_build": "1.0.2.1 (VIctory-Hydra / CNF-Larp / Darner / Kelvaroq)",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/gta-6/",
+      "en_url": "https://neoru-droid.github.io/en/games/gta-6/",
+      "github_url": ""
+    },
+    "here-comes-the-horde": {
+      "title": "Here Comes the Horde",
+      "version": "1.2",
+      "updated_at": "",
+      "steam_build": "1.2.0 (26864614)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/here-comes-the-horde/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/here-comes-the-horde-mod-ru"
+    },
+    "hollow-knight-silksong": {
+      "title": "Hollow Knight: Silksong",
+      "version": "1.0",
+      "updated_at": "2026-12-06",
+      "steam_build": "22479045",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/hollow-knight-silksong/",
+      "en_url": "https://neoru-droid.github.io/en/games/hollow-knight-silksong/",
+      "github_url": "https://github.com/neoru-droid/hollow-knight-silksong-mod-ru"
+    },
+    "how-they-built-the-pyramids": {
+      "title": "How They Built the Pyramids",
+      "version": "2.1",
+      "updated_at": "",
+      "steam_build": "0.43.0 (26807962)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/how-they-built-the-pyramids/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/how-they-built-the-pyramids-mod-ru"
+    },
+    "mewgenics": {
+      "title": "Mewgenics",
+      "version": "1.0",
+      "updated_at": "2026-12-03",
+      "steam_build": "25143593",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/mewgenics/",
+      "en_url": "https://neoru-droid.github.io/en/games/mewgenics/",
+      "github_url": "https://github.com/neoru-droid/mewgenics-mod-ru"
+    },
+    "never-sort-by-color": {
+      "title": "Never Sort By Color",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "1.0.8491 (26979838)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/never-sort-by-color/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/never-sort-by-color-mod-ru"
+    },
+    "no-asteroids": {
+      "title": "No Asteroids",
+      "version": "1.8",
+      "updated_at": "",
+      "steam_build": "1.0.15 (27142596)",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/no-asteroids/",
+      "en_url": "https://neoru-droid.github.io/en/games/no-asteroids/",
+      "github_url": "https://github.com/neoru-droid/no-asteroids-mod-ru"
+    },
+    "one-more-lawn": {
+      "title": "One More Lawn",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "1.0.3 (26952109)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/one-more-lawn/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/one-more-lawn-mod-ru"
+    },
+    "orion-blue": {
+      "title": "Orion Blue",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "27062545",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/orion-blue/",
+      "en_url": "https://neoru-droid.github.io/en/games/orion-blue/",
+      "github_url": "https://github.com/neoru-droid/orion-blue-mod-ru"
+    },
+    "pc-store-together": {
+      "title": "PC Store Together",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "26903133",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/pc-store-together/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/pc-store-together-mod-ru"
+    },
+    "playrooms": {
+      "title": "Playrooms",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "1.0.2 (26787924 / 26705387)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/playrooms/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/playrooms-ru"
+    },
+    "probably-stolen": {
+      "title": "Probably Stolen",
+      "version": "1.0",
+      "updated_at": "2026-12-06",
+      "steam_build": "26525552",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/probably-stolen/",
+      "en_url": "https://neoru-droid.github.io/en/games/probably-stolen/",
+      "github_url": "https://github.com/neoru-droid/probably-stolen-mod-ru"
+    },
+    "rage-in-peace": {
+      "title": "Rage in Peace",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "v1.0 (Steam / GOG)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/rage-in-peace/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/rage-in-peace-ru"
+    },
+    "rekindled": {
+      "title": "Rekindled: Cozy Tavern Life",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "26897379",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/rekindled/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/rekindled-ru"
+    },
+    "reshine": {
+      "title": "Reshine",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "5173 (26976401)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/reshine/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/reshine-mod-ru"
+    },
+    "sandustry": {
+      "title": "Sandustry",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "0.6.0 (26751478)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/sandustry/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/sandustry-mod-ru"
+    },
+    "shred-a-billion": {
+      "title": "SHRED A BILLION",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "1.0.23 (26910091)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/shred-a-billion/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/shred-a-billion-mod-ru"
+    },
+    "ski-e-o": {
+      "title": "Ski-E-O! Ski Resort Tycoon",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "CL7848 (26843479)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/ski-e-o/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/ski-e-o-mod-ru"
+    },
+    "slotbound": {
+      "title": "Slotbound",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "1.0.0 (9) (26926096)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/slotbound/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/slotbound-mod-ru"
+    },
+    "sulfur": {
+      "title": "SULFUR",
+      "version": "1.2",
+      "updated_at": "",
+      "steam_build": "26756522",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/sulfur/",
+      "en_url": "https://neoru-droid.github.io/en/games/sulfur/",
+      "github_url": "https://github.com/neoru-droid/sulfur-mod-ru"
+    },
+    "the-magus-circle": {
+      "title": "The Magus Circle",
+      "version": "1.2",
+      "updated_at": "",
+      "steam_build": "26344172",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/the-magus-circle/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/the-magus-circle-ru"
+    },
+    "thief-remastered": {
+      "title": "Thief: The Dark Project Remastered",
+      "version": "1.2",
+      "updated_at": "2026-12-05",
+      "steam_build": "27108750",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/thief-remastered/",
+      "en_url": "https://neoru-droid.github.io/en/games/thief-remastered/",
+      "github_url": "https://github.com/neoru-droid/thief-remastered-ru"
+    },
+    "transport-fever-3": {
+      "title": "Transport Fever 3",
+      "version": "1.1",
+      "updated_at": "",
+      "steam_build": "26643808",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/transport-fever-3/",
+      "en_url": "https://neoru-droid.github.io/en/games/transport-fever-3/",
+      "github_url": "https://github.com/neoru-droid/transport-fever-3-mod-ru"
+    },
+    "warhammer-survivors": {
+      "title": "Warhammer Survivors",
+      "version": "1.3",
+      "updated_at": "",
+      "steam_build": "60192660478431275",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/warhammer-survivors/",
+      "en_url": "https://neoru-droid.github.io/en/games/warhammer-survivors/",
+      "github_url": "https://github.com/neoru-droid/warhammer-survivors-mod-ru"
+    },
+    "we-march-as-one": {
+      "title": "We March as One",
+      "version": "1.3",
+      "updated_at": "",
+      "steam_build": "26651298",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/we-march-as-one/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/we-march-as-one-ru"
+    },
+    "zombies-arent-real": {
+      "title": "Zombies Aren't Real",
+      "version": "2.1",
+      "updated_at": "",
+      "steam_build": "0.45.1 (26920962)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.github.io/games/zombies-arent-real/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/zombies-arent-real-ru"
+    }
+  }
+}
