@@ -1645,105 +1645,6 @@
     "downloads": 18
   },
   {
-    "slug": "harma",
-    "title": "HARMA",
-    "appid": "2483700",
-    "track": "track1",
-    "owned_on_steam": true,
-    "has_translation": true,
-    "has_mod_menu": true,
-    "has_ct": true,
-    "version": "1.1",
-    "steam_build": "26966361",
-    "platforms": {
-      "windows": true,
-      "steamdeck": true,
-      "macos": false
-    },
-    "ui_languages": [
-      "ru"
-    ],
-    "summary": "Полный русский перевод сюжета, интерфейса и спрайтов кнопок. Отдельно доступны мод-меню «Кодекс Хармы», таблица .CT и сохранение.",
-    "summary_en": "Codex of HARMA mod menu with god mode, infinite mana, focus, and shield, plus a .CT table, starter save, and separate Russian translation.",
-    "features": [
-      "Полный перевод сюжета, карт, артефактов, событий, достижений и перерисованных кнопок меню",
-      "Мод-меню «Кодекс Хармы»: бессмертие, безлимит Маны/Фокуса/Рун, щит, ослабление врагов, золото, SP и скорость",
-      "Таблица Cheat Engine (.CT) и готовое сохранение с запасом Камней мира"
-    ],
-    "features_en": [
-      "Russian localization of cards, artifacts, events, dialogue, achievements, and redrawn menu button sprites",
-      "Codex of HARMA mod menu: god mode, infinite MP/Focus/Runes, shield, 1 HP enemies, gold, SP, speed, and live HUD",
-      "Offset-free Cheat Engine .CT table and starter save (Habena Belua, Dimensional Rift, and Worldstones)"
-    ],
-    "boosty_url": "https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a",
-    "github_url": "https://github.com/neoru-droid/harma-ru",
-    "mod_github_url": "https://github.com/neoru-droid/harma-mod-ru",
-    "steam_guide_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3846639642",
-    "steam_discussion_url": "https://steamcommunity.com/app/2483700/discussions/0/567052214089250831/",
-    "zog_url": "https://forum.zoneofgames.ru/topic/84702-harma/",
-    "cover_cdn_url": "https://images.boosty.to/image/56b68e36-d502-45b1-a70e-0ea729df427b",
-    "cover_color": "#1f1419",
-    "pg_cards": [
-      {
-        "id": "1894305",
-        "kind": "localization",
-        "url": "https://www.playground.ru/harma/file/harma_rusifikator_teksta_shriftov_i_knopok_menyu-1894305"
-      },
-      {
-        "id": "1894317",
-        "kind": "ct",
-        "url": "https://www.playground.ru/harma/cheat/harma_tablitsa_dlya_cheat_engine_bessmertie_resursy_boya_zoloto_schit_opyt_sp_i_kamni_mira-1894317"
-      },
-      {
-        "id": "1894319",
-        "kind": "save",
-        "url": "https://www.playground.ru/harma/cheat/harma_sohranenie_otkryty_habena_belua_razlom_izmerenij_i_500_kamnej_mira-1894319"
-      }
-    ],
-    "keywords": [
-      "харма",
-      "harma",
-      "карточный рогалик",
-      "колодострой",
-      "кодекс хармы",
-      "хабена белуа",
-      "камни мира"
-    ],
-    "keywords_en": [
-      "harma mod menu",
-      "harma trainer",
-      "harma cheat engine table",
-      "harma cheats",
-      "harma save file",
-      "harma steam deck mod"
-    ],
-    "vt_reports": [
-      {
-        "label": "Русификатор v1.1 (0 .exe, .zip)",
-        "filename": "HARMA-RU-v1.1.zip",
-        "sha256": "5cb0025403bb0fb1254abf47adf69a01a6c7c941da965e8cc986d14582983233",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 65,
-        "url": "https://www.virustotal.com/gui/file/5cb0025403bb0fb1254abf47adf69a01a6c7c941da965e8cc986d14582983233",
-        "scanned_at": "2026-12-03T12:30:00+00:00",
-        "severity": "ok"
-      },
-      {
-        "label": "Мод-меню v1.1 (0 .exe, .zip)",
-        "filename": "HARMA-ModMenu-RU-v1.1.zip",
-        "sha256": "3a02857d7d2f87070737f2daaa30ac3f62ee573e0bb5c0be4ea677ff19ad5bc6",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/3a02857d7d2f87070737f2daaa30ac3f62ee573e0bb5c0be4ea677ff19ad5bc6",
-        "scanned_at": "2026-12-03T12:30:00+00:00",
-        "severity": "ok"
-      }
-    ],
-    "downloads": 36
-  },
-  {
     "slug": "sandustry",
     "title": "Sandustry",
     "appid": "2764460",
@@ -2891,7 +2792,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": false,
-    "version": "2.3",
+    "version": "2.3.1",
     "steam_build": "27144697",
     "platforms": {
       "windows": true,
@@ -2906,25 +2807,25 @@
     "summary_en": "Imperium Cogitator & Necron Monolith overlay: full-squad god mode, drop bay spawner, tactical camera, AI vs AI spectator, and .CT table.",
     "features": [
       "Ресурсы и армия: Влияние, Энергия, КО, Господство Некронов и Waaagh!, автопополнение, снятие лимита армии, ранг и захват точек",
-      "Бой и ИИ: бессмертие отрядов, пополнение и воскрешение, множители урона и брони, ваншот, мгновенная стройка, без перезарядки, снятие тумана и «ИИ против ИИ»",
+      "Бой и ИИ: бессмертие отрядов (враги продолжают атаковать), пополнение и воскрешение, урон и броня, ваншот, быстрая стройка, без КД, туман войны и «ИИ против ИИ»",
       "Десант и камера: ударные группы и спавн отрядов всех фракций, телепорт, тактическая камера 3.0x, свободный наклон, фоторежим и скорость 0.25x..4x",
-      "Таблица Cheat Engine (.CT): ресурсы, Господство Некронов, снятие лимита армии, бессмертие, ваншот, быстрый найм, камера и темп"
+      "Таблица Cheat Engine (.CT v1.4.1, +13): ресурсы, Господство Некронов, снятие лимита армии, бессмертие, ваншот, быстрый найм, быстрая постройка зданий, камера и темп"
     ],
     "features_en": [
       "Resources & Army: Requisition, Power, CP, Necron Dominion and Waaagh!, auto-refill, army cap removal, rank up, and capture points",
-      "Combat & AI: full-squad god mode, replenish and revive, damage/armor multipliers, one-hit kill, instant build, no cooldown, no fog, and AI vs AI spectator",
+      "Combat & AI: no-aggro-drop full-squad god mode, replenish and revive, damage/armor multipliers, one-hit kill, instant build, no cooldown, no fog, and AI vs AI spectator",
       "Drop Bay & Camera: strike forces and faction squad spawner, teleport and convert, 3.0x tactical camera, free tilt, photo mode, and 0.25x..4x speed",
-      "Cheat Engine .CT table: all resources, Necron Dominion, no army cap, god mode, one-hit kill, instant recruit, camera zoom, and game speed"
+      "Cheat Engine .CT table (v1.4.1, +13): all resources, Necron Dominion, no army cap, god mode, one-hit kill, instant recruit, fast building construction, camera zoom, and game speed"
     ],
     "install_steps": [
-      "Windows: скопируйте DawnOfWar4\\winhttp.dll из DawnOfWar4-Cogitator-RU-v2.3.zip рядом с DawnOfWar4.exe и нажмите F1 (или L3 + R3) в бою. Для удаления уберите winhttp.dll.",
+      "Windows: скопируйте DawnOfWar4\\winhttp.dll из DawnOfWar4-Cogitator-RU-v2.3.1.zip рядом с DawnOfWar4.exe и нажмите F1 (или L3 + R3) в бою. Если игра стоит в эксклюзивном полном экране, по первому F1 она сама перейдёт в окно без рамки. Для удаления уберите winhttp.dll.",
       "Steam Deck / Linux: запустите sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
-      "Таблица .CT (Windows): откройте DawnOfWar4_RU_v1.4.CT в Cheat Engine 7.5+, выберите DawnOfWar4.exe (не на паузе) и включайте скрипты по одному."
+      "Таблица .CT (Windows): откройте DawnOfWar4_RU_v1.4.1.CT в Cheat Engine 7.5+, выберите DawnOfWar4.exe (не на паузе) и включайте скрипты по одному."
     ],
     "install_steps_en": [
-      "Windows: copy DawnOfWar4\\winhttp.dll from DawnOfWar4-Cogitator-v2.3.zip next to DawnOfWar4.exe and press F1 (or L3 + R3) in single-player. Delete winhttp.dll to uninstall.",
+      "Windows: copy DawnOfWar4\\winhttp.dll from DawnOfWar4-Cogitator-v2.3.1.zip next to DawnOfWar4.exe and press F1 (or L3 + R3) in single-player. Exclusive Fullscreen switches to Borderless automatically on the first F1 press. Delete winhttp.dll to uninstall.",
       "Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam Launch Options.",
-      "Cheat Table .CT (Windows): open DawnOfWar4_RU_v1.4.CT in Cheat Engine 7.5+, attach to DawnOfWar4.exe while unpaused, and enable scripts one by one."
+      "Cheat Table .CT (Windows): open DawnOfWar4_RU_v1.4.1.CT in Cheat Engine 7.5+, attach to DawnOfWar4.exe while unpaused, and enable scripts one by one."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5",
     "github_url": "https://github.com/neoru-droid/dawn-of-war-4-mod-ru",
@@ -2966,55 +2867,55 @@
     ],
     "vt_reports": [
       {
-        "label": "Когитатор Империума v2.3 RU|EN (.zip)",
-        "filename": "DawnOfWar4-Cogitator-RU-v2.3.zip",
-        "sha256": "7ecb4c4fcd36c8afa4f8d2b4bc2dda126dcdb6a7d4b1183cbc07456c972df777",
+        "label": "Когитатор Империума v2.3.1 EN/RU (.zip)",
+        "filename": "DawnOfWar4-Cogitator-RU-v2.3.1.zip",
+        "sha256": "0f4cf58b535cdb1950e98196e23257433004ee360bca51f4858935b1bc78c14f",
         "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/7ecb4c4fcd36c8afa4f8d2b4bc2dda126dcdb6a7d4b1183cbc07456c972df777",
-        "scanned_at": "2026-12-05T07:13:11+00:00",
+        "url": "https://www.virustotal.com/gui/file/0f4cf58b535cdb1950e98196e23257433004ee360bca51f4858935b1bc78c14f",
+        "scanned_at": "2026-12-06T03:28:47+00:00",
         "severity": "ok"
       },
       {
-        "label": "Imperium Cogitator v2.3 EN (.zip)",
-        "filename": "DawnOfWar4-Cogitator-v2.3.zip",
-        "sha256": "78eb6e6fe6ddf442cf0825be920734e9de03e8f2a998776f58c7394d44ef2ff5",
+        "label": "Imperium Cogitator v2.3.1 EN (.zip)",
+        "filename": "DawnOfWar4-Cogitator-v2.3.1.zip",
+        "sha256": "7cdafe3b693db5d1340cebca97411c510c5a6d01776ad6250ecb40485fd749ca",
         "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/78eb6e6fe6ddf442cf0825be920734e9de03e8f2a998776f58c7394d44ef2ff5",
-        "scanned_at": "2026-12-05T07:14:29+00:00",
+        "total": 59,
+        "url": "https://www.virustotal.com/gui/file/7cdafe3b693db5d1340cebca97411c510c5a6d01776ad6250ecb40485fd749ca",
+        "scanned_at": "2026-12-06T03:29:49+00:00",
         "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine v1.4 (.CT)",
-        "filename": "DawnOfWar4_RU_v1.4.CT",
-        "sha256": "0f0a45d02918f40be201c85f0b56562bcec530c84c5ec9d8d24e32ba001be8c7",
+        "label": "Таблица Cheat Engine v1.4.1 (.CT)",
+        "filename": "DawnOfWar4_RU_v1.4.1.CT",
+        "sha256": "ae8f9be6b84eb6707b5f9568f37bf39140449795604949e8399aeda915aacd31",
         "malicious": 0,
         "suspicious": 0,
         "total": 61,
-        "url": "https://www.virustotal.com/gui/file/0f0a45d02918f40be201c85f0b56562bcec530c84c5ec9d8d24e32ba001be8c7",
-        "scanned_at": "2026-12-05T02:06:16+00:00",
+        "url": "https://www.virustotal.com/gui/file/ae8f9be6b84eb6707b5f9568f37bf39140449795604949e8399aeda915aacd31",
+        "scanned_at": "2026-12-06T03:21:39+00:00",
         "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine v1.4 (.zip)",
-        "filename": "DawnOfWar4-CheatTable-RU-v1.4.zip",
-        "sha256": "2ea895aafc4f21208ebf28b6d672a6df8d85b49b69d0485a227ee8e337976b89",
+        "label": "Таблица Cheat Engine v1.4.1 (.zip)",
+        "filename": "DawnOfWar4-CheatTable-RU-v1.4.1.zip",
+        "sha256": "a814c3528bd3ee949a1e07a41b263ef238e7fe80a1ca11b413707cdec3918859",
         "malicious": 0,
         "suspicious": 0,
         "total": 64,
-        "url": "https://www.virustotal.com/gui/file/2ea895aafc4f21208ebf28b6d672a6df8d85b49b69d0485a227ee8e337976b89",
-        "scanned_at": "2026-12-05T02:07:03+00:00",
+        "url": "https://www.virustotal.com/gui/file/a814c3528bd3ee949a1e07a41b263ef238e7fe80a1ca11b413707cdec3918859",
+        "scanned_at": "2026-12-06T03:23:12+00:00",
         "severity": "ok"
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/fc4613f9-3926-47f0-9dad-fe515ea24f16",
     "cover_color": "#554d47",
-    "ct_version": "1.4",
+    "ct_version": "1.4.1",
     "downloads": 1124,
-    "updated_at": "2026-12-05"
+    "updated_at": "2026-12-06"
   },
   {
     "slug": "sulfur",
