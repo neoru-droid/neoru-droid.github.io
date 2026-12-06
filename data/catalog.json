@@ -1102,7 +1102,7 @@
     "has_translation": true,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.1",
+    "version": "1.2",
     "steam_build": "26344172",
     "platforms": {
       "windows": true,
@@ -1161,18 +1161,18 @@
     "cover_color": "#1c2238",
     "vt_reports": [
       {
-        "label": "Русификатор v1.1 (0 .exe, .zip)",
-        "filename": "TheMagusCircle-RU-v1.1.zip",
-        "sha256": "00639747a2345bd5565dbe7be44e64beb7b7cddc8d5e6f0268bbc4da69ce1a70",
+        "label": "Русификатор v1.2 (.zip)",
+        "filename": "TheMagusCircle-RU-v1.2.zip",
+        "sha256": "819fbfe7b99551faf449a3784d2f554cc4b0c5a6a9cc1037e057182dbff280b2",
         "malicious": 0,
         "suspicious": 0,
-        "total": 65,
-        "url": "https://www.virustotal.com/gui/file/00639747a2345bd5565dbe7be44e64beb7b7cddc8d5e6f0268bbc4da69ce1a70",
-        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/819fbfe7b99551faf449a3784d2f554cc4b0c5a6a9cc1037e057182dbff280b2",
+        "scanned_at": "2026-12-04T05:32:00+00:00",
         "severity": "ok"
       },
       {
-        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "label": "Мод-меню v1.1 (.zip)",
         "filename": "TheMagusCircle-ModMenu-RU-v1.1.zip",
         "sha256": "a6baa17e95bb56ad2125e3bf0d4eb7004180c01ebd9f55f1f9826c6756d23082",
         "malicious": 0,

@@ -1,22 +1,106 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://neoru-droid.github.io/</loc><lastmod>2026-12-06</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://neoru-droid.github.io/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/"/>
+  </url>
   <url><loc>https://neoru-droid.github.io/rusifikatory/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://neoru-droid.github.io/treynery/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/games/cult-of-the-lamb/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/games/probably-stolen/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/games/thief-remastered/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/games/mewgenics/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/games/graveyard-keeper-2/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/games/orion-blue/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/games/grimkeep/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/games/sulfur/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/games/dawn-of-war-4/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/games/warhammer-survivors/</loc><lastmod>2026-12-03</lastmod></url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/cult-of-the-lamb/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/cult-of-the-lamb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/cult-of-the-lamb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/cult-of-the-lamb/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/probably-stolen/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/probably-stolen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/probably-stolen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/probably-stolen/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/thief-remastered/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/thief-remastered/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/thief-remastered/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/thief-remastered/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/mewgenics/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/mewgenics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/mewgenics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/mewgenics/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/graveyard-keeper-2/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/graveyard-keeper-2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/graveyard-keeper-2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/graveyard-keeper-2/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/orion-blue/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/orion-blue/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/orion-blue/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/orion-blue/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/grimkeep/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/grimkeep/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/grimkeep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/grimkeep/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/sulfur/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/sulfur/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/sulfur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/sulfur/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/dawn-of-war-4/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/dawn-of-war-4/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/dawn-of-war-4/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/dawn-of-war-4/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/warhammer-survivors/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/warhammer-survivors/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/warhammer-survivors/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/warhammer-survivors/"/>
+  </url>
   <url><loc>https://neoru-droid.github.io/games/rage-in-peace/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/games/transport-fever-3/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/games/9-kings/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/games/gta-6/</loc><lastmod>2026-12-06</lastmod></url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/transport-fever-3/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/transport-fever-3/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/transport-fever-3/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/transport-fever-3/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/9-kings/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/9-kings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/9-kings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/9-kings/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/gta-6/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/gta-6/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/gta-6/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/gta-6/"/>
+  </url>
   <url><loc>https://neoru-droid.github.io/games/dungeonbound/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://neoru-droid.github.io/games/am-i-nima/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://neoru-droid.github.io/games/never-sort-by-color/</loc><lastmod>2026-12-03</lastmod></url>
@@ -26,9 +110,15 @@
   <url><loc>https://neoru-droid.github.io/games/reshine/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://neoru-droid.github.io/games/rekindled/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://neoru-droid.github.io/games/slotbound/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/games/no-asteroids/</loc><lastmod>2026-12-05</lastmod></url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/no-asteroids/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/no-asteroids/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/no-asteroids/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/no-asteroids/"/>
+  </url>
   <url><loc>https://neoru-droid.github.io/games/pc-store-together/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/games/the-magus-circle/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://neoru-droid.github.io/games/the-magus-circle/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://neoru-droid.github.io/games/ski-e-o/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://neoru-droid.github.io/games/dice-hoarder/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://neoru-droid.github.io/games/shred-a-billion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -43,19 +133,109 @@
   <url><loc>https://neoru-droid.github.io/games/we-march-as-one/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://neoru-droid.github.io/games/grim-trials/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://neoru-droid.github.io/games/broken-reality/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/en/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/en/games/cult-of-the-lamb/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/en/games/probably-stolen/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/en/games/thief-remastered/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/en/games/mewgenics/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/en/games/graveyard-keeper-2/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/en/games/orion-blue/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/en/games/grimkeep/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/en/games/sulfur/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/en/games/dawn-of-war-4/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/en/games/warhammer-survivors/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/en/games/transport-fever-3/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/en/games/9-kings/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/en/games/gta-6/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/en/games/no-asteroids/</loc><lastmod>2026-12-05</lastmod></url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/cult-of-the-lamb/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/cult-of-the-lamb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/cult-of-the-lamb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/cult-of-the-lamb/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/probably-stolen/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/probably-stolen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/probably-stolen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/probably-stolen/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/thief-remastered/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/thief-remastered/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/thief-remastered/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/thief-remastered/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/mewgenics/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/mewgenics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/mewgenics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/mewgenics/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/graveyard-keeper-2/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/graveyard-keeper-2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/graveyard-keeper-2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/graveyard-keeper-2/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/orion-blue/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/orion-blue/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/orion-blue/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/orion-blue/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/grimkeep/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/grimkeep/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/grimkeep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/grimkeep/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/sulfur/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/sulfur/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/sulfur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/sulfur/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/dawn-of-war-4/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/dawn-of-war-4/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/dawn-of-war-4/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/dawn-of-war-4/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/warhammer-survivors/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/warhammer-survivors/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/warhammer-survivors/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/warhammer-survivors/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/transport-fever-3/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/transport-fever-3/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/transport-fever-3/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/transport-fever-3/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/9-kings/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/9-kings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/9-kings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/9-kings/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/gta-6/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/gta-6/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/gta-6/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/gta-6/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/no-asteroids/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/no-asteroids/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/no-asteroids/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/no-asteroids/"/>
+  </url>
 </urlset>

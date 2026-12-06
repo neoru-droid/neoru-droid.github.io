@@ -1,0 +1,132 @@
+name: IndexNow after GitHub Pages deploy
+
+on:
+  deployment_status:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-ping
+  cancel-in-progress: true
+
+jobs:
+  ping-indexnow:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'github-pages')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Submit live sitemap URLs to IndexNow (Bing & Yandex)
+        env:
+          SITE_HOST: neoru-droid.github.io
+          SITEMAP_URL: https://neoru-droid.github.io/sitemap.xml
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import pathlib
+          import re
+          import sys
+          import time
+          import urllib.error
+          import urllib.request
+          import xml.etree.ElementTree as ET
+
+          host = os.environ["SITE_HOST"].strip()
+          sitemap_url = os.environ["SITEMAP_URL"].strip()
+
+          # Locate public IndexNow key file (<32-hex>.txt) in repo root (0 secrets in GitHub)
+          key_files = sorted(
+              p for p in pathlib.Path(".").iterdir()
+              if p.is_file() and re.fullmatch(r"[0-9a-fA-F]{32}\.txt", p.name)
+          )
+          if not key_files:
+              print("No public IndexNow key file found in repo root; skipping.", file=sys.stderr)
+              sys.exit(0)
+
+          key_file = key_files[0]
+          key = key_file.read_text(encoding="utf-8").strip()
+          if key != key_file.stem:
+              print(f"Key file {key_file.name} content mismatch; aborting.", file=sys.stderr)
+              sys.exit(1)
+
+          # Fetch live sitemap.xml with brief retry to let CDN propagate
+          xml_bytes = b""
+          for attempt in range(1, 5):
+              try:
+                  req = urllib.request.Request(
+                      f"{sitemap_url}?_cb={int(time.time())}",
+                      headers={"User-Agent": "neoru-droid-indexnow-action/1.0"},
+                  )
+                  with urllib.request.urlopen(req, timeout=20) as resp:
+                      if resp.status == 200:
+                          xml_bytes = resp.read()
+                          break
+              except Exception as exc:
+                  print(f"Attempt {attempt} fetching sitemap failed: {exc}", file=sys.stderr)
+              time.sleep(5)
+
+          if not xml_bytes:
+              print("Failed to fetch live sitemap.xml; aborting.", file=sys.stderr)
+              sys.exit(1)
+
+          root = ET.fromstring(xml_bytes)
+          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          urls = []
+          for loc in root.findall(".//sm:url/sm:loc", ns):
+              href = (loc.text or "").strip()
+              if href.startswith(f"https://{host}/"):
+                  urls.append(href)
+          if not urls:
+              # Fallback without namespace
+              for elem in root.iter():
+                  if elem.tag.endswith("loc") and (elem.text or "").strip().startswith(f"https://{host}/"):
+                      urls.append(elem.text.strip())
+          urls = list(dict.fromkeys(urls))
+          print(f"Collected {len(urls)} live URLs from {sitemap_url}")
+          if not urls:
+              sys.exit(0)
+
+          payload = json.dumps({
+              "host": host,
+              "key": key,
+              "keyLocation": f"https://{host}/{key}.txt",
+              "urlList": urls,
+          }).encode("utf-8")
+
+          endpoints = (
+              "https://api.indexnow.org/indexnow",
+              "https://yandex.com/indexnow",
+          )
+          any_ok = False
+          for ep in endpoints:
+              req = urllib.request.Request(
+                  ep,
+                  data=payload,
+                  headers={
+                      "Content-Type": "application/json; charset=utf-8",
+                      "User-Agent": "neoru-droid-indexnow-action/1.0",
+                  },
+                  method="POST",
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=20) as resp:
+                      status = int(getattr(resp, "status", 0) or 0)
+                      print(f"IndexNow {ep} -> HTTP {status}")
+                      if status in (200, 202):
+                          any_ok = True
+              except urllib.error.HTTPError as exc:
+                  body = exc.read().decode("utf-8", errors="replace")[:200]
+                  print(f"IndexNow {ep} -> HTTP {exc.code}: {body}", file=sys.stderr)
+              except Exception as exc:
+                  print(f"IndexNow {ep} -> ERROR: {exc}", file=sys.stderr)
+
+          if not any_ok:
+              sys.exit(1)
+          PY
