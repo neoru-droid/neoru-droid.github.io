@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-06T11:45:56Z",
+  "generated_at": "2026-12-06T14:24:35Z",
   "site_url": "https://neoru-droid.github.io/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -93,6 +93,16 @@
       "ru_url": "https://neoru-droid.github.io/games/dice-hoarder/",
       "en_url": "",
       "github_url": "https://github.com/neoru-droid/dice-hoarder-mod-ru"
+    },
+    "dumpster-gang": {
+      "title": "Dumpster Gang",
+      "version": "1.0",
+      "updated_at": "2026-12-06",
+      "steam_build": "27058657",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/dumpster-gang/",
+      "en_url": "https://neoru-droid.github.io/en/games/dumpster-gang/",
+      "github_url": "https://github.com/neoru-droid/dumpster-gang-mod-ru"
     },
     "dungeonbound": {
       "title": "Dungeonbound",

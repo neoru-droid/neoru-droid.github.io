@@ -4201,5 +4201,144 @@
     ],
     "updated_at": "2026-12-06",
     "cover_cdn_url": "https://images.boosty.to/image/f31cc228-c80d-422f-b60a-e3e6f893173c"
+  },
+  {
+    "slug": "dumpster-gang",
+    "title": "Dumpster Gang",
+    "appid": "2870790",
+    "track": "track2",
+    "owned_on_steam": true,
+    "open_era": true,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": true,
+    "version": "1.0",
+    "steam_build": "27058657",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "Планшет-досье Поли: шкала тревоги Ловца, невидимка, соло-сила переноски, гардероб шляп, таблица .CT (+10) и сейв «Свободный старт».",
+    "summary_en": "Polie's Heist Board: live Catcher attention dial, stealth, solo heavy carry, 6-hat wardrobe, .CT table (+10), and Free Start save.",
+    "features": [
+      "Контроль Ловца и тревоги: живой циферблат тревоги, заморозка на 0%, сброс, невидимость для Ловца и собак, защита от захвата и капканов, выход из клетки и закрытие Списка дел",
+      "Енот и соло-комфорт: бесконечная выносливость, переноска тяжестей в одиночку до x3.5, ускорение бега и лазанья, высокий прыжок, полёт, темп мира и эвакуация в нору",
+      "Шляпы и миссии: гардероб из 6 шляп, временный доступ ко всем миссиям на доске Поли, бесплатный магазин и защищённые 2-кликовые разблокировки с автобэкапом сейва",
+      "Таблица .CT (+10) и сейв «Свободный старт»: 10 обратимых UE 5.8 скриптов (RU и EN) плюс стартовый сейв со всеми шляпами, косметикой, мебелью и 50 000 мусора"
+    ],
+    "features_en": [
+      "Catcher & Alarm control: live Attention dial gauge, freeze at 0%, reset, Catcher and dog stealth, no grab/knockout, disable traps, escape cage, and complete To-Do list",
+      "Super Raccoon & Solo Comfort: infinite stamina, solo heavy carry up to x3.5, run/climb speed, high jump, fly mode, game speed, no-HUD photo mode, and return to burrow",
+      "Hats & Missions: 6-hat wardrobe grid, temporary unlock for all missions on Polie's board, free Hideout shop, and 2-click permanent unlocks with automatic save backup",
+      "Cheat Engine .CT (+10) & Free Start Save: 10 reversible UE 5.8 scripts (RU & EN) plus starter save with all hats, cosmetics, furniture, and 50,000 trash currency"
+    ],
+    "install_steps": [
+      "Планшет-досье (Windows): распакуйте папку RaccoonGame из Dumpster-Gang-ModMenu-v1.0.zip в корневую папку игры (появится RaccoonGame/Binaries/Win64/winhttp.dll) и нажмите F1, F2 или L3 + R3. Для удаления уберите winhttp.dll.",
+      "Steam Deck / Linux: выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
+      "Таблица .CT и сейв: откройте DumpsterGang_RU_EN_v1.0.CT в Cheat Engine 7.5+ (процесс RaccoonGame-Win64-Shipping.exe); для сейва «Свободный старт» откройте через Win+R папку %LOCALAPPDATA%\\RaccoonGame\\Saved\\SaveGames\\<ваш SteamID64>\\ и скопируйте файлы .sav из Dumpster-Gang-Save-FreeStart-v1.0.zip."
+    ],
+    "install_steps_en": [
+      "Heist Board (Windows): extract the RaccoonGame folder from Dumpster-Gang-ModMenu-v1.0.zip into your game root directory (adding RaccoonGame/Binaries/Win64/winhttp.dll) and press F1, F2, or L3 + R3. Delete winhttp.dll to uninstall.",
+      "Steam Deck / Linux: run sh install-steamdeck.sh and set Steam Launch Options to WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
+      "Cheat Table .CT & Save: open DumpsterGang_v1.0.CT in Cheat Engine 7.5+ (RaccoonGame-Win64-Shipping.exe); for the Free Start save press Win+R, open %LOCALAPPDATA%\\RaccoonGame\\Saved\\SaveGames\\<your SteamID64>\\, and copy the .sav files from Dumpster-Gang-Save-FreeStart-v1.0.zip."
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/e709e74e-2654-42f8-a34e-31eda3700cc8",
+    "github_url": "https://github.com/neoru-droid/dumpster-gang-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "cover_color": "#282022",
+    "vt_reports": [
+      {
+        "label": "Мод-меню «Планшет-досье Поли» v1.0 (.zip)",
+        "filename": "Dumpster-Gang-ModMenu-v1.0.zip",
+        "sha256": "691c48398ab38ce458f838725675c505ebba72f5836a1a9598013307bd172d83",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/691c48398ab38ce458f838725675c505ebba72f5836a1a9598013307bd172d83",
+        "scanned_at": "2026-12-06T13:13:32+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "winhttp.dll (внутри .zip)",
+        "filename": "winhttp.dll",
+        "sha256": "9a7df845e30258106b94e9842a1c15ac12607ec3eda3de942acbeda3d502d72f",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 69,
+        "url": "https://www.virustotal.com/gui/file/9a7df845e30258106b94e9842a1c15ac12607ec3eda3de942acbeda3d502d72f",
+        "scanned_at": "2026-12-06T13:09:05+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 (.zip)",
+        "filename": "DumpsterGang_CheatTable_v1.0.zip",
+        "sha256": "dee274c0379ff0cb92cc77e98913fb8bf5f2c7cce8a5e2d4e05e4c6496099879",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/dee274c0379ff0cb92cc77e98913fb8bf5f2c7cce8a5e2d4e05e4c6496099879",
+        "scanned_at": "2026-12-06T12:59:21+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 RU / EN (.CT)",
+        "filename": "DumpsterGang_RU_EN_v1.0.CT",
+        "sha256": "34f0c19c366a98793e9b41729c585b75335d31653e893ffaf97d1d2f2bb8346d",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/34f0c19c366a98793e9b41729c585b75335d31653e893ffaf97d1d2f2bb8346d",
+        "scanned_at": "2026-12-06T13:00:23+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 EN (.CT)",
+        "filename": "DumpsterGang_v1.0.CT",
+        "sha256": "bcccfdcb640ddd7a571b3fe28f2e869c2e5f142d4e8471f9f7f376d6333aa3de",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 60,
+        "url": "https://www.virustotal.com/gui/file/bcccfdcb640ddd7a571b3fe28f2e869c2e5f142d4e8471f9f7f376d6333aa3de",
+        "scanned_at": "2026-12-06T13:02:59+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Стартовое сохранение «Свободный старт» v1.0 (.zip)",
+        "filename": "Dumpster-Gang-Save-FreeStart-v1.0.zip",
+        "sha256": "619eb928387cdc7a0fba3eef687a20a17e83357e361c7ce186bca70b78024787",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/619eb928387cdc7a0fba3eef687a20a17e83357e361c7ce186bca70b78024787",
+        "scanned_at": "2026-12-06T13:05:17+00:00",
+        "severity": "ok"
+      }
+    ],
+    "updated_at": "2026-12-06",
+    "pg_cards": [
+      {
+        "id": "1896983",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/dumpster_gang/cheat/dumpster_gang_mod_menyu_24_1_0_neoru_droid-1896983"
+      },
+      {
+        "id": "1896984",
+        "kind": "ct",
+        "url": "https://www.playground.ru/dumpster_gang/cheat/dumpster_gang_tablitsa_dlya_cheat_engine_10_1_0_neoru_droid-1896984"
+      },
+      {
+        "id": "1896985",
+        "kind": "save",
+        "url": "https://www.playground.ru/dumpster_gang/cheat/dumpster_gang_sohranenie_vse_shlyapy_mebel_i_50_000_musora_1_0_neoru_droid-1896985"
+      }
+    ],
+    "cover_cdn_url": "https://images.boosty.to/image/bd7779d5-89a6-426d-8a6f-bc8aaf080ba1"
   }
 ]
