@@ -229,7 +229,7 @@
         ? "Уже пользуешься сборкой? Фиксы под свежие патчи выходят в @neoru_droid"
         : "Уже пользуешься сборкой? Фиксы под патчи Steam выходят в @neoru_droid";
     } else if (ctSources.includes(utmSource)) {
-      returnMsg = "Пользуешься таблицей .CT? Фиксы под патчи и открытия - в @neoru_droid";
+      returnMsg = "Пользуешься таблицей .CT? Фиксы под патчи выходят в @neoru_droid";
     }
     if (returnMsg) {
       const utmText = utmBar.querySelector("[data-utm-return-text]");
