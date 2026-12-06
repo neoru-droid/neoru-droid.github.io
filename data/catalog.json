@@ -3861,5 +3861,168 @@
     ],
     "updated_at": "2026-12-06",
     "cover_cdn_url": "https://images.boosty.to/image/bfd50a18-6614-49f3-b905-8ffd18e4b3a0"
+  },
+  {
+    "slug": "cult-of-the-lamb",
+    "title": "Cult of the Lamb",
+    "appid": "1313140",
+    "track": "track2",
+    "owned_on_steam": true,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": true,
+    "version": "1.0",
+    "steam_build": "27132732",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "«Книга Культа»: расклад Таро с Колесом Ритуалов, обе ветки Доктрин, призыв Епископов, чертежи, заморозка дня, арсенал с иконками, .CT и сейв.",
+    "summary_en": "Cult Codex Tarot Spread & Ritual Wheel: dual Doctrines, Bishop summoner, blueprints, freeze day, 250+ item arsenal, .CT table, and Day-1 Save.",
+    "features": [
+      "Колесо Ритуалов: автосбор преданности и добычи, бесплатные ритуалы 0 КД, вера 100%, без голода и болезней, вечная молодость, погода и заморозка дня",
+      "Доктрины и боссы: открытие всех 101 чертежей, обе ветки Доктрин разом, все облики и руны, призыв Нариндера, Лешего, Хекат, Калламара, Шамуры и Веббера",
+      "Кузница и Поход: редактор 79 черт, 3 билда, Свита Демонов Lv.10, каталог оружия/реликвий/Таро с иконками, бессмертие, 1-удар, реликвия 0 КД и карта",
+      "Таблица .CT (+15) и сейв Дня 1: 15 обратимых скриптов (RU и EN) плюс чистый 3-й слот с 25 000 золота, 5 000 преданности, чертежами и 0 боссов"
+    ],
+    "features_en": [
+      "Ritual Wheel: auto-collect Devotion and harvest, free 0-CD rituals, Faith 100%, no hunger or illness, ageless followers, weather, and Freeze Time of Day",
+      "Doctrines & Bosses: unlock all 101 blueprints, both opposing Doctrine branches at once, all skins & fleeces, and summon all 6 Bishops/Bosses as Disciples",
+      "Forge & Crusade: 79 positive traits, 3 builds, Lv.10 Demon Squad, 252 items with native icons, God Mode, One-Hit Kill, 0-CD Relic Charge, and floor map",
+      "Cheat Engine .CT (+15) & Day-1 Save: 15 reversible scripts (EN & RU) plus clean Slot 3 save with 25,000 Gold, 5,000 Devotion, blueprints, and 0 bosses"
+    ],
+    "install_steps": [
+      "Мод-меню (Windows): распакуйте winhttp.dll и папку CultCodex из CultOfTheLamb-CultCodex-v1.0.zip рядом с Cult Of The Lamb.exe и нажмите F1 или F2 (L3 + R3 на геймпаде). Для удаления уберите winhttp.dll и папку CultCodex.",
+      "Steam Deck / Linux: выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
+      "Таблица .CT и сейв: откройте CultOfTheLamb_RU_v1.0.CT в Cheat Engine 7.5+ (Cult Of The Lamb.exe); для сохранения Дня 1 нажмите Win+R, откройте %USERPROFILE%\\AppData\\LocalLow\\Massive Monster\\Cult Of The Lamb\\saves\\ (если папки saves нет, создайте её) и скопируйте slot_2.mp и meta_2.mp."
+    ],
+    "install_steps_en": [
+      "Mod Menu (Windows): extract winhttp.dll and the CultCodex folder from CultOfTheLamb-CultCodex-v1.0.zip next to Cult Of The Lamb.exe and press F1 or F2 (L3 + R3 on gamepad). Delete winhttp.dll and CultCodex to uninstall.",
+      "Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam Launch Options.",
+      "Cheat Table .CT & Save: open CultOfTheLamb_EN_v1.0.CT in Cheat Engine 7.5+ (Cult Of The Lamb.exe); for the Day-1 Save press Win+R, open %USERPROFILE%\\AppData\\LocalLow\\Massive Monster\\Cult Of The Lamb\\saves\\ (create the folder if missing), and copy slot_2.mp and meta_2.mp."
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/826f5fae-c287-46a1-a2c5-bb9f72689da1",
+    "github_url": "https://github.com/neoru-droid/cult-of-the-lamb-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "cover_color": "#4c4543",
+    "pg_cards": [
+      {
+        "id": "1896852",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/cult_of_the_lamb/cheat/cult_of_the_lamb_mod_menyu_kniga_kulta_30_1_0_neoru_droid-1896852"
+      },
+      {
+        "id": "1896855",
+        "kind": "ct",
+        "url": "https://www.playground.ru/cult_of_the_lamb/cheat/cult_of_the_lamb_tablitsa_dlya_cheat_engine_15_1_0_neoru_droid-1896855"
+      },
+      {
+        "id": "1896859",
+        "kind": "save",
+        "url": "https://www.playground.ru/cult_of_the_lamb/cheat/cult_of_the_lamb_startovoe_sohranenie_den_1_25_000_zolota_i_chertezhi_1_0_neoru_droid-1896859"
+      }
+    ],
+    "keywords": [
+      "cult of the lamb",
+      "культ ягнёнка",
+      "книга культа",
+      "колесо ритуалов",
+      "доктрины",
+      "епископы",
+      "мод-меню",
+      "трейнер",
+      "cheat engine",
+      "таблица",
+      "сохранение",
+      "steam deck"
+    ],
+    "keywords_en": [
+      "cult of the lamb",
+      "cult codex",
+      "mod menu",
+      "trainer",
+      "cheat engine table",
+      "starter save",
+      "dual doctrines",
+      "ritual wheel",
+      "steam deck"
+    ],
+    "vt_reports": [
+      {
+        "label": "Мод-меню «Книга Культа» v1.0 (.zip)",
+        "filename": "CultOfTheLamb-CultCodex-v1.0.zip",
+        "sha256": "ae84d47dcf0208e020a3cae023ea48e58bfa0819e399360cded12c684ce2d2bd",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/ae84d47dcf0208e020a3cae023ea48e58bfa0819e399360cded12c684ce2d2bd",
+        "scanned_at": "2026-12-06T06:01:12+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "CultCodex.dll (внутри .zip)",
+        "filename": "CultCodex.dll",
+        "sha256": "a13883baced4cf1b9e36c22970c255558b433641f2477ac4e354ac585f57ebf2",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 69,
+        "url": "https://www.virustotal.com/gui/file/a13883baced4cf1b9e36c22970c255558b433641f2477ac4e354ac585f57ebf2",
+        "scanned_at": "2026-12-06T05:59:22+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 (.zip)",
+        "filename": "CultOfTheLamb-CheatTable-v1.0.zip",
+        "sha256": "c08a15b16b79f597882fec296a39c12e5dc7f5df6b90dbd599d06c199362e72e",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/c08a15b16b79f597882fec296a39c12e5dc7f5df6b90dbd599d06c199362e72e",
+        "scanned_at": "2026-12-06T05:23:05+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 RU (.CT)",
+        "filename": "CultOfTheLamb_RU_v1.0.CT",
+        "sha256": "bd9dd600d4ed10927ea0b7b73fb6c307f0a3251e4d9305850424a2a74323e5ef",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 60,
+        "url": "https://www.virustotal.com/gui/file/bd9dd600d4ed10927ea0b7b73fb6c307f0a3251e4d9305850424a2a74323e5ef",
+        "scanned_at": "2026-12-06T05:24:55+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 EN (.CT)",
+        "filename": "CultOfTheLamb_EN_v1.0.CT",
+        "sha256": "913bc5d74aeeb7bf75cf4bda0df94949f516962cc84ee7fc286db3d15fec7cae",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/913bc5d74aeeb7bf75cf4bda0df94949f516962cc84ee7fc286db3d15fec7cae",
+        "scanned_at": "2026-12-06T05:25:56+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Стартовое сохранение v1.0 (.zip)",
+        "filename": "CultOfTheLamb-Save-v1.0.zip",
+        "sha256": "27681edb97d847b037d5e7fc2247ee32e91b737f3c6fa6a9754f3de67598e9e7",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/27681edb97d847b037d5e7fc2247ee32e91b737f3c6fa6a9754f3de67598e9e7",
+        "scanned_at": "2026-12-06T05:27:29+00:00",
+        "severity": "ok"
+      }
+    ],
+    "updated_at": "2026-12-06",
+    "cover_cdn_url": "https://images.boosty.to/image/8f9a3204-c611-448d-9418-4ddfd3967583"
   }
 ]
