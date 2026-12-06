@@ -3559,7 +3559,7 @@
     "has_translation": true,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.2",
+    "version": "1.3",
     "mod_version": "1.0",
     "ct_version": "1.0",
     "steam_build": "27108750",
@@ -3578,7 +3578,7 @@
     "summary": "Полный перевод Thief Gold, «Тусклого зеркала», «Хранилища» и кампании The Black Parade, плюс отдельное мод-меню «Тайник Гарретта» и таблица .CT.",
     "summary_en": "Garrett's Stash in-game mod menu (+24 tools) and standalone Cheat Engine .CT table (+17) with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons.",
     "features": [
-      "Русификатор v1.2: Thief Gold, «Тусклое зеркало», музей «Хранилище», субтитры, рукописные шрифты и перерисованные карты",
+      "Русификатор v1.3: Thief Gold, «Тусклое зеркало», музей «Хранилище», экран запуска, субтитры, рукописные шрифты, карты (HD и классика) и текстуры мира",
       "Перевод кампании The Black Parade v1.0 (Remaster 1.1.1): все 10 миссий, книги, субтитры, карты и страницы книг",
       "Мод-меню «Тайник Гарретта» v1.0 (EN / RU): тень 0%, тихие шаги, заморозка стражи, бессмертие, полёт, лавка, выдача стрел и 3 маяка",
       "Отдельная таблица Cheat Engine (.CT, +17) под Steam-версию без установки DLL"
@@ -3590,7 +3590,7 @@
       "Standalone Cheat Engine .CT table (+17) plus separate Russian localization packs for the base game and The Black Parade"
     ],
     "install_steps": [
-      "Русификатор основной игры v1.2: распакуйте ThiefRemastered-RU-v1.2.zip и запустите ThiefRemastered-RU-Install.bat (на Steam Deck: sh ./install-steamdeck.sh).",
+      "Русификатор основной игры v1.3: распакуйте ThiefRemastered-RU-v1.3.zip и запустите ThiefRemastered-RU-Install.bat (на Steam Deck: sh ./install-steamdeck.sh).",
       "Русификатор The Black Parade v1.0: подпишитесь на кампанию в Мастерской Steam (3850240513), распакуйте ThiefBlackParade-RU-v1.0.zip и запустите ThiefBlackParade-RU-Install.bat (на Steam Deck: sh ./install-steamdeck.sh).",
       "Мод-меню «Тайник Гарретта» v1.0: скопируйте version.dll рядом с Thief1Remastered.exe и нажмите F1 в игре (на Steam Deck добавьте WINEDLLOVERRIDES=\"version=n,b\" %command%).",
       "Таблица .CT: откройте файл в Cheat Engine 7.5+, выберите Thief1Remastered.exe и включайте нужные пункты по одному."
@@ -3653,14 +3653,14 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.2 (.zip)",
-        "filename": "ThiefRemastered-RU-v1.2.zip",
-        "sha256": "42115b56f9ade9c8e8e419bad3a2606589d58cff6d51d10c6fd0005155e8dabd",
+        "label": "Русификатор v1.3 (.zip)",
+        "filename": "ThiefRemastered-RU-v1.3.zip",
+        "sha256": "cfc131e143687b61359614d5384568d255dfc545054cfb4110459f6d58b198ab",
         "malicious": 0,
         "suspicious": 0,
         "total": 64,
-        "url": "https://www.virustotal.com/gui/file/42115b56f9ade9c8e8e419bad3a2606589d58cff6d51d10c6fd0005155e8dabd",
-        "scanned_at": "2026-12-05T09:44:10+00:00",
+        "url": "https://www.virustotal.com/gui/file/cfc131e143687b61359614d5384568d255dfc545054cfb4110459f6d58b198ab",
+        "scanned_at": "2026-12-06T15:00:00+00:00",
         "severity": "ok"
       },
       {
@@ -3698,7 +3698,7 @@
       }
     ],
     "released_at": "2026-12-04",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-07",
     "downloads": 106
   },
   {
