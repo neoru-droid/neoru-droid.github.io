@@ -2186,8 +2186,8 @@
     "has_launcher": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.3",
-    "steam_build": "1.0.2.1 (VIctory / Kelvaroq)",
+    "version": "2.0",
+    "steam_build": "1.0.2.1 (VIctory-Hydra / CNF-Larp / Darner / Kelvaroq)",
     "menu_hotkey": "F4 / Insert",
     "gamepad_hotkey": "RB + Влево",
     "platforms": {
@@ -2199,37 +2199,37 @@
       "en",
       "ru"
     ],
-    "summary": "Русский лаунчер VIctory с настройкой графики и менеджером сохранений, мод-меню, Chaos Mod, таблица .CT и готовые сохранения.",
-    "summary_en": "Victory Launcher with graphics presets and save manager, Mod Menu, Chaos Mod, .CT table, and starter saves.",
+    "summary": "Набор v2.0 для всех 5 раннеров: планшет-мод-меню VCPD MDT с картой Леониды, Chaos Mod на 52 эффекта, мульти-раннер лаунчер и таблица .CT.",
+    "summary_en": "v2.0 suite for all 5 runners: VCPD MDT Mod Menu with interactive Leonida map, 52-effect Chaos Mod, Multi-Runner Launcher, and .CT table.",
     "features": [
-      "Chaos Mod v1.3: антигравитация, смерч, взрыв машин, гравитация Луны, прыжки авто, сброс P-996 и Rhino с неба, слоумо 0.25x",
-      "Стрим-интерактив Chaos Mod: голосование зрителей 1-4 в чате Twitch, веб-пульт (YouTube / VK Play) и прозрачный виджет OBS",
-      "Транспорт в Мод-меню: спавн авто по категориям с поиском, переворот и ремонт, авторемонт, «Пригнать мою машину» и телепорт к авто",
-      "Оружие: выдача стволов с поиском, «Весь арсенал», боевые пресеты, множитель урона, темп стрельбы, без отдачи и импульс пуль",
-      "Мир и телепорт: Slow-Mo, смена погоды, телепорт по районам с откатом, метка на карте, NoClip и поддержка геймпада",
-      "Лаунчер VIctory: настройка графики, DLSS / FSR 3 / D3D12 / MFG, автозапуск Мод-меню и Chaos Mod, менеджер сохранений SARC",
-      "Таблица Cheat Engine (.CT) и готовое сохранение на 34% (Джейсон и Лусия, арсенал и $60 000)"
+      "Мод-меню VCPD MDT v2.0: тактическая карта Леониды (26 локаций по клику, 6 закладок, откат), 50 авто и 24 ствола с избранным, песочница физики и геймпад RB + Влево",
+      "Chaos Mod v2.0: 52 эффекта (+19 новых: Чёрная дыра, Орбита машин, Невесомость 0G, Вихрь прохожих, Танк и Трио суперкаров с неба), совместная работа с Мод-меню",
+      "Стрим-интерактив Chaos Mod: голосование зрителей 1-4 в чате Twitch, веб-пульт (YouTube / VK Play), компактный виджет /obs?compact=1 и хоткей F8 без конфликта с F7 в Larp",
+      "Мульти-раннер Лаунчер v2.0: VIctory-Hydra Stage 18+, CNF / Larp v1.1.6+, Darner, VIctory-NVIDIA и Kelvaroq, автоподбор памяти под RAM/VRAM и локальное обновление из zip/exe",
+      "Кросс-раннер перенос сохранений SARC в один клик с автобэкапом, установка прокси-моста xinput1_4.dll, DLSS / FSR 3 / D3D12 / MFG и автозапуск модов",
+      "Таблица Cheat Engine v2.0: 14 обратимых скриптов с автоопределением всех 5 раннеров",
+      "Готовое сохранение на 34% (Джейсон и Лусия, открытый мир, арсенал и $60 000)"
     ],
     "features_en": [
-      "Chaos Mod v1.3: anti-gravity, tornado, exploding cars, moon gravity, jumping cars, sky P-996 & Rhino drops, and 0.25x slow-mo",
-      "Chaos Mod stream integration: 1-4 viewer voting in Twitch chat, web dashboard (YouTube / VK Play), and OBS widget",
-      "Vehicles in Mod Menu: categorized vehicle spawner with search, flip + repair, auto-repair, Bring My Car, and Teleport to My Car",
-      "Weapons: gun spawner with search, All Weapons unlock, combat presets, damage multiplier, rapid fire, no recoil, and bullet impulse",
-      "World & Teleport: Slow-Mo, weather switching, district teleports with undo, waypoint teleport, NoClip, and gamepad support",
-      "Victory Launcher: graphics presets, DLSS / FSR 3 / D3D12 / MFG, auto-launch for Mod Menu and Chaos Mod, and SARC save manager",
-      "Cheat Engine .CT table and 34% starter save (Jason & Lucia, unlocked weapons, and $60,000)"
+      "VCPD MDT Mod Menu v2.0: interactive Leonida map (26 click-to-teleport spots, 6 bookmarks, undo), 50 vehicles and 24 guns with favorites, physics sandbox, and RB + Left gamepad controls",
+      "Chaos Mod v2.0: 52 effects (+19 new including Black Hole, Car Orbit, Zero-G, Ped Vortex, Sky Tank and Supercar Trio) running simultaneously alongside Mod Menu",
+      "Chaos Mod streaming tools: Twitch chat 1-4 voting, local web dashboard (YouTube / VK Play), compact /obs?compact=1 widget, and F8 trigger with no F7 conflict in Larp",
+      "Multi-Runner Launcher v2.0: VIctory-Hydra Stage 18+, CNF / Larp v1.1.6+, Darner, VIctory-NVIDIA and Kelvaroq, RAM/VRAM hardware auto-tune, and local zip/exe runner updater",
+      "One-click cross-runner SARC save transfer with backups, 1-click xinput1_4.dll bridge setup, DLSS / FSR 3 / D3D12 / MFG, and dual mod auto-launch",
+      "Cheat Engine Table v2.0: 14 reversible scripts with auto-attach across all 5 runners",
+      "34% starter save (Jason & Lucia, open world, unlocked weapons, and $60,000)"
     ],
     "install_steps": [
-      "Chaos Mod v1.3: распакуйте GTA6-ChaosMod-RU-v1.3.zip целиком, загрузите мир GTA VI и запустите GTA6-ChaosMod-RU.bat (F5 - пульт, F6 - пауза, F7 - эффект сразу).",
-      "Мод-меню v1.3: распакуйте GTA6-ModMenu-RU-v1.3.zip целиком, загрузите мир и запустите GTA6-ModMenu-RU.exe (F4 / Insert / RB+Влево). Chaos Mod и Мод-меню не запускайте одновременно.",
-      "Лаунчер VIctory-NVIDIA v1.3: распакуйте GTA6-Victory-Launcher-RU-v1.3.zip и запустите GTA6-Victory-Launcher-RU.bat для графики, DLSS/FSR/D3D12, сейвов SARC и автозапуска модов.",
-      "Таблица .CT и сейв 34%: откройте GTA6_VIctory_RU_v1.3.CT в Cheat Engine 7.4+ (включайте пункты по одному); сейв SARC0015 ставится через менеджер сохранений в лаунчере."
+      "Прокси-мост xinput1_4.dll (1 раз): скопируйте xinput1_4.dll из архива Мод-меню v2.0 или Chaos Mod v2.0 в папку своего раннера рядом с victory.exe, larp.exe, darner.exe или Kelvaroq.exe (или установите в один клик в Лаунчере v2.0).",
+      "Мод-меню VCPD MDT v2.0: распакуйте GTA6-ModMenu-RU-v2.0.zip целиком, загрузите мир GTA VI в окне без рамок и запустите GTA6-ModMenu-RU.bat (F4 / Insert / RB + Влево).",
+      "Chaos Mod v2.0: распакуйте GTA6-ChaosMod-RU-v2.0.zip и запустите GTA6-ChaosMod-RU.bat (F5 - пульт, F6 - пауза, F8 - эффект сейчас). Работает одновременно с Мод-меню v2.0.",
+      "Лаунчер v2.0, таблица .CT и сейв 34%: распакуйте GTA6-Victory-Launcher-RU-v2.0.zip и запустите GTA6-Victory-Launcher-RU.bat; таблицу GTA6_VIctory_RU_v2.0.CT открывайте в Cheat Engine 7.4+ и включайте скрипты по одному."
     ],
     "install_steps_en": [
-      "Chaos Mod v1.3: extract GTA6-ChaosMod-RU-v1.3.zip completely, load into GTA VI, and run GTA6-ChaosMod-RU.bat (F5 panel, F6 pause, F7 instant effect).",
-      "Mod Menu v1.3: extract GTA6-ModMenu-RU-v1.3.zip completely, load into the world, and launch GTA6-ModMenu-RU.exe (F4 / Insert / RB+Left). Do not run Chaos Mod and Mod Menu at the same time.",
-      "VIctory-NVIDIA Launcher v1.3: extract GTA6-Victory-Launcher-RU-v1.3.zip and run GTA6-Victory-Launcher-RU.bat for graphics, DLSS/FSR/D3D12, SARC saves, and auto-launching mods.",
-      "Cheat Engine .CT & 34% save: open GTA6_VIctory_RU_v1.3.CT in Cheat Engine 7.4+ (toggle entries one by one); install SARC0015 via the launcher save manager."
+      "Proxy bridge xinput1_4.dll (one-time): copy xinput1_4.dll from the Mod Menu v2.0 or Chaos Mod v2.0 archive into your runner folder next to victory.exe, larp.exe, darner.exe or Kelvaroq.exe (or install in 1 click via Launcher v2.0).",
+      "VCPD MDT Mod Menu v2.0: extract GTA6-ModMenu-RU-v2.0.zip completely, load into GTA VI in borderless window mode, and run GTA6-ModMenu-RU.bat (F4 / Insert / RB + Left).",
+      "Chaos Mod v2.0: extract GTA6-ChaosMod-RU-v2.0.zip and run GTA6-ChaosMod-RU.bat (F5 panel, F6 pause, F8 instant effect). Runs simultaneously with Mod Menu v2.0.",
+      "Launcher v2.0, .CT table & 34% save: extract GTA6-Victory-Launcher-RU-v2.0.zip and run GTA6-Victory-Launcher-RU.bat; open GTA6_VIctory_RU_v2.0.CT in Cheat Engine 7.4+ and toggle scripts one by one."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/3125814a-d16f-400d-b965-01db6f48d97b",
     "github_url": "",
@@ -2239,9 +2239,19 @@
     "cover_color": "#1a1420",
     "pg_cards": [
       {
+        "id": "1896857",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/gta_6/cheat/grand_theft_auto_6_mod_menyu_vcpd_mdt_karta_leonidy_5_rannerov_2_0_neoru_droid-1896857"
+      },
+      {
         "id": "1895010",
         "kind": "cheat_mod",
         "url": "https://www.playground.ru/gta_6/cheat/grand_theft_auto_6_chaos_mod_33_effekta_golosovanie_chata_twitch_1_4_veb_pult_obs_i_avto_haos_victory_kelvaroq-1895010"
+      },
+      {
+        "id": "1894955",
+        "kind": "tool",
+        "url": "https://www.playground.ru/gta_6/file/grand_theft_auto_6_russkij_launcher_victory_nvidia_i_menedzher_sohranenij-1894955"
       },
       {
         "id": "1894845",
@@ -2257,11 +2267,6 @@
         "id": "1894846",
         "kind": "save",
         "url": "https://www.playground.ru/gta_6/cheat/grand_theft_auto_6_sohranenie_posle_prologa_40_000_i_999_patronov-1894846"
-      },
-      {
-        "id": "1894955",
-        "kind": "tool",
-        "url": "https://www.playground.ru/gta_6/file/grand_theft_auto_6_russkij_launcher_victory_nvidia_i_menedzher_sohranenij-1894955"
       }
     ],
     "keywords": [
@@ -2271,71 +2276,87 @@
       "гта ви",
       "grand theft auto 6",
       "victory",
+      "victory-hydra",
+      "cnf",
+      "larp",
+      "darner",
       "kelvaroq",
-      "редактор оружия",
-      "спавнер оружия",
+      "vcpd mdt",
+      "карта леониды",
       "спавнер авто",
-      "p-996 lazer",
+      "спавнер оружия",
       "телепорт",
       "noclip",
       "геймпад",
       "мод-меню",
       "трейнер",
       "cheat engine",
+      "лаунчер",
       "сохранение 34%",
-      "джейсон и лусия",
       "chaos mod",
       "хаос мод",
-      "хаос-мод",
       "twitch",
       "obs"
     ],
     "keywords_en": [
       "gta 6 mod menu",
+      "gta 6 vcpd mdt",
       "gta 6 chaos mod",
-      "gta 6 trainer",
+      "gta 6 victory hydra",
+      "gta 6 cnf larp",
+      "gta 6 darner",
+      "gta 6 multi-runner launcher",
       "gta 6 cheat engine table",
-      "gta 6 victory launcher",
       "gta 6 twitch chaos mod",
-      "gta 6 save file",
-      "gta vi cheats"
+      "gta 6 save file"
     ],
     "vt_reports": [
       {
-        "label": "Chaos Mod v1.3 (0 .exe, .zip)",
-        "filename": "GTA6-ChaosMod-RU-v1.3.zip",
-        "sha256": "855b3942d404ff8a98aaab0274cdf13f4ec677744078f59bd83d42a69f5d1974",
-        "malicious": 4,
-        "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/855b3942d404ff8a98aaab0274cdf13f4ec677744078f59bd83d42a69f5d1974",
-        "scanned_at": "2026-12-02T22:36:49+00:00",
-        "severity": "low"
-      },
-      {
-        "label": "Лаунчер VIctory v1.3 (.zip)",
-        "filename": "GTA6-Victory-Launcher-RU-v1.3.zip",
-        "sha256": "6402649b858dd95c46dde8ff4ecbdc3f8880036bcf1baac848c2dced4ea0d111",
+        "label": "Мод-меню VCPD MDT v2.0 (.zip)",
+        "filename": "GTA6-ModMenu-RU-v2.0.zip",
+        "sha256": "82486ec96aa04dbbedc51b9cae3b78004e5ba559872365e8901539da241daa29",
         "malicious": 0,
         "suspicious": 0,
-        "total": 65,
-        "url": "https://www.virustotal.com/gui/file/6402649b858dd95c46dde8ff4ecbdc3f8880036bcf1baac848c2dced4ea0d111",
-        "scanned_at": "2026-12-02T05:25:13+00:00",
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/82486ec96aa04dbbedc51b9cae3b78004e5ba559872365e8901539da241daa29",
+        "scanned_at": "2026-12-06T06:09:20+00:00",
         "severity": "ok"
       },
       {
-        "label": "Таблица v1.3 .CT",
-        "filename": "GTA6_VIctory_RU_v1.3.CT",
-        "sha256": "efd733a7ca69d86c543fcef16a5f4d3d599b275986bbadb2edc363d3e02fc8f5",
+        "label": "Chaos Mod v2.0 (.zip)",
+        "filename": "GTA6-ChaosMod-RU-v2.0.zip",
+        "sha256": "2290d5d8ef305d1d02fa63b2eb4644e54a384e86c36597be0e6bcf558970017e",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/2290d5d8ef305d1d02fa63b2eb4644e54a384e86c36597be0e6bcf558970017e",
+        "scanned_at": "2026-12-06T06:10:22+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Мульти-раннер Лаунчер v2.0 (.zip)",
+        "filename": "GTA6-Victory-Launcher-RU-v2.0.zip",
+        "sha256": "e54238ffe8285090df709e32fcbd6da3836490e4cc7ed11ecb54942a0f14ead6",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 55,
+        "url": "https://www.virustotal.com/gui/file/e54238ffe8285090df709e32fcbd6da3836490e4cc7ed11ecb54942a0f14ead6",
+        "scanned_at": "2026-12-06T06:15:21+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v2.0 (.CT)",
+        "filename": "GTA6_VIctory_RU_v2.0.CT",
+        "sha256": "39674d3102aa8653921c1cf8abbc18f189f81e253fb8384a7f8d514ec2e0046a",
         "malicious": 0,
         "suspicious": 0,
         "total": 61,
-        "url": "https://www.virustotal.com/gui/file/efd733a7ca69d86c543fcef16a5f4d3d599b275986bbadb2edc363d3e02fc8f5",
-        "scanned_at": "2026-12-02T05:20:04+00:00",
+        "url": "https://www.virustotal.com/gui/file/39674d3102aa8653921c1cf8abbc18f189f81e253fb8384a7f8d514ec2e0046a",
+        "scanned_at": "2026-12-06T06:12:41+00:00",
         "severity": "ok"
       },
       {
-        "label": "Сохранение 34% .zip",
+        "label": "Сохранение 34% (.zip)",
         "filename": "GTA6-Save-34pct-Jason-Lucia-v1.1.zip",
         "sha256": "2358dfdcf4f1f4fdd9f29eb89bc705322c234f1626d9e5c7e7ecdccae84c1856",
         "malicious": 0,
@@ -2346,7 +2367,7 @@
         "severity": "ok"
       }
     ],
-    "seo_title": "GTA 6 (VIctory) - Chaos Mod, мод-меню, лаунчер скачать | neoru-droid",
+    "seo_title": "GTA 6 - Мод-меню, Chaos Mod, лаунчер и .CT v2.0 | neoru-droid",
     "downloads": 2635
   },
   {
