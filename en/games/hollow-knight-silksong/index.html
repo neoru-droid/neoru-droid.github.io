@@ -300,10 +300,10 @@ const ctSources = ["ct_table", "ct"];
 let returnMsg = "";
 if (productSources.includes(utmSource)) {
 returnMsg = utmBar.getAttribute("data-is-steam") === "0"
-? "Using this pack? Patch fixes post first in @neoru_droid"
-: "Using this pack? Steam patch fixes post first in @neoru_droid";
+? "Using this pack? Patch fixes post first on GitHub Releases."
+: "Using this pack? Steam patch fixes post first on GitHub Releases.";
 } else if (ctSources.includes(utmSource)) {
-returnMsg = "Using the .CT table? Patch fixes post first in @neoru_droid";
+returnMsg = "Using the .CT table? Patch fixes post first on GitHub Releases.";
 }
 if (returnMsg) {
 const utmText = utmBar.querySelector("[data-utm-return-text]");
