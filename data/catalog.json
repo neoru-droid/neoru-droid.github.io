@@ -3688,7 +3688,7 @@
     "owned_on_steam": true,
     "has_translation": false,
     "has_mod_menu": true,
-    "has_ct": false,
+    "has_ct": true,
     "has_save": true,
     "version": "1.0",
     "steam_build": "26525552",
@@ -3701,28 +3701,32 @@
       "en",
       "ru"
     ],
-    "summary": "«Терминал Скупщика»: живой X-Ray визор сделок, верстак предметов, каталог 507 вещей с иконками, призыв VIP и 35 апгрейдов Wild. Плюс сохранение.",
-    "summary_en": "Pawn Terminal: live deal X-Ray visor, item workbench, 507-item catalog with sprites, VIP client director, and 35 Wild upgrades, plus Rich Start save.",
+    "summary": "«Терминал Скупщика»: X-Ray визор сделок, верстак, каталог 507 вещей и 35 апгрейдов Wild. Плюс таблица .CT (+18) и сейв.",
+    "summary_en": "Pawn Terminal: live deal X-Ray visor, item workbench, 507-item catalog, and 35 Wild upgrades, plus Cheat Engine table (+18) and save.",
     "features": [
       "Кибер-визор сделки (X-Ray, F2): скрытый бюджет клиента, шанс торга, детектор Аугментов и контрольной закупки, точная оценка и быстрые кнопки",
       "Ломбард и экономика: кредиты, Wild Favor, закрытие ипотеки, 100% наценка и шантаж, бюджет клиентов x1..x5, чистое досье, бессмертие, удача 100 и бэкап слота",
       "Верстак и каталог: снятие статуса «Краденое», очистка дефектов, клонирование, 507 предметов с пиксельными иконками, крафт, призыв VIP и все 35 апгрейдов Wild",
+      "Таблица Cheat Engine (.CT v1.0, +18): кредиты, Wild Favor, аренда = 0, наценки +50%, богатый клиент 50 000, без улик и рейдов, удача 100%, 8 фракций +200 и Мастер-оценщик",
       "Стартовое сохранение «Богатый старт»: 500 000 кредитов, 1 500 Wild Favor, закрытый долг, 0 улик и удача 100 на чистом 9-м дне"
     ],
     "features_en": [
       "Live Deal X-Ray Visor (F2): hidden client budget, real markup chance, Augment and sting alerts, exact Appraisal readout, and 1-click actions",
       "Shop & Economy: Credits, Wild Favor, clear debt, 100% markup and blackmail, x1..x5 client budget, zero evidence, god mode, Luck 100, and slot backup",
       "Workbench & Catalog: strip Stolen heat, remove flaws, clone items, 507 items with native pixel sprites, crafting, VIP summons, and all 35 Wild upgrades",
+      "Cheat Engine Table (.CT v1.0, +18): Credits, Wild Favor, free rent, +50% markups, 50,000 counter client, zero evidence and raids, Luck 100, 8 factions +200, and Master Appraiser",
       "Rich Start Save: 500,000 Credits, 1,500 Wild Favor, debt cleared, zero Security evidence, and Luck 100 on clean Day 9"
     ],
     "install_steps": [
       "Мод-меню (Windows): распакуйте ProbablyStolen-PawnTerminal-Mod-v1.0.zip, скопируйте папку Mods в папку с игрой рядом с Probably Stolen.exe, включите мод во встроенном меню «Модификаторы» и перезапустите игру. Меню на F1 (или L3 + R3), X-Ray на F2.",
       "Steam Deck / Linux: распакуйте архив и выполните sh install-steamdeck.sh, затем включите «Терминал Скупщика» в меню «Модификаторы» и перезапустите игру.",
+      "Таблица Cheat Engine (.CT): запустите игру и загрузите сохранение, откройте ProbablyStolen_RU_v1.0.CT в Cheat Engine 7.5+, подключитесь к Probably Stolen.exe и включайте нужные скрипты по одному.",
       "Сохранение «Богатый старт»: нажмите Win+R, откройте %USERPROFILE%\\AppData\\LocalLow\\Questing Goose Studio\\Probably Stolen\\ (создайте папку, если её нет), сделайте копию и скопируйте туда save_0.es3 и saves_index.es3."
     ],
     "install_steps_en": [
       "Mod Menu (Windows): extract ProbablyStolen-PawnTerminal-Mod-v1.0.zip, copy the Mods folder next to Probably Stolen.exe, enable Pawn Terminal in the built-in Mods menu, and restart. Press F1 (or L3 + R3) for the menu and F2 for X-Ray.",
       "Steam Deck / Linux: extract the archive, run sh install-steamdeck.sh, enable Pawn Terminal in the in-game Mods menu, and restart.",
+      "Cheat Engine Table (.CT): load your shop save, open ProbablyStolen_RU_v1.0.CT in Cheat Engine 7.5+, attach to Probably Stolen.exe, and enable scripts one by one.",
       "Rich Start Save: press Win+R, open %USERPROFILE%\\AppData\\LocalLow\\Questing Goose Studio\\Probably Stolen\\ (create the folder if missing), back it up, and copy save_0.es3 and saves_index.es3."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/24e80506-871d-4223-887a-0b25a9d9389a",
@@ -3740,31 +3744,42 @@
         "id": "1896843",
         "kind": "save",
         "url": "https://www.playground.ru/probably_stolen_cyberpunk_pawnshop_simulator/cheat/probably_stolen_sohranenie_bogatyj_start_500_000_kreditov_1_0_neoru_droid-1896843"
+      },
+      {
+        "id": "1896856",
+        "kind": "ct",
+        "url": "https://www.playground.ru/probably_stolen_cyberpunk_pawnshop_simulator/cheat/probably_stolen_tablitsa_dlya_cheat_engine_18_1_0_neoru_droid-1896856"
       }
     ],
     "keywords": [
+      ".ct",
+      "cheat engine",
       "probably stolen",
-      "пробабли столен",
-      "терминал скупщика",
-      "мод-меню",
-      "читы",
-      "сохранение",
-      "кредиты",
+      "steam deck",
       "wild favor",
       "x-ray визор",
       "каталог предметов",
-      "steam deck"
+      "кредиты",
+      "мод-меню",
+      "пробабли столен",
+      "сохранение",
+      "таблица",
+      "терминал скупщика",
+      "читы"
     ],
     "keywords_en": [
-      "probably stolen",
-      "pawn terminal",
-      "mod menu",
-      "trainer",
-      "rich start save",
-      "x-ray visor",
+      ".ct",
+      "cheat engine",
+      "cheat table",
       "item spawner",
+      "mod menu",
+      "pawn terminal",
+      "probably stolen",
+      "rich start save",
+      "steam deck",
+      "trainer",
       "wild network",
-      "steam deck"
+      "x-ray visor"
     ],
     "vt_reports": [
       {
@@ -3798,6 +3813,28 @@
         "total": 63,
         "url": "https://www.virustotal.com/gui/file/758d64f497eaacefbcc2f94a1362e1f33c4e3a547acac1258966b8b2223c56ee",
         "scanned_at": "2026-12-06T04:59:54+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 (.CT)",
+        "filename": "ProbablyStolen_RU_v1.0.CT",
+        "sha256": "3baf2158bbbcfc67f4c74bd071a10bae242b54fc87b43b6b50fb9499a1419c01",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 59,
+        "url": "https://www.virustotal.com/gui/file/3baf2158bbbcfc67f4c74bd071a10bae242b54fc87b43b6b50fb9499a1419c01",
+        "scanned_at": "2026-12-06T06:27:08+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 (.zip)",
+        "filename": "ProbablyStolen-CheatTable-RU-v1.0.zip",
+        "sha256": "0aba4eae4812cb26670efba9f164d9c1368df87a4a6bf7d2d18e805c8cbf55b0",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/0aba4eae4812cb26670efba9f164d9c1368df87a4a6bf7d2d18e805c8cbf55b0",
+        "scanned_at": "2026-12-06T06:29:12+00:00",
         "severity": "ok"
       }
     ],
