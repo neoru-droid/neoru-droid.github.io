@@ -3583,7 +3583,7 @@
     "summary_en": "Garrett's Stash in-game mod menu (+24 tools) and standalone Cheat Engine .CT table (+17) with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons.",
     "features": [
       "Русификатор v1.5: выбор перевода (DarkFate или neoru-droid), пресеты субтитров (14/17/20), адаптер старых ФМ, классические и HD-текстуры, «Тусклое зеркало» и «Хранилище»",
-      "Русская озвучка Thief Gold v1.0 (два отдельных пакета): игровые диалоги от WebCool и сюжетные ролики в родном 1080p ремастера с русской дорожкой",
+      "Русская озвучка Thief Gold (два отдельных пакета): игровые диалоги от WebCool (v1.0.1) и сюжетные ролики в родном 1080p ремастера с русской дорожкой",
       "The Black Parade v1.1 и озвучка Dark Fate Team v1.0: выбор перевода (Dark Fate Team или neoru-droid), карты, книги, вывески и русская озвучка",
       "Мод-меню «Тайник Гарретта» v1.0 (EN / RU): тень 0%, тихие шаги, заморозка стражи, бессмертие, полёт, лавка, выдача стрел и 3 маяка",
       "Отдельная таблица Cheat Engine (.CT, +17) под Steam-версию без установки DLL"
@@ -3596,7 +3596,7 @@
     ],
     "install_steps": [
       "Русификатор основной игры v1.5: распакуйте ThiefRemastered-RU-v1.5.zip и запустите ThiefRemastered-RU-Install.bat (выберите DarkFate или neoru-droid и размер субтитров 14/17/20; для старых русских ФМ в том же окне нажмите «Адаптировать ФМ»; на Steam Deck: ./install-steamdeck.sh).",
-      "Русская озвучка Thief Gold v1.0: отдельно распакуйте ThiefRemastered-Voice-WebCool-v1.0.zip (диалоги) и/или ThiefRemastered-Movies-RU-1080p-v1.0.zip (ролики 1080p) и запустите соответствующий .bat (на Steam Deck: ./install-steamdeck.sh).",
+      "Русская озвучка Thief Gold: отдельно распакуйте ThiefRemastered-Voice-WebCool-v1.0.1.zip (диалоги) и/или ThiefRemastered-Movies-RU-1080p-v1.0.zip (ролики 1080p) и запустите соответствующий .bat (на Steam Deck: ./install-steamdeck.sh).",
       "The Black Parade v1.1 и озвучка Dark Fate Team v1.0: подпишитесь на кампанию в Мастерской Steam (3850240513), распакуйте ThiefBlackParade-RU-v1.1.zip и/или ThiefBlackParade-Voice-DarkFate-v1.0.zip и запустите соответствующий .bat (на Steam Deck: sh ./install-steamdeck.sh).",
       "Мод-меню «Тайник Гарретта» v1.0: скопируйте version.dll рядом с Thief1Remastered.exe и нажмите F1 в игре (на Steam Deck добавьте WINEDLLOVERRIDES=\"version=n,b\" %command%).",
       "Таблица .CT: откройте файл в Cheat Engine 7.5+, выберите Thief1Remastered.exe и включайте нужные пункты по одному."
@@ -3678,14 +3678,14 @@
         "severity": "ok"
       },
       {
-        "label": "Озвучка диалогов WebCool v1.0 (.zip)",
-        "filename": "ThiefRemastered-Voice-WebCool-v1.0.zip",
-        "sha256": "daf19f5bb20f72f40561c56dde9fd4b3a76b6d9f14f39c1cd2d6d0692fde1223",
+        "label": "Озвучка диалогов WebCool v1.0.1 (.zip)",
+        "filename": "ThiefRemastered-Voice-WebCool-v1.0.1.zip",
+        "sha256": "9913247c363ee0b655c729d4a63fde9f541b9763a85b94da13a131434901863f",
         "malicious": 0,
         "suspicious": 0,
-        "total": 65,
-        "url": "https://www.virustotal.com/gui/file/daf19f5bb20f72f40561c56dde9fd4b3a76b6d9f14f39c1cd2d6d0692fde1223",
-        "scanned_at": "2026-12-07T02:20:00+00:00",
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/9913247c363ee0b655c729d4a63fde9f541b9763a85b94da13a131434901863f",
+        "scanned_at": "2026-12-07T14:12:22+00:00",
         "severity": "ok"
       },
       {
@@ -3745,7 +3745,7 @@
       }
     ],
     "released_at": "2026-12-04",
-    "updated_at": "2026-12-07",
+    "updated_at": "2026-12-08",
     "downloads": 106,
     "steam_guides": [
       {
