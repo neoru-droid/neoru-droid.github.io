@@ -2186,7 +2186,7 @@
     "has_launcher": true,
     "has_ct": true,
     "has_save": true,
-    "version": "2.1",
+    "version": "2.1.1",
     "steam_build": "1.0.2.1 (VIctory-Hydra / Larp v1.2 / Gimzzy-Larp 2.0 / Darner / Kelvaroq)",
     "menu_hotkey": "F4 / Insert",
     "gamepad_hotkey": "RB + Влево",
@@ -2199,38 +2199,38 @@
       "en",
       "ru"
     ],
-    "summary": "Набор v2.1 для Larp v1.2, Gimzzy-Larp 2.0 и VIctory-Hydra: Мод-меню со сменой скинов и гардеробом, Chaos Mod на 52 эффекта, лаунчер и .CT.",
-    "summary_en": "v2.1 suite for Larp v1.2, Gimzzy-Larp 2.0 & VIctory-Hydra: Mod Menu with Skin Changer & Wardrobe, 52-effect Chaos Mod, Launcher, and .CT.",
+    "summary": "Набор v2.1.1 для Larp v1.2, Gimzzy-Larp 2.0 и VIctory-Hydra: Мод-меню со сменой скинов и гардеробом, Chaos Mod на 52 эффекта, лаунчер и .CT.",
+    "summary_en": "v2.1.1 suite for Larp v1.2, Gimzzy-Larp 2.0 & VIctory-Hydra: Mod Menu with Skin Changer & Wardrobe, 52-effect Chaos Mod, Launcher, and .CT.",
     "features": [
-      "Мод-меню VCPD MDT v2.1: вкладка «Скины» (12 героев GTA VI, копирование ближайшего NPC с одеждой, возврат героя) и Гардероб (снятие/возврат вещей, 4 слота)",
+      "Мод-меню VCPD MDT v2.1.1: вкладка «Скины» (12 героев GTA VI, копирование ближайшего NPC с одеждой, возврат героя), Гардероб (4 слота) и работа в полном экране без вылетов",
       "Починена выдача оружия в руки и колесо, снятие лимита слотов, честные бесконечные патроны без перезарядки и начисление наличных/банка (даже с $0)",
       "Тактическая карта Леониды (26 локаций по клику, 6 закладок, откат), 50 авто и 24 ствола с избранным, песочница физики и геймпад RB + Влево",
-      "Chaos Mod v2.1: 52 эффекта (Чёрная дыра, Орбита машин, Невесомость 0G, Вихрь прохожих, Танк и Трио суперкаров с неба), совместная работа с Мод-меню",
+      "Chaos Mod v2.1.1: 52 эффекта (Чёрная дыра, Орбита машин, Невесомость 0G, Вихрь прохожих, Танк и Трио суперкаров с неба), совместная работа с Мод-меню",
       "Стрим-интерактив Chaos Mod: голосование зрителей 1-4 в чате Twitch, веб-пульт (YouTube / VK Play), виджет /obs?compact=1 и хоткей F8 без конфликта с Larp",
       "Лаунчер v2.1: автопоиск Larp v1.2, Gimzzy-Larp 2.0, VIctory-Hydra, Darner, Kelvaroq, автоподбор памяти под ПК, локальное обновление и chain-load xinput1_4_orig.dll",
       "Кросс-раннер перенос сохранений SARC в один клик с автобэкапом, установка моста xinput1_4.dll v9, DLSS / FSR 3 / D3D12 / MFG и автозапуск модов",
       "Таблица Cheat Engine v2.0 (14 обратимых скриптов) и готовое сохранение на 34% (Джейсон и Люсия, открытый мир, арсенал и $60 000)"
     ],
     "features_en": [
-      "VCPD MDT Mod Menu v2.1: Skins tab (12 verified GTA VI characters, copy nearest NPC with outfit, restore hero) and Wardrobe (strip/restore items, 4 outfit slots)",
+      "VCPD MDT Mod Menu v2.1.1: Skins tab (12 verified GTA VI characters, copy nearest NPC with outfit, restore hero), Wardrobe (4 slots), and crash-free fullscreen support",
       "Fixed weapon giving (equips to hand & wheel, carry limits lifted), true infinite ammo & clip, and cash/bank controls (works even from $0 wallet)",
       "Interactive Leonida map (26 click-to-teleport spots, 6 bookmarks, undo), 50 vehicles and 24 guns with favorites, physics sandbox, and RB + Left gamepad controls",
-      "Chaos Mod v2.1: 52 effects (Black Hole, Car Orbit, Zero-G, Ped Vortex, Sky Tank and Supercar Trio) running simultaneously alongside Mod Menu (ModMenu Sync)",
+      "Chaos Mod v2.1.1: 52 effects (Black Hole, Car Orbit, Zero-G, Ped Vortex, Sky Tank and Supercar Trio) running simultaneously alongside Mod Menu (ModMenu Sync)",
       "Chaos Mod streaming tools: Twitch chat 1-4 voting, local web dashboard (YouTube / VK Play), compact /obs?compact=1 widget, and F8 trigger with no F7 conflict in Larp",
       "Multi-Runner Launcher v2.1: auto-detects Larp v1.2, Gimzzy-Larp 2.0, VIctory-Hydra, Darner, Kelvaroq, hardware auto-tune, local updater, and xinput1_4_orig.dll chain-load",
       "One-click cross-runner SARC save transfer with backups, 1-click xinput1_4.dll v9 bridge setup, DLSS / FSR 3 / D3D12 / MFG, and dual mod auto-launch",
       "Cheat Engine Table v2.0 (14 reversible scripts) and 34% starter save (Jason & Lucia, open world, unlocked weapons, and $60,000)"
     ],
     "install_steps": [
-      "Прокси-мост xinput1_4.dll (v9): скопируйте xinput1_4.dll из архива Мод-меню v2.1 или Chaos Mod v2.1 в папку своего раннера рядом с victory.exe, larp.exe, darner.exe или Kelvaroq.exe (или установите в один клик в Лаунчере v2.1 - чужая DLL сохранится как xinput1_4_orig.dll).",
-      "Мод-меню VCPD MDT v2.1: распакуйте GTA6-ModMenu-RU-v2.1.zip целиком, загрузите мир GTA VI в окне без рамок и запустите GTA6-ModMenu-RU.bat (F4 / Insert / RB + Влево).",
-      "Chaos Mod v2.1: распакуйте GTA6-ChaosMod-RU-v2.1.zip и запустите GTA6-ChaosMod-RU.bat (F5 - пульт, F6 - пауза, F8 - эффект сейчас). Работает одновременно с Мод-меню v2.1.",
+      "Прокси-мост xinput1_4.dll (v9): скопируйте xinput1_4.dll из архива Мод-меню v2.1.1 или Chaos Mod v2.1.1 в папку своего раннера рядом с victory.exe, larp.exe, darner.exe или Kelvaroq.exe (при обновлении с v2.0/v2.1 обязательно замените файл; чужая DLL сохранится как xinput1_4_orig.dll).",
+      "Мод-меню VCPD MDT v2.1.1: распакуйте GTA6-ModMenu-RU-v2.1.1.zip целиком, загрузите мир GTA VI (полный экран или окно без рамок) и запустите GTA6-ModMenu-RU.bat (F4 / Insert / RB + Влево).",
+      "Chaos Mod v2.1.1: распакуйте GTA6-ChaosMod-RU-v2.1.1.zip и запустите GTA6-ChaosMod-RU.bat (F5 - пульт, F6 - пауза, F8 - эффект сейчас). Работает одновременно с Мод-меню v2.1.1.",
       "Лаунчер v2.1, таблица .CT и сейв 34%: распакуйте GTA6-Victory-Launcher-RU-v2.1.zip и запустите GTA6-Victory-Launcher-RU.bat; таблицу GTA6_VIctory_RU_v2.0.CT открывайте в Cheat Engine 7.4+ и включайте скрипты по одному."
     ],
     "install_steps_en": [
-      "Proxy bridge xinput1_4.dll (v9): copy xinput1_4.dll from the Mod Menu v2.1 or Chaos Mod v2.1 archive into your runner folder next to victory.exe, larp.exe, darner.exe or Kelvaroq.exe (or install in 1 click via Launcher v2.1 with automatic xinput1_4_orig.dll chain-load).",
-      "VCPD MDT Mod Menu v2.1: extract GTA6-ModMenu-RU-v2.1.zip completely, load into GTA VI in borderless window mode, and run GTA6-ModMenu-RU.bat (F4 / Insert / RB + Left).",
-      "Chaos Mod v2.1: extract GTA6-ChaosMod-RU-v2.1.zip and run GTA6-ChaosMod-RU.bat (F5 panel, F6 pause, F8 instant effect). Runs simultaneously with Mod Menu v2.1.",
+      "Proxy bridge xinput1_4.dll (v9): copy xinput1_4.dll from the Mod Menu v2.1.1 or Chaos Mod v2.1.1 archive into your runner folder next to victory.exe, larp.exe, darner.exe or Kelvaroq.exe (replace older xinput1_4.dll when updating from v2.0/v2.1).",
+      "VCPD MDT Mod Menu v2.1.1: extract GTA6-ModMenu-RU-v2.1.1.zip completely, load into GTA VI (fullscreen or borderless window), and run GTA6-ModMenu-RU.bat (F4 / Insert / RB + Left).",
+      "Chaos Mod v2.1.1: extract GTA6-ChaosMod-RU-v2.1.1.zip and run GTA6-ChaosMod-RU.bat (F5 panel, F6 pause, F8 instant effect). Runs simultaneously with Mod Menu v2.1.1.",
       "Launcher v2.1, .CT table & 34% save: extract GTA6-Victory-Launcher-RU-v2.1.zip and run GTA6-Victory-Launcher-RU.bat; open GTA6_VIctory_RU_v2.0.CT in Cheat Engine 7.4+ and toggle scripts one by one."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/3125814a-d16f-400d-b965-01db6f48d97b",
@@ -2314,25 +2314,25 @@
     ],
     "vt_reports": [
       {
-        "label": "Мод-меню VCPD MDT v2.1 (.zip)",
-        "filename": "GTA6-ModMenu-RU-v2.1.zip",
-        "sha256": "0cc388b14efb3883a6cf173e5697dca1a9f71252950c47aeb20ccad200bec3bd",
+        "label": "Мод-меню VCPD MDT v2.1.1 (.zip)",
+        "filename": "GTA6-ModMenu-RU-v2.1.1.zip",
+        "sha256": "093d570278799c649de97cf580f6b7f8c4ca6be68ef3efccd9878b7be25d3ea1",
         "malicious": 0,
         "suspicious": 0,
         "total": 67,
-        "url": "https://www.virustotal.com/gui/file/0cc388b14efb3883a6cf173e5697dca1a9f71252950c47aeb20ccad200bec3bd",
-        "scanned_at": "2026-12-07T00:45:07+00:00",
+        "url": "https://www.virustotal.com/gui/file/093d570278799c649de97cf580f6b7f8c4ca6be68ef3efccd9878b7be25d3ea1",
+        "scanned_at": "2026-12-07T08:17:59+00:00",
         "severity": "ok"
       },
       {
-        "label": "Chaos Mod v2.1 (.zip)",
-        "filename": "GTA6-ChaosMod-RU-v2.1.zip",
-        "sha256": "2ab8e906f6d19258895cfd225f11e496c21398ef4de3f1c651491b4b54b0d87c",
+        "label": "Chaos Mod v2.1.1 (.zip)",
+        "filename": "GTA6-ChaosMod-RU-v2.1.1.zip",
+        "sha256": "6e1c5568383d7ea39d06466299f116da7fd3b0fca5b8d4b323372065e5519b34",
         "malicious": 0,
         "suspicious": 0,
-        "total": 65,
-        "url": "https://www.virustotal.com/gui/file/2ab8e906f6d19258895cfd225f11e496c21398ef4de3f1c651491b4b54b0d87c",
-        "scanned_at": "2026-12-07T00:49:00+00:00",
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/6e1c5568383d7ea39d06466299f116da7fd3b0fca5b8d4b323372065e5519b34",
+        "scanned_at": "2026-12-07T08:20:03+00:00",
         "severity": "ok"
       },
       {
@@ -2369,8 +2369,9 @@
         "severity": "ok"
       }
     ],
-    "seo_title": "GTA 6 - Мод-меню (Скины), Chaos Mod и лаунчер v2.1 | neoru-droid",
-    "downloads": 2635
+    "seo_title": "GTA 6 - Мод-меню (Скины), Chaos Mod и лаунчер v2.1.1 | neoru-droid",
+    "downloads": 2635,
+    "updated_at": "2026-12-07"
   },
   {
     "slug": "9-kings",
@@ -3577,12 +3578,12 @@
     "menu_hotkey": "F1",
     "gamepad_hotkey": "L3 + R3",
     "seo_title": "Thief Remastered - Русификатор, мод-меню, .CT",
-    "summary": "Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade, озвучка WebCool/1080p, мод-меню и .CT.",
+    "summary": "Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.1, озвучка WebCool/Dark Fate, мод-меню и .CT.",
     "summary_en": "Garrett's Stash in-game mod menu (+24 tools) and standalone Cheat Engine .CT table (+17) with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons.",
     "features": [
       "Русификатор v1.4: выбор перевода текста (DarkFate или neoru-droid), «Тусклое зеркало», музей «Хранилище», шрифты, карты (HD и классика) и текстуры мира",
       "Русская озвучка Thief Gold v1.0 (два отдельных пакета): игровые диалоги от WebCool и сюжетные ролики в родном 1080p ремастера с русской дорожкой",
-      "Перевод кампании The Black Parade v1.0 (Remaster 1.1.1): все 10 миссий, книги, субтитры, карты и страницы книг",
+      "The Black Parade v1.1 и озвучка Dark Fate Team v1.0: выбор перевода (Dark Fate Team или neoru-droid), карты, книги, вывески и русская озвучка",
       "Мод-меню «Тайник Гарретта» v1.0 (EN / RU): тень 0%, тихие шаги, заморозка стражи, бессмертие, полёт, лавка, выдача стрел и 3 маяка",
       "Отдельная таблица Cheat Engine (.CT, +17) под Steam-версию без установки DLL"
     ],
@@ -3595,7 +3596,7 @@
     "install_steps": [
       "Русификатор основной игры v1.4: распакуйте ThiefRemastered-RU-v1.4.zip и запустите ThiefRemastered-RU-Install.bat (выберите DarkFate или neoru-droid; на Steam Deck: sh ./install-steamdeck.sh).",
       "Русская озвучка Thief Gold v1.0: отдельно распакуйте ThiefRemastered-Voice-WebCool-v1.0.zip (диалоги) и/или ThiefRemastered-Movies-RU-1080p-v1.0.zip (ролики 1080p) и запустите соответствующий .bat (на Steam Deck: ./install-steamdeck.sh).",
-      "Русификатор The Black Parade v1.0: подпишитесь на кампанию в Мастерской Steam (3850240513), распакуйте ThiefBlackParade-RU-v1.0.zip и запустите ThiefBlackParade-RU-Install.bat (на Steam Deck: sh ./install-steamdeck.sh).",
+      "The Black Parade v1.1 и озвучка Dark Fate Team v1.0: подпишитесь на кампанию в Мастерской Steam (3850240513), распакуйте ThiefBlackParade-RU-v1.1.zip и/или ThiefBlackParade-Voice-DarkFate-v1.0.zip и запустите соответствующий .bat (на Steam Deck: sh ./install-steamdeck.sh).",
       "Мод-меню «Тайник Гарретта» v1.0: скопируйте version.dll рядом с Thief1Remastered.exe и нажмите F1 в игре (на Steam Deck добавьте WINEDLLOVERRIDES=\"version=n,b\" %command%).",
       "Таблица .CT: откройте файл в Cheat Engine 7.5+, выберите Thief1Remastered.exe и включайте нужные пункты по одному."
     ],
@@ -3698,14 +3699,25 @@
         "severity": "ok"
       },
       {
-        "label": "The Black Parade RU v1.0 (.zip)",
-        "filename": "ThiefBlackParade-RU-v1.0.zip",
-        "sha256": "beecd6faafb78ef3b27577f127c65f82c652e5d60ad7a8f665502fb2c23f7fc4",
+        "label": "The Black Parade RU v1.1 (.zip)",
+        "filename": "ThiefBlackParade-RU-v1.1.zip",
+        "sha256": "37b7e46fd0f3a0ee01a1be86254da9bc97a69a3ba74d6fb5323f8bad89e1370b",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 38,
+        "url": "https://www.virustotal.com/gui/file/37b7e46fd0f3a0ee01a1be86254da9bc97a69a3ba74d6fb5323f8bad89e1370b",
+        "scanned_at": "2026-12-07T05:30:00+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Озвучка The Black Parade - Dark Fate Team v1.0 (.zip)",
+        "filename": "ThiefBlackParade-Voice-DarkFate-v1.0.zip",
+        "sha256": "20da632659240eed5c31de7c2a9ee730cece9a1a61e4c6bf9164b87312e29bf8",
         "malicious": 0,
         "suspicious": 0,
         "total": 64,
-        "url": "https://www.virustotal.com/gui/file/beecd6faafb78ef3b27577f127c65f82c652e5d60ad7a8f665502fb2c23f7fc4",
-        "scanned_at": "2026-12-05T09:46:57+00:00",
+        "url": "https://www.virustotal.com/gui/file/20da632659240eed5c31de7c2a9ee730cece9a1a61e4c6bf9164b87312e29bf8",
+        "scanned_at": "2026-12-07T05:35:00+00:00",
         "severity": "ok"
       },
       {
@@ -3733,7 +3745,13 @@
     ],
     "released_at": "2026-12-04",
     "updated_at": "2026-12-07",
-    "downloads": 106
+    "downloads": 106,
+    "steam_guides": [
+      {
+        "title": "The Black Parade",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851068778"
+      }
+    ]
   },
   {
     "slug": "probably-stolen",
