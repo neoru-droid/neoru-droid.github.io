@@ -2939,7 +2939,8 @@
     "cover_color": "#554d47",
     "ct_version": "1.4.1",
     "downloads": 1124,
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-06",
+    "spotlight": true
   },
   {
     "slug": "sulfur",
