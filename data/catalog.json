@@ -4374,5 +4374,144 @@
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/bd7779d5-89a6-426d-8a6f-bc8aaf080ba1"
+  },
+  {
+    "slug": "dirt-town",
+    "title": "Dirt Town",
+    "appid": "5275590",
+    "track": "track2",
+    "owned_on_steam": false,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": true,
+    "version": "1.0",
+    "steam_build": "27140130",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "Планшет «Пульт прораба»: карта маяков Долины, спавнер 23 машин с фото, манометр тяги в кН, погода, касса, .CT и стартовый сейв.",
+    "summary_en": "Foreman's Deck clipboard: Valley beacons, all-23 vehicle spawner, live kN rimpull gauge, weather, ledger, .CT table, and starter save.",
+    "features": [
+      "Карта и погода: 5 маяков Долины, циферблат солнца 06:00-22:00, заморозка дня, ясно/дождь/снег/без тумана и сухой грунт",
+      "Автопарк (23 модели): спавнер техники и навесного с родными фото, фильтры категорий, открытие 24 классов и выпрямитель по F4",
+      "Тяга и касса: живой манометр в кН, множители тяги 1.0x-5.0x, усиленный отвал/ковш, +$10K/+$100K/+$1M, бесплатный магазин, покраска, эвакуатор и бэкап",
+      "Таблица .CT (+19) и стартовый сейв: двуязычная таблица Cheat Engine (EN / RU) и профиль со всеми 24 моделями, $500 000 и чистыми стартами Долины и Цветочного холма"
+    ],
+    "features_en": [
+      "Map & Weather: 5 Valley beacons, live 06:00-22:00 solar dial, freeze day, clear/rain/snow/no-fog presets, and dry ground",
+      "Fleet Spawner (all 23 models): native-photo vehicle & attachment spawner, category filters, 24-class profile unlock, and F4 upright",
+      "Power & Ledger: live kN rimpull gauge, 1.0x-5.0x traction scaling, boosted blade/bucket, +$10K/+$100K/+$1M, free shop/paint/recovery, and save backup",
+      "Cheat Table .CT (+19) & Starter Save: bilingual EN / RU Cheat Engine table plus profile with all 24 classes, $500,000, and untouched Valley & Flower Hill starts"
+    ],
+    "install_steps": [
+      "Мод-меню (Windows): распакуйте version.dll из DirtTown_ForemanDeck_v1.0.zip рядом с dirttown.exe и нажмите F1 или F2 (L3 + R3 на геймпаде). Для удаления уберите version.dll.",
+      "Steam Deck / Linux: скопируйте version.dll рядом с dirttown.exe и добавьте WINEDLLOVERRIDES=\"version=n,b\" %command% в параметры запуска Steam.",
+      "Таблица .CT и сейв: откройте DirtTown_RU_v1.0.CT в Cheat Engine 7.5+ (dirttown.exe); для стартового сейва нажмите Win+R, откройте %APPDATA%\\Dirt Town\\<ID_профиля>\\ (создайте папки player и saves, если их нет) и распакуйте DirtTown_StarterSave_FullFleet_v1.0.zip с заменой."
+    ],
+    "install_steps_en": [
+      "Mod Menu (Windows): extract version.dll from DirtTown_ForemanDeck_v1.0.zip next to dirttown.exe and press F1 or F2 (L3 + R3 on controller). Delete version.dll to uninstall.",
+      "Steam Deck / Linux: copy version.dll next to dirttown.exe and add WINEDLLOVERRIDES=\"version=n,b\" %command% to Steam Launch Options.",
+      "Cheat Table .CT & Save: open DirtTown_v1.0.CT in Cheat Engine 7.5+ (dirttown.exe); for the Starter Save press Win+R, open %APPDATA%\\Dirt Town\\<AccountID>\\ (create player and saves folders if missing), and extract DirtTown_StarterSave_FullFleet_v1.0.zip."
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/7d136ebe-658f-4c2a-90e1-d2e7b5235710",
+    "github_url": "https://github.com/neoru-droid/dirt-town-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "cover_color": "#4a422c",
+    "vt_reports": [
+      {
+        "label": "Пульт прораба v1.0 (ZIP)",
+        "filename": "DirtTown_ForemanDeck_v1.0.zip",
+        "sha256": "0023e0a9e1c7e9d9a4895c69677d753fce7bf7a861fccd94c425b323fcf02a15",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/0023e0a9e1c7e9d9a4895c69677d753fce7bf7a861fccd94c425b323fcf02a15",
+        "scanned_at": "2026-12-07T03:24:08+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT v1.0 (ZIP)",
+        "filename": "DirtTown_CheatTable_v1.0.zip",
+        "sha256": "cfe32b7905ea1053c19fb1f1749b5cceceb807bdc287e9d41acc2813c82f9a1e",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/cfe32b7905ea1053c19fb1f1749b5cceceb807bdc287e9d41acc2813c82f9a1e",
+        "scanned_at": "2026-12-07T03:26:42+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT v1.0 (RU/EN)",
+        "filename": "DirtTown_RU_v1.0.CT",
+        "sha256": "1ef14b0cfd225b6a616fb31ac8dd710099abfe92893cb5766a54eb082ebf0708",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 60,
+        "url": "https://www.virustotal.com/gui/file/1ef14b0cfd225b6a616fb31ac8dd710099abfe92893cb5766a54eb082ebf0708",
+        "scanned_at": "2026-12-06T11:20:06+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT v1.0 (EN)",
+        "filename": "DirtTown_v1.0.CT",
+        "sha256": "71f0cdeee1cb29e4dbe91ca296ad451a12dde733bfa19a3119ba742b2bd7b930",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/71f0cdeee1cb29e4dbe91ca296ad451a12dde733bfa19a3119ba742b2bd7b930",
+        "scanned_at": "2026-12-06T11:21:58+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Стартовое сохранение v1.0 (ZIP)",
+        "filename": "DirtTown_StarterSave_FullFleet_v1.0.zip",
+        "sha256": "6491f2f81439f8dc35f3fc440c83c54514f12f4a917d246cca3581fc6ed3822e",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/6491f2f81439f8dc35f3fc440c83c54514f12f4a917d246cca3581fc6ed3822e",
+        "scanned_at": "2026-12-07T03:28:28+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "version.dll (внутри .zip)",
+        "filename": "version.dll",
+        "sha256": "8ce82e6a0a38ce689923f570f4b8311171a4b2d8c0aa15389c8f0df5295f9f58",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 69,
+        "url": "https://www.virustotal.com/gui/file/8ce82e6a0a38ce689923f570f4b8311171a4b2d8c0aa15389c8f0df5295f9f58",
+        "scanned_at": "2026-12-07T03:23:05+00:00",
+        "severity": "ok"
+      }
+    ],
+    "updated_at": "2026-12-07",
+    "pg_cards": [
+      {
+        "id": "1897144",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/dirt_town/cheat/dirt_town_mod_menyu_19_1_0_neoru_droid-1897144"
+      },
+      {
+        "id": "1897146",
+        "kind": "ct",
+        "url": "https://www.playground.ru/dirt_town/cheat/dirt_town_tablitsa_dlya_cheat_engine_19_1_0_neoru_droid-1897146"
+      },
+      {
+        "id": "1897149",
+        "kind": "save",
+        "url": "https://www.playground.ru/dirt_town/cheat/dirt_town_sohranenie_polnyj_avtopark_i_500_000_1_0_neoru_droid-1897149"
+      }
+    ],
+    "open_era": true,
+    "cover_cdn_url": "https://images.boosty.to/image/46569291-f3ff-4ffe-a439-4dbc64a83d6e"
   }
 ]

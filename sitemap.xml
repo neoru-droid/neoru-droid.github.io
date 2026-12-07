@@ -10,6 +10,13 @@
   <url><loc>https://neoru-droid.github.io/rusifikatory/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://neoru-droid.github.io/treynery/</loc><lastmod>2026-12-07</lastmod></url>
   <url>
+    <loc>https://neoru-droid.github.io/games/dirt-town/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/dirt-town/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/dirt-town/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/dirt-town/"/>
+  </url>
+  <url>
     <loc>https://neoru-droid.github.io/games/dumpster-gang/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/dumpster-gang/"/>
@@ -153,6 +160,13 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/dirt-town/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/dirt-town/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/dirt-town/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/dirt-town/"/>
   </url>
   <url>
     <loc>https://neoru-droid.github.io/en/games/dumpster-gang/</loc>
