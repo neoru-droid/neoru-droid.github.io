@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-07T14:25:17Z",
+  "generated_at": "2026-12-07T15:05:42Z",
   "site_url": "https://neoru-droid.github.io/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -176,9 +176,9 @@
     },
     "gta-6": {
       "title": "Grand Theft Auto VI",
-      "version": "2.1.1",
-      "updated_at": "2026-12-07",
-      "steam_build": "1.0.2.1 (VIctory-Hydra / Larp v1.2 / Gimzzy-Larp 2.0 / Darner / Kelvaroq)",
+      "version": "2.1.2",
+      "updated_at": "2026-12-08",
+      "steam_build": "1.0.2.1 (Larp / CNF v1.1.6 - v1.2.3 / Gimzzy-Larp 2.0 / VIctory-Hydra / Darner / Kelvaroq)",
       "has_en": true,
       "ru_url": "https://neoru-droid.github.io/games/gta-6/",
       "en_url": "https://neoru-droid.github.io/en/games/gta-6/",
