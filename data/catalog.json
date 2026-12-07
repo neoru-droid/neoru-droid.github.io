@@ -4532,5 +4532,161 @@
     ],
     "open_era": true,
     "cover_cdn_url": "https://images.boosty.to/image/46569291-f3ff-4ffe-a439-4dbc64a83d6e"
+  },
+  {
+    "slug": "melvor-idle-2",
+    "title": "Melvor Idle 2: A RuneScape Adventure",
+    "seo_title": "Melvor Idle 2 - русификатор, мод-меню (+22) и .CT [v1.0]",
+    "appid": "3218350",
+    "track": "track1",
+    "owned_on_steam": false,
+    "open_era": true,
+    "updated_at": "2026-12-07",
+    "has_translation": true,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": true,
+    "version": "1.0",
+    "steam_build": "0.11.7-alpha (27079290)",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "Полный русский перевод игры, внутриигровое мод-меню «Рунная Шкатулка Мастера» (+22), таблица .CT (+16) и 2 сохранения под 0.11.7-alpha.",
+    "summary_en": "Runic Master's Chest in-game mod menu (+22, EN / RU), bilingual Cheat Engine .CT tables (+16), and 2-profile Save Pack for Melvor Idle 2 v0.11.7-alpha.",
+    "features": [
+      "Полный русификатор v1.0: интерфейс, все 25 навыков, предметы, рецепты, банк, магазин, Гильдия мастерства, квесты, диалоги и русские склонения",
+      "Мод-меню «Рунная Шкатулка Мастера» (+22, EN / RU): 3 живых колбы, бессмертие, убийство с одного удара (защита боссов), двойной дроп, валюты и слоты банка",
+      "Машина времени: хронометр ускорения 1x-20x, офлайн-прыжки +1ч / +4ч / +12ч / +24ч через встроенный расчёт игры и смена времени суток с откатом по Alt+0",
+      "Студия 25 навыков и Кодекс дропа на 1 810 предметов с родными иконками, поиском, спавнером, режимом «Только справочник» и авто-бэкапом SaveString",
+      "Таблица Cheat Engine (+16, RU и EN) и 2 сохранения: «Богатый старт» (Акт 1, 5M GP) и «Песочница» (все 25 навыков Lv 99, 250M GP)"
+    ],
+    "features_en": [
+      "Combat & 3 Alchemical Flasks: God Mode, One-Hit Kill with boss guard, Double Loot, No Death Penalty, preserve food/runes/ammo/prayer, GP/Slayer/Prayer, and Bank Slots",
+      "Time Machine Chronometer: 1x-20x tick speed, +1h/+4h/+12h/+24h native OfflineProgress jump, and Morning/Day/Sunset/Night presets with Alt+0 reset",
+      "25 Skills Studio & 1,810-Item Drop Codex: level up any skill (+1/+10/99), XP multiplier, Mastery Guilds, searchable item codex with native icons, and Codex-only reference mode",
+      "Cheat Engine .CT (+16, EN & RU) & Save Pack: 6 live pointers + 10 reversible scripts, plus Rich Start (Act 1, 5M GP) and Sandbox Master (all 25 skills Lv 99, 250M GP)"
+    ],
+    "install_steps": [
+      "Русификатор: распакуйте MelvorIdle2-RU-v1.0.zip, запустите MelvorIdle2-RU-Install.bat (Windows) или sh ./install-steamdeck.sh (Steam Deck / Linux) и выберите Russian в настройках игры.",
+      "Мод-меню (Windows): распакуйте winmm.dll и Melvor2MasterChest.dll из MelvorIdle2-ModMenu-v1.0.zip рядом с Melvor2.exe и нажмите F1 или F2 (ESC закрывает без паузы, Alt+0 сбрасывает режимы).",
+      "Мод-меню (Steam Deck / Linux): выполните sh ./install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winmm=n,b\" %command% в параметры запуска Steam (геймпад L3 + R3).",
+      "Таблица .CT и сейв-пак: откройте MelvorIdle2_RU_v1.0.CT в Cheat Engine 7.5+ (Melvor2.exe); для сохранений вставьте строку из SaveString.txt через «Импорт сохранения» в главном меню (или нажмите Win+R, откройте %APPDATA%\\Games By Malcs\\Melvor Idle 2\\steam\\<SteamID>\\saves\\, при отсутствии создайте папку вручную и скопируйте файл save_*.sav)."
+    ],
+    "install_steps_en": [
+      "Windows: extract winmm.dll and Melvor2MasterChest.dll from MelvorIdle2-ModMenu-v1.0.zip next to Melvor2.exe and press F1 or F2 in-game (ESC closes without pausing, Alt+0 resets all effects).",
+      "Steam Deck / Linux: run sh ./install-steamdeck.sh and add WINEDLLOVERRIDES=\"winmm=n,b\" %command% to Steam Launch Options (L3 + R3 on gamepad).",
+      "Cheat Table & Saves: open MelvorIdle2_EN_v1.0.CT in Cheat Engine 7.5+ (Melvor2.exe); for saves, paste SaveString.txt via Import Save in the main menu (or press Win+R, open %APPDATA%\\Games By Malcs\\Melvor Idle 2\\steam\\<SteamID>\\saves\\, create the folder if missing, and copy save_*.sav)."
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/f6858feb-6b9b-45a5-8d5e-4a6e5a896012",
+    "github_url": "https://github.com/neoru-droid/melvor-idle-2-ru",
+    "mod_github_url": "https://github.com/neoru-droid/melvor-idle-2-mod-ru",
+    "steam_guide_url": "",
+    "steam_discussion_url": "https://steamcommunity.com/app/3218350/discussions/0/574934467727276589/",
+    "zog_url": "https://forum.zoneofgames.ru/topic/84787-melvor-idle-2-a-runescape-adventure/",
+    "pg_cards": [
+      {
+        "id": "1897237",
+        "kind": "localization",
+        "url": "https://www.playground.ru/melvor_idle_2/file/melvor_idle_2_a_runescape_adventure_rusifikator_teksta_1_0_neoru_droid-1897237"
+      },
+      {
+        "id": "1897240",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/melvor_idle_2/cheat/melvor_idle_2_a_runescape_adventure_mod_menyu_22_1_0_neoru_droid-1897240"
+      },
+      {
+        "id": "1897243",
+        "kind": "ct",
+        "url": "https://www.playground.ru/melvor_idle_2/cheat/melvor_idle_2_a_runescape_adventure_tablitsa_dlya_cheat_engine_16_1_0_neoru_droid-1897243"
+      },
+      {
+        "id": "1897245",
+        "kind": "save",
+        "url": "https://www.playground.ru/melvor_idle_2/cheat/melvor_idle_2_a_runescape_adventure_sohranenie_bogatyj_start_i_pesochnitsa_1_0_neoru_droid-1897245"
+      }
+    ],
+    "keywords": [
+      "melvor idle 2",
+      "мелвор айдл 2",
+      "русификатор",
+      "мод-меню",
+      "трейнер",
+      "cheat engine",
+      "сохранение",
+      "runescape"
+    ],
+    "keywords_en": [
+      "melvor idle 2 mod menu",
+      "melvor idle 2 trainer",
+      "melvor idle 2 cheat engine table",
+      "melvor idle 2 cheats",
+      "melvor idle 2 save file",
+      "melvor idle 2 steam deck mod"
+    ],
+    "vt_reports": [
+      {
+        "label": "Русификатор v1.0 (.zip)",
+        "filename": "MelvorIdle2-RU-v1.0.zip",
+        "sha256": "60135e82e5113b64b22e92ebf28c16c2e1f1ef3c894a63cd75fe63837e9b6300",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/60135e82e5113b64b22e92ebf28c16c2e1f1ef3c894a63cd75fe63837e9b6300",
+        "scanned_at": "2026-12-06T12:00:00+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Мод-меню v1.0 (.zip)",
+        "filename": "MelvorIdle2-ModMenu-v1.0.zip",
+        "sha256": "4d4a1f8311cee5462bc1e6ce3f856b8127963f6235a95a27466a7baa884d82bd",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/4d4a1f8311cee5462bc1e6ce3f856b8127963f6235a95a27466a7baa884d82bd",
+        "scanned_at": "2026-12-07T08:15:00+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT RU v1.0",
+        "filename": "MelvorIdle2_RU_v1.0.CT",
+        "sha256": "0e9e93d97fda139df3e49797e0b04a16fd4e2508f74f11abd64266fb48c38a8d",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/0e9e93d97fda139df3e49797e0b04a16fd4e2508f74f11abd64266fb48c38a8d",
+        "scanned_at": "2026-12-07T08:16:00+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT EN v1.0",
+        "filename": "MelvorIdle2_EN_v1.0.CT",
+        "sha256": "686227bf59bfd52f9465a1affdc321b79471cacb5a14b8683f675329cc2437d2",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/686227bf59bfd52f9465a1affdc321b79471cacb5a14b8683f675329cc2437d2",
+        "scanned_at": "2026-12-07T08:17:00+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Сейв-пак v1.0 (.zip)",
+        "filename": "MelvorIdle2-SavePack-v1.0.zip",
+        "sha256": "e445e7c6f0db1efd19f5d4989713739e365bcc481e3de1c4f91ce6dd1dafc2ca",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 56,
+        "url": "https://www.virustotal.com/gui/file/e445e7c6f0db1efd19f5d4989713739e365bcc481e3de1c4f91ce6dd1dafc2ca",
+        "scanned_at": "2026-12-07T08:18:00+00:00",
+        "severity": "ok"
+      }
+    ],
+    "cover_cdn_url": "https://images.boosty.to/image/48092cda-84b6-4935-b150-26456534dc0a",
+    "cover_color": "#262522"
   }
 ]

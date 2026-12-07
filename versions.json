@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-07T11:16:05Z",
+  "generated_at": "2026-12-07T11:42:18Z",
   "site_url": "https://neoru-droid.github.io/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -213,6 +213,16 @@
       "ru_url": "https://neoru-droid.github.io/games/how-they-built-the-pyramids/",
       "en_url": "",
       "github_url": "https://github.com/neoru-droid/how-they-built-the-pyramids-mod-ru"
+    },
+    "melvor-idle-2": {
+      "title": "Melvor Idle 2: A RuneScape Adventure",
+      "version": "1.0",
+      "updated_at": "2026-12-07",
+      "steam_build": "0.11.7-alpha (27079290)",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/melvor-idle-2/",
+      "en_url": "https://neoru-droid.github.io/en/games/melvor-idle-2/",
+      "github_url": "https://github.com/neoru-droid/melvor-idle-2-ru"
     },
     "mewgenics": {
       "title": "Mewgenics",
