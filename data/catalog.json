@@ -3561,7 +3561,7 @@
     "has_translation": true,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.3",
+    "version": "1.4",
     "mod_version": "1.0",
     "ct_version": "1.0",
     "steam_build": "27108750",
@@ -3577,10 +3577,11 @@
     "menu_hotkey": "F1",
     "gamepad_hotkey": "L3 + R3",
     "seo_title": "Thief Remastered - Русификатор, мод-меню, .CT",
-    "summary": "Полный перевод Thief Gold, «Тусклого зеркала», «Хранилища» и кампании The Black Parade, плюс отдельное мод-меню «Тайник Гарретта» и таблица .CT.",
+    "summary": "Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade, озвучка WebCool/1080p, мод-меню и .CT.",
     "summary_en": "Garrett's Stash in-game mod menu (+24 tools) and standalone Cheat Engine .CT table (+17) with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons.",
     "features": [
-      "Русификатор v1.3: Thief Gold, «Тусклое зеркало», музей «Хранилище», экран запуска, субтитры, рукописные шрифты, карты (HD и классика) и текстуры мира",
+      "Русификатор v1.4: выбор перевода текста (DarkFate или neoru-droid), «Тусклое зеркало», музей «Хранилище», шрифты, карты (HD и классика) и текстуры мира",
+      "Русская озвучка Thief Gold v1.0 (два отдельных пакета): игровые диалоги от WebCool и сюжетные ролики в родном 1080p ремастера с русской дорожкой",
       "Перевод кампании The Black Parade v1.0 (Remaster 1.1.1): все 10 миссий, книги, субтитры, карты и страницы книг",
       "Мод-меню «Тайник Гарретта» v1.0 (EN / RU): тень 0%, тихие шаги, заморозка стражи, бессмертие, полёт, лавка, выдача стрел и 3 маяка",
       "Отдельная таблица Cheat Engine (.CT, +17) под Steam-версию без установки DLL"
@@ -3592,7 +3593,8 @@
       "Standalone Cheat Engine .CT table (+17) plus separate Russian localization packs for the base game and The Black Parade"
     ],
     "install_steps": [
-      "Русификатор основной игры v1.3: распакуйте ThiefRemastered-RU-v1.3.zip и запустите ThiefRemastered-RU-Install.bat (на Steam Deck: sh ./install-steamdeck.sh).",
+      "Русификатор основной игры v1.4: распакуйте ThiefRemastered-RU-v1.4.zip и запустите ThiefRemastered-RU-Install.bat (выберите DarkFate или neoru-droid; на Steam Deck: sh ./install-steamdeck.sh).",
+      "Русская озвучка Thief Gold v1.0: отдельно распакуйте ThiefRemastered-Voice-WebCool-v1.0.zip (диалоги) и/или ThiefRemastered-Movies-RU-1080p-v1.0.zip (ролики 1080p) и запустите соответствующий .bat (на Steam Deck: ./install-steamdeck.sh).",
       "Русификатор The Black Parade v1.0: подпишитесь на кампанию в Мастерской Steam (3850240513), распакуйте ThiefBlackParade-RU-v1.0.zip и запустите ThiefBlackParade-RU-Install.bat (на Steam Deck: sh ./install-steamdeck.sh).",
       "Мод-меню «Тайник Гарретта» v1.0: скопируйте version.dll рядом с Thief1Remastered.exe и нажмите F1 в игре (на Steam Deck добавьте WINEDLLOVERRIDES=\"version=n,b\" %command%).",
       "Таблица .CT: откройте файл в Cheat Engine 7.5+, выберите Thief1Remastered.exe и включайте нужные пункты по одному."
@@ -3623,6 +3625,11 @@
         "id": "1896592",
         "kind": "ct",
         "url": "https://www.playground.ru/thief_the_dark_project/cheat/thief_the_dark_project_remastered_tablitsa_dlya_cheat_engine_17_1_0_neoru_droid-1896592"
+      },
+      {
+        "id": "1897129",
+        "kind": "localization",
+        "url": "https://www.playground.ru/thief_the_dark_project/file/thief_the_dark_project_remastered_russkaya_ozvuchka_dialogov_i_syuzhetnyh_rolikov_1080p_1_0_neoru_droid-1897129"
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/e7b66acb-5c29-4b78-9364-9e03ef26fd0c",
@@ -3640,6 +3647,9 @@
       "тусклое зеркало",
       "the tarnished mirror",
       "русификатор",
+      "русская озвучка",
+      "darkfate",
+      "webcool",
       "мод-меню",
       "трейнер",
       "cheat engine",
@@ -3655,14 +3665,36 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.3 (.zip)",
-        "filename": "ThiefRemastered-RU-v1.3.zip",
-        "sha256": "cfc131e143687b61359614d5384568d255dfc545054cfb4110459f6d58b198ab",
+        "label": "Русификатор v1.4 (.zip)",
+        "filename": "ThiefRemastered-RU-v1.4.zip",
+        "sha256": "89c30caa200ff1a6ab7c734cb01e7a42e995bf6251d4ba9946a42725ce05a414",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/89c30caa200ff1a6ab7c734cb01e7a42e995bf6251d4ba9946a42725ce05a414",
+        "scanned_at": "2026-12-07T03:08:00+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Озвучка диалогов WebCool v1.0 (.zip)",
+        "filename": "ThiefRemastered-Voice-WebCool-v1.0.zip",
+        "sha256": "daf19f5bb20f72f40561c56dde9fd4b3a76b6d9f14f39c1cd2d6d0692fde1223",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/daf19f5bb20f72f40561c56dde9fd4b3a76b6d9f14f39c1cd2d6d0692fde1223",
+        "scanned_at": "2026-12-07T02:20:00+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Озвучка роликов 1080p v1.0 (.zip)",
+        "filename": "ThiefRemastered-Movies-RU-1080p-v1.0.zip",
+        "sha256": "dce5ff21f1aca4b447ebffff092fae257350504c85333f2250bcb2716e393949",
         "malicious": 0,
         "suspicious": 0,
         "total": 64,
-        "url": "https://www.virustotal.com/gui/file/cfc131e143687b61359614d5384568d255dfc545054cfb4110459f6d58b198ab",
-        "scanned_at": "2026-12-06T15:00:00+00:00",
+        "url": "https://www.virustotal.com/gui/file/dce5ff21f1aca4b447ebffff092fae257350504c85333f2250bcb2716e393949",
+        "scanned_at": "2026-12-07T02:55:00+00:00",
         "severity": "ok"
       },
       {
