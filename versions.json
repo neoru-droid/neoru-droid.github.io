@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-08T06:54:02Z",
+  "generated_at": "2026-12-08T07:58:05Z",
   "site_url": "https://neoru-droid.github.io/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -326,8 +326,8 @@
     },
     "rekindled": {
       "title": "Rekindled: Cozy Tavern Life",
-      "version": "1.1",
-      "updated_at": "",
+      "version": "1.2",
+      "updated_at": "2026-12-08",
       "steam_build": "26897379",
       "has_en": false,
       "ru_url": "https://neoru-droid.github.io/games/rekindled/",

@@ -248,7 +248,7 @@
       {
         "id": "1891032",
         "kind": "localization",
-        "url": "https://www.playground.ru/misc/file/zombies_arent_real_rusifikator_teksta_s_originalnymi_shriftami-1891032"
+        "url": "https://www.playground.ru/zombies_aren_t_real/file/zombies_arent_real_rusifikator_teksta_s_originalnymi_shriftami-1891032"
       },
       {
         "id": "1893069",
@@ -1489,7 +1489,7 @@
     "has_translation": true,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.1",
+    "version": "1.2",
     "steam_build": "26897379",
     "platforms": {
       "windows": true,
@@ -1555,18 +1555,18 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.1 (0 .exe, .zip)",
-        "filename": "Rekindled-RU-v1.1.zip",
-        "sha256": "8387032e51137a92bf1f87a1d31af0cad6ad01f6ffc5c84d8148b0ce9a83fb26",
+        "label": "Русификатор v1.2 (.zip)",
+        "filename": "Rekindled-RU-v1.2.zip",
+        "sha256": "fe18860f6362edf35320b0c08632315728051ea1332d8229796aa3042338138a",
         "malicious": 0,
         "suspicious": 0,
         "total": 65,
-        "url": "https://www.virustotal.com/gui/file/8387032e51137a92bf1f87a1d31af0cad6ad01f6ffc5c84d8148b0ce9a83fb26",
-        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "url": "https://www.virustotal.com/gui/file/fe18860f6362edf35320b0c08632315728051ea1332d8229796aa3042338138a",
+        "scanned_at": "2026-12-08T06:20:00+00:00",
         "severity": "ok"
       },
       {
-        "label": "Мод-меню v1.1 (0 .exe, .zip)",
+        "label": "Мод-меню v1.1 (.zip)",
         "filename": "Rekindled-ModMenu-RU-v1.1.zip",
         "sha256": "e73f0b0225020d6552d80f6d41d9e71e27df9c7bfb5ee3497e6ec277d923c8f0",
         "malicious": 0,
@@ -1581,7 +1581,8 @@
       "no_steam_guide"
     ],
     "downloads": 93,
-    "support_tier": "A"
+    "support_tier": "A",
+    "updated_at": "2026-12-08"
   },
   {
     "slug": "reshine",
@@ -3603,8 +3604,8 @@
     "has_mod_menu": true,
     "has_ct": true,
     "version": "1.6",
-    "mod_version": "1.0",
-    "ct_version": "1.0",
+    "mod_version": "1.1",
+    "ct_version": "1.1",
     "steam_build": "27108750",
     "platforms": {
       "windows": true,
@@ -3624,7 +3625,7 @@
       "Русификатор v1.6: выбор перевода (DarkFate или neoru-droid), стили и размеры субтитров (8-20), галочка отключения текстур вывесок, адаптер ФМ, «Тусклое зеркало» и «Хранилище»",
       "Русская озвучка Thief Gold (два отдельных пакета): игровые диалоги от WebCool (v1.0.1) и сюжетные ролики в родном 1080p ремастера с русской дорожкой",
       "The Black Parade v1.1 и озвучка Dark Fate Team v1.0: выбор перевода (Dark Fate Team или neoru-droid), карты, книги, вывески и русская озвучка",
-      "Мод-меню «Тайник Гарретта» v1.0 (EN / RU): тень 0%, тихие шаги, заморозка стражи, бессмертие, полёт, лавка, выдача стрел и 3 маяка",
+      "Мод-меню «Тайник Гарретта» v1.1 (EN / RU): тень 0%, тихие шаги, заморозка стражи, бессмертие, полёт, лавка, выдача стрел и 3 маяка",
       "Отдельная таблица Cheat Engine (.CT, +17) под Steam-версию без установки DLL"
     ],
     "features_en": [
@@ -3761,25 +3762,25 @@
         "severity": "ok"
       },
       {
-        "label": "Мод-меню v1.0 (.zip)",
-        "filename": "Thief_Remastered_ModMenu_v1.0.zip",
-        "sha256": "5688a9ed93bfc8d58bd20d450334b2e5c70848f7930a2e925ff6af210f88d10d",
+        "label": "Мод-меню v1.1 (.zip)",
+        "filename": "Thief_Remastered_ModMenu_v1.1.zip",
+        "sha256": "a0b1ff91b47a08e653dfdc60dcc75a9fc76f3ded06b0f6d90d4bfa7db3a9c7c6",
         "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/5688a9ed93bfc8d58bd20d450334b2e5c70848f7930a2e925ff6af210f88d10d",
-        "scanned_at": "2026-12-05T04:05:00+00:00",
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/a0b1ff91b47a08e653dfdc60dcc75a9fc76f3ded06b0f6d90d4bfa7db3a9c7c6",
+        "scanned_at": "2026-12-08T07:16:00+00:00",
         "severity": "ok"
       },
       {
-        "label": "Таблица .CT v1.0",
-        "filename": "Thief_The_Dark_Project_Remastered_v1.0.CT",
+        "label": "Таблица .CT v1.1",
+        "filename": "Thief_The_Dark_Project_Remastered_v1.1.CT",
         "sha256": "9b117ba402fa49ac23eee983e0e56a7ee9886e3aca759267c49ac2c15e3c3ae1",
         "malicious": 0,
         "suspicious": 0,
         "total": 61,
         "url": "https://www.virustotal.com/gui/file/9b117ba402fa49ac23eee983e0e56a7ee9886e3aca759267c49ac2c15e3c3ae1",
-        "scanned_at": "2026-12-05T04:05:00+00:00",
+        "scanned_at": "2026-12-08T07:16:00+00:00",
         "severity": "ok"
       }
     ],
