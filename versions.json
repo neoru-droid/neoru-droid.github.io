@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-08T04:44:14Z",
+  "generated_at": "2026-12-08T06:54:02Z",
   "site_url": "https://neoru-droid.github.io/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -16,8 +16,8 @@
     },
     "am-i-nima": {
       "title": "Am I Nima",
-      "version": "1.10",
-      "updated_at": "",
+      "version": "1.11",
+      "updated_at": "2026-12-08",
       "steam_build": "1.0.8 (27021442)",
       "has_en": false,
       "ru_url": "https://neoru-droid.github.io/games/am-i-nima/",
@@ -106,8 +106,8 @@
     },
     "dumpster-gang": {
       "title": "Dumpster Gang",
-      "version": "1.0",
-      "updated_at": "2026-12-06",
+      "version": "1.0.1",
+      "updated_at": "2026-12-08",
       "steam_build": "27058657",
       "has_en": true,
       "ru_url": "https://neoru-droid.github.io/games/dumpster-gang/",
@@ -236,8 +236,8 @@
     },
     "mewgenics": {
       "title": "Mewgenics",
-      "version": "1.0",
-      "updated_at": "2026-12-03",
+      "version": "1.0.1",
+      "updated_at": "2026-12-08",
       "steam_build": "25143593",
       "has_en": true,
       "ru_url": "https://neoru-droid.github.io/games/mewgenics/",
@@ -446,8 +446,8 @@
     },
     "zombies-arent-real": {
       "title": "Zombies Aren't Real",
-      "version": "2.1",
-      "updated_at": "",
+      "version": "2.2",
+      "updated_at": "2026-12-08",
       "steam_build": "0.45.1 (26920962)",
       "has_en": false,
       "ru_url": "https://neoru-droid.github.io/games/zombies-arent-real/",
