@@ -54,7 +54,8 @@
     "steam_discussion_url": "https://steamcommunity.com/app/757480/discussions/0/569304523156291627/",
     "cover_cdn_url": "https://images.boosty.to/image/3db9d21a-5cdf-4073-b9b1-fea8e2aa5534",
     "cover_color": "#2b283b",
-    "downloads": 7
+    "downloads": 7,
+    "support_tier": "B"
   },
   {
     "slug": "grim-trials",
@@ -117,7 +118,8 @@
     "steam_discussion_url": "https://steamcommunity.com/app/2621930/discussions/0/568178626846065371/",
     "cover_cdn_url": "https://images.boosty.to/image/580e6430-236b-444e-8450-810a5cccabe9",
     "cover_color": "#492c35",
-    "downloads": 5
+    "downloads": 5,
+    "support_tier": "B"
   },
   {
     "slug": "we-march-as-one",
@@ -205,7 +207,8 @@
       }
     ],
     "mod_github_url": "https://github.com/neoru-droid/we-march-as-one-trainer-ru",
-    "downloads": 92
+    "downloads": 92,
+    "support_tier": "B"
   },
   {
     "slug": "zombies-arent-real",
@@ -308,7 +311,8 @@
       }
     ],
     "mod_github_url": "https://github.com/neoru-droid/zombies-arent-real-trainer-ru",
-    "downloads": 588
+    "downloads": 588,
+    "support_tier": "A"
   },
   {
     "slug": "frontier-tale",
@@ -365,7 +369,8 @@
     "waived_gaps": [
       "no_zog"
     ],
-    "downloads": 45
+    "downloads": 45,
+    "support_tier": "B"
   },
   {
     "slug": "deleted-wiki",
@@ -454,7 +459,8 @@
       }
     ],
     "mod_github_url": "https://github.com/neoru-droid/deleted-wiki-trainer-ru",
-    "downloads": 16
+    "downloads": 16,
+    "support_tier": "B"
   },
   {
     "slug": "playrooms",
@@ -543,7 +549,8 @@
       }
     ],
     "mod_github_url": "https://github.com/neoru-droid/playrooms-trainer-ru",
-    "downloads": 98
+    "downloads": 98,
+    "support_tier": "A"
   },
   {
     "slug": "here-comes-the-horde",
@@ -620,7 +627,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 78
+    "downloads": 78,
+    "support_tier": "A"
   },
   {
     "slug": "booster-pack-heroes",
@@ -698,7 +706,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 15
+    "downloads": 15,
+    "support_tier": "B"
   },
   {
     "slug": "how-they-built-the-pyramids",
@@ -780,7 +789,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 148
+    "downloads": 148,
+    "support_tier": "B"
   },
   {
     "slug": "one-more-lawn",
@@ -856,7 +866,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 24
+    "downloads": 24,
+    "support_tier": "B"
   },
   {
     "slug": "shred-a-billion",
@@ -934,7 +945,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 277
+    "downloads": 277,
+    "support_tier": "A"
   },
   {
     "slug": "dice-hoarder",
@@ -1012,7 +1024,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 18
+    "downloads": 18,
+    "support_tier": "B"
   },
   {
     "slug": "ski-e-o",
@@ -1091,7 +1104,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 20
+    "downloads": 20,
+    "support_tier": "B"
   },
   {
     "slug": "the-magus-circle",
@@ -1186,7 +1200,8 @@
     "waived_gaps": [
       "no_steam_guide"
     ],
-    "downloads": 14
+    "downloads": 14,
+    "support_tier": "B"
   },
   {
     "slug": "pc-store-together",
@@ -1265,7 +1280,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 200
+    "downloads": 200,
+    "support_tier": "A"
   },
   {
     "slug": "no-asteroids",
@@ -1374,7 +1390,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 1077
+    "downloads": 1077,
+    "support_tier": "A"
   },
   {
     "slug": "slotbound",
@@ -1459,7 +1476,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 61
+    "downloads": 61,
+    "support_tier": "B"
   },
   {
     "slug": "rekindled",
@@ -1561,7 +1579,8 @@
     "waived_gaps": [
       "no_steam_guide"
     ],
-    "downloads": 93
+    "downloads": 93,
+    "support_tier": "A"
   },
   {
     "slug": "reshine",
@@ -1642,7 +1661,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 18
+    "downloads": 18,
+    "support_tier": "B"
   },
   {
     "slug": "sandustry",
@@ -1725,7 +1745,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 28
+    "downloads": 28,
+    "support_tier": "B"
   },
   {
     "slug": "find-the-needle",
@@ -1809,7 +1830,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 25
+    "downloads": 25,
+    "support_tier": "B"
   },
   {
     "slug": "can-em-all",
@@ -1892,7 +1914,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 25
+    "downloads": 25,
+    "support_tier": "B"
   },
   {
     "slug": "never-sort-by-color",
@@ -1976,7 +1999,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 36
+    "downloads": 36,
+    "support_tier": "B"
   },
   {
     "slug": "am-i-nima",
@@ -2089,7 +2113,8 @@
     ],
     "install_steps": [],
     "install_steps_en": [],
-    "downloads": 2024
+    "downloads": 2024,
+    "support_tier": "A"
   },
   {
     "slug": "dungeonbound",
@@ -2173,7 +2198,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 31
+    "downloads": 31,
+    "support_tier": "B"
   },
   {
     "slug": "gta-6",
@@ -2371,7 +2397,8 @@
     ],
     "seo_title": "GTA 6 - Мод-меню (Скины), Chaos Mod и лаунчер v2.1.2 | neoru-droid",
     "downloads": 2635,
-    "updated_at": "2026-12-08"
+    "updated_at": "2026-12-08",
+    "support_tier": "A"
   },
   {
     "slug": "9-kings",
@@ -2505,7 +2532,8 @@
       "Steam Deck / Linux (Proton): run sh install-steamdeck.sh --lang en and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam Launch Options.",
       "Cheat Engine .CT & save: open 9Kings_RU_v1.3.CT in Cheat Engine 7.5+ (9Kings.exe); copy 9KingsSettings.json into %USERPROFILE%\\AppData\\LocalLow\\SadSocket\\9Kings\\."
     ],
-    "downloads": 41
+    "downloads": 41,
+    "support_tier": "B"
   },
   {
     "slug": "transport-fever-3",
@@ -2616,7 +2644,8 @@
     ],
     "cover_cdn_url": "https://images.boosty.to/image/83135899-71a5-4b10-afb9-f2530f780781",
     "cover_color": "#2b2f2e",
-    "downloads": 18
+    "downloads": 18,
+    "support_tier": "B"
   },
   {
     "slug": "rage-in-peace",
@@ -2679,7 +2708,8 @@
     "steam_discussion_url": "https://steamcommunity.com/app/658690/discussions/0/562549124100069359/",
     "cover_cdn_url": "https://images.boosty.to/image/4bc372db-4ab7-46c3-ab87-e07e3f2de230",
     "cover_color": "#3e2a25",
-    "downloads": 5
+    "downloads": 5,
+    "support_tier": "B"
   },
   {
     "slug": "warhammer-survivors",
@@ -2804,7 +2834,8 @@
     "cover_cdn_url": "https://images.boosty.to/image/006a148c-7033-42a2-93fd-3deaae3f181b",
     "cover_color": "#343230",
     "ct_version": "1.1",
-    "downloads": 47
+    "downloads": 47,
+    "support_tier": "A"
   },
   {
     "slug": "dawn-of-war-4",
@@ -2940,7 +2971,8 @@
     "ct_version": "1.4.1",
     "downloads": 1124,
     "updated_at": "2026-12-06",
-    "spotlight": true
+    "spotlight": true,
+    "support_tier": "A"
   },
   {
     "slug": "sulfur",
@@ -3064,7 +3096,8 @@
         "severity": "ok"
       }
     ],
-    "downloads": 26
+    "downloads": 26,
+    "support_tier": "B"
   },
   {
     "slug": "grimkeep",
@@ -3201,7 +3234,8 @@
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/66ac900d-25a8-4ed9-9a1d-f9cb6d6c0602",
-    "downloads": 27
+    "downloads": 27,
+    "support_tier": "B"
   },
   {
     "slug": "orion-blue",
@@ -3334,7 +3368,8 @@
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/5ef7b9ab-9148-4ab8-b3b6-9e74c127d2f3",
-    "downloads": 16
+    "downloads": 16,
+    "support_tier": "B"
   },
   {
     "slug": "graveyard-keeper-2",
@@ -3422,7 +3457,8 @@
       "Steam Deck / Linux: copy GraveyardKeeper2Folio into ~/.local/share/Steam/steamapps/compatdata/4358690/pfx/drive_c/users/steamuser/AppData/LocalLow/Lazy Bear Games/Graveyard Keeper 2/Mods/Code/ (no launch options needed). Delete the folder to uninstall."
     ],
     "cover_cdn_url": "https://images.boosty.to/image/fde4938b-fea4-48be-8cba-b7540054f09a",
-    "downloads": 3
+    "downloads": 3,
+    "support_tier": "B"
   },
   {
     "slug": "mewgenics",
@@ -3552,7 +3588,8 @@
     "updated_at": "2026-12-03",
     "cover_cdn_url": "https://images.boosty.to/image/e46fd43b-c5c7-405f-9462-bc4f88fdc085",
     "cover_color": "#41403f",
-    "downloads": 13
+    "downloads": 13,
+    "support_tier": "A"
   },
   {
     "slug": "thief-remastered",
@@ -3752,7 +3789,11 @@
         "title": "The Black Parade",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851068778"
       }
-    ]
+    ],
+    "extra_zog_urls": [
+      "https://forum.zoneofgames.ru/topic/84785-vyshla-russkaya-lokalizaciya-thief-the-dark-project-remastered/"
+    ],
+    "support_tier": "A"
   },
   {
     "slug": "probably-stolen",
@@ -3913,7 +3954,8 @@
       }
     ],
     "updated_at": "2026-12-06",
-    "cover_cdn_url": "https://images.boosty.to/image/bfd50a18-6614-49f3-b905-8ffd18e4b3a0"
+    "cover_cdn_url": "https://images.boosty.to/image/bfd50a18-6614-49f3-b905-8ffd18e4b3a0",
+    "support_tier": "A"
   },
   {
     "slug": "cult-of-the-lamb",
@@ -4076,7 +4118,8 @@
       }
     ],
     "updated_at": "2026-12-06",
-    "cover_cdn_url": "https://images.boosty.to/image/8f9a3204-c611-448d-9418-4ddfd3967583"
+    "cover_cdn_url": "https://images.boosty.to/image/8f9a3204-c611-448d-9418-4ddfd3967583",
+    "support_tier": "A"
   },
   {
     "slug": "hollow-knight-silksong",
@@ -4253,7 +4296,8 @@
       }
     ],
     "updated_at": "2026-12-06",
-    "cover_cdn_url": "https://images.boosty.to/image/f31cc228-c80d-422f-b60a-e3e6f893173c"
+    "cover_cdn_url": "https://images.boosty.to/image/f31cc228-c80d-422f-b60a-e3e6f893173c",
+    "support_tier": "A"
   },
   {
     "slug": "dumpster-gang",
@@ -4392,7 +4436,8 @@
         "url": "https://www.playground.ru/dumpster_gang/cheat/dumpster_gang_sohranenie_vse_shlyapy_mebel_i_50_000_musora_1_0_neoru_droid-1896985"
       }
     ],
-    "cover_cdn_url": "https://images.boosty.to/image/bd7779d5-89a6-426d-8a6f-bc8aaf080ba1"
+    "cover_cdn_url": "https://images.boosty.to/image/bd7779d5-89a6-426d-8a6f-bc8aaf080ba1",
+    "support_tier": "A"
   },
   {
     "slug": "dirt-town",
@@ -4531,7 +4576,8 @@
       }
     ],
     "open_era": true,
-    "cover_cdn_url": "https://images.boosty.to/image/46569291-f3ff-4ffe-a439-4dbc64a83d6e"
+    "cover_cdn_url": "https://images.boosty.to/image/46569291-f3ff-4ffe-a439-4dbc64a83d6e",
+    "support_tier": "A"
   },
   {
     "slug": "melvor-idle-2",
@@ -4687,6 +4733,149 @@
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/48092cda-84b6-4935-b150-26456534dc0a",
-    "cover_color": "#262522"
+    "cover_color": "#262522",
+    "support_tier": "A"
+  },
+  {
+    "slug": "lost-bitcoin",
+    "title": "Lost Bitcoin",
+    "appid": "5427110",
+    "track": "track2",
+    "support_tier": "A",
+    "open_era": true,
+    "owned_on_steam": false,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": true,
+    "version": "1.0",
+    "steam_build": "27190244",
+    "updated_at": "2026-12-08",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "ЭЛТ-прибор «Крипто-сканер»: живой радар Биткоин-флешки и сейфов, телепорт, печь x10, 134 улучшения, фабрика x8, таблица .CT (+14) и сейв.",
+    "summary_en": "CRT Prospector Crypto-Scanner: live Bitcoin stick & safe radar, teleports, furnace x10, 134 upgrades, factory x8, .CT (+14), starter save.",
+    "features": [
+      "ЭЛТ-радар и глубиномер (0..-100 м): пеленг Биткоин-флешки, USB, сейфов и золотого хлама, телепорт к цели и 3 маяка в куче",
+      "Закрытый мини-HUD: компактная верхняя плашка-пеленг и круглый мини-радар 150x150 в углу экрана, оба скрываются по F2",
+      "Экономика и 134 улучшения: монеты и ключи, множитель печи x1..x10, бесплатный магазин, быстрый сканер USB и открытие по 6 веткам",
+      "Снаряжение, фабрика, .CT (+14) и сейв: джетпак, супер-пылесос, рентген без КД, фабрика x8, бэкап save.json, .CT и сейв на 250 000"
+    ],
+    "features_en": [
+      "CRT Radar & Depth Gauge (0..-100m): live Bitcoin stick, USB, safe, and gold scrap tracking, 1-click teleports, and 3 heap waypoints",
+      "Compact Mini-HUD: top bearing strip and optional 150x150 circular CRT mini-radar, both hide cleanly with F2",
+      "Economy & 134 Upgrades: coins & keys bank, furnace payout x1..x10, free shop, fast USB scanner, unlock by 6 branches or all 134",
+      "Gear, Factory, .CT (+14) & Save: infinite jetpack, super vacuum, instant X-Ray, factory x8, save backup, bilingual .CT, 250K starter save"
+    ],
+    "install_steps": [
+      "Мод-меню (Windows): распакуйте winhttp.dll из LostBitcoin-CryptoScanner-v1.0.zip рядом с Lost Bitcoin.exe и нажмите F1 (L3 + R3 на геймпаде); F2 скрывает мини-HUD. Для удаления уберите winhttp.dll.",
+      "Steam Deck / Linux: скопируйте winhttp.dll рядом с Lost Bitcoin.exe и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
+      "Таблица .CT и сейв: откройте LostBitcoin_RU_v1.0.CT в Cheat Engine 7.5+ (Lost Bitcoin.exe); для стартового сейва нажмите Win+R, откройте %USERPROFILE%\\AppData\\LocalLow\\DefaultCompany\\Scrap Fortune\\ (создайте папку, если её нет) и скопируйте save.json с заменой."
+    ],
+    "install_steps_en": [
+      "Mod Menu (Windows): extract winhttp.dll from LostBitcoin-CryptoScanner-v1.0.zip next to Lost Bitcoin.exe and press F1 (L3 + R3 on gamepad); F2 hides mini-HUD. Delete winhttp.dll to uninstall.",
+      "Steam Deck / Linux: copy winhttp.dll next to Lost Bitcoin.exe and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam Launch Options.",
+      "Cheat Table .CT & Save: open LostBitcoin_v1.0.CT in Cheat Engine 7.5+ (Lost Bitcoin.exe); for Starter Save press Win+R, open %USERPROFILE%\\AppData\\LocalLow\\DefaultCompany\\Scrap Fortune\\ (create folder if missing), and copy save.json."
+    ],
+    "keywords_en": [
+      "lost bitcoin mod menu",
+      "lost bitcoin trainer",
+      "lost bitcoin cheat table",
+      "lost bitcoin radar",
+      "lost bitcoin save"
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/da275410-841f-4ae0-8028-dfcd329966a1",
+    "github_url": "https://github.com/neoru-droid/lost-bitcoin-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "cover_color": "#21221c",
+    "vt_reports": [
+      {
+        "label": "Крипто-сканер v1.0 (ZIP)",
+        "filename": "LostBitcoin-CryptoScanner-v1.0.zip",
+        "sha256": "2a35d8366f56a7a0b05a74cb51a1faab8767a9a7a70d720bdc9524ce2bb67d75",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/2a35d8366f56a7a0b05a74cb51a1faab8767a9a7a70d720bdc9524ce2bb67d75",
+        "scanned_at": "2026-12-08T03:23:12+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "winhttp.dll (внутри .zip)",
+        "filename": "winhttp.dll",
+        "sha256": "b085ec4006535c7ee6b601198e22565635759bb04d3d5007a95e9bfeeb0fdc30",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 68,
+        "url": "https://www.virustotal.com/gui/file/b085ec4006535c7ee6b601198e22565635759bb04d3d5007a95e9bfeeb0fdc30",
+        "scanned_at": "2026-12-08T03:19:16+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT v1.0 (ZIP)",
+        "filename": "LostBitcoin_CT_RU_EN_v1.0.zip",
+        "sha256": "18404fda74fb09918d27aa080d209331b79e1636182c1b0e2225858686229c7e",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/18404fda74fb09918d27aa080d209331b79e1636182c1b0e2225858686229c7e",
+        "scanned_at": "2026-12-08T03:11:16+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT v1.0 (RU)",
+        "filename": "LostBitcoin_RU_v1.0.CT",
+        "sha256": "be00f9fe123e65063be371f07d58f2db3841ea02319e302197610241be01a2a2",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/be00f9fe123e65063be371f07d58f2db3841ea02319e302197610241be01a2a2",
+        "scanned_at": "2026-12-08T03:12:18+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT v1.0 (EN)",
+        "filename": "LostBitcoin_v1.0.CT",
+        "sha256": "d829463aad40aa5b06f20983a531974ec9402bd48eab29bd7d234a07ca95dffc",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 39,
+        "url": "https://www.virustotal.com/gui/file/d829463aad40aa5b06f20983a531974ec9402bd48eab29bd7d234a07ca95dffc",
+        "scanned_at": "2026-12-08T02:12:35+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Стартовое сохранение v1.0 (ZIP)",
+        "filename": "LostBitcoin-Save-FactoryCapital-v1.0.zip",
+        "sha256": "530c4e91ec046b593af94580b66e88906fd1db9ee0f54382c5c9001f6fb2dcf0",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/530c4e91ec046b593af94580b66e88906fd1db9ee0f54382c5c9001f6fb2dcf0",
+        "scanned_at": "2026-12-08T02:08:42+00:00",
+        "severity": "ok"
+      }
+    ],
+    "pg_cards": [
+      {
+        "id": "1897434",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/lost_bitcoin/cheat/lost_bitcoin_mod_menyu_kripto_skaner_staratelya_1_0_neoru_droid-1897434"
+      },
+      {
+        "id": "1897435",
+        "kind": "ct",
+        "url": "https://www.playground.ru/lost_bitcoin/cheat/lost_bitcoin_tablitsa_dlya_cheat_engine_14_1_0_neoru_droid-1897435"
+      }
+    ],
+    "cover_cdn_url": "https://images.boosty.to/image/cf8b4e7a-6b2a-4b7d-b6e4-5a4b47a952ab"
   }
 ]
