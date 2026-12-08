@@ -2212,8 +2212,8 @@
     "has_launcher": true,
     "has_ct": true,
     "has_save": true,
-    "version": "2.1.2",
-    "steam_build": "1.0.2.1 (Larp / CNF v1.1.6 - v1.2.3 / Gimzzy-Larp 2.0 / VIctory-Hydra / Darner / Kelvaroq)",
+    "version": "2.1.3",
+    "steam_build": "1.0.2.1 (LarpCity v1.2.4 / Larp / CNF v1.1.6 - v1.2.3 / Gimzzy-Larp 2.0 / VIctory-Hydra / Darner / Kelvaroq)",
     "menu_hotkey": "F4 / Insert",
     "gamepad_hotkey": "RB + Влево",
     "platforms": {
@@ -2225,39 +2225,39 @@
       "en",
       "ru"
     ],
-    "summary": "Набор v2.1.2 для Larp v1.2.3, CNF, Darner, Gimzzy-Larp 2.0 и VIctory-Hydra: Мод-меню со сменой скинов и гардеробом, Chaos Mod на 52 эффекта, лаунчер и .CT.",
-    "summary_en": "v2.1.2 suite for Larp v1.2.3, CNF, Darner, Gimzzy-Larp 2.0 & VIctory-Hydra: Mod Menu with Skin Changer & Wardrobe, 52-effect Chaos Mod, Launcher, and .CT.",
+    "summary": "Набор v2.1.3 под LarpCity v1.2.4, Darner, Larp v1.2.3 и VIctory-Hydra: Мод-меню с 12 одетыми героями и нарядами, Chaos Mod (52 эффекта, End), лаунчер и .CT.",
+    "summary_en": "v2.1.3 suite for LarpCity v1.2.4, Darner, Larp v1.2.3 & VIctory-Hydra: Mod Menu with 12 dressed story peds & Wardrobe outfits, 52-effect Chaos Mod (End), Launcher, and .CT.",
     "features": [
-      "Мод-меню VCPD MDT v2.1.2: исправлены вылеты при загрузке сейвов на Larp/Darner и спавне авто на CNF/Larp v1.2.3, ускорен Darner, защита от дублей окон",
-      "Вкладка «Скины» (12 героев GTA VI, копирование ближайшего NPC с одеждой, возврат героя), Гардероб (4 слота) и работа в полном экране без вылетов",
+      "Мод-меню VCPD MDT v2.1.3: LarpCity v1.2.4, все 12 сюжетных героев в одежде, перебор родных нарядов в Гардеробе, полный выход по крестику и автовыход 7 с",
+      "Вкладка «Скины» и Гардероб: 12 героев GTA VI, копирование NPC с одеждой, возврат героя, 4 слота, полный экран и установка моста в Larp\\bin\\",
       "Выдача оружия в руки и колесо, снятие лимита слотов, честные бесконечные патроны без перезарядки и начисление наличных/банка (даже с $0)",
       "Тактическая карта Леониды (26 локаций по клику, 6 закладок, откат), 50 авто и 24 ствола с избранным, песочница физики и геймпад RB + Влево",
-      "Chaos Mod v2.1.2: 52 эффекта (Чёрная дыра, Орбита машин, Невесомость 0G, Вихрь прохожих, Танк и Трио суперкаров с неба), совместная работа с Мод-меню",
-      "Стрим-интерактив Chaos Mod: голосование зрителей 1-4 в чате Twitch, веб-пульт (YouTube / VK Play), виджет /obs?compact=1 и хоткей F8 без конфликта с Larp",
-      "Лаунчер v2.1: автопоиск Larp v1.2.x, Gimzzy-Larp 2.0, VIctory-Hydra, Darner, Kelvaroq, автоподбор памяти под ПК, локальное обновление и перенос сохранений SARC",
+      "Chaos Mod v2.1.3: 52 эффекта, LarpCity v1.2.4, совместная работа с Мод-меню (ModMenu Sync), умный автовыход и установка моста в 1 клик",
+      "Стрим-интерактив Chaos Mod: голосование зрителей 1-4 в чате Twitch, веб-пульт (YouTube / VK Play), виджет /obs?compact=1 и хоткей End",
+      "Лаунчер v2.1.3: LarpCity v1.2.4 (BUILD.txt и Larp\\bin\\), флаги HDR10 / MFG, фикс NVIDIA Heap 2048 МБ, play.log, zip-logs и перенос сейвов SARC",
       "Таблица Cheat Engine v2.0 (14 обратимых скриптов) и готовое сохранение на 34% (Джейсон и Люсия, открытый мир, арсенал и $60 000)"
     ],
     "features_en": [
-      "VCPD MDT Mod Menu v2.1.2: fixed save-load crashes on Larp & Darner and vehicle spawn crashes on latest CNF / Larp v1.2.3, much faster Darner bridge tick, and single-instance window protection",
-      "Skins tab (12 verified GTA VI characters, copy nearest NPC with outfit, restore hero), Wardrobe (4 slots), and crash-free fullscreen support",
+      "VCPD MDT Mod Menu v2.1.3: LarpCity v1.2.4, all 12 story peds fully dressed, native Wardrobe outfit cycler, full exit (X), and 7s auto-exit",
+      "Skins tab & Wardrobe: 12 GTA VI heroes, copy nearest NPC with outfit, restore hero, 4 slots, crash-free fullscreen, 1-click Larp\\bin\\ bridge",
       "Weapon giving (equips to hand & wheel, carry limits lifted), true infinite ammo & clip, and cash/bank controls (works even from $0 wallet)",
-      "Interactive Leonida map (26 click-to-teleport spots, 6 bookmarks, undo), 50 vehicles and 24 guns with favorites, physics sandbox, and RB + Left gamepad controls",
-      "Chaos Mod v2.1.2: 52 effects (Black Hole, Car Orbit, Zero-G, Ped Vortex, Sky Tank and Supercar Trio) running simultaneously alongside Mod Menu (ModMenu Sync)",
-      "Chaos Mod streaming tools: Twitch chat 1-4 voting, local web dashboard (YouTube / VK Play), compact /obs?compact=1 widget, and F8 trigger with no F7 conflict in Larp",
-      "Multi-Runner Launcher v2.1: auto-detects Larp v1.2.x, Gimzzy-Larp 2.0, VIctory-Hydra, Darner, Kelvaroq, hardware auto-tune, local updater, and one-click SARC save transfer",
+      "Interactive Leonida map (26 click-to-teleport spots, 6 bookmarks, undo), 50 vehicles and 24 guns with favorites, physics sandbox, RB + Left",
+      "Chaos Mod v2.1.3: 52 effects, LarpCity v1.2.4, full ModMenu Sync, smart 7s auto-exit (paused for Twitch/web remote), 1-click bridge setup",
+      "Chaos Mod streaming tools: Twitch chat 1-4 voting, local web dashboard (YouTube / VK Play), /obs?compact=1 widget, and End trigger",
+      "Multi-Runner Launcher v2.1.3: LarpCity v1.2.4 detection, HDR10 / MFG toggles, NVIDIA Heap 2048 MB fix, play.log, zip-logs, SARC save transfer",
       "Cheat Engine Table v2.0 (14 reversible scripts) and 34% starter save (Jason & Lucia, open world, unlocked weapons, and $60,000)"
     ],
     "install_steps": [
-      "Прокси-мост xinput1_4.dll: скопируйте xinput1_4.dll из архива Мод-меню v2.1.2 или Chaos Mod v2.1.2 в папку своего раннера рядом с его .exe (для Larp / CNF v1.2.x это подпапка bin\\ рядом с larp.exe; для остальных - рядом с victory.exe, darner.exe или Kelvaroq.exe). При обновлении обязательно замените старый файл; чужая DLL сохранится как xinput1_4_orig.dll.",
-      "Мод-меню VCPD MDT v2.1.2: распакуйте GTA6-ModMenu-RU-v2.1.2.zip целиком, загрузите мир GTA VI (полный экран или окно без рамок) и запустите GTA6-ModMenu-RU.bat (F4 / Insert / RB + Влево).",
-      "Chaos Mod v2.1.2: распакуйте GTA6-ChaosMod-RU-v2.1.2.zip и запустите GTA6-ChaosMod-RU.bat (F5 - пульт, F6 - пауза, F8 - эффект сейчас). Работает одновременно с Мод-меню v2.1.2.",
-      "Лаунчер v2.1, таблица .CT и сейв 34%: распакуйте GTA6-Victory-Launcher-RU-v2.1.zip и запустите GTA6-Victory-Launcher-RU.bat; таблицу GTA6_VIctory_RU_v2.0.CT открывайте в Cheat Engine 7.4+ и включайте скрипты по одному."
+      "Прокси-мост xinput1_4.dll: скопируйте xinput1_4.dll из архива Мод-меню v2.1.3 или Chaos Mod v2.1.3 в папку своего раннера рядом с его .exe (для LarpCity v1.2.4 / CNF v1.2.x это подпапка bin\\ рядом с larp.exe; для остальных - рядом с victory.exe, darner.exe или Kelvaroq.exe). Мод-меню, Chaos Mod и Лаунчер также умеют установить или перенести мост в Larp\\bin\\ в 1 клик.",
+      "Мод-меню VCPD MDT v2.1.3: распакуйте GTA6-ModMenu-RU-v2.1.3.zip целиком, загрузите мир GTA VI (полный экран или окно без рамок) и запустите GTA6-ModMenu-RU.bat (F4 / Insert / RB + Влево).",
+      "Chaos Mod v2.1.3: распакуйте GTA6-ChaosMod-RU-v2.1.3.zip и запустите GTA6-ChaosMod-RU.bat (F5 - пульт, F6 - пауза, End - эффект сейчас). Работает одновременно с Мод-меню v2.1.3.",
+      "Лаунчер v2.1.3, таблица .CT и сейв 34%: распакуйте GTA6-Victory-Launcher-RU-v2.1.3.zip и запустите GTA6-Victory-Launcher-RU.bat; таблицу GTA6_VIctory_RU_v2.0.CT открывайте в Cheat Engine 7.4+ и включайте скрипты по одному."
     ],
     "install_steps_en": [
-      "Proxy bridge xinput1_4.dll: copy xinput1_4.dll from Mod Menu v2.1.2 or Chaos Mod v2.1.2 into your runner folder next to its .exe (for Larp / CNF v1.2.x put it inside the bin\\ subfolder next to larp.exe; for other runners next to victory.exe, darner.exe or Kelvaroq.exe). Replace older xinput1_4.dll when updating.",
-      "VCPD MDT Mod Menu v2.1.2: extract GTA6-ModMenu-RU-v2.1.2.zip completely, load into GTA VI (fullscreen or borderless window), and run GTA6-ModMenu-RU.bat (F4 / Insert / RB + Left).",
-      "Chaos Mod v2.1.2: extract GTA6-ChaosMod-RU-v2.1.2.zip and run GTA6-ChaosMod-RU.bat (F5 panel, F6 pause, F8 instant effect). Runs simultaneously with Mod Menu v2.1.2.",
-      "Launcher v2.1, .CT table & 34% save: extract GTA6-Victory-Launcher-RU-v2.1.zip and run GTA6-Victory-Launcher-RU.bat; open GTA6_VIctory_RU_v2.0.CT in Cheat Engine 7.4+ and toggle scripts one by one."
+      "Proxy bridge xinput1_4.dll: copy xinput1_4.dll from Mod Menu v2.1.3 or Chaos Mod v2.1.3 into your runner folder next to its .exe (for LarpCity v1.2.4 / CNF v1.2.x put it inside the bin\\ subfolder next to larp.exe; for other runners next to victory.exe, darner.exe or Kelvaroq.exe). Mod Menu, Chaos Mod, and Launcher can also install or move the bridge to Larp\\bin\\ in 1 click.",
+      "VCPD MDT Mod Menu v2.1.3: extract GTA6-ModMenu-RU-v2.1.3.zip completely, load into GTA VI (fullscreen or borderless window), and run GTA6-ModMenu-RU.bat (F4 / Insert / RB + Left).",
+      "Chaos Mod v2.1.3: extract GTA6-ChaosMod-RU-v2.1.3.zip and run GTA6-ChaosMod-RU.bat (F5 panel, F6 pause, End instant effect). Runs simultaneously with Mod Menu v2.1.3.",
+      "Launcher v2.1.3, .CT table & 34% save: extract GTA6-Victory-Launcher-RU-v2.1.3.zip and run GTA6-Victory-Launcher-RU.bat; open GTA6_VIctory_RU_v2.0.CT in Cheat Engine 7.4+ and toggle scripts one by one."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/3125814a-d16f-400d-b965-01db6f48d97b",
     "github_url": "",
@@ -2269,17 +2269,17 @@
       {
         "id": "1896857",
         "kind": "cheat_mod",
-        "url": "https://www.playground.ru/gta_6/cheat/grand_theft_auto_6_mod_menyu_vcpd_mdt_karta_leonidy_5_rannerov_2_0_neoru_droid-1896857"
+        "url": "https://www.playground.ru/gta_6/cheat/grand_theft_auto_6_mod_menyu_vcpd_mdt_skiny_karta_leonidy_i_6_rannerov_2_1_2_neoru_droid-1896857"
       },
       {
         "id": "1895010",
         "kind": "cheat_mod",
-        "url": "https://www.playground.ru/gta_6/cheat/grand_theft_auto_6_chaos_mod_33_effekta_golosovanie_chata_twitch_1_4_veb_pult_obs_i_avto_haos_victory_kelvaroq-1895010"
+        "url": "https://www.playground.ru/gta_6/cheat/grand_theft_auto_6_chaos_mod_52_effekta_twitch_i_obs_2_1_2_neoru_droid-1895010"
       },
       {
         "id": "1894955",
         "kind": "tool",
-        "url": "https://www.playground.ru/gta_6/file/grand_theft_auto_6_russkij_launcher_victory_nvidia_i_menedzher_sohranenij-1894955"
+        "url": "https://www.playground.ru/gta_6/file/gta_6_multi_ranner_launcher_i_menedzher_sohranenij-1894955"
       },
       {
         "id": "1894845",
@@ -2340,36 +2340,36 @@
     ],
     "vt_reports": [
       {
-        "label": "Мод-меню VCPD MDT v2.1.2 (.zip)",
-        "filename": "GTA6-ModMenu-RU-v2.1.2.zip",
-        "sha256": "98a188412546b16c0a3723a6d07892b69a865a153a86e14fe4ad71282b269bdd",
-        "malicious": 0,
-        "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/98a188412546b16c0a3723a6d07892b69a865a153a86e14fe4ad71282b269bdd",
-        "scanned_at": "2026-12-07T14:27:09+00:00",
-        "severity": "ok"
-      },
-      {
-        "label": "Chaos Mod v2.1.2 (.zip)",
-        "filename": "GTA6-ChaosMod-RU-v2.1.2.zip",
-        "sha256": "d35c58efea563a608d51b2dba151c1a48c9b81478415ee0b1824637433549cf8",
+        "label": "Мод-меню VCPD MDT v2.1.3 (.zip)",
+        "filename": "GTA6-ModMenu-RU-v2.1.3.zip",
+        "sha256": "04f2ab1087e7fc638c33023a8b2477c82be769cddfe6e43c79eb102b9863eb1b",
         "malicious": 0,
         "suspicious": 0,
         "total": 66,
-        "url": "https://www.virustotal.com/gui/file/d35c58efea563a608d51b2dba151c1a48c9b81478415ee0b1824637433549cf8",
-        "scanned_at": "2026-12-07T14:30:31+00:00",
+        "url": "https://www.virustotal.com/gui/file/04f2ab1087e7fc638c33023a8b2477c82be769cddfe6e43c79eb102b9863eb1b",
+        "scanned_at": "2026-12-08T03:40:40+00:00",
         "severity": "ok"
       },
       {
-        "label": "Мульти-раннер Лаунчер v2.1 (.zip)",
-        "filename": "GTA6-Victory-Launcher-RU-v2.1.zip",
-        "sha256": "dba85d8bb0b69c94fe2cf32eef2a581e63f97ad3d24e5e36d0015313da7dc01f",
+        "label": "Chaos Mod v2.1.3 (.zip)",
+        "filename": "GTA6-ChaosMod-RU-v2.1.3.zip",
+        "sha256": "fc617a536df7e3ca86bf00e9f4ba64c526b46898e16f81f8a9320fffde670e7a",
         "malicious": 0,
         "suspicious": 0,
-        "total": 64,
-        "url": "https://www.virustotal.com/gui/file/dba85d8bb0b69c94fe2cf32eef2a581e63f97ad3d24e5e36d0015313da7dc01f",
-        "scanned_at": "2026-12-07T02:01:10+00:00",
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/fc617a536df7e3ca86bf00e9f4ba64c526b46898e16f81f8a9320fffde670e7a",
+        "scanned_at": "2026-12-08T03:41:42+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Мульти-раннер Лаунчер v2.1.3 (.zip)",
+        "filename": "GTA6-Victory-Launcher-RU-v2.1.3.zip",
+        "sha256": "e2a62fd254a9ff862c07b0f517a665b69188f20cdb407ec6a259b685230f5a4a",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/e2a62fd254a9ff862c07b0f517a665b69188f20cdb407ec6a259b685230f5a4a",
+        "scanned_at": "2026-12-08T04:04:51+00:00",
         "severity": "ok"
       },
       {
@@ -2395,7 +2395,7 @@
         "severity": "ok"
       }
     ],
-    "seo_title": "GTA 6 - Мод-меню (Скины), Chaos Mod и лаунчер v2.1.2 | neoru-droid",
+    "seo_title": "GTA 6 - Мод-меню (Скины и Гардероб), Chaos Mod и лаунчер v2.1.3 | neoru-droid",
     "downloads": 2635,
     "updated_at": "2026-12-08",
     "support_tier": "A"
