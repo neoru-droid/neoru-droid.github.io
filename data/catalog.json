@@ -253,12 +253,12 @@
       {
         "id": "1893069",
         "kind": "cheat_mod",
-        "url": "https://www.playground.ru/misc/cheat/zombies_arent_real_chit_mod_na_neuyazvimye_steny_boezapas_byudzhet_i_vsyo_oruzhie-1893069"
+        "url": "https://www.playground.ru/zombies_aren_t_real/cheat/zombies_arent_real_chit_mod_na_neuyazvimye_steny_boezapas_byudzhet_i_vsyo_oruzhie-1893069"
       },
       {
         "id": "1893658",
         "kind": "ct",
-        "url": "https://www.playground.ru/misc/cheat/zombies_arent_real_tablitsa_dlya_cheat_engine_byudzhet_50_000_navyki_neuyazvimye_steny_boezapas_i_orda-1893658"
+        "url": "https://www.playground.ru/zombies_aren_t_real/cheat/zombies_arent_real_tablitsa_dlya_cheat_engine_byudzhet_50_000_navyki_neuyazvimye_steny_boezapas_i_orda-1893658"
       }
     ],
     "keywords": [
@@ -2851,7 +2851,7 @@
     "has_ct": true,
     "has_save": false,
     "version": "2.3.1",
-    "steam_build": "27144697",
+    "steam_build": "27209568",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -2898,7 +2898,7 @@
       {
         "id": "1895407",
         "kind": "ct",
-        "url": "https://www.playground.ru/warhammer_40000_dawn_of_war_4/cheat/warhammer_40_000_dawn_of_war_iv_tablitsa_dlya_cheat_engine_vliyanie_energiya_limit_100_kamera_2_0x_i_skorost_2x-1895407"
+        "url": "https://www.playground.ru/warhammer_40000_dawn_of_war_4/cheat/warhammer_40_000_dawn_of_war_iv_tablitsa_dlya_cheat_engine_16_2_0_neoru_droid-1895407"
       }
     ],
     "keywords": [
@@ -2971,9 +2971,9 @@
     ],
     "cover_cdn_url": "https://images.boosty.to/image/fc4613f9-3926-47f0-9dad-fe515ea24f16",
     "cover_color": "#554d47",
-    "ct_version": "1.4.1",
+    "ct_version": "2.0",
     "downloads": 1124,
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-09",
     "spotlight": true,
     "support_tier": "A"
   },
@@ -3603,7 +3603,7 @@
     "has_translation": true,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.6",
+    "version": "1.7",
     "mod_version": "1.1",
     "ct_version": "1.1",
     "steam_build": "27108750",
@@ -3619,12 +3619,12 @@
     "menu_hotkey": "F1",
     "gamepad_hotkey": "L3 + R3",
     "seo_title": "Thief Remastered - Русификатор, мод-меню, .CT",
-    "summary": "Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.1, озвучка WebCool/Dark Fate, мод-меню и .CT.",
+    "summary": "Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2, озвучка WebCool/Dark Fate, мод-меню и .CT.",
     "summary_en": "Garrett's Stash in-game mod menu (+24 tools) and standalone Cheat Engine .CT table (+17) with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons.",
     "features": [
-      "Русификатор v1.6: выбор перевода (DarkFate или neoru-droid), стили и размеры субтитров (8-20), галочка отключения текстур вывесок, адаптер ФМ, «Тусклое зеркало» и «Хранилище»",
+      "Русификатор v1.7: выбор перевода (DarkFate или neoru-droid), прозрачный фон и цветные субтитры по персонажам, шрифт книг DarkFate, адаптер ФМ, «Тусклое зеркало» и «Хранилище»",
       "Русская озвучка Thief Gold (два отдельных пакета): игровые диалоги от WebCool (v1.0.1) и сюжетные ролики в родном 1080p ремастера с русской дорожкой",
-      "The Black Parade v1.1 и озвучка Dark Fate Team v1.0: выбор перевода (Dark Fate Team или neoru-droid), карты, книги, вывески и русская озвучка",
+      "The Black Parade v1.2 и озвучка Dark Fate Team v1.0: выбор перевода (Dark Fate Team или neoru-droid), шрифт книг DarkFate, цветные субтитры, карты, вывески и русская озвучка",
       "Мод-меню «Тайник Гарретта» v1.1 (EN / RU): тень 0%, тихие шаги, заморозка стражи, бессмертие, полёт, лавка, выдача стрел и 3 маяка",
       "Отдельная таблица Cheat Engine (.CT, +17) под Steam-версию без установки DLL"
     ],
@@ -3635,9 +3635,9 @@
       "Standalone Cheat Engine .CT table (+17) plus separate Russian localization packs for the base game and The Black Parade"
     ],
     "install_steps": [
-      "Русификатор основной игры v1.6: распакуйте ThiefRemastered-RU-v1.6.zip и запустите ThiefRemastered-RU-Install.bat (выберите DarkFate или neoru-droid, стиль и размер субтитров 8-20, при желании снимите галочку «Текстуры мира и вывески»; для старых русских ФМ в том же окне нажмите «Адаптировать ФМ»; на Steam Deck: ./install-steamdeck.sh).",
+      "Русификатор основной игры v1.7: распакуйте ThiefRemastered-RU-v1.7.zip и запустите ThiefRemastered-RU-Install.bat (выберите DarkFate или neoru-droid, шрифт книг, прозрачный фон и цветные субтитры по желанию; для старых русских ФМ нажмите «Адаптировать ФМ»; на Steam Deck: ./install-steamdeck.sh).",
       "Русская озвучка Thief Gold: отдельно распакуйте ThiefRemastered-Voice-WebCool-v1.0.1.zip (диалоги) и/или ThiefRemastered-Movies-RU-1080p-v1.0.zip (ролики 1080p) и запустите соответствующий .bat (на Steam Deck: ./install-steamdeck.sh).",
-      "The Black Parade v1.1 и озвучка Dark Fate Team v1.0: подпишитесь на кампанию в Мастерской Steam (3850240513), распакуйте ThiefBlackParade-RU-v1.1.zip и/или ThiefBlackParade-Voice-DarkFate-v1.0.zip и запустите соответствующий .bat (на Steam Deck: sh ./install-steamdeck.sh).",
+      "The Black Parade v1.2 и озвучка Dark Fate Team v1.0: подпишитесь на кампанию в Мастерской Steam (3850240513), распакуйте ThiefBlackParade-RU-v1.2.zip и/или ThiefBlackParade-Voice-DarkFate-v1.0.zip и запустите соответствующий .bat (на Steam Deck: sh ./install-steamdeck.sh).",
       "Мод-меню «Тайник Гарретта» v1.0: скопируйте version.dll рядом с Thief1Remastered.exe и нажмите F1 в игре (на Steam Deck добавьте WINEDLLOVERRIDES=\"version=n,b\" %command%).",
       "Таблица .CT: откройте файл в Cheat Engine 7.5+, выберите Thief1Remastered.exe и включайте нужные пункты по одному."
     ],
@@ -3707,14 +3707,14 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.6 (.zip)",
-        "filename": "ThiefRemastered-RU-v1.6.zip",
-        "sha256": "3e56d9fdd312ea25391fa6790c1846dc5a0c09e6f75bd405c4219feae5c7854c",
+        "label": "Русификатор v1.7 (.zip)",
+        "filename": "ThiefRemastered-RU-v1.7.zip",
+        "sha256": "600fc7a7763e238587dc7d4d1718f0b86ebad50bb908765a68a72d6c32615aa7",
         "malicious": 0,
         "suspicious": 0,
-        "total": 65,
-        "url": "https://www.virustotal.com/gui/file/3e56d9fdd312ea25391fa6790c1846dc5a0c09e6f75bd405c4219feae5c7854c",
-        "scanned_at": "2026-12-08T04:16:52+00:00",
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/600fc7a7763e238587dc7d4d1718f0b86ebad50bb908765a68a72d6c32615aa7",
+        "scanned_at": "2026-12-09T11:06:06+00:00",
         "severity": "ok"
       },
       {
@@ -3740,14 +3740,14 @@
         "severity": "ok"
       },
       {
-        "label": "The Black Parade RU v1.1 (.zip)",
-        "filename": "ThiefBlackParade-RU-v1.1.zip",
-        "sha256": "37b7e46fd0f3a0ee01a1be86254da9bc97a69a3ba74d6fb5323f8bad89e1370b",
+        "label": "The Black Parade RU v1.2 (.zip)",
+        "filename": "ThiefBlackParade-RU-v1.2.zip",
+        "sha256": "23b451a0ca2f2057a8e1fb37f9617f4a12397b0456e9224051d1a60bfcc7ee1c",
         "malicious": 0,
         "suspicious": 0,
-        "total": 38,
-        "url": "https://www.virustotal.com/gui/file/37b7e46fd0f3a0ee01a1be86254da9bc97a69a3ba74d6fb5323f8bad89e1370b",
-        "scanned_at": "2026-12-07T05:30:00+00:00",
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/23b451a0ca2f2057a8e1fb37f9617f4a12397b0456e9224051d1a60bfcc7ee1c",
+        "scanned_at": "2026-12-09T11:08:58+00:00",
         "severity": "ok"
       },
       {
@@ -3785,7 +3785,7 @@
       }
     ],
     "released_at": "2026-12-04",
-    "updated_at": "2026-12-08",
+    "updated_at": "2026-12-09",
     "downloads": 106,
     "steam_guides": [
       {

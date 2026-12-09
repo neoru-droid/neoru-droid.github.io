@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-08T07:58:05Z",
+  "generated_at": "2026-12-09T13:24:35Z",
   "site_url": "https://neoru-droid.github.io/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -67,8 +67,8 @@
     "dawn-of-war-4": {
       "title": "Warhammer 40,000: Dawn of War IV",
       "version": "2.3.1",
-      "updated_at": "2026-12-06",
-      "steam_build": "27144697",
+      "updated_at": "2026-12-09",
+      "steam_build": "27209568",
       "has_en": true,
       "ru_url": "https://neoru-droid.github.io/games/dawn-of-war-4/",
       "en_url": "https://neoru-droid.github.io/en/games/dawn-of-war-4/",
@@ -406,8 +406,8 @@
     },
     "thief-remastered": {
       "title": "Thief: The Dark Project Remastered",
-      "version": "1.6",
-      "updated_at": "2026-12-08",
+      "version": "1.7",
+      "updated_at": "2026-12-09",
       "steam_build": "27108750",
       "has_en": true,
       "ru_url": "https://neoru-droid.github.io/games/thief-remastered/",
