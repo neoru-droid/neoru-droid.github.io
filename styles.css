@@ -2235,7 +2235,7 @@ p, li, dd { text-wrap: pretty; }
 .lightbox { overscroll-behavior: contain; }
 .lightbox:focus:not(:focus-visible) { outline: none; }
 .lightbox:focus-visible { outline: 2px solid var(--color-accent-solid); outline-offset: -2px; }
-.hero-stat, .card-ver, .card-kit, .pin-pill, .flagship-pill, .featured-pill, .ea-pill, .ui-lang-badge { font-size: max(0.75rem, 12px); }
+.hero-stat, .card-ver, .card-kit, .pin-pill, .flagship-pill, .featured-pill, .ea-pill, .ea-separate-badge, .ui-lang-badge { font-size: max(0.75rem, 12px); }
 .card-cover, .spotlight-cover, .game-cover-img, .shot-card img, .related-card img, .cmp-preview-img {
   outline: 1px solid oklch(1 0 0 / 0.1);
   outline-offset: -1px;
@@ -2670,8 +2670,120 @@ p, li, dd { text-wrap: pretty; }
   transition-duration: 150ms;
   transition-timing-function: ease-out;
 }
+.ea-separate-card {
+  margin-block-end: 14px;
+  padding: 13px 15px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(229, 162, 60, 0.13) 0%, var(--color-bg-surface) 78%);
+  border: 1px solid rgba(229, 162, 60, 0.4);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.ea-separate-card[hidden], .ea-separate-badge[hidden] {
+  display: none;
+}
+.ea-separate-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+  min-width: 0;
+}
+.ea-separate-title {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 700;
+  line-height: 1.38;
+  color: var(--color-text-primary);
+  overflow-wrap: anywhere;
+}
+.ea-separate-unlock {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #f6c978;
+  font-variant-numeric: tabular-nums;
+}
+.ea-en-checkout-hint {
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--color-border-subtle);
+  font-size: 0.83rem;
+  line-height: 1.45;
+  color: var(--color-text-primary);
+  overflow-wrap: anywhere;
+}
+.ea-separate-note {
+  margin: 0;
+  font-size: 0.83rem;
+  line-height: 1.45;
+  color: var(--color-text-secondary);
+  overflow-wrap: anywhere;
+}
+.ea-separate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding-block-start: 2px;
+}
+.btn-ea-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 9px 15px 9px 13px;
+  border-radius: 8px;
+  border: 1px solid rgba(229, 162, 60, 0.5);
+  background: rgba(229, 162, 60, 0.18);
+  color: #fde3a7;
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  transition-property: background-color, border-color, color, transform;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+}
+.btn-ea-cta:focus-visible {
+  outline: 2px solid var(--color-accent-solid);
+  outline-offset: 2px;
+}
+.card-open-foot-end {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.ea-separate-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-edge);
+  color: #f6c978;
+  font-weight: 700;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.boosty-hub-en-hint {
+  margin: 12px 0 0;
+  font-size: 0.83rem;
+  line-height: 1.45;
+  color: var(--color-text-secondary);
+}
 @media (prefers-reduced-motion: no-preference) {
-  .btn-source:not(:disabled):active, .btn-source-primary:not(:disabled):active, .btn-boosty-card:not(:disabled):active {
+  .btn-source:not(:disabled):active, .btn-source-primary:not(:disabled):active, .btn-boosty-card:not(:disabled):active, .btn-ea-cta:not(:disabled):active {
     transform: scale(0.96);
   }
   .post-download-bar.is-visible {
@@ -2693,6 +2805,11 @@ p, li, dd { text-wrap: pretty; }
     background: rgba(229, 162, 60, 0.24);
     border-color: rgba(229, 162, 60, 0.68);
     color: #fff3d6;
+  }
+  .btn-ea-cta:hover {
+    background: rgba(229, 162, 60, 0.28);
+    border-color: rgba(229, 162, 60, 0.74);
+    color: #fff7e2;
   }
   .card.card--open:hover {
     border-color: var(--color-accent-edge);
@@ -2923,6 +3040,10 @@ p, li, dd { text-wrap: pretty; }
     grid-row: auto;
     margin-block-end: 0;
   }
+  .ea-separate-actions .btn-ea-cta {
+    width: 100%;
+    justify-content: center;
+  }
 
   .games-grid, .games-grid[data-cols="2"], .shots-grid, .demos-grid, .related-grid { grid-template-columns: 1fr; }
   .games-grid { gap: 28px; }
@@ -2983,8 +3104,8 @@ p, li, dd { text-wrap: pretty; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .btn-source, .btn-source-primary, .btn-boosty-card, .card.card--open, .card-open-foot, .card-open-foot-arrow, .download-mirrors-summary, .download-mirrors-summary::after, .download-mirrors a, .inline-support-link, .post-dl-close, .post-dl-tg { transition: none; }
-  .btn-source:not(:disabled):active, .btn-source-primary:not(:disabled):active, .btn-boosty-card:not(:disabled):active, .post-dl-tg:not(:disabled):active, .card.card--open:hover .card-open-foot-arrow { transform: none; }
+  .btn-source, .btn-source-primary, .btn-boosty-card, .btn-ea-cta, .card.card--open, .card-open-foot, .card-open-foot-arrow, .download-mirrors-summary, .download-mirrors-summary::after, .download-mirrors a, .inline-support-link, .post-dl-close, .post-dl-tg { transition: none; }
+  .btn-source:not(:disabled):active, .btn-source-primary:not(:disabled):active, .btn-boosty-card:not(:disabled):active, .btn-ea-cta:not(:disabled):active, .post-dl-tg:not(:disabled):active, .card.card--open:hover .card-open-foot-arrow { transform: none; }
 
   html { scroll-behavior: auto; }
   .btn, .ea-tg-remind, .vt-link, .game-ext-links a, .cat-pill, .tier-col, .media-tab, .chip, .lang-sw-link, .lang-hint-link, .lang-hint-close, .card.is-flagship, .card-cover, .spotlight-cover, .spotlight-play, .spotlight-title a, .mobile-cta-bar, .faq-item, .faq-q::after, .cmp-preview-cap, .shelf-note-link, .inline-jump-link, .demo-showcase, .demo-video, .demo-img, .filter-row-wrap::after { transition: none; }

@@ -1403,15 +1403,16 @@
     "has_translation": false,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.1",
-    "steam_build": "1.0.0 (9) (26926096)",
+    "version": "1.2",
+    "steam_build": "1.0.4 (1) (27012123)",
     "platforms": {
       "windows": true,
       "steamdeck": true,
       "macos": false
     },
     "ui_languages": [
-      "ru"
+      "ru",
+      "en"
     ],
     "summary": "Панель «Механизм слота»: бесплатные спины, бессмертная база, редкость юнитов и улучшения кузни. Плюс таблица .CT и стартовое сохранение.",
     "summary_en": "Slot Mechanism mod menu: free spins, invincible base, unit rarity, and forge upgrades, plus a Cheat Engine .CT table and starter save.",
@@ -1466,14 +1467,36 @@
     "cover_cdn_url": "https://images.boosty.to/image/ee7b5a86-1bdf-4bb5-9174-b807df5235e5",
     "vt_reports": [
       {
-        "label": "Мод-меню v1.1 (0 .exe, .zip)",
-        "filename": "Slotbound-ModMenu-RU-v1.1.zip",
-        "sha256": "f422a6420dbfbe6c8fda9173cf8cb08b2419e257555b1fa37f84979c37192768",
+        "label": "Мод-меню v1.2 (.zip)",
+        "filename": "Slotbound-ModMenu-RU-v1.2.zip",
+        "sha256": "43268d9e61d814f69dba739e0f98f5d3c0c4ed665ec67a9a3edec65f00992f35",
         "malicious": 0,
         "suspicious": 0,
-        "total": 67,
-        "url": "https://www.virustotal.com/gui/file/f422a6420dbfbe6c8fda9173cf8cb08b2419e257555b1fa37f84979c37192768",
-        "scanned_at": "2026-12-03T12:45:00+00:00",
+        "total": 59,
+        "url": "https://www.virustotal.com/gui/file/43268d9e61d814f69dba739e0f98f5d3c0c4ed665ec67a9a3edec65f00992f35",
+        "scanned_at": "2026-12-09T08:06:31+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT v1.2 (.zip)",
+        "filename": "Slotbound-CheatTable-RU-v1.2.zip",
+        "sha256": "9a8c7df67bc5cad5bd6aa4a6b8bbc2ece7e0c47ddcae9904018225b25864d469",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/9a8c7df67bc5cad5bd6aa4a6b8bbc2ece7e0c47ddcae9904018225b25864d469",
+        "scanned_at": "2026-12-09T07:37:38+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Стартовое сохранение v1.2 (.zip)",
+        "filename": "Slotbound-Save-RU-v1.2.zip",
+        "sha256": "af2eba30cb154489121f85d6c3bdefec217994c92aaeb946764be8352f434ffb",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/af2eba30cb154489121f85d6c3bdefec217994c92aaeb946764be8352f434ffb",
+        "scanned_at": "2026-12-09T07:39:58+00:00",
         "severity": "ok"
       }
     ],
@@ -4134,7 +4157,7 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.0",
+    "version": "1.0.1",
     "steam_build": "22479045",
     "platforms": {
       "windows": true,
@@ -4160,13 +4183,13 @@
       "Combat, +18 .CT & Act 1 Save: Invincibility, 1 HP, Infinite Silk, Needle Damage, Air Jump/0-CD Dash, 3 backups, Alt+0, dual .CT, clean Act 1 Save"
     ],
     "install_steps": [
-      "Мод-меню (Windows): распакуйте winhttp.dll и папку SilksongCodex из HollowKnightSilksong-WeaverTablet-v1.0.zip рядом с Hollow Knight Silksong.exe и нажмите F1 или F2 (L3 + R3 на геймпаде). Для удаления уберите winhttp.dll и папку SilksongCodex.",
-      "Steam Deck / Linux: выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
+      "Мод-меню (Windows): если обновляетесь с v1.0 без BepInEx, удалите старый winhttp.dll (при установленном BepInEx его winhttp.dll не трогайте). Распакуйте version.dll и папку SilksongCodex из HollowKnightSilksong-WeaverTablet-v1.0.1.zip рядом с Hollow Knight Silksong.exe и нажмите F1 или F2 (L3 + R3 на геймпаде). Для удаления уберите version.dll и папку SilksongCodex.",
+      "Steam Deck / Linux: выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"version=n,b\" %command% в параметры запуска Steam (вместе с BepInEx: WINEDLLOVERRIDES=\"winhttp,version=n,b\" %command%).",
       "Таблица .CT и сейв: откройте HollowKnightSilksong_RU_v1.0.CT в Cheat Engine 7.5+ (Hollow Knight Silksong.exe); для сохранения Акта 1 нажмите Win+R, откройте %USERPROFILE%\\AppData\\LocalLow\\Team Cherry\\Hollow Knight Silksong (подпапку со своим SteamID; если папки нет, создайте её) и скопируйте user1.dat."
     ],
     "install_steps_en": [
-      "Mod Menu (Windows): extract winhttp.dll and the SilksongCodex folder from HollowKnightSilksong-WeaverTablet-v1.0.zip next to Hollow Knight Silksong.exe and press F1 or F2 (L3 + R3 on gamepad). Remove winhttp.dll and SilksongCodex to uninstall.",
-      "Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam Launch Options.",
+      "Mod Menu (Windows): if updating from v1.0 without BepInEx, remove the old winhttp.dll (keep BepInEx's winhttp.dll untouched). Extract version.dll and the SilksongCodex folder from HollowKnightSilksong-WeaverTablet-v1.0.1.zip next to Hollow Knight Silksong.exe and press F1 or F2 (L3 + R3 on gamepad). Remove version.dll and SilksongCodex to uninstall.",
+      "Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"version=n,b\" %command% to Steam Launch Options (with BepInEx: WINEDLLOVERRIDES=\"winhttp,version=n,b\" %command%).",
       "Cheat Table .CT & Save: open HollowKnightSilksong_EN_v1.0.CT in Cheat Engine 7.5+ (Hollow Knight Silksong.exe); for the Act 1 Save press Win+R, open %USERPROFILE%\\AppData\\LocalLow\\Team Cherry\\Hollow Knight Silksong (your SteamID subfolder; create it if missing), and copy user1.dat."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/4be8359b-9fcb-4543-857b-d613a5b1bc82",
@@ -4221,36 +4244,36 @@
     ],
     "vt_reports": [
       {
-        "label": "Мод-меню «Скрижаль Ткача» v1.0 (.zip)",
-        "filename": "HollowKnightSilksong-WeaverTablet-v1.0.zip",
-        "sha256": "49fdd14f89a02a47189f6f48beb1a5290de1a48cee35d3b58757e1c85f53024f",
+        "label": "Мод-меню «Скрижаль Ткача» v1.0.1 (.zip)",
+        "filename": "HollowKnightSilksong-WeaverTablet-v1.0.1.zip",
+        "sha256": "5a3cd87e9841482d1b5664b50b8d5c12f3502d82bc9bfb27af6449fd7bced2cc",
         "malicious": 0,
         "suspicious": 0,
-        "total": 66,
-        "url": "https://www.virustotal.com/gui/file/49fdd14f89a02a47189f6f48beb1a5290de1a48cee35d3b58757e1c85f53024f",
-        "scanned_at": "2026-12-06T09:01:50+00:00",
+        "total": 59,
+        "url": "https://www.virustotal.com/gui/file/5a3cd87e9841482d1b5664b50b8d5c12f3502d82bc9bfb27af6449fd7bced2cc",
+        "scanned_at": "2026-12-10T00:00:05+00:00",
         "severity": "ok"
       },
       {
         "label": "SilksongCodex.dll (внутри .zip)",
         "filename": "SilksongCodex.dll",
-        "sha256": "54f320dc757778b9942d30f70174c68156e52d0654428554e9f040119fd49427",
+        "sha256": "06b2649a2651efbf899605839c34a928ae39072952606418c8d480266d63a38a",
         "malicious": 0,
         "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/54f320dc757778b9942d30f70174c68156e52d0654428554e9f040119fd49427",
-        "scanned_at": "2026-12-06T08:58:59+00:00",
+        "total": 70,
+        "url": "https://www.virustotal.com/gui/file/06b2649a2651efbf899605839c34a928ae39072952606418c8d480266d63a38a",
+        "scanned_at": "2026-12-09T23:45:40+00:00",
         "severity": "ok"
       },
       {
-        "label": "winhttp.dll (внутри .zip)",
-        "filename": "winhttp.dll",
-        "sha256": "89c2531d1552013101a9375e4629a409a8adaa5bf148259b921ed5d337fdde54",
+        "label": "version.dll (внутри .zip)",
+        "filename": "version.dll",
+        "sha256": "39a599e9b7294d65723981620d93b40d57b0cac139e06ea4d6a2f9a6f1dc4a22",
         "malicious": 0,
         "suspicious": 0,
-        "total": 68,
-        "url": "https://www.virustotal.com/gui/file/89c2531d1552013101a9375e4629a409a8adaa5bf148259b921ed5d337fdde54",
-        "scanned_at": "2026-12-06T08:03:31+00:00",
+        "total": 70,
+        "url": "https://www.virustotal.com/gui/file/39a599e9b7294d65723981620d93b40d57b0cac139e06ea4d6a2f9a6f1dc4a22",
+        "scanned_at": "2026-12-09T23:59:09+00:00",
         "severity": "ok"
       },
       {
@@ -4298,7 +4321,7 @@
         "severity": "ok"
       }
     ],
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-10",
     "cover_cdn_url": "https://images.boosty.to/image/f31cc228-c80d-422f-b60a-e3e6f893173c",
     "support_tier": "A"
   },

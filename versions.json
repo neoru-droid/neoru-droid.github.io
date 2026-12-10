@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-09T13:24:35Z",
+  "generated_at": "2026-12-10T00:31:39Z",
   "site_url": "https://neoru-droid.github.io/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -196,8 +196,8 @@
     },
     "hollow-knight-silksong": {
       "title": "Hollow Knight: Silksong",
-      "version": "1.0",
-      "updated_at": "2026-12-06",
+      "version": "1.0.1",
+      "updated_at": "2026-12-10",
       "steam_build": "22479045",
       "has_en": true,
       "ru_url": "https://neoru-droid.github.io/games/hollow-knight-silksong/",
@@ -376,12 +376,12 @@
     },
     "slotbound": {
       "title": "Slotbound",
-      "version": "1.1",
+      "version": "1.2",
       "updated_at": "",
-      "steam_build": "1.0.0 (9) (26926096)",
-      "has_en": false,
+      "steam_build": "1.0.4 (1) (27012123)",
+      "has_en": true,
       "ru_url": "https://neoru-droid.github.io/games/slotbound/",
-      "en_url": "",
+      "en_url": "https://neoru-droid.github.io/en/games/slotbound/",
       "github_url": "https://github.com/neoru-droid/slotbound-mod-ru"
     },
     "sulfur": {
