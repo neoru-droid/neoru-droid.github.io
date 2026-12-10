@@ -4904,5 +4904,176 @@
       }
     ],
     "cover_cdn_url": "https://images.boosty.to/image/cf8b4e7a-6b2a-4b7d-b6e4-5a4b47a952ab"
+  },
+  {
+    "slug": "final-fantasy-resonance",
+    "title": "FINAL FANTASY RESONANCE",
+    "seo_title": "FINAL FANTASY RESONANCE - русификатор, мод-меню (+22) и .CT [v1.0]",
+    "appid": "3259780",
+    "track": "track1",
+    "support_tier": "A",
+    "owned_on_steam": false,
+    "open_era": true,
+    "updated_at": "2026-12-10",
+    "has_translation": true,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": true,
+    "version": "1.0",
+    "mod_version": "1.0",
+    "ct_version": "1.0",
+    "steam_build": "1.0.1.0",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "Полный русификатор (текст, шрифты и 13 текстур обучения), мод-меню «Кристальная Скрижаль Резонанса» (+22), .CT (+14) и 2 стартовых сейва.",
+    "summary_en": "Resonance Crystal Tablet mod-menu (+22, battle dock, live EN/RU), Cheat Engine tables (+14), 2 Chapter 1 starter saves, and Russian patch.",
+    "features": [
+      "Русификатор v1.0 (под v1.0.1.0): сюжет, диалоги, Беседы в пути, все 4 вкладки настроек, навыки, Видения, 13 текстур обучения и установщик",
+      "Мод-меню «Кристальная Скрижаль» (+22): режим Бога, бесконечная MP, оглушение с 1 удара, 200% Прорыв предела, множители урона, EXP, MRP и Гил",
+      "Компактная сапфировая боевая панель (F2): узкая выдвижная панель у правого края экрана для быстрого переключения печатей и лечения в бою",
+      "Спавнер и сейвы: поиск по 26 Видениям и 561 предмету (RU/EN), скорость игры x1.0..x4.0, без случайных боёв и бэкап сохранений в один клик",
+      "Таблицы Cheat Engine (+14, RU/EN) и 2 стартовых сейва на начало Главы 1 (Замок Грандшелт): 501 000 Гил и 10 101 000 Гил + все 26 Видений"
+    ],
+    "features_en": [
+      "Resonance Crystal Tablet (+22): God Mode, Infinite MP, 1-hit Stagger, 200% Limit Burst, Ally Damage / EXP / MRP / Gil multipliers, 100% drop",
+      "Compact Right-Edge Sapphire Battle Dock (F2): slim battle drawer for instant seal toggling and full party heal",
+      "Live Spawner & Save Manager: searchable spawner for 26 Visions and 561 items, potion/magicite kits, game speed x1.0..x4.0, 1-click save backup",
+      "Cheat Engine Tables (+14, EN & RU) & 2 Starter Saves: UE 5.6 reflection table plus Lv. 1 Comfort (501k Gil) and Rich (10.1M Gil + 26 Visions)"
+    ],
+    "install_steps": [
+      "Русификатор: распакуйте FinalFantasyResonance-RU-v1.0.zip, запустите Установить_русификатор.bat (Windows) или bash install-steamdeck.sh (Steam Deck) и оставьте язык English в свойствах игры.",
+      "Мод-меню (Windows): распакуйте winhttp.dll из FinalFantasyResonance-ModMenu-v1.0.zip в папку FFRS/Binaries/Win64/ рядом с FFRS-Win64-Shipping.exe. Открытие на F1 (или L3+R3), компактная панель на F2, сброс на Alt+0.",
+      "Мод-меню (Steam Deck / Linux): выполните bash install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"winhttp=n,b\" %command% в параметры запуска Steam.",
+      "Таблица .CT и стартовые сейвы: откройте FinalFantasyResonance_RU_v1.0.CT в Cheat Engine 7.5+ (FFRS-Win64-Shipping.exe), активируйте верхний мост UE 5.6 и включайте опции по одной; для сейвов нажмите Win+R, откройте %LOCALAPPDATA%\\FFRS\\Steam\\<SteamID>\\ и скопируйте GameSaveData1.sav / GameSaveData2.sav."
+    ],
+    "install_steps_en": [
+      "Windows Mod-Menu: extract FFRS/Binaries/Win64/winhttp.dll from FinalFantasyResonance-ModMenu-v1.0.zip next to FFRS-Win64-Shipping.exe. Press F1 (or L3+R3) for the Crystal Tablet, F2 for the compact battle dock, Alt+0 to reset.",
+      "Steam Deck / Linux: run bash install-steamdeck.sh and add WINEDLLOVERRIDES=\"winhttp=n,b\" %command% to Steam Launch Options.",
+      "Cheat Engine Table & Starter Saves: attach Cheat Engine 7.5+ to FFRS-Win64-Shipping.exe, enable the UE 5.6 Live Resolver first, then toggle options one by one; for saves, press Win+R, open %LOCALAPPDATA%\\FFRS\\Steam\\<SteamID>\\, back up existing saves, and copy GameSaveData1.sav / GameSaveData2.sav."
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/86a45fda-bd48-4687-93e3-8ec603a7ac2c",
+    "github_url": "https://github.com/neoru-droid/final-fantasy-resonance-ru",
+    "mod_github_url": "https://github.com/neoru-droid/final-fantasy-resonance-mod-ru",
+    "steam_guide_url": "",
+    "steam_discussion_url": "https://steamcommunity.com/app/3259780/discussions/0/569305282186985047/",
+    "zog_url": "https://forum.zoneofgames.ru/topic/84239-final-fantasy-resonance/?do=findComment&comment=1355762",
+    "cover_color": "#1b202c",
+    "pg_cards": [
+      {
+        "id": "1898280",
+        "kind": "localization",
+        "url": "https://www.playground.ru/final_fantasy_resonance/file/final_fantasy_resonance_rusifikator_teksta_1_0_neoru_droid-1898280"
+      },
+      {
+        "id": "1898282",
+        "kind": "cheat_mod",
+        "url": "https://www.playground.ru/final_fantasy_resonance/cheat/final_fantasy_resonance_mod_menyu_22_1_0_neoru_droid-1898282"
+      },
+      {
+        "id": "1898283",
+        "kind": "ct",
+        "url": "https://www.playground.ru/final_fantasy_resonance/cheat/final_fantasy_resonance_tablitsa_dlya_cheat_engine_14_1_0_neoru_droid-1898283"
+      },
+      {
+        "id": "1898284",
+        "kind": "save",
+        "url": "https://www.playground.ru/final_fantasy_resonance/cheat/final_fantasy_resonance_sohranenie_2_startovyh_sohraneniya_nachalo_glavy_1_1_0_neoru_droid-1898284"
+      }
+    ],
+    "keywords": [
+      "final fantasy resonance",
+      "финал фэнтези резонанс",
+      "русификатор",
+      "перевод",
+      "мод-меню",
+      "трейнер",
+      "cheat engine",
+      "сохранения",
+      "jrpg"
+    ],
+    "keywords_en": [
+      "final fantasy resonance mod menu",
+      "final fantasy resonance trainer",
+      "final fantasy resonance cheat engine table",
+      "final fantasy resonance cheats",
+      "final fantasy resonance starter save",
+      "final fantasy resonance steam deck mod"
+    ],
+    "vt_reports": [
+      {
+        "label": "Русификатор v1.0 (.zip)",
+        "filename": "FinalFantasyResonance-RU-v1.0.zip",
+        "sha256": "7dc19b0fc8488d61faa018bfc53cc65c094815830aa47d1bcd329f7555795935",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/7dc19b0fc8488d61faa018bfc53cc65c094815830aa47d1bcd329f7555795935",
+        "scanned_at": "2026-12-10T11:14:30+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Мод-меню RU/EN v1.0 (.zip)",
+        "filename": "FinalFantasyResonance-ModMenu-v1.0.zip",
+        "sha256": "d44ed5e3eb25b611bde670ed5ff54547df823ac8879b5424da494477f9152a5e",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 68,
+        "url": "https://www.virustotal.com/gui/file/d44ed5e3eb25b611bde670ed5ff54547df823ac8879b5424da494477f9152a5e",
+        "scanned_at": "2026-12-10T11:28:34+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "winhttp.dll RU/EN (внутри ZIP)",
+        "filename": "winhttp.dll",
+        "sha256": "73484d63fe237078ff27d3e106bc33a2ac53d07b3fee87814e212af536367460",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 68,
+        "url": "https://www.virustotal.com/gui/file/73484d63fe237078ff27d3e106bc33a2ac53d07b3fee87814e212af536367460",
+        "scanned_at": "2026-12-10T11:29:33+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Mod-Menu EN-only v1.0 (.zip)",
+        "filename": "FinalFantasyResonance-ModMenu-EN-v1.0.zip",
+        "sha256": "0d536b55a82c255b6078fa50bf43351199a2133f3aeac2b7485ce66f7600ae74",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/0d536b55a82c255b6078fa50bf43351199a2133f3aeac2b7485ce66f7600ae74",
+        "scanned_at": "2026-12-10T11:17:14+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица Cheat Engine v1.0 (.zip)",
+        "filename": "FinalFantasyResonance_CheatTable_v1.0.zip",
+        "sha256": "b5b0cb09a7a56d988987989797e2ee6e4e8cd1aa6e307f48b504fc2bf8ecfc7d",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/b5b0cb09a7a56d988987989797e2ee6e4e8cd1aa6e307f48b504fc2bf8ecfc7d",
+        "scanned_at": "2026-12-10T11:18:46+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "2 стартовых сохранения v1.0 (.zip)",
+        "filename": "FinalFantasyResonance_StarterSaves_v1.0.zip",
+        "sha256": "05efb295dd84078c1a6ad33b70423ad630fcea4174e1b881cdfb57a5863f25ca",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 62,
+        "url": "https://www.virustotal.com/gui/file/05efb295dd84078c1a6ad33b70423ad630fcea4174e1b881cdfb57a5863f25ca",
+        "scanned_at": "2026-12-10T11:19:49+00:00",
+        "severity": "ok"
+      }
+    ],
+    "cover_cdn_url": "https://images.boosty.to/image/02b6eec6-a822-4d2c-8b74-3bc752e1408a"
   }
 ]

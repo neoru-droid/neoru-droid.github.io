@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-10T06:51:29Z",
+  "generated_at": "2026-12-10T13:18:41Z",
   "site_url": "https://neoru-droid.github.io/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -123,6 +123,16 @@
       "ru_url": "https://neoru-droid.github.io/games/dungeonbound/",
       "en_url": "",
       "github_url": "https://github.com/neoru-droid/dungeonbound-mod-ru"
+    },
+    "final-fantasy-resonance": {
+      "title": "FINAL FANTASY RESONANCE",
+      "version": "1.0",
+      "updated_at": "2026-12-10",
+      "steam_build": "1.0.1.0",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/final-fantasy-resonance/",
+      "en_url": "https://neoru-droid.github.io/en/games/final-fantasy-resonance/",
+      "github_url": "https://github.com/neoru-droid/final-fantasy-resonance-ru"
     },
     "find-the-needle": {
       "title": "Find The Needle",
