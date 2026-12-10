@@ -217,47 +217,6 @@ p, li, dd { text-wrap: pretty; }
   white-space: nowrap;
   transition: color 140ms ease-out, background-color 140ms ease-out;
 }
-.lang-hint-bar {
-  background: var(--color-bg-surface);
-  border-block-end: 1px solid var(--color-border-subtle);
-  font-size: 0.8125rem;
-  color: var(--color-text-secondary);
-}
-.lang-hint-bar[hidden] { display: none; }
-.lang-hint-inner {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px 10px;
-  min-height: 36px;
-  padding-block: 5px;
-  flex-wrap: wrap;
-}
-.lang-hint-link {
-  color: var(--color-accent-solid);
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  white-space: nowrap;
-  transition: color 140ms ease-out;
-}
-.lang-hint-close {
-  margin-inline-start: 6px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 26px;
-  height: 26px;
-  padding: 0;
-  border: 0;
-  border-radius: 4px;
-  background: transparent;
-  color: var(--color-text-muted);
-  font-size: 1rem;
-  line-height: 1;
-  cursor: pointer;
-  transition: color 140ms ease-out, background-color 140ms ease-out;
-}
 
 /* Buttons & Focus */
 .btn {
@@ -296,7 +255,7 @@ p, li, dd { text-wrap: pretty; }
   transform: scale(0.98);
 }
 .btn:focus-visible, .chip:focus-visible, .tab-btn:focus-visible, .media-tab:focus-visible, .shot-card:focus-visible,
-.nav-link:focus-visible, .lang-sw-link:focus-visible, .lang-hint-link:focus-visible, .lang-hint-close:focus-visible, .tier-col:focus-visible, .vt-disclosure-summary:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible {
+.nav-link:focus-visible, .lang-sw-link:focus-visible, .tier-col:focus-visible, .vt-disclosure-summary:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible {
   outline: 2px solid var(--color-accent-solid);
   outline-offset: 2px;
 }
@@ -2782,8 +2741,89 @@ p, li, dd { text-wrap: pretty; }
   line-height: 1.45;
   color: var(--color-text-secondary);
 }
+.boosty-hub--compact {
+  padding: 15px 18px;
+}
+.boosty-hub-compact-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+}
+.boosty-hub-compact-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  flex: 1 1 280px;
+}
+.boosty-hub-compact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.boosty-tiers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+  align-items: stretch;
+}
+.boosty-tier-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border-subtle);
+  text-decoration: none;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+  transition-property: background-color, border-color, transform;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+}
+.boosty-tier-item.is-featured {
+  border-color: rgba(229, 162, 60, 0.42);
+  background: linear-gradient(135deg, rgba(229, 162, 60, 0.09) 0%, var(--color-bg-elevated) 72%);
+}
+.boosty-tier-item:focus-visible {
+  outline: 2px solid var(--color-accent-solid);
+  outline-offset: 2px;
+}
+.boosty-tier-price {
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--color-accent-hover);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+}
+.boosty-tier-title {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  line-height: 1.35;
+}
+.boosty-tier-desc {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--color-text-secondary);
+}
+.boosty-tier-cta {
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 0.83rem;
+  font-weight: 700;
+  color: var(--color-accent-solid);
+}
 @media (prefers-reduced-motion: no-preference) {
-  .btn-source:not(:disabled):active, .btn-source-primary:not(:disabled):active, .btn-boosty-card:not(:disabled):active, .btn-ea-cta:not(:disabled):active {
+  .btn-source:not(:disabled):active, .btn-source-primary:not(:disabled):active, .btn-boosty-card:not(:disabled):active, .btn-ea-cta:not(:disabled):active, .boosty-tier-item:not(:disabled):active {
     transform: scale(0.96);
   }
   .post-download-bar.is-visible {
@@ -2841,6 +2881,10 @@ p, li, dd { text-wrap: pretty; }
     background: rgba(255, 255, 255, 0.08);
     color: var(--color-text-primary);
   }
+  .boosty-tier-item:hover {
+    border-color: var(--color-accent-edge);
+    background: var(--color-bg-active);
+  }
   .post-dl-tg:hover {
     background: var(--color-bg-active);
     border-color: rgba(229, 162, 60, 0.62);
@@ -2889,9 +2933,7 @@ p, li, dd { text-wrap: pretty; }
     border-color: var(--color-flagship-text);
   }
   .install-tg-note a:hover { color: var(--color-text-primary); }
-  .chip:hover, .nav-link:hover, .tab-btn:hover, .media-tab:hover, .lang-sw-link:hover, .lang-hint-close:hover { color: var(--color-text-primary); }
-  .lang-hint-link:hover { color: var(--color-accent-hover); }
-  .lang-hint-close:hover { background: var(--color-bg-elevated); }
+  .chip:hover, .nav-link:hover, .tab-btn:hover, .media-tab:hover, .lang-sw-link:hover { color: var(--color-text-primary); }
   .filter-chip--flagship:hover { color: var(--color-flagship-text); }
   .card.is-flagship:hover { border-color: rgba(196, 181, 253, 0.48); }
   .card:hover .card-cover { transform: scale(1.02); }
@@ -2934,6 +2976,7 @@ p, li, dd { text-wrap: pretty; }
   .site-nav--open .nav-links a.nav-link-tg { display: none; }
   .boosty-hub { padding: 14px; }
   .boosty-hub-grid { grid-template-columns: 1fr; }
+  .boosty-tiers-grid { grid-template-columns: 1fr; }
   .download-mirrors-summary { display: flex; justify-content: space-between; width: 100%; }
 
   :root { --sticky-offset: 16px; }
@@ -3044,6 +3087,10 @@ p, li, dd { text-wrap: pretty; }
     width: 100%;
     justify-content: center;
   }
+  .boosty-hub-compact-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
 
   .games-grid, .games-grid[data-cols="2"], .shots-grid, .demos-grid, .related-grid { grid-template-columns: 1fr; }
   .games-grid { gap: 28px; }
@@ -3104,11 +3151,11 @@ p, li, dd { text-wrap: pretty; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .btn-source, .btn-source-primary, .btn-boosty-card, .btn-ea-cta, .card.card--open, .card-open-foot, .card-open-foot-arrow, .download-mirrors-summary, .download-mirrors-summary::after, .download-mirrors a, .inline-support-link, .post-dl-close, .post-dl-tg { transition: none; }
-  .btn-source:not(:disabled):active, .btn-source-primary:not(:disabled):active, .btn-boosty-card:not(:disabled):active, .btn-ea-cta:not(:disabled):active, .post-dl-tg:not(:disabled):active, .card.card--open:hover .card-open-foot-arrow { transform: none; }
+  .btn-source, .btn-source-primary, .btn-boosty-card, .btn-ea-cta, .boosty-tier-item, .card.card--open, .card-open-foot, .card-open-foot-arrow, .download-mirrors-summary, .download-mirrors-summary::after, .download-mirrors a, .inline-support-link, .post-dl-close, .post-dl-tg { transition: none; }
+  .btn-source:not(:disabled):active, .btn-source-primary:not(:disabled):active, .btn-boosty-card:not(:disabled):active, .btn-ea-cta:not(:disabled):active, .boosty-tier-item:not(:disabled):active, .post-dl-tg:not(:disabled):active, .card.card--open:hover .card-open-foot-arrow { transform: none; }
 
   html { scroll-behavior: auto; }
-  .btn, .ea-tg-remind, .vt-link, .game-ext-links a, .cat-pill, .tier-col, .media-tab, .chip, .lang-sw-link, .lang-hint-link, .lang-hint-close, .card.is-flagship, .card-cover, .spotlight-cover, .spotlight-play, .spotlight-title a, .mobile-cta-bar, .faq-item, .faq-q::after, .cmp-preview-cap, .shelf-note-link, .inline-jump-link, .demo-showcase, .demo-video, .demo-img, .filter-row-wrap::after { transition: none; }
+  .btn, .ea-tg-remind, .vt-link, .game-ext-links a, .cat-pill, .tier-col, .media-tab, .chip, .lang-sw-link, .card.is-flagship, .card-cover, .spotlight-cover, .spotlight-play, .spotlight-title a, .mobile-cta-bar, .faq-item, .faq-q::after, .cmp-preview-cap, .shelf-note-link, .inline-jump-link, .demo-showcase, .demo-video, .demo-img, .filter-row-wrap::after { transition: none; }
   .btn:active:not(:disabled), .ea-tg-remind:active:not(:disabled), .tier-col:active, .chip:active:not(:disabled), .tab-btn:active:not(:disabled), .media-tab:active:not(:disabled), .spotlight-play:active:not(:disabled) { transform: none; }
 }
 
