@@ -21,7 +21,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="../../media/favicon.png">
   <script>addEventListener("error",function(e){var t=e.target,f=t&&t.getAttribute&&t.getAttribute("data-fallback");if(f&&t.src!==f){t.removeAttribute("data-fallback");t.src=f;}},true);</script>
-  <link rel="stylesheet" href="../../assets/site.3a23d8bd.css">
+  <link rel="stylesheet" href="../../assets/site.2d26f9af.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Полка neoru-droid", "item": "https://neoru-droid.github.io/"}, {"@type": "ListItem", "position": 2, "name": "FINAL FANTASY RESONANCE", "item": "https://neoru-droid.github.io/games/final-fantasy-resonance/"}]}, {"@type": "SoftwareApplication", "name": "FINAL FANTASY RESONANCE - перевод, мод-меню и .CT", "applicationCategory": "GameApplication", "operatingSystem": "Windows, Steam Deck", "softwareVersion": "1.0", "description": "Полный русификатор (текст, шрифты и 13 текстур обучения), мод-меню «Кристальная Скрижаль Резонанса» (+22), .CT (+14) и 2 стартовых сейва.", "image": "https://neoru-droid.github.io/media/final-fantasy-resonance.jpg", "url": "https://neoru-droid.github.io/games/final-fantasy-resonance/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}, "author": {"@type": "Person", "name": "neoru-droid", "url": "https://neoru-droid.github.io/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как установить русификатор и трейнер (мод-меню) для FINAL FANTASY RESONANCE?", "acceptedAnswer": {"@type": "Answer", "text": "Русификатор: распакуйте FinalFantasyResonance-RU-v1.0.zip, запустите Установить_русификатор.bat (Windows) или bash install-steamdeck.sh (Steam Deck) и оставьте язык English в свойствах игры. Мод-меню (Windows): распакуйте winhttp.dll из FinalFantasyResonance-ModMenu-v1.0.zip в папку FFRS/Binaries/Win64/ рядом с FFRS-Win64-Shipping.exe. Открытие на F1 (или L3+R3), компактная панель на F2, сброс на Alt+0."}}, {"@type": "Question", "name": "Сохранится ли прогресс в FINAL FANTASY RESONANCE?", "acceptedAnswer": {"@type": "Answer", "text": "Да, ваш прогресс не затирается автоматически. Перед установкой стартового сохранения из архива скопируйте свой слот в отдельную папку. Версия v1.0 - проверено на сборке Steam 1.0.1.0 (Windows, Steam Deck)."}}, {"@type": "Question", "name": "Как удалить русификатор и трейнер (мод-меню) для FINAL FANTASY RESONANCE и вернуть оригинальные файлы?", "acceptedAnswer": {"@type": "Answer", "text": "Удалите скопированные файлы мода для FINAL FANTASY RESONANCE (или отключите мод в меню модификаций) - оригинальные файлы игры при этом не изменяются."}}]}, {"@type": "VideoObject", "name": "FINAL FANTASY RESONANCE - видео-демо: Живое демо Кристальной Скрижали Резонанса (F1 + боевая панель F2) и Прорыва предела поверх нашего русификатора", "description": "Полный русификатор (текст, шрифты и 13 текстур обучения), мод-меню «Кристальная Скрижаль Резонанса» (+22), .CT (+14) и 2 стартовых сейва.", "thumbnailUrl": "https://neoru-droid.github.io/media/demos/final-fantasy-resonance-poster.webp", "contentUrl": "https://neoru-droid.github.io/media/demos/final-fantasy-resonance.mp4", "embedUrl": "https://neoru-droid.github.io/games/final-fantasy-resonance/", "uploadDate": "2026-12-10T00:00:00Z", "inLanguage": "ru"}]}</script>
 </head>
 <body class="has-mobile-bar">
@@ -110,8 +110,15 @@ timers.forEach((node) => {
 const unlockMs = Number(node.getAttribute("data-ea-until"));
 const diff = unlockMs - now;
 if (diff <= 0) {
+const sepCard = node.closest(".ea-separate-card");
+if (sepCard) {
+sepCard.hidden = true;
+node.remove();
+return;
+}
 const card = node.closest(".card");
 if (card) {
+if (card.dataset) card.dataset.ea = "0";
 const freeAlt = card.querySelector("[data-ea-free-btn]");
 const coverLink = card.querySelector(".card-cover-link");
 if (freeAlt && coverLink) {
@@ -136,7 +143,7 @@ const valNote = heroBox.querySelector(".ea-value-note");
 if (valNote) valNote.remove();
 heroBox.querySelectorAll("[data-ea-free-btn]").forEach((el) => el.remove());
 const eaHint = heroBox.querySelector("[data-ea-cta-hint]");
-if (eaHint) eaHint.textContent = "Архивы открыты без оплаты.";
+if (eaHint) eaHint.textContent = "Архивы открыты в каталоге.";
 heroBox.querySelectorAll("[data-ea-tg-remind]").forEach((el) => {
 el.removeAttribute("data-ea-tg-remind");
 el.setAttribute("data-open-tg-cta", "1");
@@ -155,9 +162,13 @@ return;
 }
 const clock = node.querySelector(".ea-clock");
 if (clock) {
+if (Math.floor(diff / 1000) <= 0) {
+clock.textContent = "Открывается...";
+} else {
 clock.textContent = node.classList.contains("ea-inline")
-? `До открытия ${formatCardCountdown(diff)}`
-: `Скоро · ${formatCardCountdown(diff)}`;
+? `Ранний доступ · до открытия ${formatCardCountdown(diff)}`
+: `Ранний доступ · ${formatCardCountdown(diff)}`;
+}
 }
 });
 }
@@ -303,7 +314,7 @@ returnMsg = "Пользуешься таблицей .CT? Нажми «Отсл�
 }
 if (returnMsg) {
 const utmText = utmBar.querySelector("[data-utm-return-text]");
-if (utmText) utmText.textContent = returnMsg;
+if (utmText && utmBar.getAttribute("data-utm-keep-text") !== "1") utmText.textContent = returnMsg;
 utmBar.hidden = false;
 }
 }

@@ -25,8 +25,15 @@
       const unlockMs = Number(node.getAttribute("data-ea-until"));
       const diff = unlockMs - now;
       if (diff <= 0) {
+        const sepCard = node.closest(".ea-separate-card");
+        if (sepCard) {
+          sepCard.hidden = true;
+          node.remove();
+          return;
+        }
         const card = node.closest(".card");
         if (card) {
+          if (card.dataset) card.dataset.ea = "0";
           const freeAlt = card.querySelector("[data-ea-free-btn]");
           const coverLink = card.querySelector(".card-cover-link");
           if (freeAlt && coverLink) {
@@ -70,9 +77,13 @@
       }
       const clock = node.querySelector(".ea-clock");
       if (clock) {
-        clock.textContent = node.classList.contains("ea-inline")
-          ? `Откроется через ${formatCardCountdown(diff)}`
-          : `Скоро · ${formatCardCountdown(diff)}`;
+        if (Math.floor(diff / 1000) <= 0) {
+          clock.textContent = "Открывается...";
+        } else {
+          clock.textContent = node.classList.contains("ea-inline")
+            ? `Ранний доступ · до открытия ${formatCardCountdown(diff)}`
+            : `Ранний доступ · ${formatCardCountdown(diff)}`;
+        }
       }
     });
   }
@@ -233,7 +244,7 @@
     }
     if (returnMsg) {
       const utmText = utmBar.querySelector("[data-utm-return-text]");
-      if (utmText) utmText.textContent = returnMsg;
+      if (utmText && utmBar.getAttribute("data-utm-keep-text") !== "1") utmText.textContent = returnMsg;
       utmBar.hidden = false;
     }
   }
@@ -273,7 +284,7 @@
     const p = params.get("platform") || "";
     const s = params.get("sort") || "newest";
     state.query = q;
-    state.type = ["all", "translation", "mod", "flagship"].includes(t) ? t : "all";
+    state.type = ["all", "translation", "mod", "flagship", "ea"].includes(t) ? t : "all";
     state.platform = p === "macos" ? "macos" : "";
     state.sort = s === "alpha" ? "alpha" : "newest";
     searchInput.value = state.query;
@@ -322,13 +333,29 @@
     return parts.length ? parts.join(" · ") : "Игровая сборка";
   }
 
+  function resolveActiveEa(game) {
+    const now = Date.now();
+    const sepPostUrl = cleanUrl(game.ea_post_url || "");
+    const sepUntilMs = sepPostUrl && game.ea_until ? Date.parse(game.ea_until) : NaN;
+    if (Number.isFinite(sepUntilMs) && sepUntilMs > now) {
+      return { active: true, unlockMs: sepUntilMs, postUrl: sepPostUrl };
+    }
+    const legacyMs = game.early_access_until ? Date.parse(game.early_access_until) : NaN;
+    if (Number.isFinite(legacyMs) && legacyMs > now) {
+      return { active: true, unlockMs: legacyMs, postUrl: cleanUrl(game.boosty_url) };
+    }
+    return { active: false, unlockMs: NaN, postUrl: "" };
+  }
+
   function renderCard(game, idx) {
-    const unlockMs = game.early_access_until ? Date.parse(game.early_access_until) : NaN;
-    const isEarly = Number.isFinite(unlockMs) && unlockMs > Date.now();
+    const eaInfo = resolveActiveEa(game);
+    const isEarly = eaInfo.active;
+    const unlockMs = eaInfo.unlockMs;
     const eaPill = isEarly
-      ? `<span class="ea-pill" data-ea-until="${escapeHtml(String(unlockMs))}"><span class="ea-dot" aria-hidden="true"></span><span class="ea-clock">Скоро · ${formatCardCountdown(unlockMs - Date.now())}</span></span>`
+      ? `<span class="ea-pill" data-ea-until="${escapeHtml(String(unlockMs))}"><span class="ea-dot" aria-hidden="true"></span><span class="ea-clock">Ранний доступ · ${formatCardCountdown(unlockMs - Date.now())}</span></span>`
       : "";
     const boostyHref = cleanUrl(game.boosty_url);
+    const eaHref = eaInfo.postUrl || boostyHref;
     const pageHref = `games/${encodeURIComponent(game.slug)}/`;
     const cleanGh = escapeHtml(String(game.github_url || "").trim().replace(/\/$/, ""));
     const freeBoosty = escapeHtml(cleanUrl(game.boosty_free_url || ""));
@@ -347,11 +374,12 @@
       ? `<a class="card-ext-link" ${ghTrack} href="${cleanGh}" target="_blank" rel="noopener">GitHub</a>`
       : (pgUrl ? `<a class="card-ext-link" href="${pgUrl}" target="_blank" rel="noopener">PlayGround</a>` : "");
     const isFlagship = String(game.ea_tier || "").trim().toLowerCase() === "flagship";
+    const isFlagshipPrice = isFlagship || Number(game.ea_tier_price) === 290;
     const flagshipPill = isFlagship ? '<span class="flagship-pill">Флагман</span>' : "";
-    const eaBtnLabel = isFlagship
-      ? "Открыть и скачать"
-      : "Открыть и скачать";
-    const eaBoostyBtn = `<a class="btn btn-ea-accent" ${boostyEaTrack} href="${escapeHtml(boostyHref)}" target="_blank" rel="noopener">${eaBtnLabel}</a>`;
+    const eaBtnLabel = isFlagshipPrice
+      ? "Мод-меню · 290 ₽/мес ↗"
+      : "Мод-меню · 150 ₽/мес ↗";
+    const eaBoostyBtn = `<a class="btn btn-ea-accent" ${boostyEaTrack} href="${escapeHtml(eaHref)}" target="_blank" rel="noopener">${eaBtnLabel}</a>`;
     const eaFreeBtn = freeHref
       ? (game.has_translation
         ? `<a class="btn btn-free-accent" data-ea-free-btn="1"${freeTrack} href="${freeHref}" target="_blank" rel="noopener"><span class="btn-free-dot" aria-hidden="true"></span>${freeLabel}</a>`
@@ -396,12 +424,14 @@
       if (state.type === "translation" && !g.has_translation) return false;
       if (state.type === "mod" && !(g.has_mod_menu || g.has_ct)) return false;
       if (state.type === "flagship" && String(g.ea_tier || "").trim().toLowerCase() !== "flagship") return false;
+      if (state.type === "ea" && !resolveActiveEa(g).active) return false;
       if (state.platform === "macos" && !(g.platforms && g.platforms.macos)) return false;
       if (!q) return true;
       const implicit = [];
       if (g.has_translation) implicit.push("русификатор перевод шрифт локализация");
       if (g.has_mod_menu || g.has_ct) implicit.push("мод меню трейнер чит таблица сохранение");
       if (String(g.ea_tier || "").trim().toLowerCase() === "flagship") implicit.push("флагман flagship");
+      if (resolveActiveEa(g).active) implicit.push("ранний доступ early access");
       const hay = [g.title, g.summary, ...(g.features || []), ...(g.keywords || []), ...implicit].join(" ").toLowerCase();
       return hay.includes(q);
     });

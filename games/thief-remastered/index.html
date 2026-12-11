@@ -21,7 +21,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="../../media/favicon.png">
   <script>addEventListener("error",function(e){var t=e.target,f=t&&t.getAttribute&&t.getAttribute("data-fallback");if(f&&t.src!==f){t.removeAttribute("data-fallback");t.src=f;}},true);</script>
-  <link rel="stylesheet" href="../../assets/site.3a23d8bd.css">
+  <link rel="stylesheet" href="../../assets/site.2d26f9af.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Полка neoru-droid", "item": "https://neoru-droid.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Thief: The Dark Project Remastered", "item": "https://neoru-droid.github.io/games/thief-remastered/"}]}, {"@type": "SoftwareApplication", "name": "Thief Remastered - Русификатор, мод-меню, .CT", "applicationCategory": "GameApplication", "operatingSystem": "Windows, Steam Deck", "softwareVersion": "1.7.2", "description": "Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.2, озвучка WebCool/Dark Fate, мод-меню и .CT.", "image": "https://neoru-droid.github.io/media/thief-remastered.jpg", "url": "https://neoru-droid.github.io/games/thief-remastered/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}, "author": {"@type": "Person", "name": "neoru-droid", "url": "https://neoru-droid.github.io/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как установить русификатор и трейнер (мод-меню) для Thief: The Dark Project Remastered?", "acceptedAnswer": {"@type": "Answer", "text": "Русификатор основной игры v1.7.2: распакуйте ThiefRemastered-RU-v1.7.2.zip и запустите ThiefRemastered-RU-Install.bat (выберите DarkFate или neoru-droid, шрифт и размер субтитров, один из 3 стилей шрифта книг включая Dauphin, прозрачный фон и цветные субтитры; на Steam Deck: ./install-steamdeck.sh). Русская озвучка Thief Gold: отдельно распакуйте ThiefRemastered-Voice-WebCool-v1.0.3.zip (диалоги) и/или ThiefRemastered-Movies-RU-1080p-v1.0.2.zip (ролики 1080p) и запустите соответствующий .bat (на Steam Deck: ./install-steamdeck.sh)."}}, {"@type": "Question", "name": "Сохранится ли прогресс в Thief: The Dark Project Remastered?", "acceptedAnswer": {"@type": "Answer", "text": "Да, игровой прогресс остаётся на месте, а опции можно включать и выключать в любой момент. Версия v1.7.2 - проверено на сборке Steam 27108750 (Windows, Steam Deck)."}}, {"@type": "Question", "name": "Как удалить русификатор и трейнер (мод-меню) для Thief: The Dark Project Remastered и вернуть оригинальные файлы?", "acceptedAnswer": {"@type": "Answer", "text": "Удалите скопированные файлы мода для Thief: The Dark Project Remastered (или отключите мод в меню модификаций) - оригинальные файлы игры при этом не изменяются."}}]}, {"@type": "VideoObject", "name": "Thief: The Dark Project Remastered - видео-демо: Тайник Гарретта v1.0: профиль «Призрак» (Светокристалл 0%), +500 золота и выдача огненных стрел прямо в 3D", "description": "Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.2, озвучка WebCool/Dark Fate, мод-меню и .CT.", "thumbnailUrl": "https://neoru-droid.github.io/media/demos/thief-remastered-poster.webp", "contentUrl": "https://neoru-droid.github.io/media/demos/thief-remastered.mp4", "embedUrl": "https://neoru-droid.github.io/games/thief-remastered/", "uploadDate": "2026-12-10T00:00:00Z", "inLanguage": "ru"}]}</script>
 </head>
 <body class="has-mobile-bar">
@@ -110,8 +110,15 @@ timers.forEach((node) => {
 const unlockMs = Number(node.getAttribute("data-ea-until"));
 const diff = unlockMs - now;
 if (diff <= 0) {
+const sepCard = node.closest(".ea-separate-card");
+if (sepCard) {
+sepCard.hidden = true;
+node.remove();
+return;
+}
 const card = node.closest(".card");
 if (card) {
+if (card.dataset) card.dataset.ea = "0";
 const freeAlt = card.querySelector("[data-ea-free-btn]");
 const coverLink = card.querySelector(".card-cover-link");
 if (freeAlt && coverLink) {
@@ -136,7 +143,7 @@ const valNote = heroBox.querySelector(".ea-value-note");
 if (valNote) valNote.remove();
 heroBox.querySelectorAll("[data-ea-free-btn]").forEach((el) => el.remove());
 const eaHint = heroBox.querySelector("[data-ea-cta-hint]");
-if (eaHint) eaHint.textContent = "Архивы открыты без оплаты.";
+if (eaHint) eaHint.textContent = "Архивы открыты в каталоге.";
 heroBox.querySelectorAll("[data-ea-tg-remind]").forEach((el) => {
 el.removeAttribute("data-ea-tg-remind");
 el.setAttribute("data-open-tg-cta", "1");
@@ -155,9 +162,13 @@ return;
 }
 const clock = node.querySelector(".ea-clock");
 if (clock) {
+if (Math.floor(diff / 1000) <= 0) {
+clock.textContent = "Открывается...";
+} else {
 clock.textContent = node.classList.contains("ea-inline")
-? `До открытия ${formatCardCountdown(diff)}`
-: `Скоро · ${formatCardCountdown(diff)}`;
+? `Ранний доступ · до открытия ${formatCardCountdown(diff)}`
+: `Ранний доступ · ${formatCardCountdown(diff)}`;
+}
 }
 });
 }
@@ -303,7 +314,7 @@ returnMsg = "Пользуешься таблицей .CT? Нажми «Отсл�
 }
 if (returnMsg) {
 const utmText = utmBar.querySelector("[data-utm-return-text]");
-if (utmText) utmText.textContent = returnMsg;
+if (utmText && utmBar.getAttribute("data-utm-keep-text") !== "1") utmText.textContent = returnMsg;
 utmBar.hidden = false;
 }
 }

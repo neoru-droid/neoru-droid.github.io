@@ -21,7 +21,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="../../media/favicon.png">
   <script>addEventListener("error",function(e){var t=e.target,f=t&&t.getAttribute&&t.getAttribute("data-fallback");if(f&&t.src!==f){t.removeAttribute("data-fallback");t.src=f;}},true);</script>
-  <link rel="stylesheet" href="../../assets/site.3a23d8bd.css">
+  <link rel="stylesheet" href="../../assets/site.2d26f9af.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Полка neoru-droid", "item": "https://neoru-droid.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Hollow Knight: Silksong", "item": "https://neoru-droid.github.io/games/hollow-knight-silksong/"}]}, {"@type": "SoftwareApplication", "name": "Hollow Knight: Silksong - трейнер, мод-меню, .CT скачать", "applicationCategory": "GameApplication", "operatingSystem": "Windows, Steam Deck", "softwareVersion": "1.0.1", "description": "«Скрижаль Ткача»: Шёлковый якорь для боссов без пробежек, мини-HUD, колесо 9 Знаков и 65 инструментов без скамейки, Атлас 12 путей, .CT (+18) и сейв Акта 1.", "image": "https://neoru-droid.github.io/media/hollow-knight-silksong.jpg", "url": "https://neoru-droid.github.io/games/hollow-knight-silksong/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}, "author": {"@type": "Person", "name": "neoru-droid", "url": "https://neoru-droid.github.io/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как установить трейнер (мод-меню) для Hollow Knight: Silksong?", "acceptedAnswer": {"@type": "Answer", "text": "Мод-меню (Windows): если обновляетесь с v1.0 без BepInEx, удалите старый winhttp.dll (при установленном BepInEx его winhttp.dll не трогайте). Распакуйте version.dll и папку SilksongCodex из HollowKnightSilksong-WeaverTablet-v1.0.1.zip рядом с Hollow Knight Silksong.exe и нажмите F1 или F2 (L3 + R3 на геймпаде). Для удаления уберите version.dll и папку SilksongCodex. Steam Deck / Linux: выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"version=n,b\" %command% в параметры запуска Steam (вместе с BepInEx: WINEDLLOVERRIDES=\"winhttp,version=n,b\" %command%)."}}, {"@type": "Question", "name": "Сохранится ли прогресс в Hollow Knight: Silksong?", "acceptedAnswer": {"@type": "Answer", "text": "Да, ваш прогресс не затирается автоматически. Перед установкой стартового сохранения из архива скопируйте свой слот в отдельную папку. Версия v1.0.1 - проверено на сборке Steam 22479045 (Windows, Steam Deck)."}}, {"@type": "Question", "name": "Как удалить трейнер (мод-меню) для Hollow Knight: Silksong и вернуть оригинальные файлы?", "acceptedAnswer": {"@type": "Answer", "text": "Удалите скопированные файлы мода для Hollow Knight: Silksong (или отключите мод в меню модификаций) - оригинальные файлы игры при этом не изменяются."}}]}, {"@type": "VideoObject", "name": "Hollow Knight: Silksong - видео-демо: Живая запись в Hollow Knight: Silksong (v1.0.30000): Скрижаль Ткача, живое пополнение Бусин на HUD, Колесо 9 Знаков и 65 инструментов, Атлас 12 Колокольных путей и Якоря", "description": "«Скрижаль Ткача»: Шёлковый якорь для боссов без пробежек, мини-HUD, колесо 9 Знаков и 65 инструментов без скамейки, Атлас 12 путей, .CT (+18) и сейв Акта 1.", "thumbnailUrl": "https://neoru-droid.github.io/media/demos/hollow-knight-silksong-poster.webp", "contentUrl": "https://neoru-droid.github.io/media/demos/hollow-knight-silksong.mp4", "embedUrl": "https://neoru-droid.github.io/games/hollow-knight-silksong/", "uploadDate": "2026-12-10T00:00:00Z", "inLanguage": "ru"}]}</script>
 </head>
 <body class="has-mobile-bar">
@@ -110,8 +110,15 @@ timers.forEach((node) => {
 const unlockMs = Number(node.getAttribute("data-ea-until"));
 const diff = unlockMs - now;
 if (diff <= 0) {
+const sepCard = node.closest(".ea-separate-card");
+if (sepCard) {
+sepCard.hidden = true;
+node.remove();
+return;
+}
 const card = node.closest(".card");
 if (card) {
+if (card.dataset) card.dataset.ea = "0";
 const freeAlt = card.querySelector("[data-ea-free-btn]");
 const coverLink = card.querySelector(".card-cover-link");
 if (freeAlt && coverLink) {
@@ -136,7 +143,7 @@ const valNote = heroBox.querySelector(".ea-value-note");
 if (valNote) valNote.remove();
 heroBox.querySelectorAll("[data-ea-free-btn]").forEach((el) => el.remove());
 const eaHint = heroBox.querySelector("[data-ea-cta-hint]");
-if (eaHint) eaHint.textContent = "Архивы открыты без оплаты.";
+if (eaHint) eaHint.textContent = "Архивы открыты в каталоге.";
 heroBox.querySelectorAll("[data-ea-tg-remind]").forEach((el) => {
 el.removeAttribute("data-ea-tg-remind");
 el.setAttribute("data-open-tg-cta", "1");
@@ -155,9 +162,13 @@ return;
 }
 const clock = node.querySelector(".ea-clock");
 if (clock) {
+if (Math.floor(diff / 1000) <= 0) {
+clock.textContent = "Открывается...";
+} else {
 clock.textContent = node.classList.contains("ea-inline")
-? `До открытия ${formatCardCountdown(diff)}`
-: `Скоро · ${formatCardCountdown(diff)}`;
+? `Ранний доступ · до открытия ${formatCardCountdown(diff)}`
+: `Ранний доступ · ${formatCardCountdown(diff)}`;
+}
 }
 });
 }
@@ -303,7 +314,7 @@ returnMsg = "Пользуешься таблицей .CT? Нажми «Отсл�
 }
 if (returnMsg) {
 const utmText = utmBar.querySelector("[data-utm-return-text]");
-if (utmText) utmText.textContent = returnMsg;
+if (utmText && utmBar.getAttribute("data-utm-keep-text") !== "1") utmText.textContent = returnMsg;
 utmBar.hidden = false;
 }
 }

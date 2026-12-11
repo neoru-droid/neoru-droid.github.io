@@ -21,7 +21,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="../../media/favicon.png">
   <script>addEventListener("error",function(e){var t=e.target,f=t&&t.getAttribute&&t.getAttribute("data-fallback");if(f&&t.src!==f){t.removeAttribute("data-fallback");t.src=f;}},true);</script>
-  <link rel="stylesheet" href="../../assets/site.3a23d8bd.css">
+  <link rel="stylesheet" href="../../assets/site.2d26f9af.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Полка neoru-droid", "item": "https://neoru-droid.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Grand Theft Auto VI", "item": "https://neoru-droid.github.io/games/gta-6/"}]}, {"@type": "SoftwareApplication", "name": "GTA 6 - Мод-меню, Chaos Mod и лаунчер v2.2", "applicationCategory": "GameApplication", "operatingSystem": "Windows", "softwareVersion": "2.2", "description": "Набор v2.2 под LarpCity 1.3.x, Neo, Clancy 1.6.3 и Darner: мод-меню, Chaos Mod (52 эффекта), лаунчер с Доктором вылетов и .CT.", "image": "https://neoru-droid.github.io/media/gta-6.jpg", "url": "https://neoru-droid.github.io/games/gta-6/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}, "author": {"@type": "Person", "name": "neoru-droid", "url": "https://neoru-droid.github.io/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как установить трейнер (мод-меню) для Grand Theft Auto VI?", "acceptedAnswer": {"@type": "Answer", "text": "Прокси-мост xinput1_4.dll: скопируйте xinput1_4.dll из архива Мод-меню v2.2 или Chaos Mod v2.2 в папку своего раннера рядом с .exe (Larp\\bin\\ для LarpCity, bin\\ для Clancy, рядом с darner.exe / victory.exe). Для LarpCity Neo положите этот файл в LarpNeo\\mods\\GTA6Bridge.dll (Лаунчер v2.2 делает это сам в 1 клик). Мод-меню VCPD MDT v2.2: распакуйте GTA6-ModMenu-RU-v2.2.zip целиком, загрузите мир GTA VI и запустите GTA6-ModMenu-RU.bat (F4 / Insert / RB + Влево)."}}, {"@type": "Question", "name": "Сохранится ли прогресс в Grand Theft Auto VI?", "acceptedAnswer": {"@type": "Answer", "text": "Да, ваш прогресс не затирается автоматически. Перед установкой стартового сохранения из архива скопируйте свой слот в отдельную папку. Версия v2.2 - проверено на сборке 1.0.2.1 (LarpCity v1.2.5 / v1.3.0 / v1.3.1-rc.3 / LarpCity Neo Test 5 / Clancy v1.6.3 / Darner v2026.12.08 / VIctory-Hydra / Kelvaroq) (Windows)."}}, {"@type": "Question", "name": "Как удалить трейнер (мод-меню) для Grand Theft Auto VI и вернуть оригинальные файлы?", "acceptedAnswer": {"@type": "Answer", "text": "Удалите скопированные файлы мода для Grand Theft Auto VI (или отключите мод в меню модификаций) - оригинальные файлы игры при этом не изменяются."}}]}, {"@type": "VideoObject", "name": "Grand Theft Auto VI - видео-демо: Живое демо v2.1 на Larp v1.2: вкладка «Скины» (смена Люсии на Джейсона), Гардероб, выдача оружия и пополнение денег", "description": "Набор v2.2 под LarpCity 1.3.x, Neo, Clancy 1.6.3 и Darner: мод-меню, Chaos Mod (52 эффекта), лаунчер с Доктором вылетов и .CT.", "thumbnailUrl": "https://neoru-droid.github.io/media/demos/gta-6-poster.webp", "contentUrl": "https://neoru-droid.github.io/media/demos/gta-6.mp4", "embedUrl": "https://neoru-droid.github.io/games/gta-6/", "uploadDate": "2026-12-10T00:00:00Z", "inLanguage": "ru"}]}</script>
 </head>
 <body class="has-mobile-bar">
@@ -110,8 +110,15 @@ timers.forEach((node) => {
 const unlockMs = Number(node.getAttribute("data-ea-until"));
 const diff = unlockMs - now;
 if (diff <= 0) {
+const sepCard = node.closest(".ea-separate-card");
+if (sepCard) {
+sepCard.hidden = true;
+node.remove();
+return;
+}
 const card = node.closest(".card");
 if (card) {
+if (card.dataset) card.dataset.ea = "0";
 const freeAlt = card.querySelector("[data-ea-free-btn]");
 const coverLink = card.querySelector(".card-cover-link");
 if (freeAlt && coverLink) {
@@ -136,7 +143,7 @@ const valNote = heroBox.querySelector(".ea-value-note");
 if (valNote) valNote.remove();
 heroBox.querySelectorAll("[data-ea-free-btn]").forEach((el) => el.remove());
 const eaHint = heroBox.querySelector("[data-ea-cta-hint]");
-if (eaHint) eaHint.textContent = "Архивы открыты без оплаты.";
+if (eaHint) eaHint.textContent = "Архивы открыты в каталоге.";
 heroBox.querySelectorAll("[data-ea-tg-remind]").forEach((el) => {
 el.removeAttribute("data-ea-tg-remind");
 el.setAttribute("data-open-tg-cta", "1");
@@ -155,9 +162,13 @@ return;
 }
 const clock = node.querySelector(".ea-clock");
 if (clock) {
+if (Math.floor(diff / 1000) <= 0) {
+clock.textContent = "Открывается...";
+} else {
 clock.textContent = node.classList.contains("ea-inline")
-? `До открытия ${formatCardCountdown(diff)}`
-: `Скоро · ${formatCardCountdown(diff)}`;
+? `Ранний доступ · до открытия ${formatCardCountdown(diff)}`
+: `Ранний доступ · ${formatCardCountdown(diff)}`;
+}
 }
 });
 }
@@ -303,7 +314,7 @@ returnMsg = "Пользуешься таблицей .CT? Нажми «Отсл�
 }
 if (returnMsg) {
 const utmText = utmBar.querySelector("[data-utm-return-text]");
-if (utmText) utmText.textContent = returnMsg;
+if (utmText && utmBar.getAttribute("data-utm-keep-text") !== "1") utmText.textContent = returnMsg;
 utmBar.hidden = false;
 }
 }

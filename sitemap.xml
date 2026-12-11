@@ -2,13 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://neoru-droid.github.io/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/"/>
   </url>
   <url><loc>https://neoru-droid.github.io/rusifikatory/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/treynery/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://neoru-droid.github.io/treynery/</loc><lastmod>2026-12-11</lastmod></url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/schedule-i/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/schedule-i/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/schedule-i/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/schedule-i/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/abyssal-lapidary/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/abyssal-lapidary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/abyssal-lapidary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/abyssal-lapidary/"/>
+  </url>
   <url>
     <loc>https://neoru-droid.github.io/games/final-fantasy-resonance/</loc>
     <lastmod>2026-12-10</lastmod>
@@ -183,10 +197,24 @@
   <url><loc>https://neoru-droid.github.io/games/broken-reality/</loc><lastmod>2026-12-03</lastmod></url>
   <url>
     <loc>https://neoru-droid.github.io/en/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/schedule-i/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/schedule-i/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/schedule-i/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/schedule-i/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/abyssal-lapidary/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/abyssal-lapidary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/abyssal-lapidary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/abyssal-lapidary/"/>
   </url>
   <url>
     <loc>https://neoru-droid.github.io/en/games/final-fantasy-resonance/</loc>

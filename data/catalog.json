@@ -2420,7 +2420,8 @@
     "seo_title": "GTA 6 - Мод-меню, Chaos Mod и лаунчер v2.2 | neoru-droid",
     "downloads": 2635,
     "updated_at": "2026-12-10",
-    "support_tier": "A"
+    "support_tier": "A",
+    "featured": true
   },
   {
     "slug": "9-kings",
@@ -2642,7 +2643,7 @@
     ],
     "vt_reports": [
       {
-        "label": "Пульт диспетчера v1.1 (0 .exe, .zip)",
+        "label": "Пульт диспетчера v1.1 (.zip)",
         "filename": "TransportFever3-Dispatcher-Nexus-v1.1.zip",
         "sha256": "b31b1403f264d21de8cb1c3c996d15bc0a64eb02b3fe4f289d2781ecd863467b",
         "malicious": 0,
@@ -2667,7 +2668,8 @@
     "cover_cdn_url": "https://images.boosty.to/image/83135899-71a5-4b10-afb9-f2530f780781",
     "cover_color": "#2b2f2e",
     "downloads": 18,
-    "support_tier": "B"
+    "support_tier": "B",
+    "featured": true
   },
   {
     "slug": "rage-in-peace",
@@ -2994,7 +2996,8 @@
     "downloads": 1124,
     "updated_at": "2026-12-09",
     "spotlight": true,
-    "support_tier": "A"
+    "support_tier": "A",
+    "featured": true
   },
   {
     "slug": "sulfur",
@@ -3480,7 +3483,8 @@
     ],
     "cover_cdn_url": "https://images.boosty.to/image/fde4938b-fea4-48be-8cba-b7540054f09a",
     "downloads": 3,
-    "support_tier": "B"
+    "support_tier": "B",
+    "featured": true
   },
   {
     "slug": "mewgenics",
@@ -3611,7 +3615,8 @@
     "cover_cdn_url": "https://images.boosty.to/image/e46fd43b-c5c7-405f-9462-bc4f88fdc085",
     "cover_color": "#41403f",
     "downloads": 13,
-    "support_tier": "A"
+    "support_tier": "A",
+    "featured": true
   },
   {
     "slug": "thief-remastered",
@@ -3815,7 +3820,8 @@
     "extra_zog_urls": [
       "https://forum.zoneofgames.ru/topic/84785-vyshla-russkaya-lokalizaciya-thief-the-dark-project-remastered/"
     ],
-    "support_tier": "A"
+    "support_tier": "A",
+    "featured": true
   },
   {
     "slug": "probably-stolen",
@@ -4141,7 +4147,8 @@
     ],
     "updated_at": "2026-12-06",
     "cover_cdn_url": "https://images.boosty.to/image/8f9a3204-c611-448d-9418-4ddfd3967583",
-    "support_tier": "A"
+    "support_tier": "A",
+    "featured": true
   },
   {
     "slug": "hollow-knight-silksong",
@@ -4319,7 +4326,8 @@
     ],
     "updated_at": "2026-12-10",
     "cover_cdn_url": "https://images.boosty.to/image/f31cc228-c80d-422f-b60a-e3e6f893173c",
-    "support_tier": "A"
+    "support_tier": "A",
+    "featured": true
   },
   {
     "slug": "dumpster-gang",
@@ -5074,6 +5082,245 @@
         "severity": "ok"
       }
     ],
-    "cover_cdn_url": "https://images.boosty.to/image/02b6eec6-a822-4d2c-8b74-3bc752e1408a"
+    "cover_cdn_url": "https://images.boosty.to/image/02b6eec6-a822-4d2c-8b74-3bc752e1408a",
+    "featured": true
+  },
+  {
+    "slug": "abyssal-lapidary",
+    "title": "Abyssal Lapidary",
+    "appid": "3797790",
+    "track": "track2",
+    "support_tier": "A",
+    "open_era": true,
+    "owned_on_steam": false,
+    "has_translation": false,
+    "has_mod_menu": false,
+    "has_ct": true,
+    "has_save": true,
+    "version": "1.0",
+    "ct_version": "1.0",
+    "steam_build": "v1.0.4",
+    "updated_at": "2026-12-11",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "«Саквояж огранщика», обратимая таблица .CT и сейв «Богатый старт» (250 000 монет) под v1.0.4.",
+    "summary_en": "Lapidary's Coffer overlay, reversible .CT table, and Day-1 Rich Start save (250,000 coins) for v1.0.4.",
+    "features": [
+      "Таблица Cheat Engine (RU/EN): 0% Осознание, бесконечная энергия, пауза часов дня, ускорение мира x2/x3 и аукциона x4",
+      "Выдача Миллениум-монет (+50 000), Монет с узором (+25 000), репутации (+500), очков талантов (+10) и списание долга",
+      "Редактируемые живые указатели валют, Осознания, энергии, ранга лицензии, репутации, времени и сюжетного дня",
+      "Стартовое сохранение «Богатый старт» (RichStart_Neoru): День 1, 250 000 Миллениум-монет и 50 000 Монет с узором в отдельном слоте"
+    ],
+    "features_en": [
+      "Reversible Cheat Engine table (EN/RU): 0% Awareness freeze, infinite energy, day clock pause, x2/x3 world speed, x4 auction speed",
+      "Instant grants for Millennium Coins (+50,000), Crest Coins (+25,000), Reputation (+500), Talent Points (+10), and loan debt wipe",
+      "Live editable pointers for currencies, Awareness, energy, License Rank, Reputation, time of day, and story day",
+      "Day-1 Rich Start save (RichStart_Neoru): 250,000 Millennium Coins and 50,000 Crest Coins in a separate EasyMultiSave slot"
+    ],
+    "install_steps": [
+      "Таблица .CT: открой AbyssalLapidary_RU_v1.0.CT в Cheat Engine 7.5+, выбери GCMC-Win64-Shipping.exe и активируй верхнюю строку.",
+      "Сохранение: скопируй папку RichStart_Neoru из архива в %LOCALAPPDATA%\\GCMC\\Saved\\SaveGames\\ и загрузи слот в игре."
+    ],
+    "install_steps_en": [
+      "Cheat Table: open AbyssalLapidary_v1.0.CT in Cheat Engine 7.5+, attach to GCMC-Win64-Shipping.exe, and activate the top row.",
+      "Rich Start Save: copy RichStart_Neoru into %LOCALAPPDATA%\\GCMC\\Saved\\SaveGames\\ and load it in-game."
+    ],
+    "keywords": [
+      "abyssal lapidary",
+      "таблица cheat engine",
+      "чит таблица",
+      "сохранение",
+      "богатый старт",
+      "мод-меню",
+      "саквояж огранщика"
+    ],
+    "keywords_en": [
+      "abyssal lapidary cheat engine table",
+      "abyssal lapidary trainer",
+      "abyssal lapidary save",
+      "abyssal lapidary mod menu"
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/60c767a1-7c71-4908-8bf3-3e9e7f6512bb",
+    "github_url": "https://github.com/neoru-droid/abyssal-lapidary-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "cover_color": "#1a1818",
+    "pg_cards": [
+      {
+        "id": "1898600",
+        "kind": "ct",
+        "url": "https://www.playground.ru/misc/cheat/abyssal_lapidary_tablitsa_dlya_cheat_engine_1_0_neoru_droid-1898600"
+      },
+      {
+        "id": "1898602",
+        "kind": "save",
+        "url": "https://www.playground.ru/misc/cheat/abyssal_lapidary_sohranenie_bogatyj_start_1_0_neoru_droid-1898602"
+      }
+    ],
+    "vt_reports": [
+      {
+        "label": "Таблица .CT (RU / EN, .zip)",
+        "filename": "AbyssalLapidary_CT_RU_EN_v1.0.zip",
+        "sha256": "eff3d3f01234438a3654e383e10dd6b10486e45ca2b7c47b0167ca1709741f61",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/eff3d3f01234438a3654e383e10dd6b10486e45ca2b7c47b0167ca1709741f61",
+        "scanned_at": "2026-12-11T06:27:40+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Сохранение «Богатый старт» (.zip)",
+        "filename": "AbyssalLapidary-Save-RichStart-v1.0.zip",
+        "sha256": "79bff3e097a71233f946bd1bded7a42ff98bb890e719d805866d6f0eee5c189a",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/79bff3e097a71233f946bd1bded7a42ff98bb890e719d805866d6f0eee5c189a",
+        "scanned_at": "2026-12-11T06:28:46+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Мод-меню «Саквояж огранщика» v1.0 (.zip)",
+        "filename": "AbyssalLapidary-ModMenu-v1.0.zip",
+        "sha256": "9cbdecf6c309f5b55b234f74d48e988f1271aaabe73ef389779c45c6d8cbf640",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 62,
+        "url": "https://www.virustotal.com/gui/file/9cbdecf6c309f5b55b234f74d48e988f1271aaabe73ef389779c45c6d8cbf640",
+        "scanned_at": "2026-12-11T06:39:53+00:00",
+        "severity": "ok"
+      }
+    ],
+    "cover_cdn_url": "https://images.boosty.to/image/79c595f1-c6cc-459d-a16d-6aada73bb78c"
+  },
+  {
+    "slug": "schedule-i",
+    "title": "Schedule I",
+    "appid": "3164500",
+    "track": "track2",
+    "support_tier": "A",
+    "open_era": true,
+    "owned_on_steam": false,
+    "has_translation": false,
+    "has_mod_menu": false,
+    "has_ct": true,
+    "has_save": false,
+    "version": "1.0",
+    "ct_version": "1.0",
+    "steam_build": "v0.4.7f12",
+    "updated_at": "2026-12-11",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "«Кейс Хайленд-Лаб» и обратимая таблица .CT (+16) под v0.4.7f12: покупки $0, стелс, рост x60 и лаба.",
+    "summary_en": "Hyland Lab Stash Case and reversible .CT (+16) for v0.4.7f12: $0 shops, stealth, 60x grow & instant lab.",
+    "features": [
+      "Игрок: бессмертие, бесконечная выносливость, настраиваемый множитель скорости бега (x2.0)",
+      "Экономика и казино: бесплатные покупки за наличные ($0) + указатель банка, бесплатные покупки по карте ($0), множитель XP (x5), мгновенный отмыв бизнесов, джекпот в слотах",
+      "Город и полиция: заморозка времени (0.0x), отключение комендантского часа, невидимость для патрулей, стелс от преступлений, обнуление розыска",
+      "Лаба и производство: ускоренный рост кустов x60, мгновенные станция смешивания, химстанция, сушилка и котёл"
+    ],
+    "features_en": [
+      "Player: God Mode, Infinite Stamina, editable Move Speed multiplier (2.0x)",
+      "Economy & Casino: Free Cash Purchases ($0) + live Bank pointer, Free Bank Purchases ($0), editable XP Multiplier (5x), Instant Business Laundering, Casino Jackpot",
+      "World & Police: Freeze Time of Day (0.0x), Disable Curfew, Invisible to Patrols, Police Ignore Crimes (Stealth), Never Wanted",
+      "Lab & Production: 60x Fast Plant Growth, Instant Mixing Station, Instant Chemistry / Drying Rack / Cauldron"
+    ],
+    "install_steps": [
+      "Скачай ScheduleI_RU_v1.0.CT (или ScheduleI_EN_v1.0.CT) и открой в Cheat Engine 7.5+.",
+      "Запусти Schedule I, загрузи сохранение, подключись к процессу Schedule I.exe и отмечай нужные пункты по одному (без Ctrl+A)."
+    ],
+    "install_steps_en": [
+      "Download ScheduleI_EN_v1.0.CT and open it in Cheat Engine 7.5+.",
+      "Launch Schedule I, load your save, attach to Schedule I.exe, and toggle options one by one (avoid Ctrl+A)."
+    ],
+    "keywords": [
+      "schedule i",
+      "schedule 1",
+      "таблица cheat engine",
+      "чит таблица",
+      "мод-меню",
+      "кейс хайленд-лаб",
+      "трейнер"
+    ],
+    "keywords_en": [
+      "schedule i cheat engine table",
+      "schedule 1 trainer",
+      "schedule i mod menu",
+      "schedule i steam deck"
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/55cbdb15-7c80-4c54-ab44-6edee38abfae",
+    "github_url": "https://github.com/neoru-droid/schedule-i-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "cover_color": "#1c1e1d",
+    "pg_cards": [
+      {
+        "id": "1898599",
+        "kind": "ct",
+        "url": "https://www.playground.ru/schedule_i/cheat/schedule_i_tablitsa_dlya_cheat_engine_16_1_0_neoru_droid-1898599"
+      }
+    ],
+    "vt_reports": [
+      {
+        "label": "Таблица .CT (RU)",
+        "filename": "ScheduleI_RU_v1.0.CT",
+        "sha256": "af946bae07b374ae8dbb50d816f4a9d4b9ce570142dcd11ff53c4945f5a0f6c4",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/af946bae07b374ae8dbb50d816f4a9d4b9ce570142dcd11ff53c4945f5a0f6c4",
+        "scanned_at": "2026-12-11T04:15:00+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT (EN)",
+        "filename": "ScheduleI_EN_v1.0.CT",
+        "sha256": "8d2d1dba157b3f6da297d0fca7af8279ab55e6d450f377d3fa8e27d4366162ce",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/8d2d1dba157b3f6da297d0fca7af8279ab55e6d450f377d3fa8e27d4366162ce",
+        "scanned_at": "2026-12-11T04:15:00+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Мод-меню «Кейс Хайленд-Лаб» v1.0 (.zip)",
+        "filename": "ScheduleI-ModMenu-v1.0.zip",
+        "sha256": "3ec111121b9b0486c9d44c5030fb2ffb566e646dd9ae77507fd77f888e15a417",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/3ec111121b9b0486c9d44c5030fb2ffb566e646dd9ae77507fd77f888e15a417",
+        "scanned_at": "2026-12-11T08:12:34+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "version.dll (внутри ZIP)",
+        "filename": "version.dll",
+        "sha256": "66aeae5104912e2f38f37d78010f7e2d07c5320a5a8f5ff3fa2dfb380d726b74",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/66aeae5104912e2f38f37d78010f7e2d07c5320a5a8f5ff3fa2dfb380d726b74",
+        "scanned_at": "2026-12-11T08:09:35+00:00",
+        "severity": "ok"
+      }
+    ],
+    "cover_cdn_url": "https://images.boosty.to/image/0789d643-8223-4764-9413-4d1aed31a33b"
   }
 ]
