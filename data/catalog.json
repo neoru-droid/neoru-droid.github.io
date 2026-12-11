@@ -5338,5 +5338,75 @@
     "ea_tier_price": 290,
     "ea_kind": "dll_mod",
     "ea_asset_name": "ScheduleI-ModMenu-v1.0.zip"
+  },
+  {
+    "slug": "professor-layton-new-world-of-steam",
+    "title": "Professor Layton and the New World of Steam",
+    "appid": "3384600",
+    "track": "track1",
+    "owned_on_steam": false,
+    "has_translation": true,
+    "has_mod_menu": false,
+    "has_ct": false,
+    "version": "1.0",
+    "steam_build": "v1.0.1 (Steam)",
+    "updated_at": "2026-12-11",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "seo_title": "Professor Layton: New World of Steam - Русификатор",
+    "summary": "Сюжет, диалоги, дневник Лейтона, все загадки с подсказками, мини-игры, кириллические шрифты и перерисованная игровая графика.",
+    "features": [
+      "Сюжетные сцены, диалоги с жителями Стим-Байсона, дневник Лейтона, тайны, расследования и описания предметов",
+      "Все загадки, подсказки, суперподсказки и ежедневные задания с адаптацией буквенных и словесных головоломок",
+      "Все мини-игры («Кофейня сэра Стипса», «Фэлкон и загадочное яйцо», «Вперёд, Робо-Утка!»), настройки, интерфейс и обучение",
+      "Перерисованные баннеры, штампы, таблички загадок, схемы решений, плашки ответов и обучающие иллюстрации",
+      "Пропорциональные кириллические шрифты в стиле оригинала; озвучку (английскую или японскую) можно выбирать свободно"
+    ],
+    "install_steps": [
+      "Скачайте архив ProfessorLaytonNewWorldOfSteam-RU-v1.0.zip и распакуйте его целиком в отдельную папку.",
+      "На Windows запустите Установить_русификатор.bat, укажите папку с игрой и нажмите «Установить русификатор». На Steam Deck / Linux выполните bash install-steamdeck.sh.",
+      "В настройках игры выберите язык текста «Русский» (работает поверх обоих английских слотов)."
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/3dff2551-33fd-41c8-957d-efa7f687f1b0",
+    "github_url": "https://github.com/neoru-droid/professor-layton-new-world-of-steam-ru",
+    "steam_guide_url": "",
+    "steam_discussion_url": "https://steamcommunity.com/app/3384600/discussions/0/574934781721307446/",
+    "zog_url": "https://forum.zoneofgames.ru/topic/84852-professor-layton-and-the-new-world-of-steam/",
+    "pg_cards": [
+      {
+        "id": "1898637",
+        "kind": "localization",
+        "url": "https://www.playground.ru/professor_layton_and_the_new_world_of_steam/file/professor_layton_and_the_new_world_of_steam_rusifikator_teksta_1_0_neoru_droid-1898637"
+      }
+    ],
+    "cover_color": "#423d3a",
+    "keywords": [
+      "профессор лейтон",
+      "professor layton",
+      "new world of steam",
+      "русификатор",
+      "головоломки",
+      "детектив",
+      "стим-байсон",
+      "level-5"
+    ],
+    "vt_reports": [
+      {
+        "label": "Русификатор v1.0 (.zip)",
+        "filename": "ProfessorLaytonNewWorldOfSteam-RU-v1.0.zip",
+        "sha256": "018d8b59617741ae21d06965caa0498b8967e4cd85bf073f2d184746ad898dc5",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/018d8b59617741ae21d06965caa0498b8967e4cd85bf073f2d184746ad898dc5",
+        "scanned_at": "2026-12-11T11:08:15+00:00",
+        "severity": "ok"
+      }
+    ],
+    "support_tier": "A",
+    "cover_cdn_url": "https://images.boosty.to/image/9e144312-7f74-40e0-8d32-242ee372125f"
   }
 ]
