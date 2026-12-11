@@ -5348,9 +5348,9 @@
     "has_translation": true,
     "has_mod_menu": false,
     "has_ct": false,
-    "version": "1.0",
+    "version": "1.0.1",
     "steam_build": "v1.0.1 (Steam)",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -5366,7 +5366,7 @@
       "Пропорциональные кириллические шрифты в стиле оригинала; озвучку (английскую или японскую) можно выбирать свободно"
     ],
     "install_steps": [
-      "Скачайте архив ProfessorLaytonNewWorldOfSteam-RU-v1.0.zip и распакуйте его целиком в отдельную папку.",
+      "Скачайте архив ProfessorLaytonNewWorldOfSteam-RU-v1.0.1.zip и распакуйте его целиком в отдельную папку.",
       "На Windows запустите Установить_русификатор.bat, укажите папку с игрой и нажмите «Установить русификатор». На Steam Deck / Linux выполните bash install-steamdeck.sh.",
       "В настройках игры выберите язык текста «Русский» (работает поверх обоих английских слотов)."
     ],
@@ -5379,7 +5379,7 @@
       {
         "id": "1898637",
         "kind": "localization",
-        "url": "https://www.playground.ru/professor_layton_and_the_new_world_of_steam/file/professor_layton_and_the_new_world_of_steam_rusifikator_teksta_1_0_neoru_droid-1898637"
+        "url": "https://www.playground.ru/professor_layton_and_the_new_world_of_steam/file/professor_layton_and_the_new_world_of_steam_rusifikator_teksta-1898637"
       }
     ],
     "cover_color": "#423d3a",
@@ -5395,14 +5395,14 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.0 (.zip)",
-        "filename": "ProfessorLaytonNewWorldOfSteam-RU-v1.0.zip",
-        "sha256": "018d8b59617741ae21d06965caa0498b8967e4cd85bf073f2d184746ad898dc5",
+        "label": "Русификатор v1.0.1 (.zip)",
+        "filename": "ProfessorLaytonNewWorldOfSteam-RU-v1.0.1.zip",
+        "sha256": "6b1ad912c9f5fed66b7a8d059b7357140cf8d463071ec5d064f72a4f857cdd60",
         "malicious": 0,
         "suspicious": 0,
-        "total": 65,
-        "url": "https://www.virustotal.com/gui/file/018d8b59617741ae21d06965caa0498b8967e4cd85bf073f2d184746ad898dc5",
-        "scanned_at": "2026-12-11T11:08:15+00:00",
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/6b1ad912c9f5fed66b7a8d059b7357140cf8d463071ec5d064f72a4f857cdd60",
+        "scanned_at": "2026-12-11T13:35:20+00:00",
         "severity": "ok"
       }
     ],
