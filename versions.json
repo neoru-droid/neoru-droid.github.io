@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-11T14:15:30Z",
+  "generated_at": "2026-12-11T14:56:39Z",
   "site_url": "https://neoru-droid.github.io/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -433,6 +433,16 @@
       "ru_url": "https://neoru-droid.github.io/games/sulfur/",
       "en_url": "https://neoru-droid.github.io/en/games/sulfur/",
       "github_url": "https://github.com/neoru-droid/sulfur-mod-ru"
+    },
+    "tainted-grail-foa": {
+      "title": "Tainted Grail: The Fall of Avalon",
+      "version": "1.0",
+      "updated_at": "2026-12-11",
+      "steam_build": "26288436",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/tainted-grail-foa/",
+      "en_url": "https://neoru-droid.github.io/en/games/tainted-grail-foa/",
+      "github_url": "https://github.com/neoru-droid/tainted-grail-foa-mod-ru"
     },
     "the-magus-circle": {
       "title": "The Magus Circle",

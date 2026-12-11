@@ -5408,5 +5408,147 @@
     ],
     "support_tier": "A",
     "cover_cdn_url": "https://images.boosty.to/image/9e144312-7f74-40e0-8d32-242ee372125f"
+  },
+  {
+    "slug": "tainted-grail-foa",
+    "title": "Tainted Grail: The Fall of Avalon",
+    "appid": "1466060",
+    "track": "track2",
+    "support_tier": "A",
+    "open_era": true,
+    "owned_on_steam": true,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": false,
+    "version": "1.0",
+    "ct_version": "1.0",
+    "steam_build": "26288436",
+    "updated_at": "2026-12-11",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "Походный фолиант «Хроника Авалона» и таблица .CT (+46) под билд 26288436: Диск Вирднесса, спавнер 3 000+ предметов и DLC Саррас.",
+    "summary_en": "Avalon Chronicle field tome and reversible .CT (+46) for build 26288436: Wyrdness Astrolabe, 3,000+ item spawner & Sarras DLC.",
+    "features": [
+      "Фолиант «Хроника Авалона» (version.dll, F1 / L3+R3): бессмертие без отключения врагов, интерактивный Диск Вирднесса (рассвет / Ночь 23:00 / Щит), мини-HUD и откат Alt+0",
+      "Живой спавнер 3 000+ предметов прямо из базы игры (RU/EN, ё = е, 7 категорий), выдача Золота и Паутины Вирда, личный тайник из любой точки и все рецепты",
+      "Редактор 6 атрибутов, 17 навыков мастерства и 3 веток дополнения Саррас, 4 реликвии Души Артура, снятие розыска, туман войны, 3 точки телепорта и бэкапы сейвов",
+      "Бесплатно сразу: обратимая таблица Cheat Engine (.CT, +46 опций, RU/EN) под билд 26288436"
+    ],
+    "features_en": [
+      "Avalon Chronicle field tome (single version.dll, F1 / L3+R3): safe God Mode, interactive Wyrdness Astrolabe (dawn / 23:00 Night / Wyrd Shield), Mini-HUD & Alt+0 reset",
+      "Live 3,000+ ItemTemplate spawner (EN/RU, 7 categories), Gold & Ethereal Cobweb grants, personal Stash anywhere and unlock all crafting recipes",
+      "6 base attributes, 17 proficiencies & all 3 Sanctuary of Sarras DLC trees, 4 Arthur Soul Relics, clear bounty, fog of war, 3 waypoints with undo & save backups",
+      "Free on Day 0: reversible Cheat Engine table (.CT, +46 options, EN/RU) for Steam build 26288436"
+    ],
+    "install_steps": [
+      "Мод-меню: распакуй version.dll из TaintedGrailFoA-AvalonChronicle-v1.0.zip в папку игры рядом с Fall of Avalon.exe (BepInEx не нужен) и нажми F1 или L3+R3. Steam Deck: WINEDLLOVERRIDES=\"version=n,b\" %command%.",
+      "Таблица .CT (бесплатно): открой TaintedGrailFoA_RU_EN_v1.0.CT в Cheat Engine 7.4+, выбери Fall of Avalon.exe после загрузки сейва, включи «Захват героя» и отмечай нужные строки по одной (без Ctrl+A)."
+    ],
+    "install_steps_en": [
+      "Mod Menu: extract version.dll from TaintedGrailFoA-AvalonChronicle-v1.0.zip next to Fall of Avalon.exe (no BepInEx required) and press F1 or L3+R3. Steam Deck: WINEDLLOVERRIDES=\"version=n,b\" %command%.",
+      "Cheat Table (free): open TaintedGrailFoA_RU_EN_v1.0.CT in Cheat Engine 7.4+, attach to Fall of Avalon.exe after loading a save, enable Hero Pointer Capture first, and toggle scripts one by one."
+    ],
+    "keywords": [
+      "tainted grail the fall of avalon",
+      "tainted grail",
+      "таблица cheat engine",
+      "чит таблица",
+      "мод-меню",
+      "хроника авалона",
+      "трейнер",
+      "sanctuary of sarras"
+    ],
+    "keywords_en": [
+      "tainted grail the fall of avalon cheat engine table",
+      "tainted grail fall of avalon trainer",
+      "tainted grail mod menu",
+      "avalon chronicle",
+      "tainted grail steam deck"
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/bdba55be-c163-4ad7-9bb4-beb1eb9f3407",
+    "github_url": "https://github.com/neoru-droid/tainted-grail-foa-mod-ru",
+    "steam_guide_url": "",
+    "zog_url": "",
+    "cover_color": "#2e2a28",
+    "pg_cards": [
+      {
+        "id": "1898689",
+        "kind": "ct",
+        "url": "https://www.playground.ru/tainted_grail_the_fall_of_avalon/cheat/tainted_grail_the_fall_of_avalon_tablitsa_dlya_cheat_engine_46_1_0_neoru_droid-1898689"
+      }
+    ],
+    "vt_reports": [
+      {
+        "label": "Мод-меню «Хроника Авалона» v1.0 (.zip)",
+        "filename": "TaintedGrailFoA-AvalonChronicle-v1.0.zip",
+        "sha256": "be0667b79c570646b7053c8d1c055c0de06fac6fee2b3237bf8f68f7b6bf83e4",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/be0667b79c570646b7053c8d1c055c0de06fac6fee2b3237bf8f68f7b6bf83e4",
+        "scanned_at": "2026-12-11T13:48:57+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "version.dll (внутри ZIP)",
+        "filename": "version.dll",
+        "sha256": "ae97cc39608094919820db477bed87bf4eb9f2b4cbf43350bfeb1fd439e7b813",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 69,
+        "url": "https://www.virustotal.com/gui/file/ae97cc39608094919820db477bed87bf4eb9f2b4cbf43350bfeb1fd439e7b813",
+        "scanned_at": "2026-12-11T13:46:58+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT (RU + EN ZIP)",
+        "filename": "TaintedGrailFoA_CT_RU_EN_v1.0.zip",
+        "sha256": "e587ec92ab99229b4b65b8f401e47ae60277b96de52be7d39a8a58d339d6567b",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/e587ec92ab99229b4b65b8f401e47ae60277b96de52be7d39a8a58d339d6567b",
+        "scanned_at": "2026-12-11T11:05:40+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT (RU PlayGround)",
+        "filename": "TaintedGrailFoA_RU_v1.0.CT",
+        "sha256": "31e5b046d911a174ad60d9078a75413ed7d4493bc02227a7ea014d1f07916845",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/31e5b046d911a174ad60d9078a75413ed7d4493bc02227a7ea014d1f07916845",
+        "scanned_at": "2026-12-11T11:06:42+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT (EN FearLess)",
+        "filename": "TaintedGrailFoA_v1.0.CT",
+        "sha256": "9f72139870b030ca28881edbb98c515832a7bd7a5224274f0ea415b7778aab79",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/9f72139870b030ca28881edbb98c515832a7bd7a5224274f0ea415b7778aab79",
+        "scanned_at": "2026-12-11T11:08:30+00:00",
+        "severity": "ok"
+      }
+    ],
+    "ea_post_url": "https://boosty.to/cd_tixo/posts/9dc1b4a3-9a3c-407c-ade8-efeb758fd895",
+    "ea_until": "2026-12-25T18:00:00+03:00",
+    "ea_version": "1.0",
+    "ea_tier": "flagship",
+    "ea_tier_price": 290,
+    "ea_kind": "dll_mod",
+    "ea_asset_name": "TaintedGrailFoA-AvalonChronicle-v1.0.zip",
+    "cover_cdn_url": "https://images.boosty.to/image/6244df69-fdfd-427c-a959-44bff7b5012e"
   }
 ]
