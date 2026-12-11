@@ -5094,7 +5094,7 @@
     "open_era": true,
     "owned_on_steam": false,
     "has_translation": false,
-    "has_mod_menu": false,
+    "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
     "version": "1.0",
@@ -5113,24 +5113,26 @@
     "summary": "«Саквояж огранщика», обратимая таблица .CT и сейв «Богатый старт» (250 000 монет) под v1.0.4.",
     "summary_en": "Lapidary's Coffer overlay, reversible .CT table, and Day-1 Rich Start save (250,000 coins) for v1.0.4.",
     "features": [
-      "Таблица Cheat Engine (RU/EN): 0% Осознание, бесконечная энергия, пауза часов дня, ускорение мира x2/x3 и аукциона x4",
-      "Выдача Миллениум-монет (+50 000), Монет с узором (+25 000), репутации (+500), очков талантов (+10) и списание долга",
-      "Редактируемые живые указатели валют, Осознания, энергии, ранга лицензии, репутации, времени и сюжетного дня",
-      "Стартовое сохранение «Богатый старт» (RichStart_Neoru): День 1, 250 000 Миллениум-монет и 50 000 Монет с узором в отдельном слоте"
+      "Мод-меню «Саквояж огранщика» (F1 / L3+R3): живой спавнер 162 минералов (42 огранки), 14 аномальных руд, 31 инструмента и 30 расходников",
+      "Режиссёр верстака: автоогранка в потоке, макс. твёрдость и вязкость, 0 сек оценка, вечная прочность и очистка Порчи",
+      "Латунные циферблаты дня и Осознания, ускорение аукциона, мини-HUD по F2, бэкапы сейвов и полный откат по Alt+0",
+      "Бесплатно сразу: обратимая таблица Cheat Engine (.CT, RU/EN) и стартовый сейв «Богатый старт» (250 000 Миллениум-монет)"
     ],
     "features_en": [
-      "Reversible Cheat Engine table (EN/RU): 0% Awareness freeze, infinite energy, day clock pause, x2/x3 world speed, x4 auction speed",
-      "Instant grants for Millennium Coins (+50,000), Crest Coins (+25,000), Reputation (+500), Talent Points (+10), and loan debt wipe",
-      "Live editable pointers for currencies, Awareness, energy, License Rank, Reputation, time of day, and story day",
-      "Day-1 Rich Start save (RichStart_Neoru): 250,000 Millennium Coins and 50,000 Crest Coins in a separate EasyMultiSave slot"
+      "Lapidary's Coffer overlay (F1 / L3+R3): live RU/EN spawner for 162 minerals (42 cuts), 14 hunter ores, 31 tools & 30 consumables",
+      "Workbench Director: Flow Auto-Cut, max hardness/toughness, 0s appraisal, infinite durability & corruption purify",
+      "Live brass Day & Awareness dials, auction fast-forward, compact F2 mini-HUD, offline save backups & Alt+0 rollback",
+      "Free on Day 0: reversible Cheat Engine table (.CT, EN/RU) and Day-1 Rich Start save (250,000 Millennium Coins)"
     ],
     "install_steps": [
-      "Таблица .CT: открой AbyssalLapidary_RU_v1.0.CT в Cheat Engine 7.5+, выбери GCMC-Win64-Shipping.exe и активируй верхнюю строку.",
-      "Сохранение: скопируй папку RichStart_Neoru из архива в %LOCALAPPDATA%\\GCMC\\Saved\\SaveGames\\ и загрузи слот в игре."
+      "Мод-меню: распакуй папку GCMC из AbyssalLapidary-ModMenu-v1.0.zip в корень игры (рядом с GCMC-Win64-Shipping.exe) и нажми F1. Steam Deck: WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
+      "Таблица .CT (бесплатно): открой AbyssalLapidary_RU_v1.0.CT в Cheat Engine 7.5+, выбери GCMC-Win64-Shipping.exe и активируй верхнюю строку.",
+      "Сохранение (бесплатно): скопируй RichStart_Neoru в %LOCALAPPDATA%\\GCMC\\Saved\\SaveGames\\."
     ],
     "install_steps_en": [
-      "Cheat Table: open AbyssalLapidary_v1.0.CT in Cheat Engine 7.5+, attach to GCMC-Win64-Shipping.exe, and activate the top row.",
-      "Rich Start Save: copy RichStart_Neoru into %LOCALAPPDATA%\\GCMC\\Saved\\SaveGames\\ and load it in-game."
+      "Mod Menu: extract GCMC from AbyssalLapidary-ModMenu-v1.0.zip into the game folder and press F1 (L3+R3 on controller). Steam Deck: WINEDLLOVERRIDES=\"winhttp=n,b\" %command%.",
+      "Cheat Table (free): open AbyssalLapidary_v1.0.CT in Cheat Engine 7.5+, attach to GCMC-Win64-Shipping.exe, and enable the top row.",
+      "Rich Start Save (free): copy RichStart_Neoru into %LOCALAPPDATA%\\GCMC\\Saved\\SaveGames\\."
     ],
     "keywords": [
       "abyssal lapidary",
@@ -5199,7 +5201,14 @@
         "severity": "ok"
       }
     ],
-    "cover_cdn_url": "https://images.boosty.to/image/79c595f1-c6cc-459d-a16d-6aada73bb78c"
+    "cover_cdn_url": "https://images.boosty.to/image/79c595f1-c6cc-459d-a16d-6aada73bb78c",
+    "ea_post_url": "https://boosty.to/cd_tixo/posts/11b099b8-e99e-4d73-b879-61f951a77679",
+    "ea_until": "2026-12-18T14:30:00+03:00",
+    "ea_version": "1.0",
+    "ea_tier": "standard",
+    "ea_tier_price": 150,
+    "ea_kind": "dll_mod",
+    "ea_asset_name": "AbyssalLapidary-ModMenu-v1.0.zip"
   },
   {
     "slug": "schedule-i",
@@ -5210,7 +5219,7 @@
     "open_era": true,
     "owned_on_steam": false,
     "has_translation": false,
-    "has_mod_menu": false,
+    "has_mod_menu": true,
     "has_ct": true,
     "has_save": false,
     "version": "1.0",
@@ -5229,24 +5238,24 @@
     "summary": "«Кейс Хайленд-Лаб» и обратимая таблица .CT (+16) под v0.4.7f12: покупки $0, стелс, рост x60 и лаба.",
     "summary_en": "Hyland Lab Stash Case and reversible .CT (+16) for v0.4.7f12: $0 shops, stealth, 60x grow & instant lab.",
     "features": [
-      "Игрок: бессмертие, бесконечная выносливость, настраиваемый множитель скорости бега (x2.0)",
-      "Экономика и казино: бесплатные покупки за наличные ($0) + указатель банка, бесплатные покупки по карте ($0), множитель XP (x5), мгновенный отмыв бизнесов, джекпот в слотах",
-      "Город и полиция: заморозка времени (0.0x), отключение комендантского часа, невидимость для патрулей, стелс от преступлений, обнуление розыска",
-      "Лаба и производство: ускоренный рост кустов x60, мгновенные станция смешивания, химстанция, сушилка и котёл"
+      "Мод-меню «Лабораторный кейс Хайленд-Лаб» (version.dll, F1 / F2 / L3+R3): живая колба чистоты, шкала полиции, мгновенный рост и завершение всех станций",
+      "Интерактивная карта 6 районов Хайленд-Пойнт с телепортом по клику, подавлением картеля и 2-кликовыми открытиями с авто-бэкапом",
+      "Живой спавнер 226 предметов реестра (RU/EN), 6 машин (Cheetah), наём персонала, FreeCam, погода, 5 бэкапов сейвов и сброс Alt+0",
+      "Бесплатно сразу: обратимая таблица Cheat Engine (.CT, +16 AOB-скриптов, RU/EN) под v0.4.7f12"
     ],
     "features_en": [
-      "Player: God Mode, Infinite Stamina, editable Move Speed multiplier (2.0x)",
-      "Economy & Casino: Free Cash Purchases ($0) + live Bank pointer, Free Bank Purchases ($0), editable XP Multiplier (5x), Instant Business Laundering, Casino Jackpot",
-      "World & Police: Freeze Time of Day (0.0x), Disable Curfew, Invisible to Patrols, Police Ignore Crimes (Stealth), Never Wanted",
-      "Lab & Production: 60x Fast Plant Growth, Instant Mixing Station, Instant Chemistry / Drying Rack / Cauldron"
+      "Hyland Lab Stash Case MK-IV (single version.dll, F1 / F2 / L3+R3): live Purity Flask, Police Heat dial, instant grow & lab finish",
+      "Interactive 6-district Hyland Point teleport map, Cartel suppression, and 2-click protected mass unlocks with auto-backup",
+      "Live 226-item Registry spawner (EN/RU), 6 vehicles (Cheetah), staff hiring, FreeCam, weather, 5 save backups & Alt+0 rollback",
+      "Free on Day 0: reversible Cheat Engine table (.CT, +16 AOB scripts, EN/RU) for v0.4.7f12"
     ],
     "install_steps": [
-      "Скачай ScheduleI_RU_v1.0.CT (или ScheduleI_EN_v1.0.CT) и открой в Cheat Engine 7.5+.",
-      "Запусти Schedule I, загрузи сохранение, подключись к процессу Schedule I.exe и отмечай нужные пункты по одному (без Ctrl+A)."
+      "Мод-меню: распакуй version.dll из ScheduleI-ModMenu-v1.0.zip в папку игры (рядом с Schedule I.exe) и нажми F1 или F2. Steam Deck: WINEDLLOVERRIDES=\"version=n,b\" %command%.",
+      "Таблица .CT (бесплатно): открой ScheduleI_RU_v1.0.CT в Cheat Engine 7.5+, выбери Schedule I.exe после загрузки сейва и отмечай пункты по одному."
     ],
     "install_steps_en": [
-      "Download ScheduleI_EN_v1.0.CT and open it in Cheat Engine 7.5+.",
-      "Launch Schedule I, load your save, attach to Schedule I.exe, and toggle options one by one (avoid Ctrl+A)."
+      "Mod Menu: extract version.dll from ScheduleI-ModMenu-v1.0.zip into the game folder (next to Schedule I.exe) and press F1 or F2. Steam Deck: WINEDLLOVERRIDES=\"version=n,b\" %command%.",
+      "Cheat Table (free): open ScheduleI_EN_v1.0.CT in Cheat Engine 7.5+, attach to Schedule I.exe after loading your save, and toggle scripts one by one."
     ],
     "keywords": [
       "schedule i",
@@ -5321,6 +5330,13 @@
         "severity": "ok"
       }
     ],
-    "cover_cdn_url": "https://images.boosty.to/image/0789d643-8223-4764-9413-4d1aed31a33b"
+    "cover_cdn_url": "https://images.boosty.to/image/0789d643-8223-4764-9413-4d1aed31a33b",
+    "ea_post_url": "https://boosty.to/cd_tixo/posts/03273e47-9825-466d-9017-c189cd92d95d",
+    "ea_until": "2026-12-25T14:30:00+03:00",
+    "ea_version": "1.0",
+    "ea_tier": "flagship",
+    "ea_tier_price": 290,
+    "ea_kind": "dll_mod",
+    "ea_asset_name": "ScheduleI-ModMenu-v1.0.zip"
   }
 ]
