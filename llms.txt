@@ -9,11 +9,19 @@
 - [Флагманы каталога](https://neoru-droid.com/flagmany/): 4 games
 - [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 48 games
 - [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 32 games
+- [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 54 games
+- [Мод-меню и русификаторы для macOS](https://neoru-droid.com/macos/): 8 games
+- [Обновления и фиксы под патчи Steam](https://neoru-droid.com/obnovleniya/)
+- [Гайд по установке, Steam Deck и откату](https://neoru-droid.com/kak-ustanovit/)
 - [EN Catalog Home](https://neoru-droid.com/en/): All 28 English-supported mod menus & .CT tables
 - [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 28 games
 - [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 4 games
 - [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 27 games
 - [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 18 games
+- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 27 games
+- [macOS Game Trainers & Mod Menus](https://neoru-droid.com/en/macos/): 2 games
+- [Latest Releases & Updates (EN)](https://neoru-droid.com/en/updates/)
+- [Install & Rollback Guide (EN)](https://neoru-droid.com/en/install-guide/)
 - [RU RSS Feed](https://neoru-droid.com/feed.xml)
 - [EN RSS Feed](https://neoru-droid.com/en/feed.xml)
 - [Versions JSON](https://neoru-droid.com/versions.json)
