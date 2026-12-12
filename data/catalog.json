@@ -229,14 +229,14 @@
       "ru"
     ],
     "summary": "Кампания, редактор мутаторов и кооператив до 4 игроков на русском под патч 0.46.6. Отдельно доступны «Штабной терминал Обороны» и таблица .CT.",
-    "summary_en": "Defense HQ Terminal mod menu with presets, perks, and save snapshots, plus a Cheat Engine .CT table for patch 0.45.1 and a separate Russian translation.",
+    "summary_en": "Russian localization v2.3 for patch 0.46.6 (co-op, mutator editor, campaign scripts, 8x speed), plus Defense HQ Terminal mod menu and a Cheat Engine .CT table.",
     "features": [
       "Полный перевод кампании, редактора карт и мутаторов, Мастерской и кооператива под патч 0.46.6 с открытыми словарями MIT",
       "Мод-меню «Штабной терминал Обороны»: неуязвимые стены, боезапас, бюджет, пресеты, перки и снимки сохранений",
       "Таблица Cheat Engine (.CT) под патч 0.45.1 для Windows и Steam Deck"
     ],
     "features_en": [
-      "Complete Russian localization for patch 0.45.1 with a pixel Cyrillic font, Tactical HUD, and open MIT glossaries",
+      "Complete Russian localization v2.3 for patch 0.46.6 (co-op, mutator editor, campaign scripts, 8x speed) with open MIT glossaries",
       "Defense HQ Terminal mod menu: invincible walls, infinite ammo, budget, presets, perks, and save snapshots",
       "Cheat Engine .CT table for patch 0.45.1 with Windows and Steam Deck support"
     ],
@@ -313,7 +313,7 @@
     "mod_github_url": "https://github.com/neoru-droid/zombies-arent-real-trainer-ru",
     "downloads": 588,
     "support_tier": "A",
-    "updated_at": "2026-12-08"
+    "updated_at": "2026-12-12"
   },
   {
     "slug": "frontier-tale",

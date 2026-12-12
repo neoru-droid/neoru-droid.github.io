@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-12T07:08:40Z",
+  "generated_at": "2026-12-12T07:12:13Z",
   "site_url": "https://neoru-droid.github.io/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -517,7 +517,7 @@
     "zombies-arent-real": {
       "title": "Zombies Aren't Real",
       "version": "2.3",
-      "updated_at": "2026-12-08",
+      "updated_at": "2026-12-12",
       "steam_build": "0.46.6 (27320262)",
       "has_en": false,
       "ru_url": "https://neoru-droid.github.io/games/zombies-arent-real/",
