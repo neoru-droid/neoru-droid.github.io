@@ -3627,7 +3627,7 @@
     "has_translation": true,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.7.2",
+    "version": "1.7.3",
     "mod_version": "1.1",
     "ct_version": "1.1",
     "steam_build": "27108750",
@@ -3643,12 +3643,12 @@
     "menu_hotkey": "F1",
     "gamepad_hotkey": "L3 + R3",
     "seo_title": "Thief Remastered - Русификатор, мод-меню, .CT",
-    "summary": "Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.2, озвучка WebCool/Dark Fate, мод-меню и .CT.",
+    "summary": "Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.3, озвучка WebCool/Dark Fate, мод-меню и .CT.",
     "summary_en": "Garrett's Stash in-game mod menu (+24 tools) and standalone Cheat Engine .CT table (+17) with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons.",
     "features": [
-      "Русификатор v1.7.2: DarkFate или neoru-droid, 3 разных стиля книг (включая Dauphin с печатными заглавными), прозрачные/цветные субтитры, «Тусклое зеркало» и «Хранилище»",
+      "Русификатор v1.7.3: DarkFate или neoru-droid, карты в мод-архивах (не ломают T2X), шрифт меню DarkFate, Dauphin от Alone, субтитры 8-20 (включая 11)",
       "Русская озвучка Thief Gold (два отдельных пакета): игровые диалоги от WebCool (v1.0.3) и сюжетные ролики в родном 1080p ремастера (v1.0.2)",
-      "The Black Parade v1.2.2 и озвучка Dark Fate Team v1.0.2: независимый перевод с русским меню на чистой игре, чистые книги, 3 стиля шрифта и карты",
+      "The Black Parade v1.2.3 и озвучка Dark Fate Team v1.0.2: независимый перевод с переключаемыми субтитрами EN/RU через настройки игры, Dauphin от Alone и карты",
       "Мод-меню «Тайник Гарретта» v1.1 (EN / RU): тень 0%, тихие шаги, заморозка стражи, бессмертие, полёт, лавка, выдача стрел и 3 маяка",
       "Отдельная таблица Cheat Engine (.CT, +17) под Steam-версию без установки DLL"
     ],
@@ -3659,9 +3659,9 @@
       "Standalone Cheat Engine .CT table (+17) plus separate Russian localization packs for the base game and The Black Parade"
     ],
     "install_steps": [
-      "Русификатор основной игры v1.7.2: распакуйте ThiefRemastered-RU-v1.7.2.zip и запустите ThiefRemastered-RU-Install.bat (выберите DarkFate или neoru-droid, шрифт и размер субтитров, один из 3 стилей шрифта книг включая Dauphin, прозрачный фон и цветные субтитры; на Steam Deck: ./install-steamdeck.sh).",
+      "Русификатор основной игры v1.7.3: распакуйте ThiefRemastered-RU-v1.7.3.zip и запустите ThiefRemastered-RU-Install.bat (выберите DarkFate или neoru-droid, шрифт меню, стиль и размер субтитров включая 11, один из 3 стилей шрифта книг включая Dauphin от Alone, прозрачный фон и цветные субтитры; на Steam Deck: ./install-steamdeck.sh).",
       "Русская озвучка Thief Gold: отдельно распакуйте ThiefRemastered-Voice-WebCool-v1.0.3.zip (диалоги) и/или ThiefRemastered-Movies-RU-1080p-v1.0.2.zip (ролики 1080p) и запустите соответствующий .bat (на Steam Deck: ./install-steamdeck.sh).",
-      "The Black Parade v1.2.2 и озвучка Dark Fate Team v1.0.2: подпишитесь на кампанию в Мастерской Steam (3850240513), распакуйте ThiefBlackParade-RU-v1.2.2.zip и/или ThiefBlackParade-Voice-DarkFate-v1.0.2.zip и запустите соответствующий .bat (ставится самостоятельно с русским меню и не мешает базовому переводу; на Steam Deck: sh ./install-steamdeck.sh).",
+      "The Black Parade v1.2.3 и озвучка Dark Fate Team v1.0.2: подпишитесь на кампанию в Мастерской Steam (3850240513), распакуйте ThiefBlackParade-RU-v1.2.3.zip и/или ThiefBlackParade-Voice-DarkFate-v1.0.2.zip и запустите соответствующий .bat (ставится самостоятельно с русским меню и переключаемыми субтитрами EN/RU; на Steam Deck: sh ./install-steamdeck.sh).",
       "Мод-меню «Тайник Гарретта» v1.1: скопируйте version.dll рядом с Thief1Remastered.exe и нажмите F1 в игре (на Steam Deck добавьте WINEDLLOVERRIDES=\"version=n,b\" %command%).",
       "Таблица .CT: откройте файл в Cheat Engine 7.5+, выберите Thief1Remastered.exe и включайте нужные пункты по одному."
     ],
@@ -3680,7 +3680,7 @@
       {
         "id": "1896265",
         "kind": "localization",
-        "url": "https://www.playground.ru/thief_the_dark_project/file/thief_the_dark_project_remastered_rusifikator_teksta_i_vseh_kart-1896265"
+        "url": "https://www.playground.ru/thief_the_dark_project/file/thief_the_dark_project_remastered_rusifikator_teksta_kart_i_tekstur_darkfate_neoru_droid-1896265"
       },
       {
         "id": "1896594",
@@ -3698,8 +3698,8 @@
         "url": "https://www.playground.ru/thief_the_dark_project/file/thief_the_dark_project_remastered_russkaya_ozvuchka_dialogov_i_syuzhetnyh_rolikov_1080p_1_0_neoru_droid-1897129"
       }
     ],
-    "cover_cdn_url": "https://images.boosty.to/image/e7b66acb-5c29-4b78-9364-9e03ef26fd0c",
-    "cover_color": "#1a2233",
+    "cover_cdn_url": "https://images.boosty.to/image/d6792705-18a1-4819-83aa-6b37637c904e",
+    "cover_color": "#15151c",
     "keywords": [
       "thief",
       "thief remastered",
@@ -3731,14 +3731,14 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.7.2 (.zip)",
-        "filename": "ThiefRemastered-RU-v1.7.2.zip",
-        "sha256": "30cc2031d60e3aa7df3801ce2ebac81e5ebd7c9635bdedc6393607051fc49258",
+        "label": "Русификатор v1.7.3 (.zip)",
+        "filename": "ThiefRemastered-RU-v1.7.3.zip",
+        "sha256": "cb7bc97f6292068a7490c64d03362d4861daf81dc740501666a065f6c3d73cab",
         "malicious": 0,
         "suspicious": 0,
-        "total": 57,
-        "url": "https://www.virustotal.com/gui/file/30cc2031d60e3aa7df3801ce2ebac81e5ebd7c9635bdedc6393607051fc49258",
-        "scanned_at": "2026-12-10T13:04:39+00:00",
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/cb7bc97f6292068a7490c64d03362d4861daf81dc740501666a065f6c3d73cab",
+        "scanned_at": "2026-12-12T01:28:46+00:00",
         "severity": "ok"
       },
       {
@@ -3764,14 +3764,14 @@
         "severity": "ok"
       },
       {
-        "label": "The Black Parade RU v1.2.2 (.zip)",
-        "filename": "ThiefBlackParade-RU-v1.2.2.zip",
-        "sha256": "511699603be6bcd60f687b485015a491cffc1a1f0e7903173c35d0c260d6fd54",
+        "label": "The Black Parade RU v1.2.3 (.zip)",
+        "filename": "ThiefBlackParade-RU-v1.2.3.zip",
+        "sha256": "6c1541a245cd970c567f87bc553186aa0f9dc9b9c8cb23aeff56586c46791c2a",
         "malicious": 0,
         "suspicious": 0,
-        "total": 62,
-        "url": "https://www.virustotal.com/gui/file/511699603be6bcd60f687b485015a491cffc1a1f0e7903173c35d0c260d6fd54",
-        "scanned_at": "2026-12-10T13:08:26+00:00",
+        "total": 63,
+        "url": "https://www.virustotal.com/gui/file/6c1541a245cd970c567f87bc553186aa0f9dc9b9c8cb23aeff56586c46791c2a",
+        "scanned_at": "2026-12-12T02:47:07+00:00",
         "severity": "ok"
       },
       {
@@ -3809,7 +3809,7 @@
       }
     ],
     "released_at": "2026-12-04",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-12",
     "downloads": 106,
     "steam_guides": [
       {
