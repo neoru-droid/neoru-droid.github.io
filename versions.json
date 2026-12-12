@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-12T02:08:32Z",
+  "generated_at": "2026-12-12T02:58:22Z",
   "site_url": "https://neoru-droid.github.io/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -473,6 +473,16 @@
       "ru_url": "https://neoru-droid.github.io/games/transport-fever-3/",
       "en_url": "https://neoru-droid.github.io/en/games/transport-fever-3/",
       "github_url": "https://github.com/neoru-droid/transport-fever-3-mod-ru"
+    },
+    "valheim": {
+      "title": "Valheim",
+      "version": "1.0",
+      "updated_at": "2026-12-12",
+      "steam_build": "27032906",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/valheim/",
+      "en_url": "https://neoru-droid.github.io/en/games/valheim/",
+      "github_url": "https://github.com/neoru-droid/valheim-mod-ru"
     },
     "warhammer-survivors": {
       "title": "Warhammer Survivors",

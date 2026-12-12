@@ -5551,5 +5551,165 @@
     "ea_asset_name": "TaintedGrailFoA-AvalonChronicle-v1.0.zip",
     "cover_cdn_url": "https://images.boosty.to/image/6244df69-fdfd-427c-a959-44bff7b5012e",
     "fearless_url": "https://fearlessrevolution.com/viewtopic.php?f=4&t=39344&p=474294#p474294"
+  },
+  {
+    "slug": "valheim",
+    "title": "Valheim",
+    "appid": "892970",
+    "track": "track2",
+    "support_tier": "A",
+    "open_era": true,
+    "owned_on_steam": true,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": false,
+    "version": "1.0",
+    "ct_version": "1.0",
+    "steam_build": "27032906",
+    "updated_at": "2026-12-12",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "Рунный Щит Вальгаллы и обратимая таблица .CT (+20) под 1.0.32 (Deep North): компас Вегвизир, русский спавнер 909 предметов и все 7 сил боссов.",
+    "summary_en": "Runic Shield of Valhalla mod menu and reversible .CT (+20) for 1.0.32 (Deep North): Vegvisir compass, 909-item spawner & all 7 boss powers.",
+    "features": [
+      "Мод-меню «Рунный Щит Вальгаллы» (version.dll, F1 / F2 / L3+R3): компас Вегвизир (погода, время суток, ветер), Щит Одина без отключения ИИ, полёт и откат Alt+0",
+      "Русский и английский спавнер 909 предметов 1.0 с родными иконками из базы игры, фильтрами категорий и чистой выдачей без флага читов",
+      "Все 7 сил Отверженных 1.0 без перезарядки, бесплатная стройка и крафт, телепорт с рудой, карта, туман, приручение, 31 набег, 24 навыка и бэкап сейвов",
+      "Бесплатно сразу: обратимая двуязычная таблица Cheat Engine (.CT, +20 опций, RU/EN) под билд 27032906"
+    ],
+    "features_en": [
+      "Runic Shield of Valhalla mod menu (version.dll, F1 / F2 / L3+R3): Vegvisir compass (weather, time, wind), Odin's Shield (enemies still attack), flight & Alt+0 reset",
+      "Localized EN / RU item spawner (909 items) with native game icons, category filters and clean inventory grants without cheat flags",
+      "All 7 Forsaken boss powers with zero cooldown, free build/craft, ore teleport, reveal map, clear Mistlands fog, taming, 31 raids, 24 skills & save backup",
+      "Free on Day 0: reversible Cheat Engine table (.CT, +20 options, EN/RU) for Steam build 27032906"
+    ],
+    "install_steps": [
+      "Мод-меню: распакуй version.dll и папку ValheimRunicShield из Valheim-Runic-Shield-ModMenu-v1.0.zip в корень папки игры рядом с valheim.exe (слот winhttp.dll свободен для BepInEx) и нажми F1, F2 или L3+R3. Steam Deck: ./install-steamdeck.sh и WINEDLLOVERRIDES=\"version=n,b\" %command%.",
+      "Таблица .CT (бесплатно): открой Valheim_RU_v1.0.CT в Cheat Engine 7.5+, выбери valheim.exe после загрузки мира и отмечай нужные пункты галочками по одной."
+    ],
+    "install_steps_en": [
+      "Mod Menu: extract version.dll and ValheimRunicShield/ from Valheim-Runic-Shield-ModMenu-v1.0.zip next to valheim.exe (winhttp.dll stays free for BepInEx) and press F1, F2 or L3+R3. Steam Deck: ./install-steamdeck.sh and WINEDLLOVERRIDES=\"version=n,b\" %command%.",
+      "Cheat Table (free): open Valheim_EN_v1.0.CT in Cheat Engine 7.5+, attach valheim.exe after loading your world and enable scripts one by one."
+    ],
+    "keywords": [
+      "valheim",
+      "valheim 1.0",
+      "deep north",
+      "вальхейм",
+      "мод-меню",
+      "рунный щит вальгаллы",
+      "таблица cheat engine",
+      "чит таблица",
+      "трейнер",
+      "спавнер предметов",
+      "steam deck"
+    ],
+    "keywords_en": [
+      "valheim 1.0 deep north",
+      "valheim cheat engine table",
+      "valheim mod menu",
+      "valheim trainer",
+      "runic shield of valhalla",
+      "valheim item spawner",
+      "valheim steam deck"
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/ad3179d0-256a-48f1-b0aa-2eda1326e6a9",
+    "boosty_publish_at": 1797055860,
+    "ea_post_url": "https://boosty.to/cd_tixo/posts/30471e9f-d463-40b7-92f5-8ce8d7b0703a",
+    "ea_until": "2026-12-26T11:15:00+03:00",
+    "ea_version": "1.0",
+    "ea_tier": "flagship",
+    "ea_tier_price": 290,
+    "ea_kind": "dll_mod",
+    "ea_asset_name": "Valheim-Runic-Shield-ModMenu-v1.0.zip",
+    "github_url": "https://github.com/neoru-droid/valheim-mod-ru",
+    "fearless_url": "https://fearlessrevolution.com/viewtopic.php?f=4&t=22128&p=474314#p474314",
+    "pg_cards": [
+      {
+        "id": "1898815",
+        "kind": "ct",
+        "url": "https://www.playground.ru/valheim/cheat/valheim_tablitsa_dlya_cheat_engine_20_1_0_neoru_droid-1898815"
+      }
+    ],
+    "steam_guide_url": "",
+    "zog_url": "",
+    "cover_color": "#1b262d",
+    "vt_reports": [
+      {
+        "label": "Мод-меню «Рунный Щит Вальгаллы» v1.0 (.zip)",
+        "filename": "Valheim-Runic-Shield-ModMenu-v1.0.zip",
+        "sha256": "ad8d840bfae62736ec56008dc5b87f7cbba3d8ef009a09294d2e5767714fdb73",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/ad8d840bfae62736ec56008dc5b87f7cbba3d8ef009a09294d2e5767714fdb73",
+        "scanned_at": "2026-12-12T02:54:38+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "version.dll (внутри ZIP)",
+        "filename": "version.dll",
+        "sha256": "cb47bf45f7db80fb430b86c376face51bb9ccefa95a554da9a6109c68f6bc2f1",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 69,
+        "url": "https://www.virustotal.com/gui/file/cb47bf45f7db80fb430b86c376face51bb9ccefa95a554da9a6109c68f6bc2f1",
+        "scanned_at": "2026-12-11T04:55:24+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "ValheimRunicShield.dll (внутри ZIP)",
+        "filename": "ValheimRunicShield.dll",
+        "sha256": "22c6e8e002f51bb96d161b481d1f3ff313919f905e49455d0fc6de82d7d1bf70",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 69,
+        "url": "https://www.virustotal.com/gui/file/22c6e8e002f51bb96d161b481d1f3ff313919f905e49455d0fc6de82d7d1bf70",
+        "scanned_at": "2026-12-12T02:53:36+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT (RU + EN ZIP)",
+        "filename": "Valheim-CT-RU-EN-v1.0.zip",
+        "sha256": "f9e1e36172cc5aa3f03028000d3280f827b9db48dd23a938ba322365b06f1f08",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/f9e1e36172cc5aa3f03028000d3280f827b9db48dd23a938ba322365b06f1f08",
+        "scanned_at": "2026-12-11T23:53:57+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT (RU PlayGround)",
+        "filename": "Valheim_RU_v1.0.CT",
+        "sha256": "5d0fad4e1ba3e65a20d10da14c5be05d05f8b93dde316768ccf22a328d641fe6",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/5d0fad4e1ba3e65a20d10da14c5be05d05f8b93dde316768ccf22a328d641fe6",
+        "scanned_at": "2026-12-11T23:55:15+00:00",
+        "severity": "ok"
+      },
+      {
+        "label": "Таблица .CT (EN FearLess Lua-UI)",
+        "filename": "Valheim_FearLess_v1.0.CT",
+        "sha256": "3f6da76ba52e4ac210ff1c34a3895c6cd57724653a7bfc62f9626851fa984236",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/3f6da76ba52e4ac210ff1c34a3895c6cd57724653a7bfc62f9626851fa984236",
+        "scanned_at": "2026-12-12T02:45:25+00:00",
+        "severity": "ok"
+      }
+    ],
+    "cover_cdn_url": "https://images.boosty.to/image/09679b40-ac36-4f5b-939f-ab5656a1b68d"
   }
 ]
