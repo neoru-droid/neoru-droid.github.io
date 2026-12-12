@@ -5866,8 +5866,8 @@
     "ea_version": "1.0",
     "cover_cdn_url": "https://images.boosty.to/image/e18c8651-c49f-4d31-9641-559beae4c0d1",
     "fearless_url": "https://fearlessrevolution.com/viewtopic.php?f=4&t=41774",
-    "ea_kind": "major_update",
-    "ea_tier_price": 150
+    "ea_tier_price": 150,
+    "ea_kind": "major_update"
   },
   {
     "slug": "repo",
