@@ -4,6 +4,6 @@ Allow: /
 User-agent: Yandex
 Allow: /
 Clean-param: utm_source&utm_medium&utm_campaign&q&type&platform&sort /
-Host: https://neoru-droid.github.io
+Host: https://neoru-droid.com
 
-Sitemap: https://neoru-droid.github.io/sitemap.xml
+Sitemap: https://neoru-droid.com/sitemap.xml

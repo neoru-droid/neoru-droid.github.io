@@ -3,6 +3,12 @@ name: IndexNow after GitHub Pages deploy
 on:
   deployment_status:
   workflow_dispatch:
+    inputs:
+      submit_all:
+        description: "Submit all URLs from sitemap.xml instead of commit delta"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -21,27 +27,34 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
-      - name: Submit live sitemap URLs to IndexNow (Bing & Yandex)
+      - name: Submit changed sitemap URLs to IndexNow (Bing & Yandex)
         env:
-          SITE_HOST: neoru-droid.github.io
-          SITEMAP_URL: https://neoru-droid.github.io/sitemap.xml
+          SUBMIT_ALL: ${{ github.event.inputs.submit_all || 'false' }}
         run: |
           python3 - <<'PY'
           import json
           import os
           import pathlib
           import re
+          import subprocess
           import sys
           import time
           import urllib.error
           import urllib.request
           import xml.etree.ElementTree as ET
 
-          host = os.environ["SITE_HOST"].strip()
-          sitemap_url = os.environ["SITEMAP_URL"].strip()
+          cname_path = pathlib.Path("CNAME")
+          host = (
+              cname_path.read_text(encoding="utf-8").strip().lower().rstrip(".")
+              if cname_path.is_file() and cname_path.read_text(encoding="utf-8").strip()
+              else "neoru-droid.github.io"
+          )
+          sitemap_url = f"https://{host}/sitemap.xml"
+          submit_all = str(os.environ.get("SUBMIT_ALL") or "").strip().lower() == "true"
 
-          # Locate public IndexNow key file (<32-hex>.txt) in repo root (0 secrets in GitHub)
           key_files = sorted(
               p for p in pathlib.Path(".").iterdir()
               if p.is_file() and re.fullmatch(r"[0-9a-fA-F]{32}\.txt", p.name)
@@ -56,41 +69,93 @@ jobs:
               print(f"Key file {key_file.name} content mismatch; aborting.", file=sys.stderr)
               sys.exit(1)
 
-          # Fetch live sitemap.xml with brief retry to let CDN propagate
-          xml_bytes = b""
-          for attempt in range(1, 5):
+          def parse_sitemap(xml_text: str) -> dict[str, str]:
+              if not xml_text.strip():
+                  return {}
               try:
-                  req = urllib.request.Request(
-                      f"{sitemap_url}?_cb={int(time.time())}",
-                      headers={"User-Agent": "neoru-droid-indexnow-action/1.0"},
-                  )
-                  with urllib.request.urlopen(req, timeout=20) as resp:
-                      if resp.status == 200:
-                          xml_bytes = resp.read()
-                          break
-              except Exception as exc:
-                  print(f"Attempt {attempt} fetching sitemap failed: {exc}", file=sys.stderr)
-              time.sleep(5)
+                  root = ET.fromstring(xml_text)
+              except ET.ParseError:
+                  return {}
+              prefix = f"https://{host}/"
+              out: dict[str, str] = {}
+              for elem in root.iter():
+                  if not (elem.tag == "url" or elem.tag.endswith("}url")):
+                      continue
+                  loc, lm = "", ""
+                  for child in elem:
+                      if child.tag == "loc" or child.tag.endswith("}loc"):
+                          loc = (child.text or "").strip()
+                      elif child.tag == "lastmod" or child.tag.endswith("}lastmod"):
+                          lm = (child.text or "").strip()
+                  if loc.startswith(prefix):
+                      out[loc] = lm
+              return out
 
-          if not xml_bytes:
-              print("Failed to fetch live sitemap.xml; aborting.", file=sys.stderr)
+          def wait_live_sitemap() -> str:
+              for attempt in range(1, 5):
+                  try:
+                      req = urllib.request.Request(
+                          f"{sitemap_url}?_cb={int(time.time())}",
+                          headers={"User-Agent": "neoru-droid-indexnow-action/2.0"},
+                      )
+                      with urllib.request.urlopen(req, timeout=20) as resp:
+                          if resp.status == 200:
+                              return resp.read().decode("utf-8", errors="replace")
+                  except Exception as exc:
+                      print(f"Attempt {attempt} fetching live sitemap failed: {exc}", file=sys.stderr)
+                  time.sleep(5)
+              return ""
+
+          def html_diff_urls(valid_urls: set[str]) -> list[str]:
+              proc = subprocess.run(
+                  ["git", "diff", "--name-only", "HEAD~1", "HEAD"],
+                  capture_output=True, text=True, check=False,
+              )
+              if proc.returncode != 0:
+                  return []
+              out: list[str] = []
+              for raw in proc.stdout.splitlines():
+                  rel = raw.strip().replace("\\", "/")
+                  if not rel.endswith(".html") or rel == "404.html":
+                      continue
+                  path_part = "" if rel == "index.html" else rel.removesuffix("index.html")
+                  url = f"https://{host}/{path_part}"
+                  if url in valid_urls:
+                      out.append(url)
+              return list(dict.fromkeys(out))
+
+          live_xml = wait_live_sitemap()
+          curr_path = pathlib.Path("sitemap.xml")
+          curr_xml = curr_path.read_text(encoding="utf-8") if curr_path.is_file() else live_xml
+          curr_map = parse_sitemap(curr_xml)
+          if not curr_map:
+              print("Empty sitemap.xml; aborting.", file=sys.stderr)
               sys.exit(1)
 
-          root = ET.fromstring(xml_bytes)
-          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-          urls = []
-          for loc in root.findall(".//sm:url/sm:loc", ns):
-              href = (loc.text or "").strip()
-              if href.startswith(f"https://{host}/"):
-                  urls.append(href)
+          if submit_all:
+              urls = list(curr_map.keys())
+              mode = "submit_all"
+          else:
+              prev_proc = subprocess.run(
+                  ["git", "show", "HEAD~1:sitemap.xml"],
+                  capture_output=True, text=True, check=False,
+              )
+              prev_map = parse_sitemap(prev_proc.stdout) if prev_proc.returncode == 0 else {}
+              if not prev_map:
+                  urls = list(curr_map.keys())
+                  mode = "initial_full"
+              else:
+                  changed = [u for u, lm in curr_map.items() if u not in prev_map or prev_map[u] != lm]
+                  removed = [u for u in prev_map if u not in curr_map]
+                  urls = list(dict.fromkeys([*changed, *removed]))
+                  mode = "sitemap_delta"
+                  if not urls:
+                      urls = html_diff_urls(set(curr_map.keys()))
+                      mode = "html_diff_delta"
+
+          print(f"Host={host} | mode={mode} | urls_to_submit={len(urls)} (sitemap_total={len(curr_map)})")
           if not urls:
-              # Fallback without namespace
-              for elem in root.iter():
-                  if elem.tag.endswith("loc") and (elem.text or "").strip().startswith(f"https://{host}/"):
-                      urls.append(elem.text.strip())
-          urls = list(dict.fromkeys(urls))
-          print(f"Collected {len(urls)} live URLs from {sitemap_url}")
-          if not urls:
+              print("No content URLs changed in this deploy; skipping IndexNow ping.")
               sys.exit(0)
 
           payload = json.dumps({
@@ -111,7 +176,7 @@ jobs:
                   data=payload,
                   headers={
                       "Content-Type": "application/json; charset=utf-8",
-                      "User-Agent": "neoru-droid-indexnow-action/1.0",
+                      "User-Agent": "neoru-droid-indexnow-action/2.0",
                   },
                   method="POST",
               )
