@@ -22,6 +22,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/flagships/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/flagmany/"/>
   </url>
+  <url>
+    <loc>https://neoru-droid.com/tablicy-cheat-engine/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/tablicy-cheat-engine/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/cheat-tables/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/tablicy-cheat-engine/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/sohraneniya/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/sohraneniya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/saves/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/sohraneniya/"/>
+  </url>
   <url><loc>https://neoru-droid.com/games/10-million-pixels/</loc><lastmod>2026-12-12</lastmod></url>
   <url>
     <loc>https://neoru-droid.com/games/attack-on-titan-3/</loc>
@@ -265,6 +279,20 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/flagmany/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/flagships/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/flagmany/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/cheat-tables/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/tablicy-cheat-engine/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/cheat-tables/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/tablicy-cheat-engine/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/saves/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/sohraneniya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/saves/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/sohraneniya/"/>
   </url>
   <url>
     <loc>https://neoru-droid.com/en/games/attack-on-titan-3/</loc>
