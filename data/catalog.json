@@ -6017,5 +6017,157 @@
         "detected_engines": []
       }
     ]
+  },
+  {
+    "slug": "attack-on-titan-3",
+    "title": "Attack on Titan 3 / A.O.T. 3",
+    "appid": "2916700",
+    "track": "track1",
+    "support_tier": "A",
+    "open_era": true,
+    "owned_on_steam": true,
+    "has_translation": true,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": false,
+    "version": "1.0",
+    "mod_version": "1.1",
+    "ct_version": "1.4",
+    "steam_build": "26917873",
+    "updated_at": "2026-12-13",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "Полный русификатор текста v1.0, «Приборная рама УПМ» v1.1 и обратимая таблица .CT (+25) для Attack on Titan 3.",
+    "summary_en": "ODM Calibration Mod Menu v1.1 (xinput1_4.dll, F1 / L3+R3) and reversible .CT (+25) for Attack on Titan 3 / A.O.T. 3 (Steam build 26917873).",
+    "features": [
+      "Полный русификатор текста v1.0 (бесплатно сразу): кампания, диалоги, редактор персонажа, снаряжение, обучение и перерисованные баннеры",
+      "Мод-меню «Приборная рама УПМ» v1.1 (xinput1_4.dll, F1 / L3+R3): живой манометр газа, ползунки дальности крюка и скорости троса, урон по титанам до x20",
+      "Отряд и Кузница: воскрешение павших и KIA, статы 250/250 S/S, ёмкость навыков 999, специализации Lv.10 + All 3, безопасная выдача ресурсов и очистка Valuables",
+      "Бесплатно сразу: таблица Cheat Engine v1.4 (+25 опций, RU/EN) под билд 26917873"
+    ],
+    "features_en": [
+      "ODM Calibration Frame v1.1 (xinput1_4.dll, F1 / L3+R3): live analog gas dial, hook range & cable speed sliders, nape damage multiplier up to x20",
+      "Squad & Forge tabs: Active/KIA resurrect, 250/250 S/S stats, 999 skill capacity, Lv.10 + All 3 specializations, safe materials & Clear Valuables unbrick",
+      "Free on Day 0: reversible Cheat Engine table v1.4 (+25 scripts, EN/RU) for Steam build 26917873"
+    ],
+    "install_steps": [
+      "Русификатор (бесплатно): распакуй AttackOnTitan3-RU-v1.0.zip, запусти AttackOnTitan3-RU-Install.bat (или ./install-steamdeck.sh на Steam Deck) и выбери «Русский» в настройках игры.",
+      "Мод-меню: распакуй xinput1_4.dll из AttackOnTitan3-ModMenu-v1.1.zip рядом с AOT3.exe и нажми F1 или L3+R3. Steam Deck: WINEDLLOVERRIDES=\"xinput1_4=n,b\" %command%.",
+      "Таблица .CT (бесплатно): открой AttackOnTitan3_RU_v1.4.CT в Cheat Engine 7.4+, подключись к AOT3.exe и отмечай нужные пункты по одному."
+    ],
+    "install_steps_en": [
+      "Mod Menu: extract xinput1_4.dll from AttackOnTitan3-ModMenu-v1.1.zip next to AOT3.exe and press F1 or L3+R3. Steam Deck: WINEDLLOVERRIDES=\"xinput1_4=n,b\" %command%.",
+      "Cheat Table (free): open AttackOnTitan3_v1.4.CT in Cheat Engine 7.4+, attach to AOT3.exe and enable scripts one by one."
+    ],
+    "keywords": [
+      "attack on titan 3",
+      "aot 3",
+      "атака титанов 3",
+      "русификатор",
+      "мод-меню",
+      "приборная рама упм",
+      "таблица cheat engine",
+      "трейнер"
+    ],
+    "keywords_en": [
+      "attack on titan 3 mod menu",
+      "aot 3 trainer",
+      "aot 3 cheat engine table",
+      "odm calibration mod menu",
+      "attack on titan 3 steam deck"
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/bb4c7268-094f-488d-ba9f-410236355b59",
+    "boosty_publish_at": 1797142020,
+    "ea_post_url": "https://boosty.to/cd_tixo/posts/ff371519-c4dd-4091-948f-61ecc6ba6b72",
+    "ea_until": "2026-12-27T09:07:00+03:00",
+    "ea_version": "1.1",
+    "ea_tier": "flagship",
+    "ea_tier_price": 290,
+    "ea_kind": "dll_mod",
+    "ea_asset_name": "AttackOnTitan3-ModMenu-v1.1.zip",
+    "github_url": "https://github.com/neoru-droid/attack-on-titan-3-ru",
+    "mod_github_url": "https://github.com/neoru-droid/attack-on-titan-3-mod-ru",
+    "fearless_url": "https://fearlessrevolution.com/viewtopic.php?f=4&t=41764&p=474129#p474129",
+    "cover_en_src": "/Users/konstantin/Documents/attack-on-titan-3-mod-ru/media/cover_mod_wide_en.png",
+    "cover_cdn_url": "https://images.boosty.to/image/10d89e70-85c9-4a9d-aa2f-75d9b8189b8f",
+    "cover_color": "#302620",
+    "pg_cards": [
+      {
+        "id": "1898178",
+        "kind": "ct",
+        "url": "https://www.playground.ru/attack_on_titan_3_a_o_t_3/cheat/attack_on_titan_3_tablitsa_dlya_cheat_engine_25_1_4_neoru_droid-1898178"
+      }
+    ],
+    "vt_reports": [
+      {
+        "label": "Русификатор v1.0 (.zip)",
+        "filename": "AttackOnTitan3-RU-v1.0.zip",
+        "sha256": "58ef47dab7d65ceed1021f7ee10d86aea055a6879891db9fe158d926900fd341",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/58ef47dab7d65ceed1021f7ee10d86aea055a6879891db9fe158d926900fd341",
+        "scanned_at": "2026-12-10T05:00:00+00:00",
+        "severity": "ok",
+        "detected_engines": []
+      },
+      {
+        "label": "Мод-меню «Приборная рама УПМ» v1.1 (.zip)",
+        "filename": "AttackOnTitan3-ModMenu-v1.1.zip",
+        "sha256": "7e8b674f3209e154bb4e581e0f9d1e5716ce57b0d641221ac686fb9c89ffcd26",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/7e8b674f3209e154bb4e581e0f9d1e5716ce57b0d641221ac686fb9c89ffcd26",
+        "scanned_at": "2026-12-12T01:01:36+00:00",
+        "severity": "ok",
+        "detected_engines": []
+      },
+      {
+        "label": "Мод-меню xinput1_4.dll [v1.1]",
+        "filename": "xinput1_4.dll",
+        "sha256": "12cd351669c5a649a8516d3fb8bbe259dc3a8b9828f53ba732cda70c936c1bf0",
+        "malicious": 1,
+        "suspicious": 0,
+        "total": 69,
+        "url": "https://www.virustotal.com/gui/file/12cd351669c5a649a8516d3fb8bbe259dc3a8b9828f53ba732cda70c936c1bf0",
+        "scanned_at": "2026-12-12T00:57:00+00:00",
+        "severity": "warning",
+        "detected_engines": [
+          "Skyhigh"
+        ]
+      },
+      {
+        "label": "Таблица .CT RU v1.4",
+        "filename": "AttackOnTitan3_RU_v1.4.CT",
+        "sha256": "6b28bbb126471e416df9df426d452ed2137de387f5d886d1fdc7d3d79f8aa425",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/6b28bbb126471e416df9df426d452ed2137de387f5d886d1fdc7d3d79f8aa425",
+        "scanned_at": "2026-12-12T01:00:18+00:00",
+        "severity": "ok",
+        "detected_engines": []
+      },
+      {
+        "label": "Таблица .CT EN v1.4",
+        "filename": "AttackOnTitan3_v1.4.CT",
+        "sha256": "3fadfdbbb56b290ce46d3bba0205e18c0029efcdc4254212ce923fae3d7c8c6f",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/3fadfdbbb56b290ce46d3bba0205e18c0029efcdc4254212ce923fae3d7c8c6f",
+        "scanned_at": "2026-12-12T00:12:00+00:00",
+        "severity": "ok",
+        "detected_engines": []
+      }
+    ]
   }
 ]

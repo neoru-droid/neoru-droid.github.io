@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-12T07:38:49Z",
+  "generated_at": "2026-12-12T08:00:48Z",
   "site_url": "https://neoru-droid.github.io/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -33,6 +33,16 @@
       "ru_url": "https://neoru-droid.github.io/games/am-i-nima/",
       "en_url": "",
       "github_url": "https://github.com/neoru-droid/am-i-nima-ru"
+    },
+    "attack-on-titan-3": {
+      "title": "Attack on Titan 3 / A.O.T. 3",
+      "version": "1.0",
+      "updated_at": "2026-12-13",
+      "steam_build": "26917873",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/attack-on-titan-3/",
+      "en_url": "https://neoru-droid.github.io/en/games/attack-on-titan-3/",
+      "github_url": "https://github.com/neoru-droid/attack-on-titan-3-ru"
     },
     "booster-pack-heroes": {
       "title": "Booster Pack Heroes",

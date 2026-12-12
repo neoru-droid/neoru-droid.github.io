@@ -2,14 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://neoru-droid.github.io/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/"/>
   </url>
-  <url><loc>https://neoru-droid.github.io/rusifikatory/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/treynery/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://neoru-droid.github.io/flagmany/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://neoru-droid.github.io/rusifikatory/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://neoru-droid.github.io/treynery/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://neoru-droid.github.io/flagmany/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://neoru-droid.github.io/games/attack-on-titan-3/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/attack-on-titan-3/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/attack-on-titan-3/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/attack-on-titan-3/"/>
+  </url>
   <url>
     <loc>https://neoru-droid.github.io/games/repo/</loc>
     <lastmod>2026-12-12</lastmod>
@@ -227,10 +234,17 @@
   <url><loc>https://neoru-droid.github.io/games/broken-reality/</loc><lastmod>2026-12-03</lastmod></url>
   <url>
     <loc>https://neoru-droid.github.io/en/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.github.io/en/games/attack-on-titan-3/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.github.io/games/attack-on-titan-3/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.github.io/en/games/attack-on-titan-3/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.github.io/games/attack-on-titan-3/"/>
   </url>
   <url>
     <loc>https://neoru-droid.github.io/en/games/repo/</loc>
