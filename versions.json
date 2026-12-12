@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-12T07:12:13Z",
+  "generated_at": "2026-12-12T07:38:49Z",
   "site_url": "https://neoru-droid.github.io/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -373,6 +373,16 @@
       "ru_url": "https://neoru-droid.github.io/games/rekindled/",
       "en_url": "",
       "github_url": "https://github.com/neoru-droid/rekindled-ru"
+    },
+    "repo": {
+      "title": "R.E.P.O.",
+      "version": "1.0",
+      "updated_at": "2026-12-12",
+      "steam_build": "26893562",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.github.io/games/repo/",
+      "en_url": "https://neoru-droid.github.io/en/games/repo/",
+      "github_url": "https://github.com/neoru-droid/repo-mod-ru"
     },
     "reshine": {
       "title": "Reshine",

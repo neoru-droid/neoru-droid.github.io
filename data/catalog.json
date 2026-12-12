@@ -233,12 +233,12 @@
     "features": [
       "Полный перевод кампании, редактора карт и мутаторов, Мастерской и кооператива под патч 0.46.6 с открытыми словарями MIT",
       "Мод-меню «Штабной терминал Обороны»: неуязвимые стены, боезапас, бюджет, пресеты, перки и снимки сохранений",
-      "Таблица Cheat Engine (.CT) под патч 0.45.1 для Windows и Steam Deck"
+      "Таблица Cheat Engine (.CT v2.2) под патч 0.46.6 с безопасным AOB-сканом и совместимостью с CE 7.4+"
     ],
     "features_en": [
       "Complete Russian localization v2.3 for patch 0.46.6 (co-op, mutator editor, campaign scripts, 8x speed) with open MIT glossaries",
       "Defense HQ Terminal mod menu: invincible walls, infinite ammo, budget, presets, perks, and save snapshots",
-      "Cheat Engine .CT table for patch 0.45.1 with Windows and Steam Deck support"
+      "Cheat Engine .CT table v2.2 for patch 0.46.6 with safe AOB scanning and CE 7.4+ compatibility"
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/0ec0506b-063f-4be2-a788-40ebe320add7",
     "github_url": "https://github.com/neoru-droid/zombies-arent-real-ru",
@@ -289,25 +289,26 @@
         "severity": "ok"
       },
       {
-        "label": "Мод-меню v2.1 (.zip)",
-        "filename": "ZombiesArentReal-ModMenu-RU-v2.1.zip",
-        "sha256": "76c04937b3950f509247f572e342928b63a59d75327d81dc4dd7bd29b66cde4b",
+        "label": "Мод-меню v2.2 (.zip)",
+        "filename": "ZombiesArentReal-ModMenu-RU-v2.2.zip",
+        "sha256": "3d153302d7ddf5746bce63357766fed8564a68fbf1cdc9d5a78b8278fb50c58a",
         "malicious": 0,
         "suspicious": 0,
         "total": 65,
-        "url": "https://www.virustotal.com/gui/file/76c04937b3950f509247f572e342928b63a59d75327d81dc4dd7bd29b66cde4b",
-        "scanned_at": "2026-12-03T12:30:00+00:00",
+        "url": "https://www.virustotal.com/gui/file/3d153302d7ddf5746bce63357766fed8564a68fbf1cdc9d5a78b8278fb50c58a",
+        "scanned_at": "2026-12-12T07:30:45+00:00",
         "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine v2.0 (.CT)",
-        "filename": "ZombiesArentReal_RU_v2.0.CT",
-        "sha256": "1648bfac016871dcf37bf330b85cc993bda76080ae07b604499f59605a80e6bf",
+        "label": "Таблица Cheat Engine v2.2 (.CT)",
+        "filename": "ZombiesArentReal_RU_v2.2.CT",
+        "sha256": "22388edc3d58f059131ab3e6f6eda12a8783347757aaee47759ceee6f40f75bf",
         "malicious": 0,
         "suspicious": 0,
-        "total": 61,
-        "url": "https://www.virustotal.com/gui/file/1648bfac016871dcf37bf330b85cc993bda76080ae07b604499f59605a80e6bf",
-        "scanned_at": "2026-11-30T22:14:04+00:00"
+        "total": 60,
+        "url": "https://www.virustotal.com/gui/file/22388edc3d58f059131ab3e6f6eda12a8783347757aaee47759ceee6f40f75bf",
+        "scanned_at": "2026-12-12T07:33:04+00:00",
+        "severity": "ok"
       }
     ],
     "mod_github_url": "https://github.com/neoru-droid/zombies-arent-real-trainer-ru",
@@ -5867,5 +5868,154 @@
     "fearless_url": "https://fearlessrevolution.com/viewtopic.php?f=4&t=41774",
     "ea_kind": "major_update",
     "ea_tier_price": 150
+  },
+  {
+    "slug": "repo",
+    "title": "R.E.P.O.",
+    "appid": "3241660",
+    "track": "track2",
+    "support_tier": "A",
+    "open_era": true,
+    "owned_on_steam": true,
+    "has_translation": false,
+    "has_mod_menu": true,
+    "has_ct": true,
+    "has_save": false,
+    "version": "1.0",
+    "ct_version": "1.0",
+    "steam_build": "26893562",
+    "updated_at": "2026-12-12",
+    "platforms": {
+      "windows": true,
+      "steamdeck": true,
+      "macos": false
+    },
+    "ui_languages": [
+      "en",
+      "ru"
+    ],
+    "summary": "Терминал Налоговика и таблица .CT (+17) под v0.5.4: живой радар Т.Л.Ж.К., 3D-сканер, спавнер с 3D-иконками, магнит ценностей и 13 апгрейдов.",
+    "summary_en": "Taxman Collector Terminal mod menu and reversible .CT (+17) for v0.5.4: C.A.R.T. radar, 3D ESP, 3D-icon spawner, loot magnet & 13 upgrades.",
+    "features": [
+      "Мод-меню «Служебный терминал Налоговика» (version.dll, F1 / L3+R3): живой радар Т.Л.Ж.К. и 3D-маркеры ценностей, монстров и точек сбора",
+      "Спавнер оружия, дронов, аптечек и ценностей с родными 3D-иконками и поиском RU / EN, притягивание ценностей к тележке",
+      "Приватное лобби: лечение и оживление голов, 13 сетевых апгрейдов, пульт монстров, офлайн-бэкап сейвов и авто-защита публичного подбора",
+      "Бесплатно сразу: обратимая двуязычная таблица Cheat Engine (.CT, +17 опций, RU/EN) под билд 26893562"
+    ],
+    "features_en": [
+      "Taxman Collector Terminal mod menu (version.dll, F1 / L3+R3): rotating C.A.R.T. radar and 3D world ESP for valuables, monsters & extractions",
+      "3D-icon item spawner (EN / RU search) for weapons, drones, upgrades & valuables plus instant loot pull to C.A.R.T.",
+      "Private lobby crew panel with head revive, 13 upgrades, monster director, offline save backup & automatic Public Lobby guard",
+      "Free on Day 0: reversible bilingual Cheat Engine table (.CT, +17 scripts, EN/RU) for Steam build 26893562"
+    ],
+    "install_steps": [
+      "Мод-меню: распакуй version.dll и папку RepoTerminal из REPO-TaxmanTerminal-v1.0.zip рядом с REPO.exe (слот winhttp.dll свободен для BepInEx) и нажми F1 или L3+R3. Steam Deck: ./install-steamdeck.sh и WINEDLLOVERRIDES=\"version=n,b\" %command%.",
+      "Таблица .CT (бесплатно): открой REPO_RU_v1.0.CT в Cheat Engine 7.5+, выбери процесс REPO.exe и включай нужные пункты по одному."
+    ],
+    "install_steps_en": [
+      "Mod Menu: extract version.dll and RepoTerminal/ from REPO-TaxmanTerminal-v1.0.zip next to REPO.exe (winhttp.dll stays free for BepInEx) and press F1 or L3+R3. Steam Deck: ./install-steamdeck.sh and WINEDLLOVERRIDES=\"version=n,b\" %command%.",
+      "Cheat Table (free): open REPO_EN_v1.0.CT in Cheat Engine 7.5+, attach to REPO.exe and toggle scripts one by one."
+    ],
+    "keywords": [
+      "repo",
+      "r.e.p.o.",
+      "репо",
+      "мод-меню",
+      "терминал налоговика",
+      "таблица cheat engine",
+      "чит таблица",
+      "трейнер",
+      "спавнер",
+      "steam deck"
+    ],
+    "keywords_en": [
+      "r.e.p.o. mod menu",
+      "repo cheat engine table",
+      "repo trainer",
+      "taxman collector terminal",
+      "repo item spawner",
+      "repo steam deck"
+    ],
+    "boosty_url": "https://boosty.to/cd_tixo/posts/7e44639f-2892-4af7-9965-89feaf901ffd",
+    "ea_post_url": "https://boosty.to/cd_tixo/posts/91a9d58a-f87f-4143-af67-0b285eda7d95",
+    "ea_until": "2026-12-19T18:00:00+03:00",
+    "ea_version": "1.0",
+    "ea_tier": "standard",
+    "ea_tier_price": 150,
+    "ea_kind": "dll_mod",
+    "ea_asset_name": "REPO-TaxmanTerminal-v1.0.zip",
+    "github_url": "https://github.com/neoru-droid/repo-mod-ru",
+    "cover_en_src": "/Users/konstantin/Documents/repo-mod-ru/work/covers/cover_wide_en.png",
+    "cover_cdn_url": "https://images.boosty.to/image/fa730c23-1106-49e2-b971-99762a0c3e9f",
+    "cover_color": "#222522",
+    "pg_cards": [
+      {
+        "id": "1898858",
+        "kind": "ct",
+        "url": "https://www.playground.ru/repo/cheat/r_e_p_o_tablitsa_dlya_cheat_engine_17_1_0_neoru_droid-1898858"
+      }
+    ],
+    "vt_reports": [
+      {
+        "label": "Мод-меню «Служебный терминал Налоговика» v1.0 (.zip)",
+        "filename": "REPO-TaxmanTerminal-v1.0.zip",
+        "sha256": "55d680c09ab130dc422cf9d316a941b6ba006bc3b73500933505ed97acfe7ef4",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/55d680c09ab130dc422cf9d316a941b6ba006bc3b73500933505ed97acfe7ef4",
+        "scanned_at": "2026-12-12T00:18:10+00:00",
+        "severity": "ok",
+        "detected_engines": []
+      },
+      {
+        "label": "version.dll",
+        "filename": "version.dll",
+        "sha256": "9398c680d3ec58980371d281214c6ab6faf3e8088f55e7e69a41fb878c9696f0",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 69,
+        "url": "https://www.virustotal.com/gui/file/9398c680d3ec58980371d281214c6ab6faf3e8088f55e7e69a41fb878c9696f0",
+        "scanned_at": "2026-12-12T00:08:53+00:00",
+        "severity": "ok",
+        "detected_engines": []
+      },
+      {
+        "label": "RepoTerminal.dll",
+        "filename": "RepoTerminal.dll",
+        "sha256": "8dcf8d2c93a292ad4775b1a0fa7cc332a7f7d0d72100b922814b60d42798028e",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 69,
+        "url": "https://www.virustotal.com/gui/file/8dcf8d2c93a292ad4775b1a0fa7cc332a7f7d0d72100b922814b60d42798028e",
+        "scanned_at": "2026-12-12T00:19:40+00:00",
+        "severity": "ok",
+        "detected_engines": []
+      },
+      {
+        "label": "Таблица .CT RU v1.0",
+        "filename": "REPO_RU_v1.0.CT",
+        "sha256": "f864c4106ff2c7fbb1597dece79930e8dbd6dede9ebdd3817e1ba5740b724804",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/f864c4106ff2c7fbb1597dece79930e8dbd6dede9ebdd3817e1ba5740b724804",
+        "scanned_at": "2026-12-12T00:10:06+00:00",
+        "severity": "ok",
+        "detected_engines": []
+      },
+      {
+        "label": "Таблица .CT EN v1.0",
+        "filename": "REPO_EN_v1.0.CT",
+        "sha256": "4c7fed6228aaad261374eca449cf532eabd000ff2a43b0c6e464b401e90f5649",
+        "malicious": 0,
+        "suspicious": 0,
+        "total": 61,
+        "url": "https://www.virustotal.com/gui/file/4c7fed6228aaad261374eca449cf532eabd000ff2a43b0c6e464b401e90f5649",
+        "scanned_at": "2026-12-12T00:13:13+00:00",
+        "severity": "ok",
+        "detected_engines": []
+      }
+    ]
   }
 ]
