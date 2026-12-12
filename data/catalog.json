@@ -2860,7 +2860,8 @@
     "cover_color": "#343230",
     "ct_version": "1.1",
     "downloads": 47,
-    "support_tier": "A"
+    "support_tier": "A",
+    "updated_at": "2026-12-04"
   },
   {
     "slug": "dawn-of-war-4",
@@ -3639,10 +3640,10 @@
     "has_translation": true,
     "has_mod_menu": true,
     "has_ct": true,
-    "version": "1.7.3",
+    "version": "1.7.4",
     "mod_version": "1.1",
     "ct_version": "1.1",
-    "steam_build": "27108750",
+    "steam_build": "27330325",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -3658,7 +3659,7 @@
     "summary": "Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.3, озвучка WebCool/Dark Fate, мод-меню и .CT.",
     "summary_en": "Garrett's Stash in-game mod menu (+24 tools) and standalone Cheat Engine .CT table (+17) with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons.",
     "features": [
-      "Русификатор v1.7.3: DarkFate или neoru-droid, карты в мод-архивах (не ломают T2X), шрифт меню DarkFate, Dauphin от Alone, субтитры 8-20 (включая 11)",
+      "Русификатор v1.7.4: DarkFate или neoru-droid, карты в мод-архивах (не ломают T2X), шрифт меню DarkFate, Dauphin от Alone, субтитры 8-20 (включая 11)",
       "Русская озвучка Thief Gold (два отдельных пакета): игровые диалоги от WebCool (v1.0.3) и сюжетные ролики в родном 1080p ремастера (v1.0.2)",
       "The Black Parade v1.2.3 и озвучка Dark Fate Team v1.0.2: независимый перевод с переключаемыми субтитрами EN/RU через настройки игры, Dauphin от Alone и карты",
       "Мод-меню «Тайник Гарретта» v1.1 (EN / RU): тень 0%, тихие шаги, заморозка стражи, бессмертие, полёт, лавка, выдача стрел и 3 маяка",
@@ -3671,7 +3672,7 @@
       "Standalone Cheat Engine .CT table (+17) plus separate Russian localization packs for the base game and The Black Parade"
     ],
     "install_steps": [
-      "Русификатор основной игры v1.7.3: распакуйте ThiefRemastered-RU-v1.7.3.zip и запустите ThiefRemastered-RU-Install.bat (выберите DarkFate или neoru-droid, шрифт меню, стиль и размер субтитров включая 11, один из 3 стилей шрифта книг включая Dauphin от Alone, прозрачный фон и цветные субтитры; на Steam Deck: ./install-steamdeck.sh).",
+      "Русификатор основной игры v1.7.4: распакуйте ThiefRemastered-RU-v1.7.4.zip и запустите ThiefRemastered-RU-Install.bat (выберите DarkFate или neoru-droid, шрифт меню, стиль и размер субтитров включая 11, один из 3 стилей шрифта книг включая Dauphin от Alone, прозрачный фон и цветные субтитры; на Steam Deck: ./install-steamdeck.sh).",
       "Русская озвучка Thief Gold: отдельно распакуйте ThiefRemastered-Voice-WebCool-v1.0.3.zip (диалоги) и/или ThiefRemastered-Movies-RU-1080p-v1.0.2.zip (ролики 1080p) и запустите соответствующий .bat (на Steam Deck: ./install-steamdeck.sh).",
       "The Black Parade v1.2.3 и озвучка Dark Fate Team v1.0.2: подпишитесь на кампанию в Мастерской Steam (3850240513), распакуйте ThiefBlackParade-RU-v1.2.3.zip и/или ThiefBlackParade-Voice-DarkFate-v1.0.2.zip и запустите соответствующий .bat (ставится самостоятельно с русским меню и переключаемыми субтитрами EN/RU; на Steam Deck: sh ./install-steamdeck.sh).",
       "Мод-меню «Тайник Гарретта» v1.1: скопируйте version.dll рядом с Thief1Remastered.exe и нажмите F1 в игре (на Steam Deck добавьте WINEDLLOVERRIDES=\"version=n,b\" %command%).",
@@ -3743,14 +3744,14 @@
     ],
     "vt_reports": [
       {
-        "label": "Русификатор v1.7.3 (.zip)",
-        "filename": "ThiefRemastered-RU-v1.7.3.zip",
-        "sha256": "cb7bc97f6292068a7490c64d03362d4861daf81dc740501666a065f6c3d73cab",
+        "label": "Русификатор v1.7.4 (.zip)",
+        "filename": "ThiefRemastered-RU-v1.7.4.zip",
+        "sha256": "a02ca4be526e527f521e5de4cd553ee61d86df4b5d3d817cad3ffdd3b0b15532",
         "malicious": 0,
         "suspicious": 0,
-        "total": 64,
-        "url": "https://www.virustotal.com/gui/file/cb7bc97f6292068a7490c64d03362d4861daf81dc740501666a065f6c3d73cab",
-        "scanned_at": "2026-12-12T01:28:46+00:00",
+        "total": 65,
+        "url": "https://www.virustotal.com/gui/file/a02ca4be526e527f521e5de4cd553ee61d86df4b5d3d817cad3ffdd3b0b15532",
+        "scanned_at": "2026-12-12T10:29:31+00:00",
         "severity": "ok"
       },
       {
@@ -3800,23 +3801,23 @@
       {
         "label": "Мод-меню v1.1 (.zip)",
         "filename": "Thief_Remastered_ModMenu_v1.1.zip",
-        "sha256": "a0b1ff91b47a08e653dfdc60dcc75a9fc76f3ded06b0f6d90d4bfa7db3a9c7c6",
+        "sha256": "3772ec27dd24e3030786fcfa3f14445bd8fdee4548fdffd63f96575ee77ce78d",
         "malicious": 0,
         "suspicious": 0,
-        "total": 65,
-        "url": "https://www.virustotal.com/gui/file/a0b1ff91b47a08e653dfdc60dcc75a9fc76f3ded06b0f6d90d4bfa7db3a9c7c6",
-        "scanned_at": "2026-12-08T07:16:00+00:00",
+        "total": 67,
+        "url": "https://www.virustotal.com/gui/file/3772ec27dd24e3030786fcfa3f14445bd8fdee4548fdffd63f96575ee77ce78d",
+        "scanned_at": "2026-12-12T11:08:15+00:00",
         "severity": "ok"
       },
       {
         "label": "Таблица .CT v1.1",
         "filename": "Thief_The_Dark_Project_Remastered_v1.1.CT",
-        "sha256": "9b117ba402fa49ac23eee983e0e56a7ee9886e3aca759267c49ac2c15e3c3ae1",
+        "sha256": "8debba8f6b42050c050018e6e6de44d745354256fc9c7be633849713d60154cb",
         "malicious": 0,
         "suspicious": 0,
         "total": 61,
-        "url": "https://www.virustotal.com/gui/file/9b117ba402fa49ac23eee983e0e56a7ee9886e3aca759267c49ac2c15e3c3ae1",
-        "scanned_at": "2026-12-08T07:16:00+00:00",
+        "url": "https://www.virustotal.com/gui/file/8debba8f6b42050c050018e6e6de44d745354256fc9c7be633849713d60154cb",
+        "scanned_at": "2026-12-12T10:30:00+00:00",
         "severity": "ok"
       }
     ],
