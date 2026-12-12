@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-11T23:29:18Z",
+  "generated_at": "2026-12-12T00:01:04Z",
   "site_url": "https://neoru-droid.github.io/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -326,9 +326,9 @@
     },
     "probably-stolen": {
       "title": "Probably Stolen",
-      "version": "1.0",
-      "updated_at": "2026-12-06",
-      "steam_build": "26525552",
+      "version": "1.1",
+      "updated_at": "2026-12-12",
+      "steam_build": "27316719",
       "has_en": true,
       "ru_url": "https://neoru-droid.github.io/games/probably-stolen/",
       "en_url": "https://neoru-droid.github.io/en/games/probably-stolen/",
