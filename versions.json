@@ -1,9 +1,19 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-12T15:17:35Z",
+  "generated_at": "2026-12-12T16:32:43Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
+    "10-million-pixels": {
+      "title": "10 Million Pixels",
+      "version": "1.0",
+      "updated_at": "2026-12-13",
+      "steam_build": "Hotfix 1.0.1 (27298438)",
+      "has_en": false,
+      "ru_url": "https://neoru-droid.com/games/10-million-pixels/",
+      "en_url": "",
+      "github_url": "https://github.com/neoru-droid/10-million-pixels-ru"
+    },
     "9-kings": {
       "title": "9 Kings",
       "version": "1.3",
