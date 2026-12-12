@@ -4160,8 +4160,8 @@
     "has_mod_menu": true,
     "has_ct": true,
     "has_save": true,
-    "version": "1.0.1",
-    "steam_build": "22479045",
+    "version": "1.0.2",
+    "steam_build": "27278562",
     "platforms": {
       "windows": true,
       "steamdeck": true,
@@ -4171,29 +4171,29 @@
       "en",
       "ru"
     ],
-    "summary": "«Скрижаль Ткача»: Шёлковый якорь для боссов без пробежек, мини-HUD, колесо 9 Знаков и 65 инструментов без скамейки, Атлас 12 путей, .CT (+18) и сейв Акта 1.",
-    "summary_en": "Weaver's Tablet: Silk Anchor boss retries, live Boss Mini-HUD, benchless 9-Crest & 65-Tool Wheel, 12 Bellways Atlas, +18 .CT, and Act 1 Save.",
+    "summary": "«Скрижаль Ткача» под Sea of Sorrow: Шёлковый якорь, мини-HUD, 11 Знаков и 70 инструментов без скамейки, Атлас, .CT (+18, v1.1) и сейв Акта 1.",
+    "summary_en": "Weaver's Tablet for Sea of Sorrow: Silk Anchor, Boss Mini-HUD, 11 Crests & 70 Tools, Bellways + Bay Atlas, +18 .CT v1.1, and Act 1 Save.",
     "features": [
-      "Шёлковый якорь и мини-HUD босса (F6 / Alt+R): 3 точки возврата с мгновенным рестартом и пополнением, плюс полоска с HP босса, таймером и ударами",
-      "Колесо Знаков и Арсенал: смена всех 9 Знаков (включая Охотницу II и III) и 65 инструментов с иконками без скамейки, поиск, 0 расхода и 3 билда",
-      "Атлас Фарлума и трекер 100%: переходы к 12 Колокольным путям, вся карта, метки блох, навыки движения, маски, катушка, 27 блох, 230 врагов и 82 желания",
-      "Бой, .CT (+18) и сейв Акта 1: неуязвимость, 1 HP, шёлк, урон иглы, платформинг, 3 бэкапа, Alt+0, .CT (RU/EN) и чистый сейв (50 000 бусин, 7 масок)"
+      "Шёлковый якорь и мини-HUD босса (F6 / Alt+R): 3 точки возврата с рестартом и пополнением, плюс полоска с HP босса, таймером и ударами",
+      "Колесо Знаков и Арсенал: смена всех 11 Знаков (Охотница II/III, Sea of Sorrow) и 70 инструментов без скамейки, поиск, 0 расхода и 3 билда",
+      "Атлас и трекер 100%: 12 Колокольных путей, вся карта (включая Фарлумскую бухту и Синий остров), батискаф, маски, катушка, 27 блох, 258 врагов, 101 желание",
+      "Бой, .CT (+18, v1.1) и сейв Акта 1: неуязвимость, 1 HP, шёлк, урон иглы, платформинг, 3 бэкапа, Alt+0, .CT (RU/EN, CE 7.4+) и сейв (50 000 бусин)"
     ],
     "features_en": [
       "Silk Anchor & Boss Mini-HUD (F6 / Alt+R): 3 arena return points with 1-key full refill retry, plus floating Boss HP bar, timer, and hit counter",
-      "Live Crest & Tool Wheel: benchless swap across all 9 Crests (Hunter II/III) and 65 Tools with native icons, search, Infinite Tools, and 3 loadouts",
-      "Pharloom Atlas & 100% Tracker: 12 Bellway warps, full map & flea pins, movement unlocks, live Masks, Spool, 27 Fleas, 230 Journal entries, 82 Wishes",
-      "Combat, +18 .CT & Act 1 Save: Invincibility, 1 HP, Infinite Silk, Needle Damage, Air Jump/0-CD Dash, 3 backups, Alt+0, dual .CT, clean Act 1 Save"
+      "Live Crest & Tool Wheel: benchless swap across all 11 Crests (Hunter II/III, Sea of Sorrow) and 70 Tools with icons, search, Infinite Tools, 3 loadouts",
+      "Pharloom Atlas & 100% Tracker: 12 Bellway warps, full map & flea pins (incl. Pharloom Bay & Blue Island), Bay Submersible, Masks, Spool, 258 Journal, 101 Wishes",
+      "Combat, +18 .CT v1.1 & Act 1 Save: Invincibility, 1 HP, Infinite Silk, Needle Damage, Air Jump/0-CD Dash, 3 backups, Alt+0, dual .CT (CE 7.4+), Act 1 Save"
     ],
     "install_steps": [
-      "Мод-меню (Windows): если обновляетесь с v1.0 без BepInEx, удалите старый winhttp.dll (при установленном BepInEx его winhttp.dll не трогайте). Распакуйте version.dll и папку SilksongCodex из HollowKnightSilksong-WeaverTablet-v1.0.1.zip рядом с Hollow Knight Silksong.exe и нажмите F1 или F2 (L3 + R3 на геймпаде). Для удаления уберите version.dll и папку SilksongCodex.",
+      "Мод-меню (Windows): если обновляетесь с v1.0 без BepInEx, удалите старый winhttp.dll (при установленном BepInEx его winhttp.dll не трогайте). Распакуйте version.dll и папку SilksongCodex из HollowKnightSilksong-WeaverTablet-v1.0.2.zip рядом с Hollow Knight Silksong.exe и нажмите F1 или F2 (L3 + R3 на геймпаде). Для удаления уберите version.dll и папку SilksongCodex.",
       "Steam Deck / Linux: выполните sh install-steamdeck.sh и добавьте WINEDLLOVERRIDES=\"version=n,b\" %command% в параметры запуска Steam (вместе с BepInEx: WINEDLLOVERRIDES=\"winhttp,version=n,b\" %command%).",
-      "Таблица .CT и сейв: откройте HollowKnightSilksong_RU_v1.0.CT в Cheat Engine 7.5+ (Hollow Knight Silksong.exe); для сохранения Акта 1 нажмите Win+R, откройте %USERPROFILE%\\AppData\\LocalLow\\Team Cherry\\Hollow Knight Silksong (подпапку со своим SteamID; если папки нет, создайте её) и скопируйте user1.dat."
+      "Таблица .CT и сейв: откройте HollowKnightSilksong_RU_v1.1.CT в Cheat Engine 7.4+ (Hollow Knight Silksong.exe); для сохранения Акта 1 нажмите Win+R, откройте %USERPROFILE%\\AppData\\LocalLow\\Team Cherry\\Hollow Knight Silksong (подпапку со своим SteamID; если папки нет, создайте её) и скопируйте user1.dat."
     ],
     "install_steps_en": [
-      "Mod Menu (Windows): if updating from v1.0 without BepInEx, remove the old winhttp.dll (keep BepInEx's winhttp.dll untouched). Extract version.dll and the SilksongCodex folder from HollowKnightSilksong-WeaverTablet-v1.0.1.zip next to Hollow Knight Silksong.exe and press F1 or F2 (L3 + R3 on gamepad). Remove version.dll and SilksongCodex to uninstall.",
+      "Mod Menu (Windows): if updating from v1.0 without BepInEx, remove the old winhttp.dll (keep BepInEx's winhttp.dll untouched). Extract version.dll and the SilksongCodex folder from HollowKnightSilksong-WeaverTablet-v1.0.2.zip next to Hollow Knight Silksong.exe and press F1 or F2 (L3 + R3 on gamepad). Remove version.dll and SilksongCodex to uninstall.",
       "Steam Deck / Linux: run sh install-steamdeck.sh and add WINEDLLOVERRIDES=\"version=n,b\" %command% to Steam Launch Options (with BepInEx: WINEDLLOVERRIDES=\"winhttp,version=n,b\" %command%).",
-      "Cheat Table .CT & Save: open HollowKnightSilksong_EN_v1.0.CT in Cheat Engine 7.5+ (Hollow Knight Silksong.exe); for the Act 1 Save press Win+R, open %USERPROFILE%\\AppData\\LocalLow\\Team Cherry\\Hollow Knight Silksong (your SteamID subfolder; create it if missing), and copy user1.dat."
+      "Cheat Table .CT & Save: open HollowKnightSilksong_EN_v1.1.CT in Cheat Engine 7.4+ (Hollow Knight Silksong.exe); for the Act 1 Save press Win+R, open %USERPROFILE%\\AppData\\LocalLow\\Team Cherry\\Hollow Knight Silksong (your SteamID subfolder; create it if missing), and copy user1.dat."
     ],
     "boosty_url": "https://boosty.to/cd_tixo/posts/4be8359b-9fcb-4543-857b-d613a5b1bc82",
     "github_url": "https://github.com/neoru-droid/hollow-knight-silksong-mod-ru",
@@ -4204,7 +4204,7 @@
       {
         "id": "1896900",
         "kind": "cheat_mod",
-        "url": "https://www.playground.ru/hollow_knight_silksong/cheat/hollow_knight_silksong_mod_menyu_skrizhal_tkacha_30_1_0_neoru_droid-1896900"
+        "url": "https://www.playground.ru/hollow_knight_silksong/cheat/hollow_knight_silksong_mod_menyu_skrizhal_tkacha_30_1_0_2_neoru_droid-1896900"
       },
       {
         "id": "1896901",
@@ -4247,25 +4247,25 @@
     ],
     "vt_reports": [
       {
-        "label": "Мод-меню «Скрижаль Ткача» v1.0.1 (.zip)",
-        "filename": "HollowKnightSilksong-WeaverTablet-v1.0.1.zip",
-        "sha256": "5a3cd87e9841482d1b5664b50b8d5c12f3502d82bc9bfb27af6449fd7bced2cc",
+        "label": "Мод-меню «Скрижаль Ткача» v1.0.2 (.zip)",
+        "filename": "HollowKnightSilksong-WeaverTablet-v1.0.2.zip",
+        "sha256": "502c94271fdd79b69c8ede0150ebb383d8b4e024ade53fb33a96345c2227d0e7",
         "malicious": 0,
         "suspicious": 0,
-        "total": 59,
-        "url": "https://www.virustotal.com/gui/file/5a3cd87e9841482d1b5664b50b8d5c12f3502d82bc9bfb27af6449fd7bced2cc",
-        "scanned_at": "2026-12-10T00:00:05+00:00",
+        "total": 66,
+        "url": "https://www.virustotal.com/gui/file/502c94271fdd79b69c8ede0150ebb383d8b4e024ade53fb33a96345c2227d0e7",
+        "scanned_at": "2026-12-12T01:27:46+00:00",
         "severity": "ok"
       },
       {
         "label": "SilksongCodex.dll (внутри .zip)",
         "filename": "SilksongCodex.dll",
-        "sha256": "06b2649a2651efbf899605839c34a928ae39072952606418c8d480266d63a38a",
+        "sha256": "742a298416a098410483b715f9c7c50c31aacfdc07427445d4d5d561a2862143",
         "malicious": 0,
         "suspicious": 0,
-        "total": 70,
-        "url": "https://www.virustotal.com/gui/file/06b2649a2651efbf899605839c34a928ae39072952606418c8d480266d63a38a",
-        "scanned_at": "2026-12-09T23:45:40+00:00",
+        "total": 69,
+        "url": "https://www.virustotal.com/gui/file/742a298416a098410483b715f9c7c50c31aacfdc07427445d4d5d561a2862143",
+        "scanned_at": "2026-12-12T01:26:44+00:00",
         "severity": "ok"
       },
       {
@@ -4280,36 +4280,36 @@
         "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine v1.0 (.zip)",
-        "filename": "HollowKnightSilksong-CheatTable-v1.0.zip",
-        "sha256": "339388fbee4fa36993349f55acca031b7e1e5d1ba9cc2031f8afb06e3641012c",
+        "label": "Таблица Cheat Engine v1.1 (.zip)",
+        "filename": "HollowKnightSilksong-CheatTable-v1.1.zip",
+        "sha256": "0778730cfb6ca8603056e19fc7d190ece15cc145ac0b18aad604621aac6192c3",
         "malicious": 0,
         "suspicious": 0,
-        "total": 63,
-        "url": "https://www.virustotal.com/gui/file/339388fbee4fa36993349f55acca031b7e1e5d1ba9cc2031f8afb06e3641012c",
-        "scanned_at": "2026-12-06T08:05:10+00:00",
+        "total": 64,
+        "url": "https://www.virustotal.com/gui/file/0778730cfb6ca8603056e19fc7d190ece15cc145ac0b18aad604621aac6192c3",
+        "scanned_at": "2026-12-12T00:57:00+00:00",
         "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine v1.0 RU (.CT)",
-        "filename": "HollowKnightSilksong_RU_v1.0.CT",
-        "sha256": "f217987c01ac23f74adfa59ced0bda4b0bfa2a99741377b90c580d427fd3b2d0",
+        "label": "Таблица Cheat Engine v1.1 RU (.CT)",
+        "filename": "HollowKnightSilksong_RU_v1.1.CT",
+        "sha256": "93a8978fa7e8e635362089f5c6bf280620c1c6a93ee633e324792079387ddaa7",
         "malicious": 0,
         "suspicious": 0,
         "total": 61,
-        "url": "https://www.virustotal.com/gui/file/f217987c01ac23f74adfa59ced0bda4b0bfa2a99741377b90c580d427fd3b2d0",
-        "scanned_at": "2026-12-06T08:06:15+00:00",
+        "url": "https://www.virustotal.com/gui/file/93a8978fa7e8e635362089f5c6bf280620c1c6a93ee633e324792079387ddaa7",
+        "scanned_at": "2026-12-12T01:06:05+00:00",
         "severity": "ok"
       },
       {
-        "label": "Таблица Cheat Engine v1.0 EN (.CT)",
-        "filename": "HollowKnightSilksong_EN_v1.0.CT",
-        "sha256": "2078be366144511225e95a87e4a3c2fbc8ecef7c6af4c3dc0629f1b663648e18",
+        "label": "Таблица Cheat Engine v1.1 EN (.CT)",
+        "filename": "HollowKnightSilksong_EN_v1.1.CT",
+        "sha256": "a514792b5edff65ddb28421f61506c1797ae873c38e23fcfb57c16cde1c66844",
         "malicious": 0,
         "suspicious": 0,
         "total": 61,
-        "url": "https://www.virustotal.com/gui/file/2078be366144511225e95a87e4a3c2fbc8ecef7c6af4c3dc0629f1b663648e18",
-        "scanned_at": "2026-12-06T08:07:20+00:00",
+        "url": "https://www.virustotal.com/gui/file/a514792b5edff65ddb28421f61506c1797ae873c38e23fcfb57c16cde1c66844",
+        "scanned_at": "2026-12-12T01:07:23+00:00",
         "severity": "ok"
       },
       {
@@ -4324,7 +4324,7 @@
         "severity": "ok"
       }
     ],
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-12",
     "cover_cdn_url": "https://images.boosty.to/image/f31cc228-c80d-422f-b60a-e3e6f893173c",
     "support_tier": "A",
     "featured": true

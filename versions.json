@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-12T00:01:04Z",
+  "generated_at": "2026-12-12T02:08:32Z",
   "site_url": "https://neoru-droid.github.io/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -216,9 +216,9 @@
     },
     "hollow-knight-silksong": {
       "title": "Hollow Knight: Silksong",
-      "version": "1.0.1",
-      "updated_at": "2026-12-10",
-      "steam_build": "22479045",
+      "version": "1.0.2",
+      "updated_at": "2026-12-12",
+      "steam_build": "27278562",
       "has_en": true,
       "ru_url": "https://neoru-droid.github.io/games/hollow-knight-silksong/",
       "en_url": "https://neoru-droid.github.io/en/games/hollow-knight-silksong/",
