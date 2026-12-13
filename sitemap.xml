@@ -93,6 +93,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/kak-ustanovit/"/>
   </url>
   <url>
+    <loc>https://neoru-droid.com/games/homm-olden-era/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/homm-olden-era/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/homm-olden-era/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/homm-olden-era/"/>
+  </url>
+  <url>
     <loc>https://neoru-droid.com/games/hades-2/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/hades-2/"/>
@@ -375,6 +382,13 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/sohraneniya/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/saves/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/sohraneniya/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/games/homm-olden-era/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/homm-olden-era/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/homm-olden-era/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/homm-olden-era/"/>
   </url>
   <url>
     <loc>https://neoru-droid.com/en/games/hades-2/</loc>

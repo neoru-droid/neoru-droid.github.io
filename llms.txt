@@ -3,22 +3,22 @@
 > Single-player PC & Steam Deck Russian translations, in-game mod menus (RU | EN), reversible Cheat Engine (.CT) tables, and starter saves by neoru-droid.
 
 ## Main Hubs
-- [RU Catalog Home](https://neoru-droid.com/): All 57 games (translations, mod menus, .CT tables, saves)
+- [RU Catalog Home](https://neoru-droid.com/): All 58 games (translations, mod menus, .CT tables, saves)
 - [Русификаторы для игр Steam](https://neoru-droid.com/rusifikatory/): 17 games
-- [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 53 games
-- [Флагманы каталога](https://neoru-droid.com/flagmany/): 5 games
-- [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 52 games
-- [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 34 games
-- [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 56 games
+- [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 54 games
+- [Флагманы каталога](https://neoru-droid.com/flagmany/): 6 games
+- [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 53 games
+- [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 35 games
+- [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 57 games
 - [Мод-меню и русификаторы для macOS](https://neoru-droid.com/macos/): 8 games
 - [Обновления и фиксы под патчи Steam](https://neoru-droid.com/obnovleniya/)
 - [Гайд по установке, Steam Deck и откату](https://neoru-droid.com/kak-ustanovit/)
-- [EN Catalog Home](https://neoru-droid.com/en/): All 32 English-supported mod menus & .CT tables
-- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 32 games
-- [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 5 games
-- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 31 games
-- [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 20 games
-- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 31 games
+- [EN Catalog Home](https://neoru-droid.com/en/): All 33 English-supported mod menus & .CT tables
+- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 33 games
+- [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 6 games
+- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 32 games
+- [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 21 games
+- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 32 games
 - [macOS Game Trainers & Mod Menus](https://neoru-droid.com/en/macos/): 2 games
 - [Latest Releases & Updates (EN)](https://neoru-droid.com/en/updates/)
 - [Install & Rollback Guide (EN)](https://neoru-droid.com/en/install-guide/)
@@ -27,6 +27,7 @@
 - [Versions JSON](https://neoru-droid.com/versions.json)
 
 ## Games (RU)
+- [Heroes of Might and Magic: Olden Era (v1.0)](https://neoru-droid.com/games/homm-olden-era/): Кодекс Полководца (RU/EN): 8 ресурсов, конструктор 7 слотов армии (155 юнитов), 320 артефактов, 24 сета, магия, законы, таблица .CT (+18) и сейв Храма.
 - [Hades II (v1.0)](https://neoru-droid.com/games/hades-2/): «Гримуар Гекаты» для Hades II 1.0: призыв даров 12 богов, выбор награды следующей двери, Арканы, Аспекты, бэкап сейва и таблица .CT (+15).
 - [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/games/drunken-goddess-reflux/): Поднос богини и бесплатная таблица .CT (+11): рентген 3 рюмок под столом, подмена напитков, градус и ключи.
 - [10 Million Pixels (v1.0)](https://neoru-droid.com/games/10-million-pixels/): Перевёл игру на русский и собрал отдельное мод-меню «Оптиметр 10MP» (RU / EN): сонар, защита Золотого пикселя, лаборатория шаров, .CT и сейвы.
@@ -86,6 +87,7 @@
 - [Broken Reality (v1.1)](https://neoru-droid.com/games/broken-reality/): Диалоги всех локаций, задания журнала, 3D-реплики, браузер, терминалы и имена персонажей на русском без правки файлов игры.
 
 ## Games (EN)
+- [Heroes of Might and Magic: Olden Era (v1.0)](https://neoru-droid.com/en/games/homm-olden-era/): Commander's Codex mod menu (RU/EN): 8 resources, 7-slot army builder (155 units), 320 artifacts, 24 sets, magic, laws, reversible .CT (+18), and Temple save.
 - [Hades II (v1.0)](https://neoru-droid.com/en/games/hades-2/): Hecate's Grimoire mod-menu (Circle of 12 Olympus gods, boon forge, Next Door Reward director, Chronos scale, Arcana, Aspects) and .CT (+15) for 1.0.
 - [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/en/games/drunken-goddess-reflux/): Goddess Bar Tray mod-menu and free .CT (+11): live 3-glass X-Ray strip, drink swap, alcohol/TP control & keys.
 - [10 Million Pixels (v1.0)](https://neoru-droid.com/en/games/10-million-pixels/): Bilingual (EN / RU) right-dock 10MP Optimeter mod menu with Pixel Sonar, Golden Pixel guard, Ball Lab, free .CT tables, and Slot 2 + Slot 3 saves.

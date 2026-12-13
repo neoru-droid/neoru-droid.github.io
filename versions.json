@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-13T09:26:13Z",
+  "generated_at": "2026-12-13T10:38:35Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -263,6 +263,16 @@
       "ru_url": "https://neoru-droid.com/games/hollow-knight-silksong/",
       "en_url": "https://neoru-droid.com/en/games/hollow-knight-silksong/",
       "github_url": "https://github.com/neoru-droid/hollow-knight-silksong-mod-ru"
+    },
+    "homm-olden-era": {
+      "title": "Heroes of Might and Magic: Olden Era",
+      "version": "1.0",
+      "updated_at": "2026-12-13",
+      "steam_build": "26640613",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.com/games/homm-olden-era/",
+      "en_url": "https://neoru-droid.com/en/games/homm-olden-era/",
+      "github_url": "https://github.com/neoru-droid/homm-olden-era-mod-ru"
     },
     "how-they-built-the-pyramids": {
       "title": "How They Built the Pyramids",
