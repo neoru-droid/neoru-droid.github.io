@@ -37,7 +37,7 @@
 - [Tainted Grail: The Fall of Avalon (v1.0)](https://neoru-droid.com/games/tainted-grail-foa/): Походный фолиант «Хроника Авалона» и таблица .CT (+46) под билд 26288436: Диск Вирднесса, спавнер 3 000+ предметов и DLC Саррас.
 - [Professor Layton and the New World of Steam (v1.0.1)](https://neoru-droid.com/games/professor-layton-new-world-of-steam/): Сюжет, диалоги, дневник Лейтона, все загадки с подсказками, мини-игры, кириллические шрифты и перерисованная игровая графика.
 - [Schedule I (v1.0)](https://neoru-droid.com/games/schedule-i/): «Кейс Хайленд-Лаб» и обратимая таблица .CT (+16) под v0.4.7f12: покупки $0, стелс, рост x60 и лаба.
-- [Abyssal Lapidary (v1.0)](https://neoru-droid.com/games/abyssal-lapidary/): «Саквояж огранщика», обратимая таблица .CT и сейв «Богатый старт» (250 000 монет) под v1.0.4.
+- [Abyssal Lapidary (v1.0.1)](https://neoru-droid.com/games/abyssal-lapidary/): «Саквояж огранщика», обратимая таблица .CT и сейв «Богатый старт» (250 000 монет) под v1.0.4.
 - [FINAL FANTASY RESONANCE (v1.0)](https://neoru-droid.com/games/final-fantasy-resonance/): Полный русификатор (текст, шрифты и 13 текстур обучения), мод-меню «Кристальная Скрижаль Резонанса» (+22), .CT (+14) и 2 стартовых сейва.
 - [Lost Bitcoin (v1.0)](https://neoru-droid.com/games/lost-bitcoin/): ЭЛТ-прибор «Крипто-сканер»: живой радар Биткоин-флешки и сейфов, телепорт, печь x10, 134 улучшения, фабрика x8, таблица .CT (+14) и сейв.
 - [Melvor Idle 2: A RuneScape Adventure (v1.0)](https://neoru-droid.com/games/melvor-idle-2/): Полный русский перевод игры, внутриигровое мод-меню «Рунная Шкатулка Мастера» (+22), таблица .CT (+16) и 2 сохранения под 0.11.7-alpha.
@@ -95,7 +95,7 @@
 - [Valheim (v1.0)](https://neoru-droid.com/en/games/valheim/): Runic Shield of Valhalla mod menu and reversible .CT (+20) for 1.0.32 (Deep North): Vegvisir compass, 909-item spawner & all 7 boss powers.
 - [Tainted Grail: The Fall of Avalon (v1.0)](https://neoru-droid.com/en/games/tainted-grail-foa/): Avalon Chronicle field tome and reversible .CT (+46) for build 26288436: Wyrdness Astrolabe, 3,000+ item spawner & Sarras DLC.
 - [Schedule I (v1.0)](https://neoru-droid.com/en/games/schedule-i/): Hyland Lab Stash Case and reversible .CT (+16) for v0.4.7f12: $0 shops, stealth, 60x grow & instant lab.
-- [Abyssal Lapidary (v1.0)](https://neoru-droid.com/en/games/abyssal-lapidary/): Lapidary's Coffer overlay, reversible .CT table, and Day-1 Rich Start save (250,000 coins) for v1.0.4.
+- [Abyssal Lapidary (v1.0.1)](https://neoru-droid.com/en/games/abyssal-lapidary/): Lapidary's Coffer overlay, reversible .CT table, and Day-1 Rich Start save (250,000 coins) for v1.0.4.
 - [FINAL FANTASY RESONANCE (v1.0)](https://neoru-droid.com/en/games/final-fantasy-resonance/): Resonance Crystal Tablet mod-menu (+22, battle dock, live EN/RU), Cheat Engine tables (+14), 2 Chapter 1 starter saves, and Russian patch.
 - [Lost Bitcoin (v1.0)](https://neoru-droid.com/en/games/lost-bitcoin/): CRT Prospector Crypto-Scanner: live Bitcoin stick & safe radar, teleports, furnace x10, 134 upgrades, factory x8, .CT (+14), starter save.
 - [Melvor Idle 2: A RuneScape Adventure (v1.0)](https://neoru-droid.com/en/games/melvor-idle-2/): Runic Master's Chest in-game mod menu (+22, EN / RU), bilingual Cheat Engine .CT tables (+16), and 2-profile Save Pack for Melvor Idle 2 v0.11.7-alpha.
