@@ -3,22 +3,22 @@
 > Single-player PC & Steam Deck Russian translations, in-game mod menus (RU | EN), reversible Cheat Engine (.CT) tables, and starter saves by neoru-droid.
 
 ## Main Hubs
-- [RU Catalog Home](https://neoru-droid.com/): All 55 games (translations, mod menus, .CT tables, saves)
+- [RU Catalog Home](https://neoru-droid.com/): All 57 games (translations, mod menus, .CT tables, saves)
 - [Русификаторы для игр Steam](https://neoru-droid.com/rusifikatory/): 17 games
-- [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 49 games
-- [Флагманы каталога](https://neoru-droid.com/flagmany/): 4 games
-- [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 48 games
-- [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 32 games
-- [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 54 games
+- [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 52 games
+- [Флагманы каталога](https://neoru-droid.com/flagmany/): 5 games
+- [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 51 games
+- [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 33 games
+- [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 56 games
 - [Мод-меню и русификаторы для macOS](https://neoru-droid.com/macos/): 8 games
 - [Обновления и фиксы под патчи Steam](https://neoru-droid.com/obnovleniya/)
 - [Гайд по установке, Steam Deck и откату](https://neoru-droid.com/kak-ustanovit/)
-- [EN Catalog Home](https://neoru-droid.com/en/): All 28 English-supported mod menus & .CT tables
-- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 28 games
-- [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 4 games
-- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 27 games
-- [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 18 games
-- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 27 games
+- [EN Catalog Home](https://neoru-droid.com/en/): All 31 English-supported mod menus & .CT tables
+- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 31 games
+- [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 5 games
+- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 30 games
+- [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 19 games
+- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 30 games
 - [macOS Game Trainers & Mod Menus](https://neoru-droid.com/en/macos/): 2 games
 - [Latest Releases & Updates (EN)](https://neoru-droid.com/en/updates/)
 - [Install & Rollback Guide (EN)](https://neoru-droid.com/en/install-guide/)
@@ -27,7 +27,9 @@
 - [Versions JSON](https://neoru-droid.com/versions.json)
 
 ## Games (RU)
-- [10 Million Pixels (v1.0)](https://neoru-droid.com/games/10-million-pixels/): Перевёл на русский весь интерфейс, главное меню, настройки, дерево навыков, золотую ветвь, слияние способностей, описания всех шаров и подсказки.
+- [Hades II (v1.0)](https://neoru-droid.com/games/hades-2/): «Гримуар Гекаты» для Hades II 1.0: призыв даров 12 богов, выбор награды следующей двери, Арканы, Аспекты, бэкап сейва и таблица .CT (+15).
+- [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/games/drunken-goddess-reflux/): Поднос богини и бесплатная таблица .CT (+11): рентген 3 рюмок под столом, подмена напитков, градус и ключи.
+- [10 Million Pixels (v1.0)](https://neoru-droid.com/games/10-million-pixels/): Перевёл игру на русский и собрал отдельное мод-меню «Оптиметр 10MP» (RU / EN): сонар, защита Золотого пикселя, лаборатория шаров, .CT и сейвы.
 - [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/games/attack-on-titan-3/): Полный русификатор текста v1.0, «Приборная рама УПМ» v1.1 и обратимая таблица .CT (+25) для Attack on Titan 3.
 - [R.E.P.O. (v1.0)](https://neoru-droid.com/games/repo/): Терминал Налоговика и таблица .CT (+17) под v0.5.4: живой радар Т.Л.Ж.К., 3D-сканер, спавнер с 3D-иконками, магнит ценностей и 13 апгрейдов.
 - [Moon Sweepers (v1.0)](https://neoru-droid.com/games/moon-sweepers/): Полевой журнал LSD для лунных смен: орбитальная зачистка, казна, щётка, роверы, рой роботов, таблица .CT и сейв на $500 000.
@@ -84,6 +86,9 @@
 - [Broken Reality (v1.1)](https://neoru-droid.com/games/broken-reality/): Диалоги всех локаций, задания журнала, 3D-реплики, браузер, терминалы и имена персонажей на русском без правки файлов игры.
 
 ## Games (EN)
+- [Hades II (v1.0)](https://neoru-droid.com/en/games/hades-2/): Hecate's Grimoire mod-menu (Circle of 12 Olympus gods, boon forge, Next Door Reward director, Chronos scale, Arcana, Aspects) and .CT (+15) for 1.0.
+- [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/en/games/drunken-goddess-reflux/): Goddess Bar Tray mod-menu and free .CT (+11): live 3-glass X-Ray strip, drink swap, alcohol/TP control & keys.
+- [10 Million Pixels (v1.0)](https://neoru-droid.com/en/games/10-million-pixels/): Bilingual (EN / RU) right-dock 10MP Optimeter mod menu with Pixel Sonar, Golden Pixel guard, Ball Lab, free .CT tables, and Slot 2 + Slot 3 saves.
 - [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/en/games/attack-on-titan-3/): ODM Calibration Mod Menu v1.1 (xinput1_4.dll, F1 / L3+R3) and reversible .CT (+25) for Attack on Titan 3 / A.O.T. 3 (Steam build 26917873).
 - [R.E.P.O. (v1.0)](https://neoru-droid.com/en/games/repo/): Taxman Collector Terminal mod menu and reversible .CT (+17) for v0.5.4: C.A.R.T. radar, 3D ESP, 3D-icon spawner, loot magnet & 13 upgrades.
 - [Moon Sweepers (v1.0)](https://neoru-droid.com/en/games/moon-sweepers/): LSD Field Journal overlay: orbital sector sweep, team wallet, brush, rovers, robot fleet turbo, .CT table, and $500K starter save.

@@ -31,7 +31,7 @@
   </url>
   <url>
     <loc>https://neoru-droid.com/sohraneniya/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/sohraneniya/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/saves/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/sohraneniya/"/>
@@ -92,7 +92,27 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/install-guide/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/kak-ustanovit/"/>
   </url>
-  <url><loc>https://neoru-droid.com/games/10-million-pixels/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://neoru-droid.com/games/hades-2/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/hades-2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/hades-2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/hades-2/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/games/drunken-goddess-reflux/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/drunken-goddess-reflux/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/drunken-goddess-reflux/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/drunken-goddess-reflux/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/games/10-million-pixels/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/10-million-pixels/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/10-million-pixels/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/10-million-pixels/"/>
+  </url>
   <url>
     <loc>https://neoru-droid.com/games/attack-on-titan-3/</loc>
     <lastmod>2026-12-13</lastmod>
@@ -345,10 +365,31 @@
   </url>
   <url>
     <loc>https://neoru-droid.com/en/saves/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/sohraneniya/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/saves/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/sohraneniya/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/games/hades-2/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/hades-2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/hades-2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/hades-2/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/games/drunken-goddess-reflux/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/drunken-goddess-reflux/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/drunken-goddess-reflux/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/drunken-goddess-reflux/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/games/10-million-pixels/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/10-million-pixels/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/10-million-pixels/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/10-million-pixels/"/>
   </url>
   <url>
     <loc>https://neoru-droid.com/en/games/attack-on-titan-3/</loc>

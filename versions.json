@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-13T00:28:18Z",
+  "generated_at": "2026-12-13T05:32:37Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -9,9 +9,9 @@
       "version": "1.0",
       "updated_at": "2026-12-13",
       "steam_build": "Hotfix 1.0.1 (27298438)",
-      "has_en": false,
+      "has_en": true,
       "ru_url": "https://neoru-droid.com/games/10-million-pixels/",
-      "en_url": "",
+      "en_url": "https://neoru-droid.com/en/games/10-million-pixels/",
       "github_url": "https://github.com/neoru-droid/10-million-pixels-ru"
     },
     "9-kings": {
@@ -134,6 +134,16 @@
       "en_url": "https://neoru-droid.com/en/games/dirt-town/",
       "github_url": "https://github.com/neoru-droid/dirt-town-mod-ru"
     },
+    "drunken-goddess-reflux": {
+      "title": "Drunken Goddess Reflux",
+      "version": "1.0",
+      "updated_at": "2026-12-13",
+      "steam_build": "Ver.1.0.0",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.com/games/drunken-goddess-reflux/",
+      "en_url": "https://neoru-droid.com/en/games/drunken-goddess-reflux/",
+      "github_url": "https://github.com/neoru-droid/drunken-goddess-reflux-mod-ru"
+    },
     "dumpster-gang": {
       "title": "Dumpster Gang",
       "version": "1.0.1",
@@ -223,6 +233,16 @@
       "ru_url": "https://neoru-droid.com/games/gta-6/",
       "en_url": "https://neoru-droid.com/en/games/gta-6/",
       "github_url": ""
+    },
+    "hades-2": {
+      "title": "Hades II",
+      "version": "1.0",
+      "updated_at": "2026-12-13",
+      "steam_build": "25481925",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.com/games/hades-2/",
+      "en_url": "https://neoru-droid.com/en/games/hades-2/",
+      "github_url": "https://github.com/neoru-droid/hades-2-mod-ru"
     },
     "here-comes-the-horde": {
       "title": "Here Comes the Horde",
