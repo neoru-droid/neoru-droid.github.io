@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-13T22:16:39Z",
+  "generated_at": "2026-12-13T22:39:16Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -27,7 +27,7 @@
     "abyssal-lapidary": {
       "title": "Abyssal Lapidary",
       "version": "1.0.2",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "steam_build": "v1.0.4",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/abyssal-lapidary/",
@@ -36,9 +36,9 @@
     },
     "am-i-nima": {
       "title": "Am I Nima",
-      "version": "1.11",
-      "updated_at": "2026-12-08",
-      "steam_build": "1.0.8 (27021442)",
+      "version": "1.12",
+      "updated_at": "2026-12-14",
+      "steam_build": "1.0.19 (27303027)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/am-i-nima/",
       "en_url": "",
@@ -526,8 +526,8 @@
     },
     "thief-remastered": {
       "title": "Thief: The Dark Project Remastered",
-      "version": "1.7.4",
-      "updated_at": "2026-12-12",
+      "version": "1.7.5",
+      "updated_at": "2026-12-14",
       "steam_build": "27330325",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/thief-remastered/",
