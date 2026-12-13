@@ -11,7 +11,7 @@ const totalSec = Math.max(0, Math.floor(msLeft / 1000));
 if (totalSec >= 86400) {
 const days = Math.floor(totalSec / 86400);
 const hrs = Math.floor((totalSec % 86400) / 3600);
-return `${days}d ${hrs}h`;
+return `${days} дн ${hrs} ч`;
 }
 return formatCountdown(msLeft);
 }
@@ -40,33 +40,33 @@ freeAlt.removeAttribute("target");
 freeAlt.removeAttribute("rel");
 freeAlt.className = "btn btn-secondary";
 freeAlt.href = coverLink.getAttribute("href") || "#";
-freeAlt.textContent = "Details & media";
+freeAlt.textContent = "Кадры и детали";
 }
 const btn = card.querySelector(".btn-ea-accent, .btn-primary");
 if (btn) {
 btn.className = "btn btn-shelf";
-btn.innerHTML = '<span class="btn-free-dot" aria-hidden="true"></span>Download on Boosty <span class="btn-shelf-arrow" aria-hidden="true">↗</span>';
+btn.innerHTML = '<span class="btn-free-dot" aria-hidden="true"></span>Скачать на Boosty <span class="btn-shelf-arrow" aria-hidden="true">↗</span>';
 }
 }
 const heroBox = node.closest(".game-cta-box");
 if (heroBox) {
 const heroBtn = heroBox.querySelector(".btn-primary");
-if (heroBtn) heroBtn.textContent = "Download on Boosty ↗";
+if (heroBtn) heroBtn.textContent = "Скачать на Boosty ↗";
 const valNote = heroBox.querySelector(".ea-value-note");
 if (valNote) valNote.remove();
 heroBox.querySelectorAll("[data-ea-free-btn]").forEach((el) => el.remove());
 const eaHint = heroBox.querySelector("[data-ea-cta-hint]");
-if (eaHint) eaHint.textContent = "Open archives on Boosty and GitHub.";
+if (eaHint) eaHint.textContent = "Архивы открыты в каталоге.";
 heroBox.querySelectorAll("[data-ea-tg-remind]").forEach((el) => {
 el.removeAttribute("data-ea-tg-remind");
 el.setAttribute("data-open-tg-cta", "1");
-const nextText = el.getAttribute("data-open-label") || "Patch fixes & releases in Telegram ↗";
+const nextText = el.getAttribute("data-open-label") || "Патчи и новые игры в Telegram ↗";
 (el.querySelector(".tg-pill-label") || el).textContent = nextText;
 });
 const mobBar = document.getElementById("mobile-cta-bar");
 if (mobBar) {
 const mobBtn = mobBar.querySelector(".btn-primary");
-if (mobBtn) mobBtn.textContent = "Download on Boosty ↗";
+if (mobBtn) mobBtn.textContent = "Скачать на Boosty ↗";
 mobBar.querySelectorAll("[data-ea-free-btn]").forEach((el) => el.remove());
 }
 }
@@ -76,11 +76,11 @@ return;
 const clock = node.querySelector(".ea-clock");
 if (clock) {
 if (Math.floor(diff / 1000) <= 0) {
-clock.textContent = "Unlocking...";
+clock.textContent = "Открывается...";
 } else {
 clock.textContent = node.classList.contains("ea-inline")
-? `Early access · unlocks in ${formatCardCountdown(diff)}`
-: `Early access · ${formatCardCountdown(diff)}`;
+? `Ранний доступ · до открытия ${formatCardCountdown(diff)}`
+: `Ранний доступ · ${formatCardCountdown(diff)}`;
 }
 }
 });
@@ -93,7 +93,7 @@ copyBtn.addEventListener("click", () => {
 const url = copyBtn.getAttribute("data-copy-url") || window.location.href;
 navigator.clipboard.writeText(url).then(() => {
 const orig = copyBtn.textContent;
-copyBtn.textContent = "Link copied ✓";
+copyBtn.textContent = "Ссылка скопирована ✓";
 setTimeout(() => { copyBtn.textContent = orig; }, 1800);
 }).catch(() => {});
 });
@@ -220,10 +220,10 @@ const ctSources = ["ct_table", "ct"];
 let returnMsg = "";
 if (productSources.includes(utmSource)) {
 returnMsg = utmBar.getAttribute("data-is-steam") === "0"
-? "Using this pack? Follow on Boosty for game updates and new releases."
-: "Using this pack? Follow on Boosty for Steam patch fixes and new releases.";
+? "Уже пользуешься сборкой? Нажми «Отслеживать» на Boosty, чтобы получать свежие обновления"
+: "Уже пользуешься сборкой? Нажми «Отслеживать» на Boosty, чтобы получать фиксы под патчи Steam";
 } else if (ctSources.includes(utmSource)) {
-returnMsg = "Using the .CT table? Follow on Boosty for patch fixes and updates.";
+returnMsg = "Пользуешься таблицей .CT? Нажми «Отслеживать» на Boosty ради фиксов под патчи";
 }
 if (returnMsg) {
 const utmText = utmBar.querySelector("[data-utm-return-text]");
@@ -235,3 +235,4 @@ utmBar.hidden = false;
 
 (function(){var box=document.getElementById("download-box");var bar=document.getElementById("post-download-bar");if(!box||!bar||!box.addEventListener)return;function reveal(e){if(e.type==="auxclick"&&e.button!==1)return;var a=e.target&&e.target.closest&&e.target.closest(".download-sources a, .download-mirrors a, .download-extra-pg a");if(!a)return;var utm=document.getElementById("utm-return-bar");if(utm)utm.hidden=true;bar.hidden=false;bar.classList.add("is-visible");}box.addEventListener("click",reveal);box.addEventListener("auxclick",reveal);var cls=bar.querySelector("[data-post-dl-close=\"1\"]");if(cls)cls.addEventListener("click",function(){bar.hidden=true;bar.classList.remove("is-visible");});})();
 (function(){if(!document.querySelectorAll)return;var nodes=document.querySelectorAll("a[data-boosty-scheduled-url][data-boosty-publish-at]");if(!nodes||!nodes.length)return;var BOOSTY_ICON='<path d="M11 2.5 5 11h4.5L8.8 17.5 15 9h-4.5L11 2.5Z"/>';function apply(a){var url=a.getAttribute("data-boosty-scheduled-url");if(!url)return;a.setAttribute("href",url);var lbl=a.getAttribute("data-boosty-ready-label");var span=a.querySelector&&a.querySelector("[data-boosty-label]");if(lbl&&span)span.textContent=lbl;var goal=a.getAttribute("data-boosty-ready-track");if(goal)a.setAttribute("data-track-goal",goal);var svg=a.querySelector&&a.querySelector("svg.src-icon");if(svg)svg.innerHTML=BOOSTY_ICON;var card=a.closest&&a.closest(".ea-separate-card,.spotlight-card,.spotlight-info");if(card){var t=card.querySelector("[data-ea-ready-title]");if(t){t.textContent=t.getAttribute("data-ea-ready-title");t.removeAttribute("data-ea-ready-title");}var u=card.querySelector("[data-ea-ready-unlock]");if(u){u.textContent=u.getAttribute("data-ea-ready-unlock");u.removeAttribute("data-ea-ready-unlock");}var b=card.querySelector("[data-ea-until-ready]");if(b){b.setAttribute("data-ea-until",b.getAttribute("data-ea-until-ready"));b.removeAttribute("data-ea-until-ready");}}a.removeAttribute("data-boosty-scheduled-url");a.removeAttribute("data-boosty-publish-at");a.removeAttribute("data-boosty-ready-label");a.removeAttribute("data-boosty-ready-track");}function check(){var now=Date.now()/1000,next=Infinity;for(var i=0;i<nodes.length;i++){var a=nodes[i],ts=Number(a.getAttribute("data-boosty-publish-at"));if(!ts)continue;if(now>=ts)apply(a);else if(ts-now<7200)next=Math.min(next,(ts-now)*1000+500);}if(typeof setTimeout==="function"&&isFinite(next))setTimeout(check,Math.max(1000,Math.ceil(next)));}check();})();(function(){if(!document.querySelectorAll)return;var ea=document.querySelectorAll("[data-ea-separate-until]");if(!ea||!ea.length)return;function tick(){var now=Date.now(),active=0;for(var i=0;i<ea.length;i++){var el=ea[i],ts=Number(el.getAttribute("data-ea-separate-until"));if(ts&&now>=ts)el.hidden=true;else if(ts)active=1;}if(active&&typeof setTimeout==="function")setTimeout(tick,30000);}tick();})();
+(function(){function copyTxt(t,cb){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(cb,function(){fbCopy(t,cb);});}else{fbCopy(t,cb);}}function fbCopy(t,cb){try{var ta=document.createElement("textarea");ta.value=t;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove();cb();}catch(e){}}if(typeof document!=="undefined"&&document.addEventListener){document.addEventListener("click",function(e){var b=e.target&&e.target.closest&&e.target.closest("[data-copy]");if(!b)return;var val=b.getAttribute("data-copy")||"";if(!val)return;if(!b.dataset.origLabel)b.dataset.origLabel=b.textContent;copyTxt(val,function(){b.textContent=b.dataset.copiedLabel||"Copied";b.classList.add("is-copied");clearTimeout(b._ct);b._ct=setTimeout(function(){b.textContent=b.dataset.origLabel;b.classList.remove("is-copied");},1800);});});}})();
