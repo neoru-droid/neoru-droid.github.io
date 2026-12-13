@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-13T05:50:32Z",
+  "generated_at": "2026-12-13T07:28:07Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -146,8 +146,8 @@
     },
     "dumpster-gang": {
       "title": "Dumpster Gang",
-      "version": "1.0.1",
-      "updated_at": "2026-12-08",
+      "version": "1.0.2",
+      "updated_at": "2026-12-13",
       "steam_build": "27058657",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/dumpster-gang/",

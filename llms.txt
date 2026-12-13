@@ -42,7 +42,7 @@
 - [Lost Bitcoin (v1.0)](https://neoru-droid.com/games/lost-bitcoin/): ЭЛТ-прибор «Крипто-сканер»: живой радар Биткоин-флешки и сейфов, телепорт, печь x10, 134 улучшения, фабрика x8, таблица .CT (+14) и сейв.
 - [Melvor Idle 2: A RuneScape Adventure (v1.0)](https://neoru-droid.com/games/melvor-idle-2/): Полный русский перевод игры, внутриигровое мод-меню «Рунная Шкатулка Мастера» (+22), таблица .CT (+16) и 2 сохранения под 0.11.7-alpha.
 - [Dirt Town (v1.0)](https://neoru-droid.com/games/dirt-town/): Планшет «Пульт прораба»: карта маяков Долины, спавнер 23 машин с фото, манометр тяги в кН, погода, касса, .CT и стартовый сейв.
-- [Dumpster Gang (v1.0.1)](https://neoru-droid.com/games/dumpster-gang/): Планшет-досье Поли: шкала тревоги Ловца, невидимка, соло-сила переноски, гардероб шляп, таблица .CT (+10) и сейв «Свободный старт».
+- [Dumpster Gang (v1.0.2)](https://neoru-droid.com/games/dumpster-gang/): Планшет-досье Поли: шкала тревоги Ловца, невидимка, соло-сила переноски, гардероб шляп, таблица .CT (+10) и сейв «Свободный старт».
 - [Hollow Knight: Silksong (v1.0.2)](https://neoru-droid.com/games/hollow-knight-silksong/): «Скрижаль Ткача» под Sea of Sorrow: Шёлковый якорь, мини-HUD, 11 Знаков и 70 инструментов без скамейки, Атлас, .CT (+18, v1.1) и сейв Акта 1.
 - [Cult of the Lamb (v1.0)](https://neoru-droid.com/games/cult-of-the-lamb/): «Книга Культа»: расклад Таро с Колесом Ритуалов, обе ветки Доктрин, призыв Епископов, чертежи, заморозка дня, арсенал с иконками, .CT и сейв.
 - [Probably Stolen (v1.1)](https://neoru-droid.com/games/probably-stolen/): «Терминал Скупщика»: X-Ray визор сделок, верстак, каталог 611 вещей и 35 апгрейдов Wild. Плюс таблица .CT (+18) и сейв.
@@ -100,7 +100,7 @@
 - [Lost Bitcoin (v1.0)](https://neoru-droid.com/en/games/lost-bitcoin/): CRT Prospector Crypto-Scanner: live Bitcoin stick & safe radar, teleports, furnace x10, 134 upgrades, factory x8, .CT (+14), starter save.
 - [Melvor Idle 2: A RuneScape Adventure (v1.0)](https://neoru-droid.com/en/games/melvor-idle-2/): Runic Master's Chest in-game mod menu (+22, EN / RU), bilingual Cheat Engine .CT tables (+16), and 2-profile Save Pack for Melvor Idle 2 v0.11.7-alpha.
 - [Dirt Town (v1.0)](https://neoru-droid.com/en/games/dirt-town/): Foreman's Deck clipboard: Valley beacons, all-23 vehicle spawner, live kN rimpull gauge, weather, ledger, .CT table, and starter save.
-- [Dumpster Gang (v1.0.1)](https://neoru-droid.com/en/games/dumpster-gang/): Polie's Heist Board: live Catcher attention dial, stealth, solo heavy carry, 6-hat wardrobe, .CT table (+10), and Free Start save.
+- [Dumpster Gang (v1.0.2)](https://neoru-droid.com/en/games/dumpster-gang/): Polie's Heist Board: live Catcher attention dial, stealth, solo heavy carry, 6-hat wardrobe, .CT table (+10), and Free Start save.
 - [Hollow Knight: Silksong (v1.0.2)](https://neoru-droid.com/en/games/hollow-knight-silksong/): Weaver's Tablet for Sea of Sorrow: Silk Anchor, Boss Mini-HUD, 11 Crests & 70 Tools, Bellways + Bay Atlas, +18 .CT v1.1, and Act 1 Save.
 - [Cult of the Lamb (v1.0)](https://neoru-droid.com/en/games/cult-of-the-lamb/): Cult Codex Tarot Spread & Ritual Wheel: dual Doctrines, Bishop summoner, blueprints, freeze day, 250+ item arsenal, .CT table, and Day-1 Save.
 - [Probably Stolen (v1.1)](https://neoru-droid.com/en/games/probably-stolen/): Pawn Terminal: live deal X-Ray visor, item workbench, 611-item catalog, and 35 Wild upgrades, plus Cheat Engine table (+18) and save.
