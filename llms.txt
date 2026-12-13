@@ -58,7 +58,7 @@
 - [Rage in Peace (v1.1)](https://neoru-droid.com/games/rage-in-peace/): Сюжет, досье Тимми, карта глав, субтитры и меню на русском, плюс перерисованные логотип Т.Р.А.Г.И.К. и штамп ПОГИБ.
 - [Transport Fever 3 (v1.1)](https://neoru-droid.com/games/transport-fever-3/): Lua-моды «Пульт диспетчера», «Конструктор карты» и «Все эпохи (1850-2050)» для Windows, Steam Deck и macOS, плюс таблица .CT.
 - [9 Kings (v1.3)](https://neoru-droid.com/games/9-kings/): «Стол Короля»: Архитектор поля 5x5, Конструктор руки, бесплатные рероллы, множители армии и указы. Плюс таблица .CT и стартовый сейв.
-- [Grand Theft Auto VI (v2.2.1)](https://neoru-droid.com/games/gta-6/): Набор v2.2.1 под LarpCity 1.3.1, Neo, Clancy 1.7.8, Darner и Vodka: мод-меню, Chaos Mod (52 эффекта), лаунчер и .CT.
+- [Grand Theft Auto VI (v2.3)](https://neoru-droid.com/games/gta-6/): Набор v2.3 под LarpCity 1.3.1, Neo, Clancy 1.8.3, Darner и Vodka 0.7.0: мод-меню, Chaos Mod (52 эффекта), лаунчер и .CT.
 - [Dungeonbound (v1.1)](https://neoru-droid.com/games/dungeonbound/): «Гримуар Подземелий» для соло-режима: бессмертие, враги с 1 ОЗ, золото, легендарный комплект и открытие героев. Плюс таблица .CT и сохранение.
 - [Am I Nima (v1.11)](https://neoru-droid.com/games/am-i-nima/): Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение.
 - [Never Sort By Color (v1.1)](https://neoru-droid.com/games/never-sort-by-color/): «Органайзер ящиков»: автосортировка деталей, навыки без отката, сборка MOC и укладка ящиков. Плюс таблица .CT и стартовое сохранение.
@@ -117,6 +117,6 @@
 - [Warhammer Survivors (v1.3)](https://neoru-droid.com/en/games/warhammer-survivors/): Armory Cogitator for 40K & AoS: live evolution graph, DPS meter, weapon and Tarot spawner, combat modes, and paints, plus .CT & save.
 - [Transport Fever 3 (v1.1)](https://neoru-droid.com/en/games/transport-fever-3/): Lua mods: Dispatcher Console, Map Builder, and All Eras (1850-2050) for Windows, Steam Deck, and macOS, plus a Cheat Engine .CT table.
 - [9 Kings (v1.3)](https://neoru-droid.com/en/games/9-kings/): King's Table overlay: 5x5 board Architect, Hand Deck Builder, free rerolls, army multipliers, and decrees, plus a .CT table and save.
-- [Grand Theft Auto VI (v2.2.1)](https://neoru-droid.com/en/games/gta-6/): v2.2.1 suite for LarpCity 1.3.1, Neo, Clancy 1.7.8, Darner & Vodka: Mod Menu, Chaos Mod (52 effects), Launcher, and .CT.
+- [Grand Theft Auto VI (v2.3)](https://neoru-droid.com/en/games/gta-6/): v2.3 suite for LarpCity 1.3.1, Neo, Clancy 1.8.3, Darner & Vodka 0.7.0: Mod Menu, Chaos Mod (52 effects), Launcher, and .CT.
 - [Slotbound (v1.2)](https://neoru-droid.com/en/games/slotbound/): Slot Mechanism mod menu: free spins, invincible base, unit rarity, and forge upgrades, plus a Cheat Engine .CT table and starter save.
 - [No Asteroids (v1.8)](https://neoru-droid.com/en/games/no-asteroids/): SX-19 Onboard Terminal: infinite O2 and jetpack, unlimited cargo, ship gun battery, drones, and upgrades, plus a .CT table and starter save.
