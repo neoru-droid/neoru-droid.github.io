@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-13T22:39:16Z",
+  "generated_at": "2026-12-13T23:12:38Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -17,7 +17,7 @@
     "9-kings": {
       "title": "9 Kings",
       "version": "1.3",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "26957174",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/9-kings/",
@@ -57,7 +57,7 @@
     "booster-pack-heroes": {
       "title": "Booster Pack Heroes",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "1.0.30d (26793681)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/booster-pack-heroes/",
@@ -67,7 +67,7 @@
     "broken-reality": {
       "title": "Broken Reality",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "v1.0 (Steam)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/broken-reality/",
@@ -77,7 +77,7 @@
     "can-em-all": {
       "title": "Can 'Em All",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "2026-10-31 (26762380)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/can-em-all/",
@@ -107,7 +107,7 @@
     "deleted-wiki": {
       "title": "Deleted Wiki: Clean Up the Lost Files",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "1.0.24 (26304123)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/deleted-wiki/",
@@ -117,7 +117,7 @@
     "dice-hoarder": {
       "title": "Dice Hoarder",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "1.0 (26832478)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/dice-hoarder/",
@@ -157,7 +157,7 @@
     "dungeonbound": {
       "title": "Dungeonbound",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "1.0.18 (26970256)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/dungeonbound/",
@@ -177,7 +177,7 @@
     "find-the-needle": {
       "title": "Find The Needle",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "EA V18.6 (26825799)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/find-the-needle/",
@@ -187,7 +187,7 @@
     "frontier-tale": {
       "title": "Frontier Tale",
       "version": "1.6",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "2.2.1 (26968919)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/frontier-tale/",
@@ -197,7 +197,7 @@
     "graveyard-keeper-2": {
       "title": "Graveyard Keeper 2",
       "version": "1.1",
-      "updated_at": "2026-12-14",
+      "updated_at": "2026-12-02",
       "steam_build": "1.012.9",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/graveyard-keeper-2/",
@@ -207,7 +207,7 @@
     "grim-trials": {
       "title": "Grim Trials",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "v1.0.20260820 (Steam)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/grim-trials/",
@@ -217,7 +217,7 @@
     "grimkeep": {
       "title": "GrimKeep",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-02",
       "steam_build": "27062720",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/grimkeep/",
@@ -247,7 +247,7 @@
     "here-comes-the-horde": {
       "title": "Here Comes the Horde",
       "version": "1.2",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "1.2.0 (26864614)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/here-comes-the-horde/",
@@ -277,7 +277,7 @@
     "how-they-built-the-pyramids": {
       "title": "How They Built the Pyramids",
       "version": "2.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "0.43.0 (26807962)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/how-they-built-the-pyramids/",
@@ -327,7 +327,7 @@
     "never-sort-by-color": {
       "title": "Never Sort By Color",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "1.0.8491 (26979838)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/never-sort-by-color/",
@@ -337,7 +337,7 @@
     "no-asteroids": {
       "title": "No Asteroids",
       "version": "1.8",
-      "updated_at": "",
+      "updated_at": "2026-12-05",
       "steam_build": "1.0.15 (27142596)",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/no-asteroids/",
@@ -347,7 +347,7 @@
     "one-more-lawn": {
       "title": "One More Lawn",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "1.0.3 (26952109)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/one-more-lawn/",
@@ -357,7 +357,7 @@
     "orion-blue": {
       "title": "Orion Blue",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "27062545",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/orion-blue/",
@@ -367,7 +367,7 @@
     "pc-store-together": {
       "title": "PC Store Together",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "26903133",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/pc-store-together/",
@@ -377,7 +377,7 @@
     "playrooms": {
       "title": "Playrooms",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "1.0.2 (26787924 / 26705387)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/playrooms/",
@@ -407,7 +407,7 @@
     "rage-in-peace": {
       "title": "Rage in Peace",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "v1.0 (Steam / GOG)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/rage-in-peace/",
@@ -437,7 +437,7 @@
     "reshine": {
       "title": "Reshine",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "5173 (26976401)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/reshine/",
@@ -447,7 +447,7 @@
     "sandustry": {
       "title": "Sandustry",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "0.6.0 (26751478)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/sandustry/",
@@ -467,7 +467,7 @@
     "shred-a-billion": {
       "title": "SHRED A BILLION",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "1.0.23 (26910091)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/shred-a-billion/",
@@ -477,7 +477,7 @@
     "ski-e-o": {
       "title": "Ski-E-O! Ski Resort Tycoon",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "CL7848 (26843479)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/ski-e-o/",
@@ -487,7 +487,7 @@
     "slotbound": {
       "title": "Slotbound",
       "version": "1.2",
-      "updated_at": "",
+      "updated_at": "2026-12-09",
       "steam_build": "1.0.4 (1) (27012123)",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/slotbound/",
@@ -497,7 +497,7 @@
     "sulfur": {
       "title": "SULFUR",
       "version": "1.2",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "26756522",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/sulfur/",
@@ -517,7 +517,7 @@
     "the-magus-circle": {
       "title": "The Magus Circle",
       "version": "1.2",
-      "updated_at": "",
+      "updated_at": "2026-12-04",
       "steam_build": "26344172",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/the-magus-circle/",
@@ -537,7 +537,7 @@
     "transport-fever-3": {
       "title": "Transport Fever 3",
       "version": "1.1",
-      "updated_at": "",
+      "updated_at": "2026-12-02",
       "steam_build": "26643808",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/transport-fever-3/",
@@ -567,7 +567,7 @@
     "we-march-as-one": {
       "title": "We March as One",
       "version": "1.3",
-      "updated_at": "",
+      "updated_at": "2026-12-03",
       "steam_build": "26651298",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/we-march-as-one/",
