@@ -5,20 +5,20 @@
 ## Main Hubs
 - [RU Catalog Home](https://neoru-droid.com/): All 57 games (translations, mod menus, .CT tables, saves)
 - [Русификаторы для игр Steam](https://neoru-droid.com/rusifikatory/): 17 games
-- [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 52 games
+- [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 53 games
 - [Флагманы каталога](https://neoru-droid.com/flagmany/): 5 games
-- [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 51 games
-- [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 33 games
+- [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 52 games
+- [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 34 games
 - [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 56 games
 - [Мод-меню и русификаторы для macOS](https://neoru-droid.com/macos/): 8 games
 - [Обновления и фиксы под патчи Steam](https://neoru-droid.com/obnovleniya/)
 - [Гайд по установке, Steam Deck и откату](https://neoru-droid.com/kak-ustanovit/)
-- [EN Catalog Home](https://neoru-droid.com/en/): All 31 English-supported mod menus & .CT tables
-- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 31 games
+- [EN Catalog Home](https://neoru-droid.com/en/): All 32 English-supported mod menus & .CT tables
+- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 32 games
 - [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 5 games
-- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 30 games
-- [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 19 games
-- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 30 games
+- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 31 games
+- [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 20 games
+- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 31 games
 - [macOS Game Trainers & Mod Menus](https://neoru-droid.com/en/macos/): 2 games
 - [Latest Releases & Updates (EN)](https://neoru-droid.com/en/updates/)
 - [Install & Rollback Guide (EN)](https://neoru-droid.com/en/install-guide/)
@@ -35,7 +35,7 @@
 - [Moon Sweepers (v1.0)](https://neoru-droid.com/games/moon-sweepers/): Полевой журнал LSD для лунных смен: орбитальная зачистка, казна, щётка, роверы, рой роботов, таблица .CT и сейв на $500 000.
 - [Valheim (v1.0)](https://neoru-droid.com/games/valheim/): Рунный Щит Вальгаллы и обратимая таблица .CT (+20) под 1.0.32 (Deep North): компас Вегвизир, русский спавнер 909 предметов и все 7 сил боссов.
 - [Tainted Grail: The Fall of Avalon (v1.0)](https://neoru-droid.com/games/tainted-grail-foa/): Походный фолиант «Хроника Авалона» и таблица .CT (+46) под билд 26288436: Диск Вирднесса, спавнер 3 000+ предметов и DLC Саррас.
-- [Professor Layton and the New World of Steam (v1.0.1)](https://neoru-droid.com/games/professor-layton-new-world-of-steam/): Сюжет, диалоги, дневник Лейтона, все загадки с подсказками, мини-игры, кириллические шрифты и перерисованная игровая графика.
+- [Professor Layton and the New World of Steam (v1.0.1)](https://neoru-droid.com/games/professor-layton-new-world-of-steam/): Перевёл игру на русский и собрал мод-меню «Полевой саквояж Профессора» (RU / EN): загадки по F6, подсказки за 0 монет, хронометр, .CT и сейв.
 - [Schedule I (v1.0)](https://neoru-droid.com/games/schedule-i/): «Кейс Хайленд-Лаб» и обратимая таблица .CT (+16) под v0.4.7f12: покупки $0, стелс, рост x60 и лаба.
 - [Abyssal Lapidary (v1.0.1)](https://neoru-droid.com/games/abyssal-lapidary/): «Саквояж огранщика», обратимая таблица .CT и сейв «Богатый старт» (250 000 монет) под v1.0.4.
 - [FINAL FANTASY RESONANCE (v1.0)](https://neoru-droid.com/games/final-fantasy-resonance/): Полный русификатор (текст, шрифты и 13 текстур обучения), мод-меню «Кристальная Скрижаль Резонанса» (+22), .CT (+14) и 2 стартовых сейва.
@@ -94,6 +94,7 @@
 - [Moon Sweepers (v1.0)](https://neoru-droid.com/en/games/moon-sweepers/): LSD Field Journal overlay: orbital sector sweep, team wallet, brush, rovers, robot fleet turbo, .CT table, and $500K starter save.
 - [Valheim (v1.0)](https://neoru-droid.com/en/games/valheim/): Runic Shield of Valhalla mod menu and reversible .CT (+20) for 1.0.32 (Deep North): Vegvisir compass, 909-item spawner & all 7 boss powers.
 - [Tainted Grail: The Fall of Avalon (v1.0)](https://neoru-droid.com/en/games/tainted-grail-foa/): Avalon Chronicle field tome and reversible .CT (+46) for build 26288436: Wyrdness Astrolabe, 3,000+ item spawner & Sarras DLC.
+- [Professor Layton and the New World of Steam (v1.0.1)](https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/): Bilingual (EN / RU) Professor's Field Satchel native mod-menu (Insert), reversible Cheat Engine .CT table, and portable 500-Coin Starter Save for UE 5.8.
 - [Schedule I (v1.0)](https://neoru-droid.com/en/games/schedule-i/): Hyland Lab Stash Case and reversible .CT (+16) for v0.4.7f12: $0 shops, stealth, 60x grow & instant lab.
 - [Abyssal Lapidary (v1.0.1)](https://neoru-droid.com/en/games/abyssal-lapidary/): Lapidary's Coffer overlay, reversible .CT table, and Day-1 Rich Start save (250,000 coins) for v1.0.4.
 - [FINAL FANTASY RESONANCE (v1.0)](https://neoru-droid.com/en/games/final-fantasy-resonance/): Resonance Crystal Tablet mod-menu (+22, battle dock, live EN/RU), Cheat Engine tables (+14), 2 Chapter 1 starter saves, and Russian patch.

@@ -148,7 +148,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/tainted-grail-foa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/tainted-grail-foa/"/>
   </url>
-  <url><loc>https://neoru-droid.com/games/professor-layton-new-world-of-steam/</loc><lastmod>2026-12-12</lastmod></url>
+  <url>
+    <loc>https://neoru-droid.com/games/professor-layton-new-world-of-steam/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/professor-layton-new-world-of-steam/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/professor-layton-new-world-of-steam/"/>
+  </url>
   <url>
     <loc>https://neoru-droid.com/games/schedule-i/</loc>
     <lastmod>2026-12-11</lastmod>
@@ -425,6 +431,13 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/tainted-grail-foa/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/tainted-grail-foa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/tainted-grail-foa/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/professor-layton-new-world-of-steam/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/professor-layton-new-world-of-steam/"/>
   </url>
   <url>
     <loc>https://neoru-droid.com/en/games/schedule-i/</loc>
