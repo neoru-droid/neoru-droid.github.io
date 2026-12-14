@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-14T12:14:45Z",
+  "generated_at": "2026-12-14T12:20:35Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -226,9 +226,9 @@
     },
     "gta-6": {
       "title": "Grand Theft Auto VI",
-      "version": "2.3",
+      "version": "3.0",
       "updated_at": "2026-12-14",
-      "steam_build": "1.0.2.1 (LarpCity v1.2.5 / v1.3.1 / LarpCity Neo Test 10 / Clancy v1.8.3 / Darner v2026.12.12.03 / Vodka v0.7.0 / VIctory-Hydra / Kelvaroq)",
+      "steam_build": "1.0.2.1 (Darner v2026.12.12.03 / Vodka v0.7.0 / Clancy v1.8.3 / LarpCity v1.3.1 / Neo / Kozaku / Mandy / 30+ форков)",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/gta-6/",
       "en_url": "https://neoru-droid.com/en/games/gta-6/",
