@@ -1,18 +1,21 @@
 (function () {
 const doc = document;
 const byId = (id) => doc.getElementById(id);
+const gA = (el, k) => el.getAttribute(k);
+const sA = (el, k, v) => el.setAttribute(k, v);
+const qS = (root, sel) => root.querySelector(sel);
 function pad2(val) {
 return String(Math.floor(val)).padStart(2, "0");
 }
 function formatCountdown(msLeft) {
-const totalSec = Math.max(0, Math.floor(msLeft / 1000));
-return `${pad2(totalSec / 3600)}:${pad2((totalSec % 3600) / 60)}:${pad2(totalSec % 60)}`;
+const s = Math.max(0, Math.floor(msLeft / 1000));
+return `${pad2(s / 3600)}:${pad2((s % 3600) / 60)}:${pad2(s % 60)}`;
 }
 function formatCardCountdown(msLeft) {
-const totalSec = Math.max(0, Math.floor(msLeft / 1000));
-if (totalSec >= 86400) {
-const days = Math.floor(totalSec / 86400);
-const hrs = Math.floor((totalSec % 86400) / 3600);
+const s = Math.max(0, Math.floor(msLeft / 1000));
+if (s >= 86400) {
+const days = Math.floor(s / 86400);
+const hrs = Math.floor((s % 86400) / 3600);
 return `${days} дн ${hrs} ч`;
 }
 return formatCountdown(msLeft);
@@ -22,8 +25,7 @@ const timers = doc.querySelectorAll("[data-ea-until]");
 if (!timers.length) return;
 const now = Date.now();
 timers.forEach((node) => {
-const unlockMs = Number(node.getAttribute("data-ea-until"));
-const diff = unlockMs - now;
+const diff = Number(gA(node, "data-ea-until")) - now;
 if (diff <= 0) {
 const sepCard = node.closest(".ea-separate-card");
 if (sepCard) {
@@ -34,17 +36,15 @@ return;
 const card = node.closest(".card");
 if (card) {
 if (card.dataset) card.dataset.ea = "0";
-const freeAlt = card.querySelector("[data-ea-free-btn]");
-const coverLink = card.querySelector(".card-cover-link");
+const freeAlt = qS(card, "[data-ea-free-btn]");
+const coverLink = qS(card, ".card-cover-link");
 if (freeAlt && coverLink) {
-freeAlt.removeAttribute("data-ea-free-btn");
-freeAlt.removeAttribute("target");
-freeAlt.removeAttribute("rel");
+["data-ea-free-btn", "target", "rel"].forEach((a) => freeAlt.removeAttribute(a));
 freeAlt.className = "btn btn-secondary";
-freeAlt.href = coverLink.getAttribute("href") || "#";
+freeAlt.href = gA(coverLink, "href") || "#";
 freeAlt.textContent = "Кадры и детали";
 }
-const btn = card.querySelector(".btn-ea-accent, .btn-primary");
+const btn = qS(card, ".btn-ea-accent, .btn-primary");
 if (btn) {
 btn.className = "btn btn-shelf";
 btn.innerHTML = '<span class="btn-free-dot" aria-hidden="true"></span>Открыть и скачать <span class="btn-shelf-arrow" aria-hidden="true">↗</span>';
@@ -52,22 +52,22 @@ btn.innerHTML = '<span class="btn-free-dot" aria-hidden="true"></span>Откры
 }
 const heroBox = node.closest(".game-cta-box");
 if (heroBox) {
-const heroBtn = heroBox.querySelector(".btn-primary");
+const heroBtn = qS(heroBox, ".btn-primary");
 if (heroBtn) heroBtn.textContent = "Скачать на Boosty ↗";
-const valNote = heroBox.querySelector(".ea-value-note");
+const valNote = qS(heroBox, ".ea-value-note");
 if (valNote) valNote.remove();
 heroBox.querySelectorAll("[data-ea-free-btn]").forEach((el) => el.remove());
-const eaHint = heroBox.querySelector("[data-ea-cta-hint]");
+const eaHint = qS(heroBox, "[data-ea-cta-hint]");
 if (eaHint) eaHint.textContent = "Архивы открыты в каталоге.";
 heroBox.querySelectorAll("[data-ea-tg-remind]").forEach((el) => {
 el.removeAttribute("data-ea-tg-remind");
-el.setAttribute("data-open-tg-cta", "1");
-const nextText = el.getAttribute("data-open-label") || "Патчи и новые игры в Telegram ↗";
-(el.querySelector(".tg-pill-label") || el).textContent = nextText;
+sA(el, "data-open-tg-cta", "1");
+const nextText = gA(el, "data-open-label") || "Патчи и новые игры в Telegram ↗";
+(qS(el, ".tg-pill-label") || el).textContent = nextText;
 });
 const mobBar = byId("mobile-cta-bar");
 if (mobBar) {
-const mobBtn = mobBar.querySelector(".btn-primary");
+const mobBtn = qS(mobBar, ".btn-primary");
 if (mobBtn) mobBtn.textContent = "Скачать на Boosty ↗";
 mobBar.querySelectorAll("[data-ea-free-btn]").forEach((el) => el.remove());
 }
@@ -75,7 +75,7 @@ mobBar.querySelectorAll("[data-ea-free-btn]").forEach((el) => el.remove());
 node.remove();
 return;
 }
-const clock = node.querySelector(".ea-clock");
+const clock = qS(node, ".ea-clock");
 if (clock) {
 if (Math.floor(diff / 1000) <= 0) {
 clock.textContent = "Открывается...";
@@ -92,7 +92,7 @@ setInterval(tickEarlyAccessTimers, 1000);
 const copyBtn = byId("copy-page-link");
 if (copyBtn && navigator.clipboard) {
 copyBtn.addEventListener("click", () => {
-const url = copyBtn.getAttribute("data-copy-url") || window.location.href;
+const url = gA(copyBtn, "data-copy-url") || window.location.href;
 navigator.clipboard.writeText(url).then(() => {
 const orig = copyBtn.textContent;
 copyBtn.textContent = "Ссылка скопирована ✓";
@@ -104,67 +104,75 @@ function bindTablist(tabs, activate) {
 tabs.forEach((tab, idx) => {
 tab.addEventListener("click", () => activate(tab));
 tab.addEventListener("keydown", (e) => {
-const key = e.key;
-if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(key)) return;
+const k = e.key;
+if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(k)) return;
 e.preventDefault();
-const nextIdx = key === "Home" ? 0 : key === "End" ? tabs.length - 1 : (idx + (key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length;
-const next = tabs[nextIdx];
-activate(next);
-if (typeof next.focus === "function") next.focus();
+const nxt = tabs[k === "Home" ? 0 : k === "End" ? tabs.length - 1 : (idx + (k === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length];
+activate(nxt);
+if (typeof nxt.focus === "function") nxt.focus();
 });
 });
 }
-const tabList = doc.querySelector(".tab-list[role='tablist']");
+const tabList = qS(doc, ".tab-list[role='tablist']");
 if (tabList) {
 const tabs = Array.from(tabList.querySelectorAll("[role='tab']"));
 const panels = Array.from(doc.querySelectorAll("[role='tabpanel']"));
 bindTablist(tabs, (tab) => {
-const targetId = tab.getAttribute("aria-controls");
-tabs.forEach((t) => {
-const active = t === tab;
-t.setAttribute("aria-selected", String(active));
-t.setAttribute("tabindex", active ? "0" : "-1");
-});
+const targetId = gA(tab, "aria-controls");
+tabs.forEach((t) => { sA(t, "aria-selected", String(t === tab)); sA(t, "tabindex", t === tab ? "0" : "-1"); });
 panels.forEach((p) => { p.hidden = p.id !== targetId; });
 });
 }
-const shotBtns = Array.from(doc.querySelectorAll(".shot-card[data-shot-src]"));
-const lightbox = byId("shot-lightbox");
-if (shotBtns.length && lightbox && typeof lightbox.showModal === "function") {
-const lbImg = byId("lightbox-img");
-const lbCap = byId("lightbox-cap");
-const lbPrev = byId("lightbox-prev");
-const lbNext = byId("lightbox-next");
-const lbClose = byId("lightbox-close");
-let activeIdx = 0;
-function showShot(idx) {
-activeIdx = (idx + shotBtns.length) % shotBtns.length;
-const item = shotBtns[activeIdx];
-const fb = item.getAttribute("data-shot-fallback") || "";
-if (fb) lbImg.setAttribute("data-fallback", fb);
-lbImg.setAttribute("referrerpolicy", "no-referrer");
-lbImg.src = item.getAttribute("data-shot-src") || "";
-lbImg.alt = item.getAttribute("data-shot-cap") || "";
-lbCap.textContent = item.getAttribute("data-shot-cap") || "";
+const sBtns = Array.from(doc.querySelectorAll(".shot-card[data-shot-src]"));
+const lb = byId("shot-lightbox");
+const sImg = byId("gallery-stage-img");
+const sCap = byId("gallery-stage-cap");
+const sCnt = byId("shots-counter");
+let sIdx = 0;
+function syncShot(idx, openLb) {
+if (!sBtns.length) return;
+sIdx = (idx + sBtns.length) % sBtns.length;
+const it = sBtns[sIdx];
+const src = gA(it, "data-shot-src") || "";
+const fb = gA(it, "data-shot-fallback") || "";
+const cap = gA(it, "data-shot-cap") || "";
+sBtns.forEach((b, i) => sA(b, "aria-pressed", String(i === sIdx)));
+if (sImg) {
+if (src && fb && src !== fb) sA(sImg, "data-fallback", src);
+sA(sImg, "referrerpolicy", "no-referrer");
+sImg.src = fb || src;
+sImg.alt = cap;
 }
-shotBtns.forEach((btn, idx) => {
-btn.addEventListener("click", () => {
-showShot(idx);
-lightbox.showModal();
-lightbox.focus({ preventScroll: true });
+if (sCap) sCap.textContent = cap;
+if (sCnt) sCnt.textContent = (gA(sCnt, "data-template") || "{n}/{total}").replace("{n}", String(sIdx + 1)).replace("{total}", String(sBtns.length));
+if (openLb && lb && typeof lb.showModal === "function") {
+const li = byId("lightbox-img");
+const lc = byId("lightbox-cap");
+if (fb) sA(li, "data-fallback", fb);
+sA(li, "referrerpolicy", "no-referrer");
+li.src = src;
+li.alt = cap;
+lc.textContent = cap;
+if (!lb.open) {
+lb.showModal();
+lb.focus({ preventScroll: true });
+}
+}
+}
+if (sBtns.length) {
+sBtns.forEach((b, i) => b.addEventListener("click", () => syncShot(i, !(sImg && i !== sIdx))));
+[["gallery-stage-btn", 0, true], ["gallery-zoom-btn", 0, true], ["gallery-prev", -1, false], ["gallery-next", 1, false], ["lightbox-prev", -1, true], ["lightbox-next", 1, true]].forEach(([id, d, o]) => {
+const el = byId(id);
+if (el) el.addEventListener("click", () => syncShot(sIdx + d, o));
 });
-});
-if (lbPrev) lbPrev.addEventListener("click", () => showShot(activeIdx - 1));
-if (lbNext) lbNext.addEventListener("click", () => showShot(activeIdx + 1));
-if (lbClose) lbClose.addEventListener("click", () => lightbox.close());
-lightbox.addEventListener("click", (e) => {
-if (e.target === lightbox) lightbox.close();
-});
+if (lb) {
+const lClose = byId("lightbox-close");
+if (lClose) lClose.addEventListener("click", () => lb.close());
+lb.addEventListener("click", (e) => { if (e.target === lb) lb.close(); });
 doc.addEventListener("keydown", (e) => {
-if (!lightbox.open) return;
-if (e.key === "ArrowLeft") showShot(activeIdx - 1);
-if (e.key === "ArrowRight") showShot(activeIdx + 1);
+if (lb.open && (e.key === "ArrowLeft" || e.key === "ArrowRight")) syncShot(sIdx + (e.key === "ArrowRight" ? 1 : -1), true);
 });
+}
 }
 const heroCta = byId("hero-boosty-cta") || byId("download-box");
 const mobileBar = byId("mobile-cta-bar");
@@ -187,23 +195,18 @@ doc.querySelectorAll(".hero-media").forEach((stage) => {
 const mTabs = Array.from(stage.querySelectorAll("[data-media-tab]"));
 const mPanels = Array.from(stage.querySelectorAll("[data-media-panel]"));
 if (!mTabs.length || !mPanels.length) return;
-const badgeEl = stage.querySelector(".demo-badge");
-const capEl = stage.querySelector(".demo-caption");
+const badgeEl = qS(stage, ".demo-badge");
+const capEl = qS(stage, ".demo-caption");
 bindTablist(mTabs, (tab) => {
 const key = tab.dataset.mediaTab;
-mTabs.forEach((t) => {
-const active = t === tab;
-t.setAttribute("aria-selected", String(active));
-t.setAttribute("tabindex", active ? "0" : "-1");
-});
+mTabs.forEach((t) => { sA(t, "aria-selected", String(t === tab)); sA(t, "tabindex", t === tab ? "0" : "-1"); });
 mPanels.forEach((p) => {
-const isTarget = p.dataset.mediaPanel === key;
-p.hidden = !isTarget;
-const vid = p.querySelector && p.querySelector("video");
+const hit = p.dataset.mediaPanel === key;
+p.hidden = !hit;
+const vid = p.querySelector && qS(p, "video");
 if (!vid) return;
-if (!isTarget) {
-vid.pause();
-} else if (!reducedMotion && typeof vid.play === "function") {
+if (!hit) vid.pause();
+else if (!reducedMotion && typeof vid.play === "function") {
 const pr = vid.play();
 if (pr && typeof pr.catch === "function") pr.catch(() => {});
 }
@@ -217,19 +220,17 @@ const utmLoc = typeof location === "object" && location ? location : (typeof win
 const utmSearch = utmLoc && utmLoc.search ? utmLoc.search : "";
 if (utmBar && utmSearch) {
 const utmSource = (new URLSearchParams(utmSearch).get("utm_source") || "").trim().toLowerCase();
-const productSources = ["installer", "setup", "overlay", "mod_menu", "launcher", "launcher_modmenu", "launcher_saves"];
-const ctSources = ["ct_table", "ct"];
 let returnMsg = "";
-if (productSources.includes(utmSource)) {
-returnMsg = utmBar.getAttribute("data-is-steam") === "0"
+if (["installer", "setup", "overlay", "mod_menu", "launcher", "launcher_modmenu", "launcher_saves"].includes(utmSource)) {
+returnMsg = gA(utmBar, "data-is-steam") === "0"
 ? "Уже пользуешься сборкой? Нажми «Отслеживать» на Boosty, чтобы получать свежие обновления"
 : "Уже пользуешься сборкой? Нажми «Отслеживать» на Boosty, чтобы получать фиксы под патчи Steam";
-} else if (ctSources.includes(utmSource)) {
+} else if (["ct_table", "ct"].includes(utmSource)) {
 returnMsg = "Пользуешься таблицей .CT? Нажми «Отслеживать» на Boosty ради фиксов под патчи";
 }
 if (returnMsg) {
-const utmText = utmBar.querySelector("[data-utm-return-text]");
-if (utmText && utmBar.getAttribute("data-utm-keep-text") !== "1") utmText.textContent = returnMsg;
+const utmText = qS(utmBar, "[data-utm-return-text]");
+if (utmText && gA(utmBar, "data-utm-keep-text") !== "1") utmText.textContent = returnMsg;
 utmBar.hidden = false;
 }
 }

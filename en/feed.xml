@@ -5,8 +5,22 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (7/14-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:15:51 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:36:56 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Gothic 1 Remake v1.0</title>
+      <link>https://neoru-droid.com/en/games/gothic-1-remake/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/gothic-1-remake/</guid>
+      <description>Colony Tablet mod menu (EN/RU): live HP/MP bars, 47-item spawner with search, 24h Colony Dial, bookmark and camp runes, save backup, and free .CT (+11). Early Access v1.0 on Boosty until Dec 22, 06:30 UTC.</description>
+      <pubDate>Mon, 14 Dec 2026 22:36:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>Attack on Titan 3 / A.O.T. 3 v1.0</title>
+      <link>https://neoru-droid.com/en/games/attack-on-titan-3/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/attack-on-titan-3/</guid>
+      <description>Survey Corps Field Folio Mod Menu v1.3 and reversible .CT (+35) v1.6 for Attack on Titan 3 / A.O.T. 3 (Steam build 26917873). Early Access v1.3 on Boosty until Dec 27, 06:07 UTC.</description>
+      <pubDate>Mon, 14 Dec 2026 22:36:56 GMT</pubDate>
+    </item>
     <item>
       <title>Abyssal Lapidary v1.0.2</title>
       <link>https://neoru-droid.com/en/games/abyssal-lapidary/</link>
@@ -54,13 +68,6 @@
       <link>https://neoru-droid.com/en/games/10-million-pixels/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/10-million-pixels/</guid>
       <description>Bilingual (EN / RU) right-dock 10MP Optimeter mod menu with Pixel Sonar, Golden Pixel guard, Ball Lab, free .CT tables, and Slot 2 + Slot 3 saves. Early Access v1.0 on Boosty until Dec 20, 12:32 UTC.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Attack on Titan 3 / A.O.T. 3 v1.0</title>
-      <link>https://neoru-droid.com/en/games/attack-on-titan-3/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/attack-on-titan-3/</guid>
-      <description>Survey Corps Field Folio Mod Menu v1.2 (xinput1_4.dll, F1 / L3+R3) and reversible .CT (+29) v1.5 for Attack on Titan 3 / A.O.T. 3 (Steam build 26917873). Early Access v1.2 on Boosty until Dec 27, 06:07 UTC.</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

@@ -5,8 +5,22 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:15:51 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:36:56 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Gothic 1 Remake v1.0</title>
+      <link>https://neoru-droid.com/games/gothic-1-remake/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/gothic-1-remake/</guid>
+      <description>Панель «Скрижаль» (RU/EN): живые шкалы HP/MP, 47 предметов с поиском, 24-часовой циферблат Миненталя, точка возврата, бэкап сейвов и таблица .CT (+11). (Windows, Steam Deck, патч steam 26394867).</description>
+      <pubDate>Mon, 14 Dec 2026 22:36:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>Attack on Titan 3 / A.O.T. 3 v1.0</title>
+      <link>https://neoru-droid.com/games/attack-on-titan-3/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/attack-on-titan-3/</guid>
+      <description>Полный русификатор текста v1.0, «Полевой планшет Разведкорпуса» v1.3 и обратимая таблица .CT (+35) v1.6 для Attack on Titan 3. (Windows, Steam Deck, патч steam 26917873).</description>
+      <pubDate>Mon, 14 Dec 2026 22:36:56 GMT</pubDate>
+    </item>
     <item>
       <title>Abyssal Lapidary v1.0.2</title>
       <link>https://neoru-droid.com/games/abyssal-lapidary/</link>
@@ -61,13 +75,6 @@
       <link>https://neoru-droid.com/games/10-million-pixels/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/10-million-pixels/</guid>
       <description>Перевёл игру на русский и собрал отдельное мод-меню «Оптиметр 10MP» (RU / EN): сонар, защита Золотого пикселя, лаборатория шаров, .CT и сейвы. (Windows, Steam Deck, патч steam hotfix 1.0.1 (27298438)).</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Attack on Titan 3 / A.O.T. 3 v1.0</title>
-      <link>https://neoru-droid.com/games/attack-on-titan-3/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/attack-on-titan-3/</guid>
-      <description>Полный русификатор текста v1.0, «Полевой планшет Разведкорпуса» v1.2 и обратимая таблица .CT (+29) v1.5 для Attack on Titan 3. (Windows, Steam Deck, патч steam 26917873).</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

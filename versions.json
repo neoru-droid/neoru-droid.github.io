@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-14T14:15:51Z",
+  "generated_at": "2026-12-14T22:36:56Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -47,7 +47,7 @@
     "attack-on-titan-3": {
       "title": "Attack on Titan 3 / A.O.T. 3",
       "version": "1.0",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-15",
       "steam_build": "26917873",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/attack-on-titan-3/",
@@ -193,6 +193,16 @@
       "ru_url": "https://neoru-droid.com/games/frontier-tale/",
       "en_url": "",
       "github_url": "https://github.com/neoru-droid/frontier-tale-ru"
+    },
+    "gothic-1-remake": {
+      "title": "Gothic 1 Remake",
+      "version": "1.0",
+      "updated_at": "2026-12-15",
+      "steam_build": "26394867",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.com/games/gothic-1-remake/",
+      "en_url": "https://neoru-droid.com/en/games/gothic-1-remake/",
+      "github_url": "https://github.com/neoru-droid/gothic-1-remake-mod-ru"
     },
     "graveyard-keeper-2": {
       "title": "Graveyard Keeper 2",
