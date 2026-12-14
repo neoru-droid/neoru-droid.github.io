@@ -1,10 +1,12 @@
 (function () {
+const doc = document;
+const byId = (id) => doc.getElementById(id);
+function pad2(val) {
+return String(Math.floor(val)).padStart(2, "0");
+}
 function formatCountdown(msLeft) {
 const totalSec = Math.max(0, Math.floor(msLeft / 1000));
-const hrs = String(Math.floor(totalSec / 3600)).padStart(2, "0");
-const mins = String(Math.floor((totalSec % 3600) / 60)).padStart(2, "0");
-const secs = String(totalSec % 60).padStart(2, "0");
-return `${hrs}:${mins}:${secs}`;
+return `${pad2(totalSec / 3600)}:${pad2((totalSec % 3600) / 60)}:${pad2(totalSec % 60)}`;
 }
 function formatCardCountdown(msLeft) {
 const totalSec = Math.max(0, Math.floor(msLeft / 1000));
@@ -16,7 +18,7 @@ return `${days}d ${hrs}h`;
 return formatCountdown(msLeft);
 }
 function tickEarlyAccessTimers() {
-const timers = document.querySelectorAll("[data-ea-until]");
+const timers = doc.querySelectorAll("[data-ea-until]");
 if (!timers.length) return;
 const now = Date.now();
 timers.forEach((node) => {
@@ -45,7 +47,7 @@ freeAlt.textContent = "Details & media";
 const btn = card.querySelector(".btn-ea-accent, .btn-primary");
 if (btn) {
 btn.className = "btn btn-shelf";
-btn.innerHTML = '<span class="btn-free-dot" aria-hidden="true"></span>Download on Boosty <span class="btn-shelf-arrow" aria-hidden="true">↗</span>';
+btn.innerHTML = '<span class="btn-free-dot" aria-hidden="true"></span>Open & download <span class="btn-shelf-arrow" aria-hidden="true">↗</span>';
 }
 }
 const heroBox = node.closest(".game-cta-box");
@@ -63,7 +65,7 @@ el.setAttribute("data-open-tg-cta", "1");
 const nextText = el.getAttribute("data-open-label") || "Patch fixes & releases in Telegram ↗";
 (el.querySelector(".tg-pill-label") || el).textContent = nextText;
 });
-const mobBar = document.getElementById("mobile-cta-bar");
+const mobBar = byId("mobile-cta-bar");
 if (mobBar) {
 const mobBtn = mobBar.querySelector(".btn-primary");
 if (mobBtn) mobBtn.textContent = "Download on Boosty ↗";
@@ -87,7 +89,7 @@ clock.textContent = node.classList.contains("ea-inline")
 }
 tickEarlyAccessTimers();
 setInterval(tickEarlyAccessTimers, 1000);
-const copyBtn = document.getElementById("copy-page-link");
+const copyBtn = byId("copy-page-link");
 if (copyBtn && navigator.clipboard) {
 copyBtn.addEventListener("click", () => {
 const url = copyBtn.getAttribute("data-copy-url") || window.location.href;
@@ -112,10 +114,10 @@ if (typeof next.focus === "function") next.focus();
 });
 });
 }
-const tabList = document.querySelector(".tab-list[role='tablist']");
+const tabList = doc.querySelector(".tab-list[role='tablist']");
 if (tabList) {
 const tabs = Array.from(tabList.querySelectorAll("[role='tab']"));
-const panels = Array.from(document.querySelectorAll("[role='tabpanel']"));
+const panels = Array.from(doc.querySelectorAll("[role='tabpanel']"));
 bindTablist(tabs, (tab) => {
 const targetId = tab.getAttribute("aria-controls");
 tabs.forEach((t) => {
@@ -126,14 +128,14 @@ t.setAttribute("tabindex", active ? "0" : "-1");
 panels.forEach((p) => { p.hidden = p.id !== targetId; });
 });
 }
-const shotBtns = Array.from(document.querySelectorAll(".shot-card[data-shot-src]"));
-const lightbox = document.getElementById("shot-lightbox");
+const shotBtns = Array.from(doc.querySelectorAll(".shot-card[data-shot-src]"));
+const lightbox = byId("shot-lightbox");
 if (shotBtns.length && lightbox && typeof lightbox.showModal === "function") {
-const lbImg = document.getElementById("lightbox-img");
-const lbCap = document.getElementById("lightbox-cap");
-const lbPrev = document.getElementById("lightbox-prev");
-const lbNext = document.getElementById("lightbox-next");
-const lbClose = document.getElementById("lightbox-close");
+const lbImg = byId("lightbox-img");
+const lbCap = byId("lightbox-cap");
+const lbPrev = byId("lightbox-prev");
+const lbNext = byId("lightbox-next");
+const lbClose = byId("lightbox-close");
 let activeIdx = 0;
 function showShot(idx) {
 activeIdx = (idx + shotBtns.length) % shotBtns.length;
@@ -158,14 +160,14 @@ if (lbClose) lbClose.addEventListener("click", () => lightbox.close());
 lightbox.addEventListener("click", (e) => {
 if (e.target === lightbox) lightbox.close();
 });
-document.addEventListener("keydown", (e) => {
+doc.addEventListener("keydown", (e) => {
 if (!lightbox.open) return;
 if (e.key === "ArrowLeft") showShot(activeIdx - 1);
 if (e.key === "ArrowRight") showShot(activeIdx + 1);
 });
 }
-const heroCta = (document.getElementById("hero-boosty-cta")||document.getElementById("download-box"));
-const mobileBar = document.getElementById("mobile-cta-bar");
+const heroCta = byId("hero-boosty-cta") || byId("download-box");
+const mobileBar = byId("mobile-cta-bar");
 if (heroCta && mobileBar && "IntersectionObserver" in window) {
 const io = new IntersectionObserver((entries) => {
 entries.forEach((entry) => {
@@ -176,12 +178,12 @@ io.observe(heroCta);
 }
 const reducedMotion = Boolean(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
 if (reducedMotion) {
-document.querySelectorAll(".demo-video").forEach((video) => {
+doc.querySelectorAll(".demo-video").forEach((video) => {
 video.pause();
 video.controls = true;
 });
 }
-document.querySelectorAll(".hero-media").forEach((stage) => {
+doc.querySelectorAll(".hero-media").forEach((stage) => {
 const mTabs = Array.from(stage.querySelectorAll("[data-media-tab]"));
 const mPanels = Array.from(stage.querySelectorAll("[data-media-panel]"));
 if (!mTabs.length || !mPanels.length) return;
@@ -210,7 +212,7 @@ if (badgeEl && tab.dataset.badge) badgeEl.textContent = tab.dataset.badge;
 if (capEl && tab.dataset.caption) capEl.textContent = tab.dataset.caption;
 });
 });
-const utmBar = document.getElementById("utm-return-bar");
+const utmBar = byId("utm-return-bar");
 const utmLoc = typeof location === "object" && location ? location : (typeof window === "object" && window && window.location ? window.location : null);
 const utmSearch = utmLoc && utmLoc.search ? utmLoc.search : "";
 if (utmBar && utmSearch) {
