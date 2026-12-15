@@ -6,7 +6,7 @@
 - [RU Catalog Home](https://neoru-droid.com/): All 59 games (translations, mod menus, .CT tables, saves)
 - [Русификаторы для игр Steam](https://neoru-droid.com/rusifikatory/): 17 games
 - [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 55 games
-- [Флагманы каталога](https://neoru-droid.com/flagmany/): 6 games
+- [Флагманы каталога](https://neoru-droid.com/flagmany/): 7 games
 - [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 54 games
 - [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 35 games
 - [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 58 games
@@ -15,7 +15,7 @@
 - [Гайд по установке, Steam Deck и откату](https://neoru-droid.com/kak-ustanovit/)
 - [EN Catalog Home](https://neoru-droid.com/en/): All 34 English-supported mod menus & .CT tables
 - [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 34 games
-- [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 6 games
+- [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 7 games
 - [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 33 games
 - [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 21 games
 - [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 33 games
@@ -59,7 +59,7 @@
 - [Rage in Peace (v1.1)](https://neoru-droid.com/games/rage-in-peace/): Сюжет, досье Тимми, карта глав, субтитры и меню на русском, плюс перерисованные логотип Т.Р.А.Г.И.К. и штамп ПОГИБ.
 - [Transport Fever 3 (v1.1)](https://neoru-droid.com/games/transport-fever-3/): Lua-моды «Пульт диспетчера», «Конструктор карты» и «Все эпохи (1850-2050)» для Windows, Steam Deck и macOS, плюс таблица .CT.
 - [9 Kings (v1.3)](https://neoru-droid.com/games/9-kings/): «Стол Короля»: Архитектор поля 5x5, Конструктор руки, бесплатные рероллы, множители армии и указы. Плюс таблица .CT и стартовый сейв.
-- [Grand Theft Auto VI (v3.0)](https://neoru-droid.com/games/gta-6/): Набор v3.0 под 30+ ПК-форков GTA VI: мод-меню (290+ авто, потоп, закрытые здания), Chaos Mod (68 эффектов), лаунчер и .CT (+22).
+- [Grand Theft Auto VI (v3.1)](https://neoru-droid.com/games/gta-6/): Набор v3.0 под 30+ ПК-форков GTA VI: мод-меню (290+ авто, потоп, закрытые здания), Chaos Mod (68 эффектов), лаунчер и .CT (+22).
 - [Dungeonbound (v1.1)](https://neoru-droid.com/games/dungeonbound/): «Гримуар Подземелий» для соло-режима: бессмертие, враги с 1 ОЗ, золото, легендарный комплект и открытие героев. Плюс таблица .CT и сохранение.
 - [Am I Nima (v1.12)](https://neoru-droid.com/games/am-i-nima/): Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение.
 - [Never Sort By Color (v1.1)](https://neoru-droid.com/games/never-sort-by-color/): «Органайзер ящиков»: автосортировка деталей, навыки без отката, сборка MOC и укладка ящиков. Плюс таблица .CT и стартовое сохранение.
@@ -119,6 +119,6 @@
 - [Warhammer Survivors (v1.3)](https://neoru-droid.com/en/games/warhammer-survivors/): Armory Cogitator for 40K & AoS: live evolution graph, DPS meter, weapon and Tarot spawner, combat modes, and paints, plus .CT & save.
 - [Transport Fever 3 (v1.1)](https://neoru-droid.com/en/games/transport-fever-3/): Lua mods: Dispatcher Console, Map Builder, and All Eras (1850-2050) for Windows, Steam Deck, and macOS, plus a Cheat Engine .CT table.
 - [9 Kings (v1.3)](https://neoru-droid.com/en/games/9-kings/): King's Table overlay: 5x5 board Architect, Hand Deck Builder, free rerolls, army multipliers, and decrees, plus a .CT table and save.
-- [Grand Theft Auto VI (v3.0)](https://neoru-droid.com/en/games/gta-6/): v3.0 suite for 30+ GTA VI PC forks: Mod Menu (290+ vehicles, flood, unlocked buildings), Chaos Mod (68 effects), Launcher, and .CT (+22).
+- [Grand Theft Auto VI (v3.1)](https://neoru-droid.com/en/games/gta-6/): v3.0 suite for 30+ GTA VI PC forks: Mod Menu (290+ vehicles, flood, unlocked buildings), Chaos Mod (68 effects), Launcher, and .CT (+22).
 - [Slotbound (v1.2)](https://neoru-droid.com/en/games/slotbound/): Slot Mechanism mod menu: free spins, invincible base, unit rarity, and forge upgrades, plus a Cheat Engine .CT table and starter save.
 - [No Asteroids (v1.8)](https://neoru-droid.com/en/games/no-asteroids/): SX-19 Onboard Terminal: infinite O2 and jetpack, unlimited cargo, ship gun battery, drones, and upgrades, plus a .CT table and starter save.

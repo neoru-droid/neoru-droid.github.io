@@ -3,23 +3,37 @@
   <channel>
     <title>neoru-droid - English mod menus &amp; .CT releases</title>
     <link>https://neoru-droid.com/en/</link>
-    <description>English/Russian mod menus (7/14-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
+    <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:36:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:14:08 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Gothic 1 Remake v1.0</title>
       <link>https://neoru-droid.com/en/games/gothic-1-remake/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/gothic-1-remake/</guid>
-      <description>Colony Tablet mod menu (EN/RU): live HP/MP bars, 47-item spawner with search, 24h Colony Dial, bookmark and camp runes, save backup, and free .CT (+11). Early Access v1.0 on Boosty until Dec 22, 06:30 UTC.</description>
-      <pubDate>Mon, 14 Dec 2026 22:36:56 GMT</pubDate>
+      <description>Colony Tablet mod menu (EN/RU): live HP/MP bars, 47-item spawner with search, 24h Colony Dial, bookmark and camp runes, save backup, and free .CT (+11). Early Access v1.0 on Boosty until Jan 14, 06:30 UTC.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Attack on Titan 3 / A.O.T. 3 v1.0</title>
       <link>https://neoru-droid.com/en/games/attack-on-titan-3/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/attack-on-titan-3/</guid>
-      <description>Survey Corps Field Folio Mod Menu v1.3 and reversible .CT (+35) v1.6 for Attack on Titan 3 / A.O.T. 3 (Steam build 26917873). Early Access v1.3 on Boosty until Dec 27, 06:07 UTC.</description>
-      <pubDate>Mon, 14 Dec 2026 22:36:56 GMT</pubDate>
+      <description>Survey Corps Field Folio Mod Menu v1.3 and reversible .CT (+35) v1.6 for Attack on Titan 3 / A.O.T. 3 (Steam build 26917873). Early Access v1.3 on Boosty until Jan 12, 06:07 UTC.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>FINAL FANTASY RESONANCE v1.0</title>
+      <link>https://neoru-droid.com/en/games/final-fantasy-resonance/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/final-fantasy-resonance/</guid>
+      <description>Resonance Crystal Tablet mod-menu (+22, battle dock, live EN/RU), Cheat Engine tables (+14), 2 Chapter 1 starter saves, and Russian patch.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Grand Theft Auto VI v3.1</title>
+      <link>https://neoru-droid.com/en/games/gta-6/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/gta-6/</guid>
+      <description>v3.0 suite for 30+ GTA VI PC forks: Mod Menu (290+ vehicles, flood, unlocked buildings), Chaos Mod (68 effects), Launcher, and .CT (+22).</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Abyssal Lapidary v1.0.2</title>
@@ -36,24 +50,17 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Grand Theft Auto VI v3.0</title>
-      <link>https://neoru-droid.com/en/games/gta-6/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/gta-6/</guid>
-      <description>v3.0 suite for 30+ GTA VI PC forks: Mod Menu (290+ vehicles, flood, unlocked buildings), Chaos Mod (68 effects), Launcher, and .CT (+22).</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Heroes of Might and Magic: Olden Era v1.0</title>
       <link>https://neoru-droid.com/en/games/homm-olden-era/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/homm-olden-era/</guid>
-      <description>Commander's Codex mod menu (RU/EN): 8 resources, 7-slot army builder (155 units), 320 artifacts, 24 sets, magic, laws, reversible .CT (+18), and Temple save. Early Access v1.0 on Boosty until Dec 28, 10:01 UTC.</description>
+      <description>Commander's Codex mod menu (RU/EN): 8 resources, 7-slot army builder (155 units), 320 artifacts, 24 sets, magic, laws, reversible .CT (+18), and Temple save. Early Access v1.0 on Boosty until Jan 13, 10:01 UTC.</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Hades II v1.0</title>
       <link>https://neoru-droid.com/en/games/hades-2/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/hades-2/</guid>
-      <description>Hecate's Grimoire mod-menu (Circle of 12 Olympus gods, boon forge, Next Door Reward director, Chronos scale, Arcana, Aspects) and .CT (+15) for 1.0. Early Access v1.0 on Boosty until Dec 27, 16:02 UTC.</description>
+      <description>Hecate's Grimoire mod-menu (Circle of 12 Olympus gods, boon forge, Next Door Reward director, Chronos scale, Arcana, Aspects) and .CT (+15) for 1.0. Early Access v1.0 on Boosty until Jan 12, 16:02 UTC.</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -102,7 +109,7 @@
       <title>Valheim v1.0</title>
       <link>https://neoru-droid.com/en/games/valheim/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/valheim/</guid>
-      <description>Runic Shield of Valhalla mod menu and reversible .CT (+20) for 1.0.32 (Deep North): Vegvisir compass, 909-item spawner &amp; all 7 boss powers. Early Access v1.0 on Boosty until Dec 26, 08:15 UTC.</description>
+      <description>Runic Shield of Valhalla mod menu and reversible .CT (+20) for 1.0.32 (Deep North): Vegvisir compass, 909-item spawner &amp; all 7 boss powers. Early Access v1.0 on Boosty until Jan 11, 08:15 UTC.</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -130,22 +137,15 @@
       <title>Tainted Grail: The Fall of Avalon v1.0</title>
       <link>https://neoru-droid.com/en/games/tainted-grail-foa/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/tainted-grail-foa/</guid>
-      <description>Avalon Chronicle field tome and reversible .CT (+46) for build 26288436: Wyrdness Astrolabe, 3,000+ item spawner &amp; Sarras DLC. Early Access v1.0 on Boosty until Dec 25, 15:00 UTC.</description>
+      <description>Avalon Chronicle field tome and reversible .CT (+46) for build 26288436: Wyrdness Astrolabe, 3,000+ item spawner &amp; Sarras DLC. Early Access v1.0 on Boosty until Jan 10, 15:00 UTC.</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Schedule I v1.0</title>
       <link>https://neoru-droid.com/en/games/schedule-i/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/schedule-i/</guid>
-      <description>Hyland Lab Stash Case and reversible .CT (+16) for v0.4.7f12: $0 shops, stealth, 60x grow &amp; instant lab. Early Access v1.0 on Boosty until Dec 25, 11:30 UTC.</description>
+      <description>Hyland Lab Stash Case and reversible .CT (+16) for v0.4.7f12: $0 shops, stealth, 60x grow &amp; instant lab. Early Access v1.0 on Boosty until Jan 10, 11:30 UTC.</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>FINAL FANTASY RESONANCE v1.0</title>
-      <link>https://neoru-droid.com/en/games/final-fantasy-resonance/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/final-fantasy-resonance/</guid>
-      <description>Resonance Crystal Tablet mod-menu (+22, battle dock, live EN/RU), Cheat Engine tables (+14), 2 Chapter 1 starter saves, and Russian patch.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Slotbound v1.2</title>

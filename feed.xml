@@ -5,21 +5,35 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:36:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:14:08 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Gothic 1 Remake v1.0</title>
       <link>https://neoru-droid.com/games/gothic-1-remake/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/gothic-1-remake/</guid>
       <description>Панель «Скрижаль» (RU/EN): живые шкалы HP/MP, 47 предметов с поиском, 24-часовой циферблат Миненталя, точка возврата, бэкап сейвов и таблица .CT (+11). (Windows, Steam Deck, патч steam 26394867).</description>
-      <pubDate>Mon, 14 Dec 2026 22:36:56 GMT</pubDate>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Attack on Titan 3 / A.O.T. 3 v1.0</title>
       <link>https://neoru-droid.com/games/attack-on-titan-3/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/attack-on-titan-3/</guid>
       <description>Полный русификатор текста v1.0, «Полевой планшет Разведкорпуса» v1.3 и обратимая таблица .CT (+35) v1.6 для Attack on Titan 3. (Windows, Steam Deck, патч steam 26917873).</description>
-      <pubDate>Mon, 14 Dec 2026 22:36:56 GMT</pubDate>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>FINAL FANTASY RESONANCE v1.0</title>
+      <link>https://neoru-droid.com/games/final-fantasy-resonance/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/final-fantasy-resonance/</guid>
+      <description>Полный русификатор (текст, шрифты и 13 текстур обучения), мод-меню «Кристальная Скрижаль Резонанса» (+22), .CT (+14) и 2 стартовых сейва. (Windows, Steam Deck, патч steam 1.0.1.0).</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Grand Theft Auto VI v3.1</title>
+      <link>https://neoru-droid.com/games/gta-6/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/gta-6/</guid>
+      <description>Набор v3.0 под 30+ ПК-форков GTA VI: мод-меню (290+ авто, потоп, закрытые здания), Chaos Mod (68 эффектов), лаунчер и .CT (+22). (Windows, сборка 1.0.2.1 (darner v2026.12.12.03 / vodka v0.7.0 / clancy v1.8.3 / larpcity v1.3.1 / neo / kozaku / mandy / 30+ форков)).</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Abyssal Lapidary v1.0.2</title>
@@ -33,13 +47,6 @@
       <link>https://neoru-droid.com/games/thief-remastered/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/thief-remastered/</guid>
       <description>Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.4, озвучка WebCool/Dark Fate, мод-меню и .CT. (Windows, Steam Deck, патч steam 27330325).</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Grand Theft Auto VI v3.0</title>
-      <link>https://neoru-droid.com/games/gta-6/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/gta-6/</guid>
-      <description>Набор v3.0 под 30+ ПК-форков GTA VI: мод-меню (290+ авто, потоп, закрытые здания), Chaos Mod (68 эффектов), лаунчер и .CT (+22). (Windows, сборка 1.0.2.1 (darner v2026.12.12.03 / vodka v0.7.0 / clancy v1.8.3 / larpcity v1.3.1 / neo / kozaku / mandy / 30+ форков)).</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -116,7 +123,7 @@
       <title>Hollow Knight: Silksong v1.0.2</title>
       <link>https://neoru-droid.com/games/hollow-knight-silksong/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/hollow-knight-silksong/</guid>
-      <description>«Скрижаль Ткача» под Sea of Sorrow: Шёлковый якорь, мини-HUD, 11 Знаков и 70 инструментов без скамейки, Атлас, .CT (+18, v1.1) и сейв Акта 1. (Windows, Steam Deck, патч steam 27278562).</description>
+      <description>«Скрижаль Ткача» под Sea of Sorrow: Шёлковый якорь, мини-HUD, 11 Знаков и 70 инструментов без скамейки, Атлас, .CT (+18, v1.1) и сейв Акта 1. (Windows, Steam Deck, патч steam 27374781).</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -153,13 +160,6 @@
       <guid isPermaLink="true">https://neoru-droid.com/games/schedule-i/</guid>
       <description>«Кейс Хайленд-Лаб» и обратимая таблица .CT (+16) под v0.4.7f12: покупки $0, стелс, рост x60 и лаба. (Windows, Steam Deck, патч steam v0.4.7f12).</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>FINAL FANTASY RESONANCE v1.0</title>
-      <link>https://neoru-droid.com/games/final-fantasy-resonance/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/final-fantasy-resonance/</guid>
-      <description>Полный русификатор (текст, шрифты и 13 текстур обучения), мод-меню «Кристальная Скрижаль Резонанса» (+22), .CT (+14) и 2 стартовых сейва. (Windows, Steam Deck, патч steam 1.0.1.0).</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Slotbound v1.2</title>
@@ -214,7 +214,7 @@
       <title>No Asteroids v1.8</title>
       <link>https://neoru-droid.com/games/no-asteroids/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/no-asteroids/</guid>
-      <description>Бортовой терминал SX-19: кислород, джетпак, безлимитный трюм, батарея орудий корабля, дроны и апгрейды. Плюс таблица .CT и сохранение. (Windows, Steam Deck, macOS, патч steam 1.0.15 (27142596)).</description>
+      <description>Бортовой терминал SX-19: кислород, джетпак, безлимитный трюм, батарея орудий корабля, дроны и апгрейды. Плюс таблица .CT и сохранение. (Windows, Steam Deck, macOS, патч steam 1.0.16 (27228976)).</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
