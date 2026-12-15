@@ -5,8 +5,15 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:34:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:30:13 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hollow Knight: Silksong v1.0.2</title>
+      <link>https://neoru-droid.com/en/games/hollow-knight-silksong/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/hollow-knight-silksong/</guid>
+      <description>Weaver's Tablet for Sea of Sorrow: Silk Anchor, Boss Mini-HUD, 11 Crests &amp; 70 Tools, Bellways + Bay Atlas, +18 .CT v1.1, and Act 1 Save. Early Access v2.0 on Boosty until Jan 15, 13:59 UTC.</description>
+      <pubDate>Tue, 15 Dec 2026 23:30:13 GMT</pubDate>
+    </item>
     <item>
       <title>The Witcher 3: Wild Hunt - Remastered v1.0</title>
       <link>https://neoru-droid.com/en/games/witcher-3-remastered/</link>
@@ -43,10 +50,10 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Grand Theft Auto VI v3.1</title>
+      <title>Grand Theft Auto VI v3.1.1</title>
       <link>https://neoru-droid.com/en/games/gta-6/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/gta-6/</guid>
-      <description>v3.0 suite for 30+ GTA VI PC forks: Mod Menu (290+ vehicles, flood, unlocked buildings), Chaos Mod (68 effects), Launcher, and .CT (+22).</description>
+      <description>Suite for 30+ GTA VI PC forks (Vodka / Americas Launcher, LarpCity / Neo, Clancy, Darner, VIctory, Mandy): Mod Menu v3.1.1 (290+ vehicles, Gravity Gun, flood, 733 zones, UAC fix), Chaos Mod v3.0 (68 effects), Launcher, and .CT (+22).</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -124,13 +131,6 @@
       <link>https://neoru-droid.com/en/games/valheim/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/valheim/</guid>
       <description>Runic Shield of Valhalla mod menu and reversible .CT (+20) for 1.0.32 (Deep North): Vegvisir compass, 909-item spawner &amp; all 7 boss powers. Early Access v1.0 on Boosty until Jan 11, 08:15 UTC.</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Hollow Knight: Silksong v1.0.2</title>
-      <link>https://neoru-droid.com/en/games/hollow-knight-silksong/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/hollow-knight-silksong/</guid>
-      <description>Weaver's Tablet for Sea of Sorrow: Silk Anchor, Boss Mini-HUD, 11 Crests &amp; 70 Tools, Bellways + Bay Atlas, +18 .CT v1.1, and Act 1 Save.</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

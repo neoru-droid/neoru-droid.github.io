@@ -5,8 +5,15 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:34:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:30:13 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hollow Knight: Silksong v1.0.2</title>
+      <link>https://neoru-droid.com/games/hollow-knight-silksong/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/hollow-knight-silksong/</guid>
+      <description>«Скрижаль Ткача» под Sea of Sorrow: Шёлковый якорь, мини-HUD, 11 Знаков и 70 инструментов без скамейки, Атлас, .CT (+18, v1.1) и сейв Акта 1. (Windows, Steam Deck, патч steam 27374781).</description>
+      <pubDate>Tue, 15 Dec 2026 23:30:13 GMT</pubDate>
+    </item>
     <item>
       <title>The Witcher 3: Wild Hunt - Remastered v1.0</title>
       <link>https://neoru-droid.com/games/witcher-3-remastered/</link>
@@ -43,10 +50,10 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Grand Theft Auto VI v3.1</title>
+      <title>Grand Theft Auto VI v3.1.1</title>
       <link>https://neoru-droid.com/games/gta-6/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/gta-6/</guid>
-      <description>Набор v3.0 под 30+ ПК-форков GTA VI: мод-меню (290+ авто, потоп, закрытые здания), Chaos Mod (68 эффектов), лаунчер и .CT (+22). (Windows, сборка 1.0.2.1 (darner v2026.12.12.03 / vodka v0.7.0 / clancy v1.8.3 / larpcity v1.3.1 / neo / kozaku / mandy / 30+ форков)).</description>
+      <description>Набор для 30+ форков GTA VI: VCPD MDT v3.1.1 (290+ авто, Грави-пушка, потоп, 733 зоны, фикс UAC), Chaos Mod v3.0 (68 эффектов), лаунчер и .CT (+22). (Windows, сборка 1.0.2.1 (darner v2026.12.12.03 / vodka v0.7.0 / clancy v1.8.3 / larpcity v1.3.1 / neo / kozaku / mandy / 30+ форков)).</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -131,13 +138,6 @@
       <link>https://neoru-droid.com/games/valheim/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/valheim/</guid>
       <description>Рунный Щит Вальгаллы и обратимая таблица .CT (+20) под 1.0.32 (Deep North): компас Вегвизир, русский спавнер 909 предметов и все 7 сил боссов. (Windows, Steam Deck, патч steam 27032906).</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Hollow Knight: Silksong v1.0.2</title>
-      <link>https://neoru-droid.com/games/hollow-knight-silksong/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/hollow-knight-silksong/</guid>
-      <description>«Скрижаль Ткача» под Sea of Sorrow: Шёлковый якорь, мини-HUD, 11 Знаков и 70 инструментов без скамейки, Атлас, .CT (+18, v1.1) и сейв Акта 1. (Windows, Steam Deck, патч steam 27374781).</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
