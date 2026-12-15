@@ -93,6 +93,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/kak-ustanovit/"/>
   </url>
   <url>
+    <loc>https://neoru-droid.com/games/witcher-3-remastered/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/witcher-3-remastered/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/witcher-3-remastered/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/witcher-3-remastered/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/games/skyrim-se/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/skyrim-se/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/skyrim-se/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/skyrim-se/"/>
+  </url>
+  <url>
     <loc>https://neoru-droid.com/games/gothic-1-remake/</loc>
     <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/gothic-1-remake/"/>
@@ -389,6 +403,20 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/sohraneniya/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/saves/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/sohraneniya/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/games/witcher-3-remastered/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/witcher-3-remastered/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/witcher-3-remastered/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/witcher-3-remastered/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/games/skyrim-se/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/skyrim-se/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/skyrim-se/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/games/skyrim-se/"/>
   </url>
   <url>
     <loc>https://neoru-droid.com/en/games/gothic-1-remake/</loc>

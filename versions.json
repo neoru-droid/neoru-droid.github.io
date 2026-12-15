@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-15T03:03:41Z",
+  "generated_at": "2026-12-15T06:21:20Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -494,6 +494,16 @@
       "en_url": "",
       "github_url": "https://github.com/neoru-droid/ski-e-o-mod-ru"
     },
+    "skyrim-se": {
+      "title": "The Elder Scrolls V: Skyrim Special Edition",
+      "version": "1.0",
+      "updated_at": "2026-12-15",
+      "steam_build": "24914197",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.com/games/skyrim-se/",
+      "en_url": "https://neoru-droid.com/en/games/skyrim-se/",
+      "github_url": "https://github.com/neoru-droid/skyrim-se-mod-ru"
+    },
     "slotbound": {
       "title": "Slotbound",
       "version": "1.2",
@@ -583,6 +593,16 @@
       "ru_url": "https://neoru-droid.com/games/we-march-as-one/",
       "en_url": "",
       "github_url": "https://github.com/neoru-droid/we-march-as-one-ru"
+    },
+    "witcher-3-remastered": {
+      "title": "The Witcher 3: Wild Hunt - Remastered",
+      "version": "1.0",
+      "updated_at": "2026-12-15",
+      "steam_build": "26940956",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.com/games/witcher-3-remastered/",
+      "en_url": "https://neoru-droid.com/en/games/witcher-3-remastered/",
+      "github_url": "https://github.com/neoru-droid/witcher-3-remastered-mod-ru"
     },
     "zombies-arent-real": {
       "title": "Zombies Aren't Real",

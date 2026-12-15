@@ -5,8 +5,22 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 15 Dec 2026 03:03:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:21:20 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Witcher 3: Wild Hunt - Remastered v1.0</title>
+      <link>https://neoru-droid.com/games/witcher-3-remastered/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/witcher-3-remastered/</guid>
+      <description>«Кодекс Волка» (RU/EN) под The Witcher 3 Remastered v5.02 DX12 без Script Merger: спавнер на 4 095 предметов, телепорты, 10 погод, бэкап сейвов и .CT (+11). (Windows, Steam Deck, патч steam 26940956).</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Elder Scrolls V: Skyrim Special Edition v1.0</title>
+      <link>https://neoru-droid.com/games/skyrim-se/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/skyrim-se/</guid>
+      <description>«Скрижаль Стены Слов» (RU/EN) под Skyrim SE 1.7.104 без SKSE: живой спавнер из памяти, 14 телепортов, погода, 18 навыков, Save Vault и .CT (+15). (Windows, Steam Deck, патч steam 24914197).</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Gothic 1 Remake v1.0</title>
       <link>https://neoru-droid.com/games/gothic-1-remake/</link>

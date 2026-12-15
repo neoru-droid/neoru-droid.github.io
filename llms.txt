@@ -3,22 +3,22 @@
 > Single-player PC & Steam Deck Russian translations, in-game mod menus (RU | EN), reversible Cheat Engine (.CT) tables, and starter saves by neoru-droid.
 
 ## Main Hubs
-- [RU Catalog Home](https://neoru-droid.com/): All 59 games (translations, mod menus, .CT tables, saves)
+- [RU Catalog Home](https://neoru-droid.com/): All 61 games (translations, mod menus, .CT tables, saves)
 - [Русификаторы для игр Steam](https://neoru-droid.com/rusifikatory/): 17 games
-- [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 55 games
-- [Флагманы каталога](https://neoru-droid.com/flagmany/): 7 games
-- [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 54 games
+- [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 57 games
+- [Флагманы каталога](https://neoru-droid.com/flagmany/): 9 games
+- [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 56 games
 - [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 35 games
-- [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 58 games
+- [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 60 games
 - [Мод-меню и русификаторы для macOS](https://neoru-droid.com/macos/): 8 games
 - [Обновления и фиксы под патчи Steam](https://neoru-droid.com/obnovleniya/)
 - [Гайд по установке, Steam Deck и откату](https://neoru-droid.com/kak-ustanovit/)
-- [EN Catalog Home](https://neoru-droid.com/en/): All 34 English-supported mod menus & .CT tables
-- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 34 games
-- [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 7 games
-- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 33 games
+- [EN Catalog Home](https://neoru-droid.com/en/): All 36 English-supported mod menus & .CT tables
+- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 36 games
+- [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 9 games
+- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 35 games
 - [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 21 games
-- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 33 games
+- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 35 games
 - [macOS Game Trainers & Mod Menus](https://neoru-droid.com/en/macos/): 2 games
 - [Latest Releases & Updates (EN)](https://neoru-droid.com/en/updates/)
 - [Install & Rollback Guide (EN)](https://neoru-droid.com/en/install-guide/)
@@ -27,6 +27,8 @@
 - [Versions JSON](https://neoru-droid.com/versions.json)
 
 ## Games (RU)
+- [The Witcher 3: Wild Hunt - Remastered (v1.0)](https://neoru-droid.com/games/witcher-3-remastered/): «Кодекс Волка» (RU/EN) под The Witcher 3 Remastered v5.02 DX12 без Script Merger: спавнер на 4 095 предметов, телепорты, 10 погод, бэкап сейвов и .CT (+11).
+- [The Elder Scrolls V: Skyrim Special Edition (v1.0)](https://neoru-droid.com/games/skyrim-se/): «Скрижаль Стены Слов» (RU/EN) под Skyrim SE 1.7.104 без SKSE: живой спавнер из памяти, 14 телепортов, погода, 18 навыков, Save Vault и .CT (+15).
 - [Gothic 1 Remake (v1.0)](https://neoru-droid.com/games/gothic-1-remake/): Панель «Скрижаль» (RU/EN): живые шкалы HP/MP, 47 предметов с поиском, 24-часовой циферблат Миненталя, точка возврата, бэкап сейвов и таблица .CT (+11).
 - [Heroes of Might and Magic: Olden Era (v1.0)](https://neoru-droid.com/games/homm-olden-era/): Кодекс Полководца (RU/EN): 8 ресурсов, конструктор 7 слотов армии (155 юнитов), 320 артефактов, 24 сета, магия, законы, таблица .CT (+18) и сейв Храма.
 - [Hades II (v1.0)](https://neoru-droid.com/games/hades-2/): «Гримуар Гекаты» для Hades II 1.0: призыв даров 12 богов, выбор награды следующей двери, Арканы, Аспекты, бэкап сейва и таблица .CT (+15).
@@ -88,6 +90,8 @@
 - [Broken Reality (v1.1)](https://neoru-droid.com/games/broken-reality/): Диалоги всех локаций, задания журнала, 3D-реплики, браузер, терминалы и имена персонажей на русском без правки файлов игры.
 
 ## Games (EN)
+- [The Witcher 3: Wild Hunt - Remastered (v1.0)](https://neoru-droid.com/en/games/witcher-3-remastered/): Wolf Codex mod menu (EN/RU) for The Witcher 3 Remastered v5.02 DX12 with no Script Merger: 4,095-item live spawner, teleports, 10 weathers, save backup, and free .CT (+11).
+- [The Elder Scrolls V: Skyrim Special Edition (v1.0)](https://neoru-droid.com/en/games/skyrim-se/): Word Wall Tablet mod menu (EN/RU) for Skyrim SE 1.7.104 with no SKSE: live 4,096+ memory spawner, 14 teleports, weather, 18 skills, Save Vault, and free .CT (+15).
 - [Gothic 1 Remake (v1.0)](https://neoru-droid.com/en/games/gothic-1-remake/): Colony Tablet mod menu (EN/RU): live HP/MP bars, 47-item spawner with search, 24h Colony Dial, bookmark and camp runes, save backup, and free .CT (+11).
 - [Heroes of Might and Magic: Olden Era (v1.0)](https://neoru-droid.com/en/games/homm-olden-era/): Commander's Codex mod menu (RU/EN): 8 resources, 7-slot army builder (155 units), 320 artifacts, 24 sets, magic, laws, reversible .CT (+18), and Temple save.
 - [Hades II (v1.0)](https://neoru-droid.com/en/games/hades-2/): Hecate's Grimoire mod-menu (Circle of 12 Olympus gods, boon forge, Next Door Reward director, Chronos scale, Arcana, Aspects) and .CT (+15) for 1.0.
