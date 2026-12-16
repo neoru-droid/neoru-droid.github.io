@@ -5,8 +5,15 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:59:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:03:45 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Attack on Titan 3 / A.O.T. 3 v1.0</title>
+      <link>https://neoru-droid.com/games/attack-on-titan-3/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/attack-on-titan-3/</guid>
+      <description>Полный русификатор текста v1.0, «Полевой планшет Разведкорпуса» v1.3.1 и обратимая таблица .CT (+38) v1.7 для Attack on Titan 3. (Windows, Steam Deck, патч steam 26917873).</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Hollow Knight: Silksong v1.0.2</title>
       <link>https://neoru-droid.com/games/hollow-knight-silksong/</link>
@@ -47,13 +54,6 @@
       <link>https://neoru-droid.com/games/gothic-1-remake/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/gothic-1-remake/</guid>
       <description>Панель «Скрижаль» (RU/EN): живые шкалы HP/MP, 47 предметов с поиском, 24-часовой циферблат Миненталя, точка возврата, бэкап сейвов и таблица .CT (+11). (Windows, Steam Deck, патч steam 26394867).</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Attack on Titan 3 / A.O.T. 3 v1.0</title>
-      <link>https://neoru-droid.com/games/attack-on-titan-3/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/attack-on-titan-3/</guid>
-      <description>Полный русификатор текста v1.0, «Полевой планшет Разведкорпуса» v1.3 и обратимая таблица .CT (+35) v1.6 для Attack on Titan 3. (Windows, Steam Deck, патч steam 26917873).</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

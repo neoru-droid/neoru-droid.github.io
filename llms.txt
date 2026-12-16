@@ -34,7 +34,7 @@
 - [Hades II (v1.0)](https://neoru-droid.com/games/hades-2/): «Гримуар Гекаты» для Hades II 1.0: призыв даров 12 богов, выбор награды следующей двери, Арканы, Аспекты, бэкап сейва и таблица .CT (+15).
 - [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/games/drunken-goddess-reflux/): Поднос богини и бесплатная таблица .CT (+11): рентген 3 рюмок под столом, подмена напитков, градус и ключи.
 - [10 Million Pixels (v1.0)](https://neoru-droid.com/games/10-million-pixels/): Перевёл игру на русский и собрал отдельное мод-меню «Оптиметр 10MP» (RU / EN): сонар, защита Золотого пикселя, лаборатория шаров, .CT и сейвы.
-- [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/games/attack-on-titan-3/): Полный русификатор текста v1.0, «Полевой планшет Разведкорпуса» v1.3 и обратимая таблица .CT (+35) v1.6 для Attack on Titan 3.
+- [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/games/attack-on-titan-3/): Полный русификатор текста v1.0, «Полевой планшет Разведкорпуса» v1.3.1 и обратимая таблица .CT (+38) v1.7 для Attack on Titan 3.
 - [R.E.P.O. (v1.0)](https://neoru-droid.com/games/repo/): Терминал Налоговика и таблица .CT (+17) под v0.5.4: живой радар Т.Л.Ж.К., 3D-сканер, спавнер с 3D-иконками, магнит ценностей и 13 апгрейдов.
 - [Moon Sweepers (v1.0)](https://neoru-droid.com/games/moon-sweepers/): Полевой журнал LSD для лунных смен: орбитальная зачистка, казна, щётка, роверы, рой роботов, таблица .CT и сейв на $500 000.
 - [Valheim (v1.0)](https://neoru-droid.com/games/valheim/): Рунный Щит Вальгаллы и обратимая таблица .CT (+20) под 1.0.32 (Deep North): компас Вегвизир, русский спавнер 909 предметов и все 7 сил боссов.
@@ -97,7 +97,7 @@
 - [Hades II (v1.0)](https://neoru-droid.com/en/games/hades-2/): Hecate's Grimoire mod-menu (Circle of 12 Olympus gods, boon forge, Next Door Reward director, Chronos scale, Arcana, Aspects) and .CT (+15) for 1.0.
 - [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/en/games/drunken-goddess-reflux/): Goddess Bar Tray mod-menu and free .CT (+11): live 3-glass X-Ray strip, drink swap, alcohol/TP control & keys.
 - [10 Million Pixels (v1.0)](https://neoru-droid.com/en/games/10-million-pixels/): Bilingual (EN / RU) right-dock 10MP Optimeter mod menu with Pixel Sonar, Golden Pixel guard, Ball Lab, free .CT tables, and Slot 2 + Slot 3 saves.
-- [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/en/games/attack-on-titan-3/): Survey Corps Field Folio Mod Menu v1.3 and reversible .CT (+35) v1.6 for Attack on Titan 3 / A.O.T. 3 (Steam build 26917873).
+- [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/en/games/attack-on-titan-3/): Survey Corps Field Folio Mod Menu v1.3.1 and reversible .CT (+38) v1.7 for Attack on Titan 3 / A.O.T. 3 (Steam build 26917873).
 - [R.E.P.O. (v1.0)](https://neoru-droid.com/en/games/repo/): Taxman Collector Terminal mod menu and reversible .CT (+17) for v0.5.4: C.A.R.T. radar, 3D ESP, 3D-icon spawner, loot magnet & 13 upgrades.
 - [Moon Sweepers (v1.0)](https://neoru-droid.com/en/games/moon-sweepers/): LSD Field Journal overlay: orbital sector sweep, team wallet, brush, rovers, robot fleet turbo, .CT table, and $500K starter save.
 - [Valheim (v1.0)](https://neoru-droid.com/en/games/valheim/): Runic Shield of Valhalla mod menu and reversible .CT (+20) for 1.0.32 (Deep North): Vegvisir compass, 909-item spawner & all 7 boss powers.

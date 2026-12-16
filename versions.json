@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-16T00:59:14Z",
+  "generated_at": "2026-12-16T02:03:45Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -47,7 +47,7 @@
     "attack-on-titan-3": {
       "title": "Attack on Titan 3 / A.O.T. 3",
       "version": "1.0",
-      "updated_at": "2026-12-15",
+      "updated_at": "2026-12-16",
       "steam_build": "26917873",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/attack-on-titan-3/",
