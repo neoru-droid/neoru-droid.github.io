@@ -177,6 +177,8 @@ textarea:focus-visible {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
 .studio-topbar-center .select-input {

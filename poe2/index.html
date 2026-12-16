@@ -173,6 +173,7 @@
         <div class="studio-topbar-center">
           <label for="build-select" class="hidden" data-i18n="lblBuildSelect">Выбор стартового билда</label>
           <select id="build-select" class="select-input" data-i18n-aria="lblBuildSelect" aria-label="Выбор стартового билда"></select>
+          <button type="button" class="btn btn-ghost btn-compact hidden" id="btn-delete-custom-build" data-i18n="btnDeleteBuild">Удалить импорт</button>
         </div>
 
         <div class="hud-actions">
@@ -363,9 +364,12 @@
                 <h3 class="page-title serif" data-i18n="actsTitle">Кампания PoE 2 1.0 - Постоянные награды Актов 1-6</h3>
                 <p class="page-sub" id="acts-progress-text"></p>
               </div>
-              <div class="overlay-only" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-                <input type="text" id="log-sim-input" class="text-input" style="width:280px" data-i18n-placeholder="phLog" placeholder="Тест строки Client.txt (напр. Вы вошли в область Фрейторн.)">
-                <button type="button" class="btn" id="btn-log-sim" data-i18n="btnTestLog">Проверить лог</button>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+                <button type="button" class="btn btn-ghost btn-compact hidden" id="btn-reset-acts" data-i18n="btnResetActs">Сбросить прогресс</button>
+                <div class="overlay-only" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+                  <input type="text" id="log-sim-input" class="text-input" style="width:280px" data-i18n-placeholder="phLog" placeholder="Тест строки Client.txt (напр. Вы вошли в область Фрейторн.)">
+                  <button type="button" class="btn" id="btn-log-sim" data-i18n="btnTestLog">Проверить лог</button>
+                </div>
               </div>
             </div>
             <details class="onboarding-guide">
@@ -414,6 +418,7 @@
               <textarea id="pob-input" class="code-area" data-i18n-placeholder="phPob" placeholder="Вставь длинный код из Path of Building 2 (Import/Export -> Export)..."></textarea>
               <div class="sample-bar">
                 <button type="button" class="btn btn-primary" id="btn-parse-pob" data-i18n="btnImportPob">Загрузить билд в Гримуар</button>
+                <button type="button" class="btn" id="btn-paste-pob" data-i18n="btnPasteClipboard">Вставить из буфера</button>
                 <button type="button" class="btn btn-ghost" id="btn-sample-pob" data-i18n="btnSamplePob">Подставить тестовый XML</button>
               </div>
             </div>

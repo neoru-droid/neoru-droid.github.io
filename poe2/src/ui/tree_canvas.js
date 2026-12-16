@@ -128,6 +128,7 @@ export class PassiveTreeCanvas {
     }, { passive: false });
 
     this.canvas.addEventListener('pointerdown', (e) => {
+      if (this.callbacks.shouldAllowPointerDrag && !this.callbacks.shouldAllowPointerDrag(e)) return;
       this.drag = { active: true, lastX: e.clientX, lastY: e.clientY, moved: false };
       this.canvas.setPointerCapture(e.pointerId);
     });

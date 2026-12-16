@@ -18,6 +18,9 @@ import {
   formatDictionaryKindLabel,
   selectDefaultDictionaryEntries,
   computeTreeTooltipPos,
+  filterSkillsForStage,
+  shouldAllowCanvasPointerDrag,
+  removeCustomBuildFromList,
   resolveHudZoneDisplay,
   quickVerdictHeading,
   detectInitialLangFromInputs,
@@ -133,6 +136,9 @@ const I18N = {
     btnSampleUncut: 'Неогранённый Ур. 5',
     btnPasteClipboard: 'Вставить из буфера',
     btnSampleBuild: 'Пример под билд',
+    btnDeleteBuild: 'Удалить импорт',
+    btnResetActs: 'Сбросить прогресс',
+    btnResetActsConfirm: 'Точно сбросить?',
     quickStartTitle: 'Первые 3 минуты в PoE 2: режим окна, .build и лут-фильтр NeverSink',
     qsStep1: 'В настройках графики PoE 2 включи «Оконный на весь экран» (Windowed Fullscreen), чтобы оверлей всегда был виден поверх боя.',
     qsStep2: 'Нажми «Встроить .build» в шапке Гримуара, открой дерево пассивок в игре (P) и выбери билд в меню Build Planner для встроенной подсветки нод.',
@@ -220,6 +226,9 @@ const I18N = {
     btnSampleUncut: 'Uncut Gem Lv 5',
     btnPasteClipboard: 'Paste Clipboard',
     btnSampleBuild: 'Sample for Build',
+    btnDeleteBuild: 'Delete Import',
+    btnResetActs: 'Reset Progress',
+    btnResetActsConfirm: 'Confirm reset?',
     quickStartTitle: 'First 3 Minutes in PoE 2: Borderless, .build & NeverSink Filter',
     qsStep1: 'Set PoE 2 Display Mode to Windowed Fullscreen so the external overlay stays visible during combat.',
     qsStep2: 'Click Export .build in the top bar, open the passive tree (P) in-game, and load the build inside Build Planner for native node highlights.',
@@ -348,6 +357,8 @@ const state = {
   treeCanvas: null,
   toastTimer: null,
   popupTimer: null,
+  resetActsArmed: false,
+  resetActsTimer: null,
 };
 
 const $ = (id) => document.getElementById(id);
@@ -518,7 +529,9 @@ function renderActiveBuild() {
 
   const gemBox = $('gem-list');
   gemBox.innerHTML = '';
-  const visibleSkills = (b.skills || []).filter((grp) => state.gemStage === 'all' || !grp.stage || grp.stage === state.gemStage);
+  const visibleSkills = filterSkillsForStage(b.skills, state.gemStage);
+  const delBtn = $('btn-delete-custom-build');
+  if (delBtn) delBtn.classList.toggle('hidden', !b.custom);
   for (const grp of visibleSkills) {
     const row = document.createElement('div');
     row.className = 'gem-row';
@@ -613,6 +626,15 @@ function renderActs() {
   $('acts-progress-text').textContent = isEn
     ? `Completed ${doneCount} of ${total} permanent campaign milestones (total pool: +24 passives, +100 Spirit, +10% all elemental resists).`
     : `Выполнено ${doneCount} из ${total} постоянных наград кампании (всего в Актах 1-6: +24 очка пассивок, +100 Духа, +10% к стихийным сопротивлениям).`;
+  const resetBtn = $('btn-reset-acts');
+  if (resetBtn) {
+    resetBtn.classList.toggle('hidden', doneCount === 0);
+    if (doneCount === 0) {
+      state.resetActsArmed = false;
+      clearTimeout(state.resetActsTimer);
+    }
+    resetBtn.textContent = state.resetActsArmed ? I18N[state.lang].btnResetActsConfirm : I18N[state.lang].btnResetActs;
+  }
 }
 
 function renderDictionary() {
@@ -984,6 +1006,24 @@ function bindEvents() {
     renderActiveBuild();
   });
 
+  const delBuildBtn = $('btn-delete-custom-build');
+  if (delBuildBtn) {
+    delBuildBtn.addEventListener('click', () => {
+      if (!state.activeBuild?.custom) return;
+      const res = removeCustomBuildFromList(state.builds, state.activeBuild.id);
+      if (!res.removed) return;
+      state.builds = res.builds;
+      const remainingCustom = state.builds.filter((b) => b.custom);
+      localStorage.setItem('poe2_custom_builds', JSON.stringify(remainingCustom));
+      state.activeBuild = state.builds.find((b) => b.id === res.nextActiveId) || state.builds[0];
+      localStorage.setItem('poe2_active_build_id', state.activeBuild?.id || '');
+      state.equippedItem = null;
+      renderBuildSelector();
+      renderActiveBuild();
+      showToast(state.lang === 'en' ? 'Imported PoB2 build removed' : 'Импортированный билд PoB2 удалён');
+    });
+  }
+
   $('btn-copy-regex').addEventListener('click', () => {
     copyText($('regex-code').textContent, state.lang === 'en' ? 'Regex copied' : 'Regex скопирован в буфер');
   });
@@ -1096,7 +1136,47 @@ function bindEvents() {
       : (state.lang === 'en' ? 'Client.txt line not recognized' : 'Строка Client.txt не распознана'));
   });
 
+  const resetActsBtn = $('btn-reset-acts');
+  if (resetActsBtn) {
+    resetActsBtn.addEventListener('click', () => {
+      if (!state.resetActsArmed) {
+        state.resetActsArmed = true;
+        resetActsBtn.textContent = I18N[state.lang].btnResetActsConfirm;
+        clearTimeout(state.resetActsTimer);
+        state.resetActsTimer = setTimeout(() => {
+          state.resetActsArmed = false;
+          resetActsBtn.textContent = I18N[state.lang].btnResetActs;
+        }, 4000);
+        return;
+      }
+      state.resetActsArmed = false;
+      clearTimeout(state.resetActsTimer);
+      state.doneBonuses.clear();
+      localStorage.setItem('poe2_done_bonuses', '[]');
+      renderActs();
+      syncCampaignHudFromChecklist();
+      showToast(state.lang === 'en' ? 'Acts 1-6 progress reset' : 'Прогресс Актов 1-6 сброшен');
+    });
+  }
+
   $('btn-sample-pob').addEventListener('click', () => { $('pob-input').value = SAMPLE_POB_XML; });
+  const pastePobBtn = $('btn-paste-pob');
+  if (pastePobBtn) {
+    pastePobBtn.addEventListener('click', async () => {
+      try {
+        const clipText = (await navigator.clipboard.readText()).trim();
+        if (!clipText) {
+          showToast(state.lang === 'en' ? 'Clipboard is empty - copy a PoB2 code first' : 'Буфер пуст - скопируй код из Path of Building 2');
+          return;
+        }
+        $('pob-input').value = clipText;
+        handleImportPob2();
+      } catch {
+        $('pob-input').focus();
+        showToast(state.lang === 'en' ? 'Press Ctrl+V inside the box to paste PoB2 code' : 'Нажми Ctrl+V в поле выше, чтобы вставить код PoB2');
+      }
+    });
+  }
   $('btn-parse-pob').addEventListener('click', handleImportPob2);
 
   window.addEventListener('keydown', (e) => {
@@ -1169,6 +1249,13 @@ async function init() {
         fullscreen: Boolean(document.fullscreenElement),
         ctrlKey: e.ctrlKey,
         metaKey: e.metaKey,
+      });
+    },
+    shouldAllowPointerDrag(e) {
+      return shouldAllowCanvasPointerDrag({
+        pointerType: e.pointerType,
+        embedded: isEmbeddedPage(),
+        fullscreen: Boolean(document.fullscreenElement),
       });
     },
     onHover(node, coords) {

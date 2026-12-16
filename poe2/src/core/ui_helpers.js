@@ -258,3 +258,32 @@ export function computeTreeTooltipPos({ pointerX, pointerY, boxW, boxH, tipW, ti
     top: Math.round(Math.min(maxTop, Math.max(pad, rawTop))),
   };
 }
+
+const STAGE_ORDER = { act1: 1, acts23: 2, endgame: 3 };
+
+export function filterSkillsForStage(skills, stage) {
+  if (!Array.isArray(skills)) return [];
+  const limit = STAGE_ORDER[stage];
+  if (!limit) return skills;
+  return skills.filter((grp) => {
+    const rank = STAGE_ORDER[grp.stage];
+    return !rank || rank <= limit;
+  });
+}
+
+export function shouldAllowCanvasPointerDrag({ pointerType, embedded, fullscreen } = {}) {
+  if (pointerType !== 'touch') return true;
+  return !embedded || Boolean(fullscreen);
+}
+
+export function removeCustomBuildFromList(builds, targetId) {
+  if (!Array.isArray(builds) || builds.length === 0) {
+    return { removed: false, builds: [], nextActiveId: '' };
+  }
+  const target = builds.find((b) => b.id === targetId && Boolean(b.custom));
+  if (!target) {
+    return { removed: false, builds, nextActiveId: targetId || builds[0].id || '' };
+  }
+  const nextBuilds = builds.filter((b) => b.id !== targetId);
+  return { removed: true, builds: nextBuilds, nextActiveId: nextBuilds[0]?.id || '' };
+}

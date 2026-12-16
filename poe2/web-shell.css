@@ -57,6 +57,12 @@ html.poe2-embedded .single-page {
 html.poe2-embedded .studio-canvas-stage {
   min-height: 0;
 }
+html.poe2-embedded #passive-tree-canvas {
+  touch-action: pan-y;
+}
+#web-planner:fullscreen #passive-tree-canvas {
+  touch-action: none;
+}
 html.poe2-embedded .overlay-only,
 html.poe2-embedded #btn-combat-toggle,
 html.poe2-embedded #btn-sync-packs,

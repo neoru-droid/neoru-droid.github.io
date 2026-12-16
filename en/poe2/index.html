@@ -173,6 +173,7 @@
         <div class="studio-topbar-center">
           <label for="build-select" class="hidden" data-i18n="lblBuildSelect">Starter build selector</label>
           <select id="build-select" class="select-input" data-i18n-aria="lblBuildSelect" aria-label="Starter build selector"></select>
+          <button type="button" class="btn btn-ghost btn-compact hidden" id="btn-delete-custom-build" data-i18n="btnDeleteBuild">Delete Import</button>
         </div>
 
         <div class="hud-actions">
@@ -363,9 +364,12 @@
                 <h3 class="page-title serif" data-i18n="actsTitle">PoE 2 1.0 Campaign - Permanent Act 1-6 Rewards</h3>
                 <p class="page-sub" id="acts-progress-text"></p>
               </div>
-              <div class="overlay-only" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-                <input type="text" id="log-sim-input" class="text-input" style="width:280px" data-i18n-placeholder="phLog" placeholder="Test Client.txt line (e.g. You have entered Freythorn.)">
-                <button type="button" class="btn" id="btn-log-sim" data-i18n="btnTestLog">Parse Log Line</button>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+                <button type="button" class="btn btn-ghost btn-compact hidden" id="btn-reset-acts" data-i18n="btnResetActs">Reset Progress</button>
+                <div class="overlay-only" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+                  <input type="text" id="log-sim-input" class="text-input" style="width:280px" data-i18n-placeholder="phLog" placeholder="Test Client.txt line (e.g. You have entered Freythorn.)">
+                  <button type="button" class="btn" id="btn-log-sim" data-i18n="btnTestLog">Parse Log Line</button>
+                </div>
               </div>
             </div>
             <details class="onboarding-guide">
@@ -414,6 +418,7 @@
               <textarea id="pob-input" class="code-area" data-i18n-placeholder="phPob" placeholder="Paste a Path of Building 2 export code (Import/Export -> Export)..."></textarea>
               <div class="sample-bar">
                 <button type="button" class="btn btn-primary" id="btn-parse-pob" data-i18n="btnImportPob">Load Build into Grimoire</button>
+                <button type="button" class="btn" id="btn-paste-pob" data-i18n="btnPasteClipboard">Paste Clipboard</button>
                 <button type="button" class="btn btn-ghost" id="btn-sample-pob" data-i18n="btnSamplePob">Load Sample XML</button>
               </div>
             </div>
