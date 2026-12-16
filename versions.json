@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-16T04:38:14Z",
+  "generated_at": "2026-12-16T05:54:08Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -386,7 +386,7 @@
     },
     "path-of-exile-2": {
       "title": "Path of Exile 2",
-      "version": "1.0",
+      "version": "1.0.1",
       "updated_at": "2026-12-16",
       "steam_build": "1.0",
       "has_en": true,
