@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="ru" class="poe2-embedded" data-default-lang="ru" data-data-base="./data">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#131312">
+  <title>Гримуар Изгнанника для Path of Exile 2 (1.0) - веб-планировщик и оверлей | neoru-droid</title>
+  <meta name="description" content="Бесплатный open-source Read-Only копайлот для Path of Exile 2 (1.0): 10 стартовых билдов, дерево на 4 916 узлов, трекер Актов 1-6, оценка Ctrl+C и экспорт в родной BuildPlanner (.build).">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://neoru-droid.com/poe2/">
+  <link rel="alternate" hreflang="ru" href="https://neoru-droid.com/poe2/">
+  <link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/poe2/">
+  <link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/poe2/">
+  <meta property="og:site_name" content="neoru-droid">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Гримуар Изгнанника для Path of Exile 2 (1.0) - веб-планировщик и оверлей | neoru-droid">
+  <meta property="og:description" content="Бесплатный open-source Read-Only копайлот для Path of Exile 2 (1.0): 10 стартовых билдов, дерево на 4 916 узлов, трекер Актов 1-6, оценка Ctrl+C и экспорт в родной BuildPlanner (.build).">
+  <meta property="og:url" content="https://neoru-droid.com/poe2/">
+  <meta property="og:image" content="https://neoru-droid.com/poe2/og-cover.jpg">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="../media/favicon.png">
+  <link rel="preload" as="font" type="font/woff2" href="../fonts/Manrope-Bold-Cyrillic.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../fonts/Manrope-Variable-Latin.woff2" crossorigin>
+  <link rel="stylesheet" href="./src/ui/styles.css">
+  <link rel="stylesheet" href="./web-shell.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Полка игр", "item": "https://neoru-droid.com/"}, {"@type": "ListItem", "position": 2, "name": "Гримуар Изгнанника (PoE 2)", "item": "https://neoru-droid.com/poe2/"}]}, {"@type": "WebApplication", "name": "Гримуар Изгнанника для Path of Exile 2 (1.0)", "description": "Бесплатный open-source Read-Only копайлот для Path of Exile 2 (1.0): 10 стартовых билдов, дерево на 4 916 узлов, трекер Актов 1-6, оценка Ctrl+C и экспорт в родной BuildPlanner (.build).", "url": "https://neoru-droid.com/poe2/", "applicationCategory": "GameApplication", "operatingSystem": "Windows 10, Windows 11, Web", "inLanguage": "ru"}, {"@type": "VideoObject", "name": "Демо Гримуара Изгнанника v1.0 поверх Path of Exile 2 (1.0)", "description": "19 секунд в игре: прозрачный оверлей Alt+Q, оценка по Ctrl+C и родной Build Planner.", "thumbnailUrl": "https://neoru-droid.com/poe2/og-cover.jpg", "contentUrl": "https://neoru-droid.com/poe2/media/demo.mp4", "uploadDate": "2026-12-16T03:30:00+00:00", "duration": "PT19S", "inLanguage": "ru"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Безопасен ли копайлот по правилам GGG?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Гримуар работает строго в режиме Read-Only: 0 инжекта в процесс, 0 чтения памяти, 0 макросов и 0 правки клиента. Он читает только локальный Client.txt и скопированный тобой текст Ctrl+C, а в игру передаёт только официальный файл .build."}}, {"@type": "Question", "name": "Будет ли конфликт с Exiled Exchange 2?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Включи галочку «Отдельный хоткей Alt+C» во вкладке «Оценка Ctrl+C», и Гримуар перестанет перехватывать обычный Ctrl+C."}}, {"@type": "Question", "name": "Можно ли загрузить свой билд из Path of Building 2?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Открой вкладку «Импорт PoB2», вставь Base64-код или XML из Path of Building 2, и Гримуар построит дерево с экспортом в родной .build."}}, {"@type": "Question", "name": "Почему Windows SmartScreen может предупредить при первом запуске .exe?", "acceptedAnswer": {"@type": "Answer", "text": "PoE2Copilot.exe собирается публично в GitHub Actions из открытого кода без платного сертификата подписи. Ты всегда можешь сверить хэш по SHA256SUMS.txt или пользоваться веб-версией прямо на этой странице."}}]}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+  <header class="site-nav">
+    <div class="site-container site-nav-inner">
+      <a class="brand-link" href="../">
+        <img class="brand-avatar" src="../media/avatar.png" alt="neoru-droid" width="34" height="34">
+        <span class="brand-text">
+          <span class="brand-name">neoru-droid</span>
+          <span class="brand-tag">переводы и инструменты для игр</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Site navigation">
+        <a class="nav-link" href="../">Полка игр</a>
+        <a class="nav-link" href="../obnovleniya/">Обновления</a>
+        <a class="nav-link nav-link-accent" href="https://boosty.to/cd_tixo" target="_blank" rel="noopener">Boosty ↗</a>
+        <a class="nav-link nav-link-tg" href="https://t.me/neoru_droid" target="_blank" rel="noopener">Telegram ↗</a>
+        <div class="lang-sw" role="group" aria-label="Language"><span class="lang-sw-active" aria-current="true">RU</span><span class="lang-sw-sep" aria-hidden="true">|</span><a class="lang-sw-link" href="../en/poe2/" hreflang="en" lang="en">EN</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-container poe2-page-main">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../">← Полка игр</a>
+      <span aria-hidden="true">/</span>
+      <span>Гримуар Изгнанника (PoE 2)</span>
+    </nav>
+
+    <section class="poe2-hero" aria-labelledby="poe2-hero-title">
+      <div class="poe2-hero-copy">
+        <h1 id="poe2-hero-title" class="poe2-hero-title">Гримуар Изгнанника для Path of Exile 2 (1.0)</h1>
+        <p class="poe2-hero-sub">Я собрал внешний Read-Only помощник для Path of Exile 2 (1.0) без доступа к памяти и правки файлов клиента. Выбери стартовый билд на любой из 10 классов, импортируй код PoB2, оцени предмет по Ctrl+C и выгрузи готовый .build прямо в игру.</p>
+      </div>
+      <div class="poe2-hero-actions">
+        <a class="site-btn site-btn-primary" href="https://github.com/neoru-droid/poe2-copilot/releases/latest" target="_blank" rel="noopener">Скачать оверлей v1.0 для Windows (GitHub)</a>
+        <a class="site-btn" href="../">Весь каталог игр</a>
+      </div>
+    </section>
+
+    <section class="poe2-grimoire-stage" aria-label="Гримуар Изгнанника (PoE 2)">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="ico-bow" viewBox="0 0 24 24">
+        <path d="M5 19L19 5M19 5H13.5M19 5V10.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+        <path d="M6.5 6.5C11.5 7 17 12.5 17.5 17.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="ico-scale" viewBox="0 0 24 24">
+        <path d="M12 4V20M7 20H17M5 8H19" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+        <path d="M5 8L3 13.5C3 14.9 4.3 16 6 16C7.7 16 9 14.9 9 13.5L7 8" stroke="currentColor" stroke-width="1.4" fill="none"/>
+        <path d="M17 8L15 13.5C15 14.9 16.3 16 18 16C19.7 16 21 14.9 21 13.5L19 8" stroke="currentColor" stroke-width="1.4" fill="none"/>
+      </symbol>
+      <symbol id="ico-compass" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6" fill="none"/>
+        <polygon points="12,5.5 14.4,12 12,18.5 9.6,12" stroke="currentColor" stroke-width="1.4" fill="none"/>
+        <circle cx="12" cy="12" r="1.4" fill="currentColor"/>
+      </symbol>
+      <symbol id="ico-dict" viewBox="0 0 24 24">
+        <path d="M4 6.5C4 5.4 4.9 4.5 6 4.5H11.5V19.5H6C4.9 19.5 4 18.6 4 17.5V6.5Z" stroke="currentColor" stroke-width="1.6" fill="none"/>
+        <path d="M20 6.5C20 5.4 19.1 4.5 18 4.5H12.5V19.5H18C19.1 19.5 20 18.6 20 17.5V6.5Z" stroke="currentColor" stroke-width="1.6" fill="none"/>
+      </symbol>
+      <symbol id="ico-import" viewBox="0 0 24 24">
+        <path d="M12 4V15M12 15L7.5 10.5M12 15L16.5 10.5M4 19H20" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="app-shell">
+    <div class="studio-shell">
+      <!-- Unified Top Bar (collapses into compact Combat Mini-HUD on Alt+Q) -->
+      <header class="mini-hud studio-topbar" data-i18n-aria="ariaHud" aria-label="Боевая панель акта">
+        <div class="hud-left">
+          <span class="hud-act-tag" id="hud-act" data-i18n="hudActDefault">АКТ 1</span>
+          <span class="hud-zone-text" id="hud-zone" data-i18n="hudZoneDefault">Фрейторн (ур. 11)</span>
+          <span class="hud-bonus-text" id="hud-bonus" data-i18n="hudBonusDefault">Король в тумане (+30 Духа)</span>
+        </div>
+
+        <div class="studio-topbar-center">
+          <label for="build-select" class="hidden" data-i18n="lblBuildSelect">Выбор стартового билда</label>
+          <select id="build-select" class="select-input" data-i18n-aria="lblBuildSelect" aria-label="Выбор стартового билда"></select>
+        </div>
+
+        <div class="hud-actions">
+          <button type="button" class="btn btn-ghost" id="btn-combat-toggle">Свернуть (Alt+Q)</button>
+          <button type="button" class="btn btn-primary" id="btn-export-build">Встроить .build</button>
+          <div class="lang-toggle" role="group" data-i18n-aria="ariaLang" aria-label="Язык интерфейса">
+            <button type="button" class="lang-btn active" data-lang="ru">RU</button>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Studio Workspace (collapses in Combat Mode) -->
+      <div id="codex-main" class="studio-body">
+        <nav class="studio-rail bookmark-nav" data-i18n-aria="ariaNav" aria-label="Разделы Гримуара">
+          <button type="button" class="bm-tab rail-btn active" data-tab="build" data-i18n-title="tabBuild" title="Билд и дерево">
+            <svg class="ico"><use href="#ico-bow"/></svg>
+            <span data-i18n="railBuild">Билд</span>
+          </button>
+          <button type="button" class="bm-tab rail-btn" data-tab="appraise" data-i18n-title="tabAppraise" title="Оценка Ctrl+C">
+            <svg class="ico"><use href="#ico-scale"/></svg>
+            <span data-i18n="railAppraise">Ctrl+C</span>
+          </button>
+          <button type="button" class="bm-tab rail-btn" data-tab="acts" data-i18n-title="tabActs" title="Акты 1-6">
+            <svg class="ico"><use href="#ico-compass"/></svg>
+            <span data-i18n="railActs">Акты</span>
+          </button>
+          <button type="button" class="bm-tab rail-btn" data-tab="dict" data-i18n-title="tabDict" title="Словарь EN/RU">
+            <svg class="ico"><use href="#ico-dict"/></svg>
+            <span data-i18n="railDict">Словарь</span>
+          </button>
+          <button type="button" class="bm-tab rail-btn" data-tab="pob2" data-i18n-title="tabPob2" title="Импорт PoB2">
+            <svg class="ico"><use href="#ico-import"/></svg>
+            <span data-i18n="railPob2">PoB2</span>
+          </button>
+        </nav>
+
+        <section class="studio-workspace" aria-live="polite">
+          <!-- TAB 1: THREE-PANE STUDIO BUILD + PASSIVE TREE + INSPECTOR -->
+          <div id="view-build" class="studio-spread">
+            <aside class="studio-left">
+              <div>
+                <h2 class="page-title serif" id="build-title">Стрела молнии (Охотница 1.0)</h2>
+                <p class="page-sub" id="build-summary"></p>
+              </div>
+
+              <div class="studio-divider">
+                <h2 class="section-heading">
+                  <span data-i18n="secGems">Связки камней (RU + EN)</span>
+                </h2>
+                <div class="stage-group gem-stage-bar" role="group" data-i18n-aria="ariaGemStage" aria-label="Этап камней">
+                  <button type="button" class="stage-btn active" data-gem-stage="all" data-i18n="gemAll">Все</button>
+                  <button type="button" class="stage-btn" data-gem-stage="act1" data-i18n="gemAct1">Акт 1</button>
+                  <button type="button" class="stage-btn" data-gem-stage="acts23" data-i18n="gemActs23">Акты 2-3</button>
+                  <button type="button" class="stage-btn" data-gem-stage="endgame" data-i18n="gemEndgame">Атлас</button>
+                </div>
+                <div class="gem-list" id="gem-list"></div>
+              </div>
+            </aside>
+
+            <div class="studio-canvas">
+              <div class="studio-canvas-stage" id="tree-stage-box">
+                <div class="canvas-top-meta">
+                  <span class="canvas-pill-meta mono" id="tree-point-count"></span>
+                  <span class="canvas-pill-meta mono" id="footer-stats">PoE 2 1.0</span>
+                </div>
+                <canvas id="passive-tree-canvas"></canvas>
+                <div class="canvas-dock">
+                  <div class="stage-group" role="group" data-i18n-aria="ariaTreeStage" aria-label="Этапы дерева пассивок">
+                    <button type="button" class="stage-btn" data-stage="s1" data-i18n="treeS1">Ур. 1-18</button>
+                    <button type="button" class="stage-btn" data-stage="s2" data-i18n="treeS2">Ур. 19-35</button>
+                    <button type="button" class="stage-btn active" data-stage="all" data-i18n="treeAll">Все этапы</button>
+                  </div>
+                  <span class="dock-sep" aria-hidden="true"></span>
+                  <div class="stage-group">
+                    <button type="button" class="stage-btn" id="btn-zoom-in" data-i18n-aria="ariaZoomIn" aria-label="Приблизить дерево">+</button>
+                    <button type="button" class="stage-btn" id="btn-zoom-out" data-i18n-aria="ariaZoomOut" aria-label="Отдалить дерево">-</button>
+                    <button type="button" class="stage-btn" id="btn-fit-tree" data-i18n="btnCenter">Центр</button>
+                  </div>
+                </div>
+              </div>
+              <div class="studio-canvas-footer">
+                <span class="hover-info-text" id="tree-hover-info" data-i18n="treeHoverHint">Наведи или кликни по узлу для поиска в игре</span>
+                <div class="canvas-footer-right">
+                  <span data-i18n="footerSafe">Read-only: Client.txt и Ctrl+C, 0 доступа к памяти</span>
+                  <button type="button" class="btn btn-ghost btn-compact" id="btn-sync-packs" data-i18n="btnSyncPacks">Обновить паки</button>
+                </div>
+              </div>
+            </div>
+
+            <aside class="studio-right">
+              <div>
+                <h2 class="section-heading">
+                  <span id="qv-heading" data-i18n="secQuickVerdictDemo">Пример Ctrl+C</span>
+                </h2>
+                <div class="verdict-panel" id="quick-verdict">
+                  <div>
+                    <div class="verdict-title serif" id="qv-title">Быстрая оценка Ctrl+C</div>
+                    <div class="verdict-lines" id="qv-lines">Открой вкладку «Оценка Ctrl+C» или нажми тест с примером лука.</div>
+                  </div>
+                  <div class="verdict-seal mono" id="qv-seal">
+                    <span class="seal-num" id="qv-num">+24%</span>
+                    <span class="seal-lbl" id="qv-lbl">АПГРЕЙД</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="studio-divider">
+                <h2 class="section-heading">
+                  <span data-i18n="secAsc">Порядок Восхождения (1-4)</span>
+                  <span class="section-meta" id="build-asc"></span>
+                </h2>
+                <div class="asc-list" id="asc-order"></div>
+              </div>
+
+              <div class="studio-divider">
+                <h2 class="section-heading">
+                  <span data-i18n="secRegex">Фильтр для торговца</span>
+                  <span class="section-meta" data-i18n="secRegexHint">Ctrl+V у вендора</span>
+                </h2>
+                <div class="regex-strip">
+                  <code class="regex-code mono" id="regex-code"></code>
+                  <button type="button" class="btn btn-compact" id="btn-copy-regex" data-i18n="btnCopy">Копировать</button>
+                </div>
+              </div>
+
+              <div class="studio-divider">
+                <h2 class="section-heading">
+                  <span data-i18n="secGear">Подсказки по слотам</span>
+                  <span class="section-meta" data-i18n="secGearHint">В .build</span>
+                </h2>
+                <div class="gem-list" id="gear-hints"></div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- TAB 2: CTRL+C ITEM APPRAISER -->
+          <div id="view-appraise" class="single-page hidden">
+            <div class="build-picker-row">
+              <div>
+                <h2 class="page-title serif" data-i18n="apprTitle">Оценка предметов по Ctrl+C (RU и EN)</h2>
+                <p class="page-sub" data-i18n="apprSub">Вставь текст предмета из буфера обмена PoE 2, чтобы проверить совместимость с активным билдом и сравнить с надетым слотом.</p>
+              </div>
+              <label class="bonus-row" style="padding:0">
+                <input type="checkbox" id="toggle-alt-c">
+                <span data-i18n="altCLabel">Отдельный хоткей Alt+C (для Exiled Exchange 2)</span>
+              </label>
+            </div>
+
+            <div class="two-col-form">
+              <div>
+                <label for="item-input" class="field-label" data-i18n="lblItemInput">Текст предмета из игры (Ctrl+C)</label>
+                <textarea id="item-input" class="code-area" data-i18n-placeholder="phItem" placeholder="Класс предмета: Луки&#10;Редкость: Редкий..."></textarea>
+                <div class="sample-bar">
+                  <button type="button" class="btn btn-primary" id="btn-eval-item" data-i18n="btnEvaluate">Оценить предмет</button>
+                  <button type="button" class="btn" id="btn-save-equipped" data-i18n="btnSaveEquipped">Запомнить как надетый</button>
+                  <button type="button" class="btn btn-ghost" id="btn-sample-bow" data-i18n="btnSampleBow">Пример: Лук RU</button>
+                  <button type="button" class="btn btn-ghost" id="btn-sample-uncut" data-i18n="btnSampleUncut">Пример: Неогранённый Ур. 5</button>
+                  <button type="button" class="btn btn-ghost" id="btn-sample-wand" data-i18n="btnSampleWand">Пример: Жезл EN</button>
+                  <button type="button" class="btn btn-ghost" id="btn-show-popup" data-i18n="btnShowPopup">Показать мини-попап</button>
+                </div>
+              </div>
+
+              <div>
+                <h2 class="section-heading" data-i18n="lblResult">Вердикт под активный билд</h2>
+                <div class="verdict-panel" id="full-verdict-box">
+                  <div>
+                    <div class="verdict-title serif" id="fv-title">Ожидание предмета</div>
+                    <div class="verdict-lines" id="fv-sub">Выбери пример или вставь карточку из PoE 2.</div>
+                  </div>
+                  <div class="verdict-seal mono" id="fv-seal">
+                    <span class="seal-num" id="fv-score">0</span>
+                    <span class="seal-lbl" id="fv-tier">БАЛЛ</span>
+                  </div>
+                </div>
+                <div class="gem-list" id="fv-highlights" style="margin-top:14px"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 3: ACTS 1-6 TRACKER -->
+          <div id="view-acts" class="single-page hidden">
+            <div class="build-picker-row">
+              <div>
+                <h2 class="page-title serif" data-i18n="actsTitle">Кампания PoE 2 1.0 - Постоянные награды Актов 1-6</h2>
+                <p class="page-sub" id="acts-progress-text"></p>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+                <input type="text" id="log-sim-input" class="text-input" style="width:280px" data-i18n-placeholder="phLog" placeholder="Тест строки Client.txt (напр. Вы вошли в область Фрейторн.)">
+                <button type="button" class="btn" id="btn-log-sim" data-i18n="btnTestLog">Проверить лог</button>
+              </div>
+            </div>
+            <details class="onboarding-guide">
+              <summary data-i18n="quickStartTitle">Первые 3 минуты в PoE 2: режим окна, .build и лут-фильтр NeverSink</summary>
+              <ol class="onboarding-steps">
+                <li data-i18n="qsStep1">В настройках графики PoE 2 включи «Оконный на весь экран» (Windowed Fullscreen), чтобы оверлей всегда был виден поверх боя.</li>
+                <li data-i18n="qsStep2">Нажми «Встроить .build» в шапке Гримуара, открой дерево пассивок в игре (P) и выбери билд в меню Build Planner для встроенной подсветки нод.</li>
+                <li data-i18n="qsStep3">Подключи бесплатный лут-фильтр NeverSink через FilterBlade.xyz (привязка к аккаунту PoE за 30 секунд), чтобы скрыть белый хлам с Акта 2.</li>
+              </ol>
+            </details>
+            <div class="acts-grid" id="acts-grid"></div>
+          </div>
+
+          <!-- TAB 4: EN <-> RU DICTIONARY -->
+          <div id="view-dict" class="single-page hidden">
+            <div class="build-picker-row">
+              <div>
+                <h2 class="page-title serif" data-i18n="dictTitle">Перекрёстный словарь PoE 2 1.0 (EN / RU)</h2>
+                <p class="page-sub" id="dict-count-sub"></p>
+              </div>
+            </div>
+            <div class="dict-controls">
+              <input type="search" id="dict-search" class="text-input" data-i18n-placeholder="phDict" placeholder="Lightning Arrow, Стрела молнии, Attack Speed, скорость атаки...">
+              <select id="dict-kind" class="select-input" data-i18n-aria="ariaDictKind" aria-label="Фильтр типа записей">
+                <option value="all" data-i18n="dictAll">Все разделы</option>
+                <option value="gem" data-i18n="dictGem">Активные камни</option>
+                <option value="support" data-i18n="dictSupport">Камни поддержки</option>
+                <option value="passive" data-i18n="dictPassive">Пассивные узлы</option>
+                <option value="unique" data-i18n="dictUnique">Уникальные</option>
+                <option value="stat" data-i18n="dictStat">Свойства (моды)</option>
+              </select>
+            </div>
+            <div class="dict-list" id="dict-results"></div>
+          </div>
+
+          <!-- TAB 5: POB2 IMPORT -> NATIVE .BUILD CONVERTER -->
+          <div id="view-pob2" class="single-page hidden">
+            <div class="build-picker-row">
+              <div>
+                <h2 class="page-title serif" data-i18n="pobTitle">Импорт из Path of Building 2 и экспорт в родной .build</h2>
+                <p class="page-sub" data-i18n="pobSub">Вставь Base64-код экспорта PoB2 или XML. Гримуар разберёт дерево, переведёт камни на русский и соберёт готовый .build для папки Documents/My Games/Path of Exile 2/BuildPlanner/.</p>
+              </div>
+            </div>
+            <div>
+              <label for="pob-input" class="field-label" data-i18n="lblPobInput">Код экспорта PoB2 (Base64) или XML</label>
+              <textarea id="pob-input" class="code-area" data-i18n-placeholder="phPob" placeholder="Вставь длинный код из Path of Building 2 (Import/Export -> Export)..."></textarea>
+              <div class="sample-bar">
+                <button type="button" class="btn btn-primary" id="btn-parse-pob" data-i18n="btnImportPob">Загрузить билд в Гримуар</button>
+                <button type="button" class="btn btn-ghost" id="btn-sample-pob" data-i18n="btnSamplePob">Подставить тестовый XML</button>
+              </div>
+            </div>
+            <div id="pob-status" class="page-sub"></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Smart Ctrl+C Preview Popup -->
+  <aside id="floating-popup" class="floating-popup hidden" data-i18n-aria="ariaPopup" aria-label="Всплывающая оценка предмета">
+    <div class="gem-top" style="margin-bottom:8px">
+      <strong class="serif" id="fp-title" style="color:#F5DEB0"></strong>
+      <button type="button" class="btn btn-ghost" id="btn-close-popup" style="min-height:26px;padding:2px 8px">Esc</button>
+    </div>
+    <div class="verdict-lines" id="fp-body"></div>
+  </aside>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+    </section>
+
+    <section class="showcase-section" aria-labelledby="showcase-heading"><h2 id="showcase-heading" class="showcase-title">В игре: живой оверлей поверх Path of Exile 2 (1.0)</h2><div class="showcase-layout"><figure class="showcase-video-wrap"><video class="showcase-video" controls playsinline preload="none" poster="./og-cover.jpg"><source src="./media/demo.mp4" type="video/mp4"></video><figcaption class="showcase-caption">19 секунд в игре: прозрачный оверлей Alt+Q, оценка по Ctrl+C и родной Build Planner.</figcaption></figure><div class="showcase-thumbs"><button type="button" class="shot-btn" data-shot-src="./media/02_popup_rare_boots.jpg" data-shot-caption="Оценка редких сапог по Ctrl+C (98/100)"><img src="./media/02_popup_rare_boots.jpg" alt="Оценка редких сапог по Ctrl+C (98/100)" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-label">Оценка редких сапог по Ctrl+C (98/100)</span></button><button type="button" class="shot-btn" data-shot-src="./media/03_popup_uncut_spirit.jpg" data-shot-caption="Подсказка для Неогранённого камня духа"><img src="./media/03_popup_uncut_spirit.jpg" alt="Подсказка для Неогранённого камня духа" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-label">Подсказка для Неогранённого камня духа</span></button><button type="button" class="shot-btn" data-shot-src="./media/04_build_planner_pins.jpg" data-shot-caption="Нативные булавки и подсказки в инвентаре"><img src="./media/04_build_planner_pins.jpg" alt="Нативные булавки и подсказки в инвентаре" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-label">Нативные булавки и подсказки в инвентаре</span></button><button type="button" class="shot-btn" data-shot-src="./media/05_gem_engraving_filter.jpg" data-shot-caption="Обработка камня по нашему .build"><img src="./media/05_gem_engraving_filter.jpg" alt="Обработка камня по нашему .build" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-label">Обработка камня по нашему .build</span></button></div></div><dialog id="shot-lightbox" class="shot-lightbox" aria-label="В игре: живой оверлей поверх Path of Exile 2 (1.0)"><div class="shot-lightbox-bar"><p id="shot-lightbox-cap" class="shot-lightbox-cap"></p><button type="button" id="shot-lightbox-close" class="shot-lightbox-close">Закрыть (Esc)</button></div><img id="shot-lightbox-img" class="shot-lightbox-img" alt=""></dialog></section>
+
+    <section class="guide-section" aria-label="Setup guide">
+      <div class="guide-grid">
+        <article>
+          <h2 class="guide-card-title">1. Как загрузить .build в дерево игры</h2>
+          <ol class="guide-list"><li>Выбери один из 10 стартовых билдов 1.0 или вставь свой код Path of Building 2 во вкладке «Импорт PoB2».</li><li>Нажми «Встроить .build» и сохрани файл в папку <code>Documents\My Games\Path of Exile 2\BuildPlanner\</code>.</li><li>Открой дерево пассивок в игре (<code>P</code>) и выбери билд в Build Planner для встроенной подсветки узлов и камней.</li></ol>
+        </article>
+        <article>
+          <h2 class="guide-card-title">2. Прозрачный оверлей для Windows 10/11</h2>
+          <ol class="guide-list"><li>Включи в настройках графики PoE 2 режим «Оконный на весь экран» (Windowed Fullscreen).</li><li>Распакуй архив с GitHub Releases и запусти <code>PoE2Copilot.exe</code> (кнопка <code>Alt+Q</code> сворачивает окно в тонкую полоску акта).</li><li>Наведи на вещь или Неогранённый камень и нажми <code>Ctrl+C</code> (либо включи режим <code>Alt+C</code>, если параллельно запущен Exiled Exchange 2).</li></ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="ea-offer-band" aria-label="v2.0 Roadmap">
+      <div class="ea-offer-copy">
+        <p class="ea-offer-headline">В планах для v2.0: опциональный ИИ-советник со своим API-ключом и расширенные паки эндгейм-билдов</p>
+        <p class="ea-offer-sub">Следить за обновлениями и посмотреть другие мои сборки для ПК и Steam Deck можно на Boosty.</p>
+      </div>
+      <a class="site-btn site-btn-primary" href="https://boosty.to/cd_tixo" target="_blank" rel="noopener">Открыть Boosty ↗</a>
+    </section>
+
+    <section aria-labelledby="faq-heading">
+      <h2 id="faq-heading" class="faq-section-title">Частые вопросы</h2>
+      <div class="faq-grid"><details class="faq-item"><summary class="faq-q">Безопасен ли копайлот по правилам GGG?</summary><p class="faq-a">Да. Гримуар работает строго в режиме Read-Only: 0 инжекта в процесс, 0 чтения памяти, 0 макросов и 0 правки клиента. Он читает только локальный Client.txt и скопированный тобой текст Ctrl+C, а в игру передаёт только официальный файл .build.</p></details><details class="faq-item"><summary class="faq-q">Будет ли конфликт с Exiled Exchange 2?</summary><p class="faq-a">Нет. Включи галочку «Отдельный хоткей Alt+C» во вкладке «Оценка Ctrl+C», и Гримуар перестанет перехватывать обычный Ctrl+C.</p></details><details class="faq-item"><summary class="faq-q">Можно ли загрузить свой билд из Path of Building 2?</summary><p class="faq-a">Да. Открой вкладку «Импорт PoB2», вставь Base64-код или XML из Path of Building 2, и Гримуар построит дерево с экспортом в родной .build.</p></details><details class="faq-item"><summary class="faq-q">Почему Windows SmartScreen может предупредить при первом запуске .exe?</summary><p class="faq-a">PoE2Copilot.exe собирается публично в GitHub Actions из открытого кода без платного сертификата подписи. Ты всегда можешь сверить хэш по SHA256SUMS.txt или пользоваться веб-версией прямо на этой странице.</p></details></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-container footer-inner">
+      <p>neoru-droid · веб-помощник по PoE 2 и открытые сборки для игр</p>
+      <div class="footer-links">
+        <a href="../">Полка игр</a>
+        <a href="../obnovleniya/">Обновления</a>
+        <a href="../en/poe2/" hreflang="en" lang="en">English version</a>
+        <a href="https://github.com/neoru-droid/poe2-copilot" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://boosty.to/cd_tixo" target="_blank" rel="noopener">Boosty</a>
+        <a href="https://t.me/neoru_droid" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./src/ui/app.js"></script>
+  <script>(function(){var d=document.getElementById("shot-lightbox"),i=document.getElementById("shot-lightbox-img"),c=document.getElementById("shot-lightbox-cap"),x=document.getElementById("shot-lightbox-close");if(!d||!i||!c||!x)return;document.querySelectorAll(".shot-btn").forEach(function(b){b.addEventListener("click",function(){var s=b.getAttribute("data-shot-src")||"",t=b.getAttribute("data-shot-caption")||"";i.src=s;i.alt=t;c.textContent=t;if(typeof d.showModal==="function")d.showModal();});});x.addEventListener("click",function(){d.close();});d.addEventListener("click",function(e){if(e.target===d)d.close();});})();</script>
+  <script>(function(){var skip=false;var sp=typeof location==="object"&&location&&location.search?new URLSearchParams(location.search):null;if(sp&&sp.has("v"))skip=true;if(sp&&sp.get("notrack")==="1"){skip=true;try{localStorage.setItem("neoru_notrack","1");}catch(_){}}else if(sp&&sp.get("track")==="1"){try{localStorage.removeItem("neoru_notrack");}catch(_){}}try{if(localStorage.getItem("neoru_notrack")==="1")skip=true;}catch(_){}if(skip||(typeof navigator==="object"&&navigator&&navigator.webdriver===true))return;(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");ym(114716595,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});})();</script>
+  <script>(function(){if(typeof navigator==="object"&&navigator&&navigator.webdriver===true)return;var s=document.createElement("script");s.defer=true;s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",'{"token":"73fad284afba4fd28fdffebad3ebb91d"}');document.head.appendChild(s);})();</script>
+</body>
+</html>

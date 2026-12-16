@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en" class="poe2-embedded" data-default-lang="en" data-data-base="../../poe2/data">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#131312">
+  <title>Exile's Grimoire for Path of Exile 2 (1.0) - Web Planner & Overlay | neoru-droid</title>
+  <meta name="description" content="Free open-source Read-Only Path of Exile 2 (1.0) build planner, 4,916-node passive tree, Acts 1-6 tracker, Ctrl+C item appraiser and native .build exporter.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://neoru-droid.com/en/poe2/">
+  <link rel="alternate" hreflang="ru" href="https://neoru-droid.com/poe2/">
+  <link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/poe2/">
+  <link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/poe2/">
+  <meta property="og:site_name" content="neoru-droid">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Exile's Grimoire for Path of Exile 2 (1.0) - Web Planner & Overlay | neoru-droid">
+  <meta property="og:description" content="Free open-source Read-Only Path of Exile 2 (1.0) build planner, 4,916-node passive tree, Acts 1-6 tracker, Ctrl+C item appraiser and native .build exporter.">
+  <meta property="og:url" content="https://neoru-droid.com/en/poe2/">
+  <meta property="og:image" content="https://neoru-droid.com/poe2/og-cover.jpg">
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="../../media/favicon.png">
+  <link rel="preload" as="font" type="font/woff2" href="../../fonts/Manrope-Bold-Cyrillic.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../../fonts/Manrope-Variable-Latin.woff2" crossorigin>
+  <link rel="stylesheet" href="../../poe2/src/ui/styles.css">
+  <link rel="stylesheet" href="../../poe2/web-shell.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "All games", "item": "https://neoru-droid.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Exile's Grimoire (PoE 2)", "item": "https://neoru-droid.com/en/poe2/"}]}, {"@type": "WebApplication", "name": "Exile's Grimoire for Path of Exile 2 (1.0)", "description": "Free open-source Read-Only Path of Exile 2 (1.0) build planner, 4,916-node passive tree, Acts 1-6 tracker, Ctrl+C item appraiser and native .build exporter.", "url": "https://neoru-droid.com/en/poe2/", "applicationCategory": "GameApplication", "operatingSystem": "Windows 10, Windows 11, Web", "inLanguage": "en"}, {"@type": "VideoObject", "name": "Exile's Grimoire v1.0 live overlay demo in Path of Exile 2 (1.0)", "description": "19s in-game walkthrough: Alt+Q overlay, Ctrl+C appraisal, and native .build highlights.", "thumbnailUrl": "https://neoru-droid.com/poe2/og-cover.jpg", "contentUrl": "https://neoru-droid.com/poe2/media/demo_en.mp4", "uploadDate": "2026-12-16T03:30:00+00:00", "duration": "PT19S", "inLanguage": "en"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Exile's Grimoire safe under GGG rules?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is strictly Read-Only: zero DLL injection, zero process memory access, zero macros, and zero modified game files. It only reads local Client.txt logs, user-copied Ctrl+C text, and writes official BuildPlanner .build JSON files."}}, {"@type": "Question", "name": "Does it conflict with Exiled Exchange 2?", "acceptedAnswer": {"@type": "Answer", "text": "No. Turn on the separate Alt+C toggle in the Ctrl+C Appraise tab so the Grimoire only triggers when you press Alt+C."}}, {"@type": "Question", "name": "Can I import my own Path of Building 2 build?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Paste a PoB2 Base64 share code or XML inside the Import PoB2 tab to map the passive tree, inspect gem links, and export a native .build file for PoE 2."}}, {"@type": "Question", "name": "Why does Windows SmartScreen warn on PoE2Copilot.exe?", "acceptedAnswer": {"@type": "Answer", "text": "The overlay is an unsigned open-source binary built publicly via GitHub Actions. You can inspect the source code, verify SHA256SUMS.txt, or use this web planner directly in your browser."}}]}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-nav">
+    <div class="site-container site-nav-inner">
+      <a class="brand-link" href="../">
+        <img class="brand-avatar" src="../../media/avatar.png" alt="neoru-droid" width="34" height="34">
+        <span class="brand-text">
+          <span class="brand-name">neoru-droid</span>
+          <span class="brand-tag">translations, tools & game releases</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Site navigation">
+        <a class="nav-link" href="../">All games</a>
+        <a class="nav-link" href="../updates/">Updates</a>
+        <a class="nav-link nav-link-accent" href="https://boosty.to/cd_tixo" target="_blank" rel="noopener">Boosty ↗</a>
+        
+        <div class="lang-sw" role="group" aria-label="Language"><a class="lang-sw-link" href="../../poe2/" hreflang="ru" lang="ru">RU</a><span class="lang-sw-sep" aria-hidden="true">|</span><span class="lang-sw-active" aria-current="true">EN</span></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-container poe2-page-main">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../">← All games</a>
+      <span aria-hidden="true">/</span>
+      <span>Exile's Grimoire (PoE 2)</span>
+    </nav>
+
+    <section class="poe2-hero" aria-labelledby="poe2-hero-title">
+      <div class="poe2-hero-copy">
+        <h1 id="poe2-hero-title" class="poe2-hero-title">Exile's Grimoire for Path of Exile 2 (1.0)</h1>
+        <p class="poe2-hero-sub">I built a 100% Read-Only companion for Path of Exile 2 (1.0) with zero memory access and zero client file edits. Pick a starter build for any of the 10 classes, import PoB2 codes, score Ctrl+C items, and export native .build files directly into the game.</p>
+      </div>
+      <div class="poe2-hero-actions">
+        <a class="site-btn site-btn-primary" href="https://github.com/neoru-droid/poe2-copilot/releases/latest" target="_blank" rel="noopener">Download Windows Overlay v1.0 (GitHub)</a>
+        <a class="site-btn" href="../">Open Game Catalog</a>
+      </div>
+    </section>
+
+    <section class="poe2-grimoire-stage" aria-label="Exile's Grimoire (PoE 2)">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="ico-bow" viewBox="0 0 24 24">
+        <path d="M5 19L19 5M19 5H13.5M19 5V10.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+        <path d="M6.5 6.5C11.5 7 17 12.5 17.5 17.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="ico-scale" viewBox="0 0 24 24">
+        <path d="M12 4V20M7 20H17M5 8H19" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+        <path d="M5 8L3 13.5C3 14.9 4.3 16 6 16C7.7 16 9 14.9 9 13.5L7 8" stroke="currentColor" stroke-width="1.4" fill="none"/>
+        <path d="M17 8L15 13.5C15 14.9 16.3 16 18 16C19.7 16 21 14.9 21 13.5L19 8" stroke="currentColor" stroke-width="1.4" fill="none"/>
+      </symbol>
+      <symbol id="ico-compass" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6" fill="none"/>
+        <polygon points="12,5.5 14.4,12 12,18.5 9.6,12" stroke="currentColor" stroke-width="1.4" fill="none"/>
+        <circle cx="12" cy="12" r="1.4" fill="currentColor"/>
+      </symbol>
+      <symbol id="ico-dict" viewBox="0 0 24 24">
+        <path d="M4 6.5C4 5.4 4.9 4.5 6 4.5H11.5V19.5H6C4.9 19.5 4 18.6 4 17.5V6.5Z" stroke="currentColor" stroke-width="1.6" fill="none"/>
+        <path d="M20 6.5C20 5.4 19.1 4.5 18 4.5H12.5V19.5H18C19.1 19.5 20 18.6 20 17.5V6.5Z" stroke="currentColor" stroke-width="1.6" fill="none"/>
+      </symbol>
+      <symbol id="ico-import" viewBox="0 0 24 24">
+        <path d="M12 4V15M12 15L7.5 10.5M12 15L16.5 10.5M4 19H20" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="app-shell">
+    <div class="studio-shell">
+      <!-- Unified Top Bar (collapses into compact Combat Mini-HUD on Alt+Q) -->
+      <header class="mini-hud studio-topbar" data-i18n-aria="ariaHud" aria-label="Act status bar">
+        <div class="hud-left">
+          <span class="hud-act-tag" id="hud-act" data-i18n="hudActDefault">ACT 1</span>
+          <span class="hud-zone-text" id="hud-zone" data-i18n="hudZoneDefault">Freythorn (Lv 11)</span>
+          <span class="hud-bonus-text" id="hud-bonus" data-i18n="hudBonusDefault">The King in the Mists (+30 Spirit)</span>
+        </div>
+
+        <div class="studio-topbar-center">
+          <label for="build-select" class="hidden" data-i18n="lblBuildSelect">Starter build selector</label>
+          <select id="build-select" class="select-input" data-i18n-aria="lblBuildSelect" aria-label="Starter build selector"></select>
+        </div>
+
+        <div class="hud-actions">
+          <button type="button" class="btn btn-ghost" id="btn-combat-toggle">Collapse (Alt+Q)</button>
+          <button type="button" class="btn btn-primary" id="btn-export-build">Export .build</button>
+          <div class="lang-toggle" role="group" data-i18n-aria="ariaLang" aria-label="Interface language">
+            <button type="button" class="lang-btn" data-lang="ru">RU</button>
+            <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Studio Workspace (collapses in Combat Mode) -->
+      <div id="codex-main" class="studio-body">
+        <nav class="studio-rail bookmark-nav" data-i18n-aria="ariaNav" aria-label="Grimoire sections">
+          <button type="button" class="bm-tab rail-btn active" data-tab="build" data-i18n-title="tabBuild" title="Build & Tree">
+            <svg class="ico"><use href="#ico-bow"/></svg>
+            <span data-i18n="railBuild">Build</span>
+          </button>
+          <button type="button" class="bm-tab rail-btn" data-tab="appraise" data-i18n-title="tabAppraise" title="Ctrl+C Appraise">
+            <svg class="ico"><use href="#ico-scale"/></svg>
+            <span data-i18n="railAppraise">Ctrl+C</span>
+          </button>
+          <button type="button" class="bm-tab rail-btn" data-tab="acts" data-i18n-title="tabActs" title="Acts 1-6">
+            <svg class="ico"><use href="#ico-compass"/></svg>
+            <span data-i18n="railActs">Acts</span>
+          </button>
+          <button type="button" class="bm-tab rail-btn" data-tab="dict" data-i18n-title="tabDict" title="EN/RU Glossary">
+            <svg class="ico"><use href="#ico-dict"/></svg>
+            <span data-i18n="railDict">Glossary</span>
+          </button>
+          <button type="button" class="bm-tab rail-btn" data-tab="pob2" data-i18n-title="tabPob2" title="Import PoB2">
+            <svg class="ico"><use href="#ico-import"/></svg>
+            <span data-i18n="railPob2">PoB2</span>
+          </button>
+        </nav>
+
+        <section class="studio-workspace" aria-live="polite">
+          <!-- TAB 1: THREE-PANE STUDIO BUILD + PASSIVE TREE + INSPECTOR -->
+          <div id="view-build" class="studio-spread">
+            <aside class="studio-left">
+              <div>
+                <h2 class="page-title serif" id="build-title">Lightning Arrow Deadeye (1.0 Starter)</h2>
+                <p class="page-sub" id="build-summary"></p>
+              </div>
+
+              <div class="studio-divider">
+                <h2 class="section-heading">
+                  <span data-i18n="secGems">Skill Gem Links (EN + RU)</span>
+                </h2>
+                <div class="stage-group gem-stage-bar" role="group" data-i18n-aria="ariaGemStage" aria-label="Skill gem stage">
+                  <button type="button" class="stage-btn active" data-gem-stage="all" data-i18n="gemAll">All</button>
+                  <button type="button" class="stage-btn" data-gem-stage="act1" data-i18n="gemAct1">Act 1</button>
+                  <button type="button" class="stage-btn" data-gem-stage="acts23" data-i18n="gemActs23">Acts 2-3</button>
+                  <button type="button" class="stage-btn" data-gem-stage="endgame" data-i18n="gemEndgame">Atlas</button>
+                </div>
+                <div class="gem-list" id="gem-list"></div>
+              </div>
+            </aside>
+
+            <div class="studio-canvas">
+              <div class="studio-canvas-stage" id="tree-stage-box">
+                <div class="canvas-top-meta">
+                  <span class="canvas-pill-meta mono" id="tree-point-count"></span>
+                  <span class="canvas-pill-meta mono" id="footer-stats">PoE 2 1.0</span>
+                </div>
+                <canvas id="passive-tree-canvas"></canvas>
+                <div class="canvas-dock">
+                  <div class="stage-group" role="group" data-i18n-aria="ariaTreeStage" aria-label="Passive tree stage">
+                    <button type="button" class="stage-btn" data-stage="s1" data-i18n="treeS1">Lv 1-18</button>
+                    <button type="button" class="stage-btn" data-stage="s2" data-i18n="treeS2">Lv 19-35</button>
+                    <button type="button" class="stage-btn active" data-stage="all" data-i18n="treeAll">All stages</button>
+                  </div>
+                  <span class="dock-sep" aria-hidden="true"></span>
+                  <div class="stage-group">
+                    <button type="button" class="stage-btn" id="btn-zoom-in" data-i18n-aria="ariaZoomIn" aria-label="Zoom in passive tree">+</button>
+                    <button type="button" class="stage-btn" id="btn-zoom-out" data-i18n-aria="ariaZoomOut" aria-label="Zoom out passive tree">-</button>
+                    <button type="button" class="stage-btn" id="btn-fit-tree" data-i18n="btnCenter">Center</button>
+                  </div>
+                </div>
+              </div>
+              <div class="studio-canvas-footer">
+                <span class="hover-info-text" id="tree-hover-info" data-i18n="treeHoverHint">Hover or click a node to copy for tree search</span>
+                <div class="canvas-footer-right">
+                  <span data-i18n="footerSafe">Read-only: Client.txt & Ctrl+C, 0 memory access</span>
+                  <button type="button" class="btn btn-ghost btn-compact" id="btn-sync-packs" data-i18n="btnSyncPacks">Update Packs</button>
+                </div>
+              </div>
+            </div>
+
+            <aside class="studio-right">
+              <div>
+                <h2 class="section-heading">
+                  <span id="qv-heading" data-i18n="secQuickVerdictDemo">Sample Ctrl+C</span>
+                </h2>
+                <div class="verdict-panel" id="quick-verdict">
+                  <div>
+                    <div class="verdict-title serif" id="qv-title">Quick Ctrl+C Appraisal</div>
+                    <div class="verdict-lines" id="qv-lines">Open Ctrl+C Appraise or load a sample item.</div>
+                  </div>
+                  <div class="verdict-seal mono" id="qv-seal">
+                    <span class="seal-num" id="qv-num">+24%</span>
+                    <span class="seal-lbl" id="qv-lbl">UPGRADE</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="studio-divider">
+                <h2 class="section-heading">
+                  <span data-i18n="secAsc">Ascendancy Order (1-4)</span>
+                  <span class="section-meta" id="build-asc"></span>
+                </h2>
+                <div class="asc-list" id="asc-order"></div>
+              </div>
+
+              <div class="studio-divider">
+                <h2 class="section-heading">
+                  <span data-i18n="secRegex">Vendor Regex Filter</span>
+                  <span class="section-meta" data-i18n="secRegexHint">Ctrl+V in vendor</span>
+                </h2>
+                <div class="regex-strip">
+                  <code class="regex-code mono" id="regex-code"></code>
+                  <button type="button" class="btn btn-compact" id="btn-copy-regex" data-i18n="btnCopy">Copy</button>
+                </div>
+              </div>
+
+              <div class="studio-divider">
+                <h2 class="section-heading">
+                  <span data-i18n="secGear">Slot Upgrade Hints</span>
+                  <span class="section-meta" data-i18n="secGearHint">In .build</span>
+                </h2>
+                <div class="gem-list" id="gear-hints"></div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- TAB 2: CTRL+C ITEM APPRAISER -->
+          <div id="view-appraise" class="single-page hidden">
+            <div class="build-picker-row">
+              <div>
+                <h2 class="page-title serif" data-i18n="apprTitle">Ctrl+C Item Appraiser (EN & RU)</h2>
+                <p class="page-sub" data-i18n="apprSub">Paste PoE 2 clipboard item text to score stats against your active build and compare with your equipped slot.</p>
+              </div>
+              <label class="bonus-row" style="padding:0">
+                <input type="checkbox" id="toggle-alt-c">
+                <span data-i18n="altCLabel">Use separate Alt+C hotkey (Exiled Exchange 2 safe)</span>
+              </label>
+            </div>
+
+            <div class="two-col-form">
+              <div>
+                <label for="item-input" class="field-label" data-i18n="lblItemInput">In-game clipboard item text (Ctrl+C)</label>
+                <textarea id="item-input" class="code-area" data-i18n-placeholder="phItem" placeholder="Item Class: Bows&#10;Rarity: Rare..."></textarea>
+                <div class="sample-bar">
+                  <button type="button" class="btn btn-primary" id="btn-eval-item" data-i18n="btnEvaluate">Evaluate Item</button>
+                  <button type="button" class="btn" id="btn-save-equipped" data-i18n="btnSaveEquipped">Save as Equipped</button>
+                  <button type="button" class="btn btn-ghost" id="btn-sample-bow" data-i18n="btnSampleBow">Sample: RU Bow</button>
+                  <button type="button" class="btn btn-ghost" id="btn-sample-uncut" data-i18n="btnSampleUncut">Sample: Uncut Lv 5</button>
+                  <button type="button" class="btn btn-ghost" id="btn-sample-wand" data-i18n="btnSampleWand">Sample: EN Wand</button>
+                  <button type="button" class="btn btn-ghost" id="btn-show-popup" data-i18n="btnShowPopup">Preview Popup</button>
+                </div>
+              </div>
+
+              <div>
+                <h2 class="section-heading" data-i18n="lblResult">Build Verdict</h2>
+                <div class="verdict-panel" id="full-verdict-box">
+                  <div>
+                    <div class="verdict-title serif" id="fv-title">Waiting for item</div>
+                    <div class="verdict-lines" id="fv-sub">Pick a sample or paste an item from PoE 2.</div>
+                  </div>
+                  <div class="verdict-seal mono" id="fv-seal">
+                    <span class="seal-num" id="fv-score">0</span>
+                    <span class="seal-lbl" id="fv-tier">SCORE</span>
+                  </div>
+                </div>
+                <div class="gem-list" id="fv-highlights" style="margin-top:14px"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 3: ACTS 1-6 TRACKER -->
+          <div id="view-acts" class="single-page hidden">
+            <div class="build-picker-row">
+              <div>
+                <h2 class="page-title serif" data-i18n="actsTitle">PoE 2 1.0 Campaign - Permanent Act 1-6 Rewards</h2>
+                <p class="page-sub" id="acts-progress-text"></p>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+                <input type="text" id="log-sim-input" class="text-input" style="width:280px" data-i18n-placeholder="phLog" placeholder="Test Client.txt line (e.g. You have entered Freythorn.)">
+                <button type="button" class="btn" id="btn-log-sim" data-i18n="btnTestLog">Parse Log Line</button>
+              </div>
+            </div>
+            <details class="onboarding-guide">
+              <summary data-i18n="quickStartTitle">First 3 Minutes in PoE 2: Borderless, .build & NeverSink Filter</summary>
+              <ol class="onboarding-steps">
+                <li data-i18n="qsStep1">Set PoE 2 Display Mode to Windowed Fullscreen so the external overlay stays visible during combat.</li>
+                <li data-i18n="qsStep2">Click Export .build in the top bar, open the passive tree (P) in-game, and load the build inside Build Planner for native node highlights.</li>
+                <li data-i18n="qsStep3">Link a free NeverSink loot filter via FilterBlade.xyz (30-second PoE account sync) to hide clutter from Act 2 onward.</li>
+              </ol>
+            </details>
+            <div class="acts-grid" id="acts-grid"></div>
+          </div>
+
+          <!-- TAB 4: EN <-> RU DICTIONARY -->
+          <div id="view-dict" class="single-page hidden">
+            <div class="build-picker-row">
+              <div>
+                <h2 class="page-title serif" data-i18n="dictTitle">PoE 2 1.0 Cross-Language Glossary (EN / RU)</h2>
+                <p class="page-sub" id="dict-count-sub"></p>
+              </div>
+            </div>
+            <div class="dict-controls">
+              <input type="search" id="dict-search" class="text-input" data-i18n-placeholder="phDict" placeholder="Lightning Arrow, Attack Speed, Herald of Thunder...">
+              <select id="dict-kind" class="select-input" data-i18n-aria="ariaDictKind" aria-label="Glossary category filter">
+                <option value="all" data-i18n="dictAll">All categories</option>
+                <option value="gem" data-i18n="dictGem">Skill Gems</option>
+                <option value="support" data-i18n="dictSupport">Support Gems</option>
+                <option value="passive" data-i18n="dictPassive">Passive Nodes</option>
+                <option value="unique" data-i18n="dictUnique">Uniques</option>
+                <option value="stat" data-i18n="dictStat">Modifiers</option>
+              </select>
+            </div>
+            <div class="dict-list" id="dict-results"></div>
+          </div>
+
+          <!-- TAB 5: POB2 IMPORT -> NATIVE .BUILD CONVERTER -->
+          <div id="view-pob2" class="single-page hidden">
+            <div class="build-picker-row">
+              <div>
+                <h2 class="page-title serif" data-i18n="pobTitle">Path of Building 2 Importer & Native .build Exporter</h2>
+                <p class="page-sub" data-i18n="pobSub">Paste a PoB2 Base64 share code or XML to inspect the tree and export a native BuildPlanner .build file.</p>
+              </div>
+            </div>
+            <div>
+              <label for="pob-input" class="field-label" data-i18n="lblPobInput">PoB2 Base64 Code or XML</label>
+              <textarea id="pob-input" class="code-area" data-i18n-placeholder="phPob" placeholder="Paste a Path of Building 2 export code (Import/Export -> Export)..."></textarea>
+              <div class="sample-bar">
+                <button type="button" class="btn btn-primary" id="btn-parse-pob" data-i18n="btnImportPob">Load Build into Grimoire</button>
+                <button type="button" class="btn btn-ghost" id="btn-sample-pob" data-i18n="btnSamplePob">Load Sample XML</button>
+              </div>
+            </div>
+            <div id="pob-status" class="page-sub"></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Smart Ctrl+C Preview Popup -->
+  <aside id="floating-popup" class="floating-popup hidden" data-i18n-aria="ariaPopup" aria-label="Floating item appraisal">
+    <div class="gem-top" style="margin-bottom:8px">
+      <strong class="serif" id="fp-title" style="color:#F5DEB0"></strong>
+      <button type="button" class="btn btn-ghost" id="btn-close-popup" style="min-height:26px;padding:2px 8px">Esc</button>
+    </div>
+    <div class="verdict-lines" id="fp-body"></div>
+  </aside>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+    </section>
+
+    <section class="showcase-section" aria-labelledby="showcase-heading"><h2 id="showcase-heading" class="showcase-title">Live Overlay in Path of Exile 2 (1.0)</h2><div class="showcase-layout"><figure class="showcase-video-wrap"><video class="showcase-video" controls playsinline preload="none" poster="../../poe2/og-cover.jpg"><source src="../../poe2/media/demo_en.mp4" type="video/mp4"></video><figcaption class="showcase-caption">19s in-game walkthrough: Alt+Q overlay, Ctrl+C appraisal, and native .build highlights.</figcaption></figure><div class="showcase-thumbs"><button type="button" class="shot-btn" data-shot-src="../../poe2/media/02_popup_rare_boots.jpg" data-shot-caption="Ctrl+C item appraisal (98/100 Upgrade)"><img src="../../poe2/media/02_popup_rare_boots.jpg" alt="Ctrl+C item appraisal (98/100 Upgrade)" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-label">Ctrl+C item appraisal (98/100 Upgrade)</span></button><button type="button" class="shot-btn" data-shot-src="../../poe2/media/03_popup_uncut_spirit.jpg" data-shot-caption="Uncut Spirit Gem advisor popup"><img src="../../poe2/media/03_popup_uncut_spirit.jpg" alt="Uncut Spirit Gem advisor popup" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-label">Uncut Spirit Gem advisor popup</span></button><button type="button" class="shot-btn" data-shot-src="../../poe2/media/04_build_planner_pins.jpg" data-shot-caption="Native Build Planner slot pins"><img src="../../poe2/media/04_build_planner_pins.jpg" alt="Native Build Planner slot pins" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-label">Native Build Planner slot pins</span></button><button type="button" class="shot-btn" data-shot-src="../../poe2/media/05_gem_engraving_filter.jpg" data-shot-caption="Gem Engraving filtered by .build"><img src="../../poe2/media/05_gem_engraving_filter.jpg" alt="Gem Engraving filtered by .build" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-label">Gem Engraving filtered by .build</span></button></div></div><dialog id="shot-lightbox" class="shot-lightbox" aria-label="Live Overlay in Path of Exile 2 (1.0)"><div class="shot-lightbox-bar"><p id="shot-lightbox-cap" class="shot-lightbox-cap"></p><button type="button" id="shot-lightbox-close" class="shot-lightbox-close">Close (Esc)</button></div><img id="shot-lightbox-img" class="shot-lightbox-img" alt=""></dialog></section>
+
+    <section class="guide-section" aria-label="Setup guide">
+      <div class="guide-grid">
+        <article>
+          <h2 class="guide-card-title">1. Load .build directly inside PoE 2</h2>
+          <ol class="guide-list"><li>Pick one of 10 starter builds or paste your Path of Building 2 code in the Import PoB2 tab.</li><li>Click Export .build and save the JSON file into <code>Documents\My Games\Path of Exile 2\BuildPlanner\</code>.</li><li>Press <code>P</code> in-game and select the build inside Build Planner to highlight nodes and gems natively.</li></ol>
+        </article>
+        <article>
+          <h2 class="guide-card-title">2. Live Windows 10/11 overlay</h2>
+          <ol class="guide-list"><li>Set Path of Exile 2 Display Mode to Windowed Fullscreen so the overlay renders cleanly over combat.</li><li>Extract the portable archive from GitHub Releases and run <code>PoE2Copilot.exe</code> (press <code>Alt+Q</code> anytime to collapse).</li><li>Hover items or Uncut Gems and press <code>Ctrl+C</code> (or toggle <code>Alt+C</code> mode if you run Exiled Exchange 2).</li></ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="ea-offer-band" aria-label="v2.0 Roadmap">
+      <div class="ea-offer-copy">
+        <p class="ea-offer-headline">Planned for v2.0: optional BYOK AI advisor and expanded endgame build packs</p>
+        <p class="ea-offer-sub">Follow development updates or check my other PC and Steam Deck tools on Boosty.</p>
+      </div>
+      <a class="site-btn site-btn-primary" href="https://boosty.to/cd_tixo" target="_blank" rel="noopener">Open Boosty page ↗</a>
+    </section>
+
+    <section aria-labelledby="faq-heading">
+      <h2 id="faq-heading" class="faq-section-title">Frequently Asked Questions</h2>
+      <div class="faq-grid"><details class="faq-item"><summary class="faq-q">Is Exile's Grimoire safe under GGG rules?</summary><p class="faq-a">Yes. It is strictly Read-Only: zero DLL injection, zero process memory access, zero macros, and zero modified game files. It only reads local Client.txt logs, user-copied Ctrl+C text, and writes official BuildPlanner .build JSON files.</p></details><details class="faq-item"><summary class="faq-q">Does it conflict with Exiled Exchange 2?</summary><p class="faq-a">No. Turn on the separate Alt+C toggle in the Ctrl+C Appraise tab so the Grimoire only triggers when you press Alt+C.</p></details><details class="faq-item"><summary class="faq-q">Can I import my own Path of Building 2 build?</summary><p class="faq-a">Yes. Paste a PoB2 Base64 share code or XML inside the Import PoB2 tab to map the passive tree, inspect gem links, and export a native .build file for PoE 2.</p></details><details class="faq-item"><summary class="faq-q">Why does Windows SmartScreen warn on PoE2Copilot.exe?</summary><p class="faq-a">The overlay is an unsigned open-source binary built publicly via GitHub Actions. You can inspect the source code, verify SHA256SUMS.txt, or use this web planner directly in your browser.</p></details></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-container footer-inner">
+      <p>neoru-droid · free PoE 2 web planner & open-source game tools</p>
+      <div class="footer-links">
+        <a href="../">All games</a>
+        <a href="../updates/">Updates</a>
+        <a href="../../poe2/" hreflang="ru" lang="ru">Русская версия</a>
+        <a href="https://github.com/neoru-droid/poe2-copilot" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://boosty.to/cd_tixo" target="_blank" rel="noopener">Boosty</a>
+        
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="../../poe2/src/ui/app.js"></script>
+  <script>(function(){var d=document.getElementById("shot-lightbox"),i=document.getElementById("shot-lightbox-img"),c=document.getElementById("shot-lightbox-cap"),x=document.getElementById("shot-lightbox-close");if(!d||!i||!c||!x)return;document.querySelectorAll(".shot-btn").forEach(function(b){b.addEventListener("click",function(){var s=b.getAttribute("data-shot-src")||"",t=b.getAttribute("data-shot-caption")||"";i.src=s;i.alt=t;c.textContent=t;if(typeof d.showModal==="function")d.showModal();});});x.addEventListener("click",function(){d.close();});d.addEventListener("click",function(e){if(e.target===d)d.close();});})();</script>
+  <script>(function(){var skip=false;var sp=typeof location==="object"&&location&&location.search?new URLSearchParams(location.search):null;if(sp&&sp.has("v"))skip=true;if(sp&&sp.get("notrack")==="1"){skip=true;try{localStorage.setItem("neoru_notrack","1");}catch(_){}}else if(sp&&sp.get("track")==="1"){try{localStorage.removeItem("neoru_notrack");}catch(_){}}try{if(localStorage.getItem("neoru_notrack")==="1")skip=true;}catch(_){}if(skip||(typeof navigator==="object"&&navigator&&navigator.webdriver===true))return;(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");ym(114716595,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});})();</script>
+  <script>(function(){if(typeof navigator==="object"&&navigator&&navigator.webdriver===true)return;var s=document.createElement("script");s.defer=true;s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",'{"token":"73fad284afba4fd28fdffebad3ebb91d"}');document.head.appendChild(s);})();</script>
+</body>
+</html>
