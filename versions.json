@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-16T02:03:45Z",
+  "generated_at": "2026-12-16T02:50:56Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -103,6 +103,16 @@
       "ru_url": "https://neoru-droid.com/games/dawn-of-war-4/",
       "en_url": "https://neoru-droid.com/en/games/dawn-of-war-4/",
       "github_url": "https://github.com/neoru-droid/dawn-of-war-4-mod-ru"
+    },
+    "defilade": {
+      "title": "Defilade",
+      "version": "1.0",
+      "updated_at": "2026-12-16",
+      "steam_build": "Early Access v0.1.241 (27420905)",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.com/games/defilade/",
+      "en_url": "https://neoru-droid.com/en/games/defilade/",
+      "github_url": "https://github.com/neoru-droid/defilade-ru"
     },
     "deleted-wiki": {
       "title": "Deleted Wiki: Clean Up the Lost Files",

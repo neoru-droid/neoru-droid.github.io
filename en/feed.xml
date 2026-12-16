@@ -5,8 +5,15 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:03:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:50:56 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Defilade v1.0</title>
+      <link>https://neoru-droid.com/en/games/defilade/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/defilade/</guid>
+      <description>Bilingual (EN / RU) HQ Console mod menu for Defilade with a 36-unit battlefield spawner, drop radar, free camera presets, combat toggles, and free standalone .CT tables. Early Access v1.0 on Boosty until Dec 30, 10:20 UTC.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Attack on Titan 3 / A.O.T. 3 v1.0</title>
       <link>https://neoru-droid.com/en/games/attack-on-titan-3/</link>

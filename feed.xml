@@ -5,8 +5,15 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:03:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:50:56 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Defilade v1.0</title>
+      <link>https://neoru-droid.com/games/defilade/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/defilade/</guid>
+      <description>Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT. (Windows, Steam Deck, патч steam early access v0.1.241 (27420905)).</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Attack on Titan 3 / A.O.T. 3 v1.0</title>
       <link>https://neoru-droid.com/games/attack-on-titan-3/</link>
