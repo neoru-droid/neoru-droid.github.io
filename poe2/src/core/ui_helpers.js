@@ -189,3 +189,72 @@ export function summarizeHighlightLabels(highlights, lang, limit = 3) {
     .map(([label, n]) => (n > 1 ? `${label} x${n}` : label))
     .join(', ');
 }
+
+function formatBonusEntry(actNum, bonus, lang) {
+  const isEn = lang === 'en';
+  const zone = isEn ? bonus.zoneEn : bonus.zoneRu;
+  const boss = isEn ? bonus.bossEn : bonus.bossRu;
+  const reward = isEn ? bonus.rewardEn : bonus.rewardRu;
+  return {
+    actText: isEn ? `ACT ${actNum}` : `АКТ ${actNum}`,
+    zoneText: `${zone} (${isEn ? 'Lv' : 'ур.'} ${bonus.level})`,
+    bonusText: `${boss} (${reward})`,
+  };
+}
+
+export function findNextPendingCampaignBonus(acts, doneBonuses, lang) {
+  if (!Array.isArray(acts) || acts.length === 0) return null;
+  let total = 0;
+  for (const act of acts) {
+    for (const bonus of act.bonuses || []) {
+      total += 1;
+      if (!doneBonuses?.has(bonus.id)) {
+        return formatBonusEntry(act.act, bonus, lang);
+      }
+    }
+  }
+  const isEn = lang === 'en';
+  return {
+    actText: isEn ? 'ACT 1-6' : 'АКТ 1-6',
+    zoneText: isEn ? `Campaign ${total}/${total}` : `Кампания ${total}/${total}`,
+    bonusText: isEn ? 'All permanent rewards completed' : 'Все постоянные награды получены',
+  };
+}
+
+const DICT_KIND_LABELS = {
+  gem: { ru: 'Камень', en: 'Skill' },
+  support: { ru: 'Поддержка', en: 'Support' },
+  passive: { ru: 'Пассивка', en: 'Passive' },
+  unique: { ru: 'Уник', en: 'Unique' },
+  stat: { ru: 'Свойство', en: 'Mod' },
+  item: { ru: 'База', en: 'Base' },
+};
+
+export function formatDictionaryKindLabel(kind, lang) {
+  const entry = DICT_KIND_LABELS[kind];
+  if (!entry) return String(kind || '');
+  return lang === 'en' ? entry.en : entry.ru;
+}
+
+export function selectDefaultDictionaryEntries(entries, kind, lang, limit = 20) {
+  if (!Array.isArray(entries) || entries.length === 0) return [];
+  const filtered = entries.filter((e) => kind === 'all' || e.kind === kind);
+  if (lang === 'en') return filtered.slice(0, limit);
+  const translated = filtered.filter((e) => e.ru && e.ru !== e.en);
+  return (translated.length >= limit ? translated : filtered).slice(0, limit);
+}
+
+export function computeTreeTooltipPos({ pointerX, pointerY, boxW, boxH, tipW, tipH }) {
+  const gap = 16;
+  const pad = 8;
+  const preferLeft = pointerX + gap + tipW > boxW - pad;
+  const preferTop = pointerY + gap + tipH > boxH - pad;
+  const rawLeft = preferLeft ? pointerX - gap - tipW : pointerX + gap;
+  const rawTop = preferTop ? pointerY - gap - tipH : pointerY + gap;
+  const maxLeft = Math.max(pad, boxW - tipW - pad);
+  const maxTop = Math.max(pad, boxH - tipH - pad);
+  return {
+    left: Math.round(Math.min(maxLeft, Math.max(pad, rawLeft))),
+    top: Math.round(Math.min(maxTop, Math.max(pad, rawTop))),
+  };
+}

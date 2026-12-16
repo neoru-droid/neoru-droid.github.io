@@ -14,6 +14,10 @@ import {
   resolveInitialBuildId,
   formatWebBuildShareUrl,
   buildSampleItemForBuild,
+  findNextPendingCampaignBonus,
+  formatDictionaryKindLabel,
+  selectDefaultDictionaryEntries,
+  computeTreeTooltipPos,
   resolveHudZoneDisplay,
   quickVerdictHeading,
   detectInitialLangFromInputs,
@@ -126,10 +130,13 @@ const I18N = {
     secGems: 'Связки камней (RU + EN)',
     secAsc: 'Порядок Восхождения (1-4)',
     btnSyncPacks: 'Обновить паки',
-    btnSampleUncut: 'Пример: Неогранённый Ур. 5',
+    btnSampleUncut: 'Неогранённый Ур. 5',
+    btnPasteClipboard: 'Вставить из буфера',
+    btnSampleBuild: 'Пример под билд',
     quickStartTitle: 'Первые 3 минуты в PoE 2: режим окна, .build и лут-фильтр NeverSink',
     qsStep1: 'В настройках графики PoE 2 включи «Оконный на весь экран» (Windowed Fullscreen), чтобы оверлей всегда был виден поверх боя.',
     qsStep2: 'Нажми «Встроить .build» в шапке Гримуара, открой дерево пассивок в игре (P) и выбери билд в меню Build Planner для встроенной подсветки нод.',
+    qsStep2Web: 'Нажми «Скачать .build» в шапке Гримуара, положи файл в Documents\\My Games\\Path of Exile 2\\BuildPlanner\\ и выбери билд в дереве (P) -> Build Planner.',
     qsStep3: 'Подключи бесплатный лут-фильтр NeverSink через FilterBlade.xyz (привязка к аккаунту PoE за 30 секунд), чтобы скрыть белый хлам с Акта 2.',
     secRegex: 'Фильтр для торговца',
     secRegexHint: 'Ctrl+V у вендора',
@@ -210,10 +217,13 @@ const I18N = {
     secGems: 'Skill Gem Links (EN + RU)',
     secAsc: 'Ascendancy Order (1-4)',
     btnSyncPacks: 'Update Packs',
-    btnSampleUncut: 'Sample: Uncut Lv 5',
+    btnSampleUncut: 'Uncut Gem Lv 5',
+    btnPasteClipboard: 'Paste Clipboard',
+    btnSampleBuild: 'Sample for Build',
     quickStartTitle: 'First 3 Minutes in PoE 2: Borderless, .build & NeverSink Filter',
     qsStep1: 'Set PoE 2 Display Mode to Windowed Fullscreen so the external overlay stays visible during combat.',
     qsStep2: 'Click Export .build in the top bar, open the passive tree (P) in-game, and load the build inside Build Planner for native node highlights.',
+    qsStep2Web: 'Click Download .build in the top bar, place the JSON in Documents\\My Games\\Path of Exile 2\\BuildPlanner\\, and load it inside Build Planner (P).',
     qsStep3: 'Link a free NeverSink loot filter via FilterBlade.xyz (30-second PoE account sync) to hide clutter from Act 2 onward.',
     secRegex: 'Vendor Regex Filter',
     secRegexHint: 'Ctrl+V in vendor',
@@ -369,6 +379,45 @@ function syncTreeHintText() {
   hintEl.textContent = needsCtrlZoom ? pack.treeHoverHintEmbedded : pack.treeHoverHint;
 }
 
+function syncCampaignHudFromChecklist() {
+  if (state.customHudActive || !state.acts.length) return;
+  const next = findNextPendingCampaignBonus(state.acts, state.doneBonuses, state.lang);
+  if (!next) return;
+  $('hud-act').textContent = next.actText;
+  $('hud-zone').textContent = next.zoneText;
+  $('hud-bonus').textContent = next.bonusText;
+  $('hud-bonus').title = next.bonusText;
+}
+
+function updateTreeNodeTooltip(node, coords) {
+  const tip = $('tree-node-tooltip');
+  if (!tip) return;
+  if (!node || !coords) {
+    tip.classList.add('hidden');
+    syncTreeHintText();
+    return;
+  }
+  const isEn = state.lang === 'en';
+  const label = isEn ? node.name : (node.nameRu || node.name);
+  const stats = (isEn ? node.stats : (node.statsRu || node.stats)) || [];
+  const statHtml = stats.slice(0, 3).map((s) => `<div class="tree-tip-stat">${escHtml(s)}</div>`).join('');
+  const clickHint = isEn ? 'Click to copy name for PoE 2 tree search' : 'Клик: скопировать имя для поиска в игре';
+  tip.innerHTML = `<div class="tree-tip-title">${escHtml(label)}</div>${statHtml}<div class="tree-tip-hint">${clickHint}</div>`;
+  tip.classList.remove('hidden');
+  const pos = computeTreeTooltipPos({
+    pointerX: coords.pointerX,
+    pointerY: coords.pointerY,
+    boxW: coords.boxW,
+    boxH: coords.boxH,
+    tipW: tip.offsetWidth || 240,
+    tipH: tip.offsetHeight || 88,
+  });
+  tip.style.left = `${pos.left}px`;
+  tip.style.top = `${pos.top}px`;
+  const statFirst = stats[0] ? ` (${stats[0]})` : '';
+  $('tree-hover-info').textContent = `${label}${statFirst}`;
+}
+
 function showToast(msg, durationMs = 2400) {
   const el = $('toast');
   el.textContent = msg;
@@ -424,9 +473,12 @@ function applyI18n() {
   }
   const qvHead = $('qv-heading');
   if (qvHead) qvHead.textContent = quickVerdictHeading(state.hasUserEval, state.lang);
+  const qs2El = document.querySelector('[data-i18n="qsStep2"]');
+  if (qs2El && !isNativeWebView()) qs2El.textContent = pack.qsStep2Web;
   $('btn-export-build').textContent = exportButtonLabel(isNativeWebView(), state.lang);
   $('btn-combat-toggle').textContent = state.collapsed ? pack.collapseOn : pack.collapseOff;
   syncTreeHintText();
+  syncCampaignHudFromChecklist();
   for (const b of document.querySelectorAll('.lang-btn')) {
     b.classList.toggle('active', b.dataset.lang === state.lang);
   }
@@ -545,6 +597,7 @@ function renderActs() {
         else state.doneBonuses.delete(bonus.id);
         localStorage.setItem('poe2_done_bonuses', JSON.stringify([...state.doneBonuses]));
         renderActs();
+        syncCampaignHudFromChecklist();
       });
       const text = document.createElement('span');
       text.className = 'bonus-desc';
@@ -575,7 +628,7 @@ function renderDictionary() {
 
   const hits = query
     ? searchDictionary(state.dict, query, { kind, limit: 35 })
-    : (state.dict?.entries || []).filter((e) => kind === 'all' || e.kind === kind).slice(0, 20);
+    : selectDefaultDictionaryEntries(state.dict?.entries, kind, state.lang, 20);
 
   if (hits.length === 0) {
     list.innerHTML = `<div class="page-sub" style="padding:14px 0">${state.lang === 'en' ? 'No matches found.' : 'Ничего не найдено.'}</div>`;
@@ -586,8 +639,9 @@ function renderDictionary() {
     const row = document.createElement('div');
     row.className = 'dict-row';
     const copyVal = state.lang === 'en' ? h.en : h.ru;
+    const kindLbl = formatDictionaryKindLabel(h.kind, state.lang);
     row.innerHTML = `
-      <span class="dict-kind mono">${escHtml(h.kind)}</span>
+      <span class="dict-kind mono">${escHtml(kindLbl)}</span>
       <span>${escHtml(h.ru)}</span>
       <span style="color:#C2B49C">${escHtml(h.en)}</span>`;
     const btn = document.createElement('button');
@@ -981,6 +1035,23 @@ function bindEvents() {
   $('btn-fit-tree').addEventListener('click', () => state.treeCanvas?.fitToActive());
 
   $('btn-eval-item').addEventListener('click', () => runEvaluation($('item-input').value, false));
+  const pasteBtn = $('btn-paste-clipboard');
+  if (pasteBtn) {
+    pasteBtn.addEventListener('click', async () => {
+      try {
+        const clipText = (await navigator.clipboard.readText()).trim();
+        if (!clipText) {
+          showToast(state.lang === 'en' ? 'Clipboard is empty - press Ctrl+C on an item in PoE 2' : 'Буфер пуст - скопируй предмет в PoE 2 через Ctrl+C');
+          return;
+        }
+        $('item-input').value = clipText;
+        runEvaluation(clipText, false);
+      } catch {
+        $('item-input').focus();
+        showToast(state.lang === 'en' ? 'Press Ctrl+V inside the box to paste your item' : 'Нажми Ctrl+V в поле выше, чтобы вставить предмет');
+      }
+    });
+  }
   $('btn-save-equipped').addEventListener('click', () => {
     const parsed = parseClipboardItem($('item-input').value);
     if (!parsed.ok) return showToast(state.lang === 'en' ? 'Paste a valid PoE 2 item first' : 'Сначала вставь корректный предмет');
@@ -988,8 +1059,9 @@ function bindEvents() {
     showToast(state.lang === 'en' ? `Saved equipped slot: ${parsed.name}` : `Запомнен текущий слот: ${parsed.name}`);
   });
   $('btn-sample-bow').addEventListener('click', () => {
-    $('item-input').value = SAMPLE_RU_BOW;
-    runEvaluation(SAMPLE_RU_BOW, false);
+    const sample = buildSampleItemForBuild(state.activeBuild, state.lang);
+    $('item-input').value = sample;
+    runEvaluation(sample, false);
   });
   $('btn-sample-uncut').addEventListener('click', () => {
     $('item-input').value = SAMPLE_RU_UNCUT;
@@ -1099,13 +1171,8 @@ async function init() {
         metaKey: e.metaKey,
       });
     },
-    onHover(node) {
-      if (!node) return;
-      const isEn = state.lang === 'en';
-      const label = isEn ? node.name : (node.nameRu || node.name);
-      const stats = isEn ? node.stats : (node.statsRu || node.stats);
-      const stat = stats && stats[0] ? ` (${stats[0]})` : '';
-      $('tree-hover-info').textContent = `${label}${stat}`;
+    onHover(node, coords) {
+      updateTreeNodeTooltip(node, coords);
     },
     onSelect(node) {
       const isEn = state.lang === 'en';

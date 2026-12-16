@@ -392,6 +392,38 @@ textarea:focus-visible {
   display: block;
 }
 
+.tree-node-tooltip {
+  position: absolute;
+  z-index: 20;
+  pointer-events: none;
+  max-width: 265px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: rgba(18, 14, 11, 0.96);
+  border: 1px solid var(--gold);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 1.38;
+}
+
+.tree-tip-title {
+  font-weight: 700;
+  color: #F5DC9B;
+  margin-bottom: 3px;
+}
+
+.tree-tip-stat {
+  color: #D9CCB6;
+  font-size: 11.5px;
+}
+
+.tree-tip-hint {
+  margin-top: 5px;
+  color: #9A8C78;
+  font-size: 11px;
+}
+
 .canvas-top-meta {
   position: absolute;
   top: 12px;

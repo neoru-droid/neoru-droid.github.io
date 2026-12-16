@@ -40,12 +40,28 @@ html.poe2-embedded .studio-shell {
   box-shadow: none;
 }
 html.poe2-embedded .studio-body {
-  height: min(680px, 76dvh);
+  min-height: 520px;
+  height: clamp(520px, calc(100dvh - 205px), 640px);
 }
+html.poe2-embedded .studio-workspace,
+html.poe2-embedded .studio-spread {
+  min-height: 0;
+  height: 100%;
+}
+html.poe2-embedded .studio-left,
+html.poe2-embedded .studio-right,
+html.poe2-embedded .single-page {
+  min-height: 0;
+  overflow-y: auto;
+}
+html.poe2-embedded .studio-canvas-stage {
+  min-height: 0;
+}
+html.poe2-embedded .overlay-only,
 html.poe2-embedded #btn-combat-toggle,
 html.poe2-embedded #btn-sync-packs,
 html.poe2-embedded .lang-toggle {
-  display: none;
+  display: none !important;
 }
 html.poe2-embedded .poe2-grimoire-stage .btn {
   display: inline-flex;
@@ -122,11 +138,24 @@ html.poe2-embedded .poe2-grimoire-stage .btn-primary {
   line-height: 1.5;
   color: var(--stone-300, #beb8ac);
 }
+@media (max-width: 1024px) {
+  html.poe2-embedded .studio-body,
+  html.poe2-embedded .studio-workspace,
+  html.poe2-embedded .studio-spread {
+    height: auto;
+    min-height: 0;
+  }
+  html.poe2-embedded .studio-left,
+  html.poe2-embedded .studio-right,
+  html.poe2-embedded .single-page {
+    overflow-y: visible;
+  }
+  html.poe2-embedded .studio-canvas-stage {
+    min-height: 390px;
+  }
+}
 @media (max-width: 768px) {
   .poe2-faq-grid {
     grid-template-columns: minmax(0, 1fr);
-  }
-  html.poe2-embedded .studio-body {
-    height: auto;
   }
 }

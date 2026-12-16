@@ -145,13 +145,27 @@ export class PassiveTreeCanvas {
         this.render();
         return;
       }
-      const hit = this._findNodeAt(e.clientX - rect.left, e.clientY - rect.top);
-      if (hit !== this.hoveredNode) {
+      const localX = e.clientX - rect.left;
+      const localY = e.clientY - rect.top;
+      const hit = this._findNodeAt(localX, localY);
+      const changed = hit !== this.hoveredNode;
+      if (changed) {
         this.hoveredNode = hit;
         this.canvas.style.cursor = hit ? 'pointer' : 'grab';
-        if (this.callbacks.onHover) this.callbacks.onHover(hit);
         this.render();
       }
+      if ((changed || hit) && this.callbacks.onHover) {
+        this.callbacks.onHover(hit, hit ? { pointerX: localX, pointerY: localY, boxW: rect.width, boxH: rect.height } : null);
+      }
+    });
+
+    this.canvas.addEventListener('pointerleave', () => {
+      if (this.hoveredNode) {
+        this.hoveredNode = null;
+        this.canvas.style.cursor = 'grab';
+        this.render();
+      }
+      if (this.callbacks.onHover) this.callbacks.onHover(null, null);
     });
 
     this.canvas.addEventListener('pointerup', (e) => {

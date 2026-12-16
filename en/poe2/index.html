@@ -240,6 +240,7 @@
                   <span class="canvas-pill-meta mono" id="footer-stats">PoE 2 1.0</span>
                 </div>
                 <canvas id="passive-tree-canvas"></canvas>
+                <div id="tree-node-tooltip" class="tree-node-tooltip hidden" role="tooltip"></div>
                 <div class="canvas-dock">
                   <div class="stage-group" role="group" data-i18n-aria="ariaTreeStage" aria-label="Passive tree stage">
                     <button type="button" class="stage-btn" data-stage="s1" data-i18n="treeS1">Lv 1-18</button>
@@ -317,7 +318,7 @@
                 <h3 class="page-title serif" data-i18n="apprTitle">Ctrl+C Item Appraiser (EN & RU)</h3>
                 <p class="page-sub" data-i18n="apprSub">Paste PoE 2 clipboard item text to score stats against your active build and compare with your equipped slot.</p>
               </div>
-              <label class="bonus-row" style="padding:0">
+              <label class="bonus-row overlay-only" style="padding:0">
                 <input type="checkbox" id="toggle-alt-c">
                 <span data-i18n="altCLabel">Use separate Alt+C hotkey (Exiled Exchange 2 safe)</span>
               </label>
@@ -329,11 +330,12 @@
                 <textarea id="item-input" class="code-area" data-i18n-placeholder="phItem" placeholder="Item Class: Bows&#10;Rarity: Rare..."></textarea>
                 <div class="sample-bar">
                   <button type="button" class="btn btn-primary" id="btn-eval-item" data-i18n="btnEvaluate">Evaluate Item</button>
+                  <button type="button" class="btn" id="btn-paste-clipboard" data-i18n="btnPasteClipboard">Paste Clipboard</button>
                   <button type="button" class="btn" id="btn-save-equipped" data-i18n="btnSaveEquipped">Save as Equipped</button>
-                  <button type="button" class="btn btn-ghost" id="btn-sample-bow" data-i18n="btnSampleBow">Sample: RU Bow</button>
-                  <button type="button" class="btn btn-ghost" id="btn-sample-uncut" data-i18n="btnSampleUncut">Sample: Uncut Lv 5</button>
-                  <button type="button" class="btn btn-ghost" id="btn-sample-wand" data-i18n="btnSampleWand">Sample: EN Wand</button>
-                  <button type="button" class="btn btn-ghost" id="btn-show-popup" data-i18n="btnShowPopup">Preview Popup</button>
+                  <button type="button" class="btn btn-ghost" id="btn-sample-bow" data-i18n="btnSampleBuild">Sample for Build</button>
+                  <button type="button" class="btn btn-ghost" id="btn-sample-uncut" data-i18n="btnSampleUncut">Uncut Gem Lv 5</button>
+                  <button type="button" class="btn btn-ghost overlay-only" id="btn-sample-wand" data-i18n="btnSampleWand">Sample: EN Wand</button>
+                  <button type="button" class="btn btn-ghost overlay-only" id="btn-show-popup" data-i18n="btnShowPopup">Preview Popup</button>
                 </div>
               </div>
 
@@ -361,7 +363,7 @@
                 <h3 class="page-title serif" data-i18n="actsTitle">PoE 2 1.0 Campaign - Permanent Act 1-6 Rewards</h3>
                 <p class="page-sub" id="acts-progress-text"></p>
               </div>
-              <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+              <div class="overlay-only" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
                 <input type="text" id="log-sim-input" class="text-input" style="width:280px" data-i18n-placeholder="phLog" placeholder="Test Client.txt line (e.g. You have entered Freythorn.)">
                 <button type="button" class="btn" id="btn-log-sim" data-i18n="btnTestLog">Parse Log Line</button>
               </div>
