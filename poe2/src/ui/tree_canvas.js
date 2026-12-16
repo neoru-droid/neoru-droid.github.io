@@ -122,6 +122,7 @@ export class PassiveTreeCanvas {
 
   _bindEvents() {
     this.canvas.addEventListener('wheel', (e) => {
+      if (this.callbacks.shouldWheelZoom && !this.callbacks.shouldWheelZoom(e)) return;
       e.preventDefault();
       this.zoomBy(e.deltaY < 0 ? 1.16 : 0.86);
     }, { passive: false });

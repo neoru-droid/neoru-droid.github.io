@@ -124,6 +124,28 @@ textarea:focus-visible {
   overflow: hidden;
 }
 
+.hud-left-btn {
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  padding: 3px 7px;
+  margin: -3px -7px;
+  border-radius: 5px;
+  transition: background-color 0.14s ease;
+}
+
+.hud-left-btn:hover {
+  background: rgba(212, 169, 92, 0.12);
+}
+
+.hud-left-btn:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
+}
+
 .hud-act-tag {
   padding: 2px 8px;
   background: var(--crimson);
@@ -675,6 +697,21 @@ textarea:focus-visible {
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 10px;
   align-items: center;
+}
+
+.verdict-panel--clickable {
+  cursor: pointer;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.verdict-panel--clickable:hover {
+  border-color: var(--gold);
+  background: #201A14;
+}
+
+.verdict-panel--clickable:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
 }
 
 .verdict-title {

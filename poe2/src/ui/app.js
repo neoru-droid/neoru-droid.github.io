@@ -8,6 +8,12 @@ import { computeSmartPopupPos } from '../core/popup_layout.js';
 import {
   formatBuildSelectOption,
   shouldHandleCollapseShortcut,
+  shouldWheelZoomTree,
+  exportButtonLabel,
+  exportToastMessage,
+  resolveInitialBuildId,
+  formatWebBuildShareUrl,
+  buildSampleItemForBuild,
   resolveHudZoneDisplay,
   quickVerdictHeading,
   detectInitialLangFromInputs,
@@ -114,6 +120,9 @@ const I18N = {
     railDict: 'Словарь',
     railPob2: 'PoB2',
     secQuickVerdictDemo: 'Пример Ctrl+C',
+    secQuickOpen: 'Проверить свой →',
+    hudActTitle: 'Открыть трекер Актов 1-6',
+    qvOpenTitle: 'Открыть оценщик предметов Ctrl+C',
     secGems: 'Связки камней (RU + EN)',
     secAsc: 'Порядок Восхождения (1-4)',
     btnSyncPacks: 'Обновить паки',
@@ -161,6 +170,7 @@ const I18N = {
     treeS2: 'Ур. 19-35',
     treeAll: 'Все этапы',
     treeHoverHint: 'Наведи или кликни по узлу для поиска в игре',
+    treeHoverHintEmbedded: 'Клик по узлу копирует имя · Ctrl+колесо: зум',
     dictAll: 'Все разделы',
     dictGem: 'Активные камни',
     dictSupport: 'Камни поддержки',
@@ -194,6 +204,9 @@ const I18N = {
     railDict: 'Glossary',
     railPob2: 'PoB2',
     secQuickVerdictDemo: 'Sample Ctrl+C',
+    secQuickOpen: 'Appraise yours →',
+    hudActTitle: 'Open Acts 1-6 tracker',
+    qvOpenTitle: 'Open Ctrl+C item appraiser',
     secGems: 'Skill Gem Links (EN + RU)',
     secAsc: 'Ascendancy Order (1-4)',
     btnSyncPacks: 'Update Packs',
@@ -241,6 +254,7 @@ const I18N = {
     treeS2: 'Lv 19-35',
     treeAll: 'All stages',
     treeHoverHint: 'Hover or click a node to copy for tree search',
+    treeHoverHintEmbedded: 'Click node to copy name · Ctrl+wheel: zoom',
     dictAll: 'All categories',
     dictGem: 'Skill Gems',
     dictSupport: 'Support Gems',
@@ -328,12 +342,39 @@ const state = {
 
 const $ = (id) => document.getElementById(id);
 
-function showToast(msg) {
+function isNativeWebView() {
+  return Boolean(window.chrome && window.chrome.webview);
+}
+
+function isEmbeddedPage() {
+  return document.documentElement.classList.contains('poe2-embedded');
+}
+
+function syncBuildShareUrl(buildId) {
+  if (!isEmbeddedPage() || window.location.protocol === 'file:') return;
+  const defaultId = state.builds.find((b) => !b.custom)?.id || state.builds[0]?.id || '';
+  const nextUrl = formatWebBuildShareUrl(window.location.href, buildId, defaultId);
+  if (nextUrl !== window.location.href && window.history?.replaceState) {
+    window.history.replaceState(null, '', nextUrl);
+  }
+  const copyTopBtn = $('copy-page-link');
+  if (copyTopBtn) copyTopBtn.setAttribute('data-copy-url', nextUrl);
+}
+
+function syncTreeHintText() {
+  const hintEl = $('tree-hover-info');
+  if (!hintEl) return;
+  const pack = I18N[state.lang];
+  const needsCtrlZoom = isEmbeddedPage() && !document.fullscreenElement;
+  hintEl.textContent = needsCtrlZoom ? pack.treeHoverHintEmbedded : pack.treeHoverHint;
+}
+
+function showToast(msg, durationMs = 2400) {
   const el = $('toast');
   el.textContent = msg;
   el.classList.remove('hidden');
   clearTimeout(state.toastTimer);
-  state.toastTimer = setTimeout(() => el.classList.add('hidden'), 2400);
+  state.toastTimer = setTimeout(() => el.classList.add('hidden'), durationMs);
 }
 
 async function copyText(text, okMsg) {
@@ -383,8 +424,9 @@ function applyI18n() {
   }
   const qvHead = $('qv-heading');
   if (qvHead) qvHead.textContent = quickVerdictHeading(state.hasUserEval, state.lang);
-  $('btn-export-build').textContent = pack.exportBtn;
+  $('btn-export-build').textContent = exportButtonLabel(isNativeWebView(), state.lang);
   $('btn-combat-toggle').textContent = state.collapsed ? pack.collapseOn : pack.collapseOff;
+  syncTreeHintText();
   for (const b of document.querySelectorAll('.lang-btn')) {
     b.classList.toggle('active', b.dataset.lang === state.lang);
   }
@@ -466,7 +508,12 @@ function renderActiveBuild() {
   if (state.treeCanvas) {
     state.treeCanvas.setBuildPath(b.startNodeId, b.passiveStages);
   }
-  runEvaluation($('item-input').value || (isEn ? SAMPLE_EN_BOW : SAMPLE_RU_BOW), false, null, false);
+  syncBuildShareUrl(b.id);
+  const sampleText = state.hasUserEval
+    ? ($('item-input').value || buildSampleItemForBuild(b, state.lang))
+    : buildSampleItemForBuild(b, state.lang);
+  if (!state.hasUserEval) $('item-input').value = sampleText;
+  runEvaluation(sampleText, false, null, false);
 }
 
 function renderActs() {
@@ -681,7 +728,7 @@ function handleExportBuild() {
   const jsonText = JSON.stringify(payload, null, 2);
 
   // Native WebView2 bridge (Windows overlay writes directly to BuildPlanner/ and replies via build_written)
-  if (window.chrome && window.chrome.webview) {
+  if (isNativeWebView()) {
     window.chrome.webview.postMessage({ type: 'write_native_build', filename, content: jsonText });
     return;
   }
@@ -693,7 +740,7 @@ function handleExportBuild() {
   a.download = filename;
   a.click();
   URL.revokeObjectURL(url);
-  showToast(state.lang === 'en' ? `Downloaded ${filename}` : `Скачан файл ${filename} для папки BuildPlanner`);
+  showToast(exportToastMessage(filename, state.lang), 6500);
 }
 
 async function handleImportPob2() {
@@ -889,6 +936,25 @@ function bindEvents() {
 
   $('btn-export-build').addEventListener('click', handleExportBuild);
   $('btn-sync-packs').addEventListener('click', handleSyncPacks);
+  const hudActBtn = $('hud-act-btn');
+  if (hudActBtn) {
+    hudActBtn.addEventListener('click', () => {
+      if (state.collapsed) setCollapsedState(false, true);
+      switchTab('acts');
+    });
+  }
+  const quickVerdictEl = $('quick-verdict');
+  if (quickVerdictEl) {
+    const openAppraiser = () => switchTab('appraise');
+    quickVerdictEl.addEventListener('click', openAppraiser);
+    quickVerdictEl.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openAppraiser();
+      }
+    });
+  }
+  document.addEventListener('fullscreenchange', syncTreeHintText);
 
   for (const gBtn of document.querySelectorAll('[data-gem-stage]')) {
     gBtn.addEventListener('click', () => {
@@ -1014,13 +1080,25 @@ async function init() {
   const baseBuilds = Array.isArray(cachedStarters) && cachedStarters.length > 0 ? cachedStarters : builds;
   const customBuilds = loadJsonStorage('poe2_custom_builds', []);
   state.builds = [...(Array.isArray(customBuilds) ? customBuilds : []), ...baseBuilds];
-  const savedBuildId = localStorage.getItem('poe2_active_build_id');
-  state.activeBuild = state.builds.find((b) => b.id === savedBuildId) || state.builds[0];
+  const params = new URLSearchParams(window.location.search);
+  const initialId = resolveInitialBuildId(state.builds, {
+    queryBuildId: params.get('build'),
+    storedBuildId: localStorage.getItem('poe2_active_build_id'),
+  });
+  state.activeBuild = state.builds.find((b) => b.id === initialId) || state.builds[0];
 
   $('footer-stats').textContent = `PoE 2 1.0 (${tree.nodes.length} nodes, ${gems.length} gems)`;
-  $('item-input').value = state.lang === 'en' ? SAMPLE_EN_BOW : SAMPLE_RU_BOW;
+  $('item-input').value = buildSampleItemForBuild(state.activeBuild, state.lang);
 
   state.treeCanvas = new PassiveTreeCanvas($('passive-tree-canvas'), tree, {
+    shouldWheelZoom(e) {
+      return shouldWheelZoomTree({
+        embedded: isEmbeddedPage(),
+        fullscreen: Boolean(document.fullscreenElement),
+        ctrlKey: e.ctrlKey,
+        metaKey: e.metaKey,
+      });
+    },
     onHover(node) {
       if (!node) return;
       const isEn = state.lang === 'en';
