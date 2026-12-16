@@ -5,8 +5,15 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:46:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:16:44 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Probably Stolen v1.1</title>
+      <link>https://neoru-droid.com/en/games/probably-stolen/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/probably-stolen/</guid>
+      <description>Pawn Ledger v2.0: leather-bound folio with live X-Ray visor, Ruined Machines 1.0.1.5, Reactor 36/36, Gunsmith Lab, Exchange, 6/6 lottery, 611-item catalog, and +20 .CT. Early Access v2.0 on Boosty until Jan 16, 11:15 UTC.</description>
+      <pubDate>Wed, 16 Dec 2026 22:16:44 GMT</pubDate>
+    </item>
     <item>
       <title>Path of Exile 2 v1.0.1</title>
       <link>https://neoru-droid.com/en/poe2/</link>
@@ -152,13 +159,6 @@
       <link>https://neoru-droid.com/en/games/valheim/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/valheim/</guid>
       <description>Runic Shield of Valhalla mod menu and reversible .CT (+20) for 1.0.32 (Deep North): Vegvisir compass, 909-item spawner &amp; all 7 boss powers. Early Access v1.0 on Boosty until Jan 11, 08:15 UTC.</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Probably Stolen v1.1</title>
-      <link>https://neoru-droid.com/en/games/probably-stolen/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/probably-stolen/</guid>
-      <description>Pawn Terminal: live deal X-Ray visor, item workbench, 611-item catalog, and 35 Wild upgrades, plus Cheat Engine table (+18) and save.</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

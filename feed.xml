@@ -5,8 +5,15 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:46:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:16:44 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Probably Stolen v1.1</title>
+      <link>https://neoru-droid.com/games/probably-stolen/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/probably-stolen/</guid>
+      <description>«Реестр Скупщика» v2.0: кожаная книга с X-Ray визором, станки 1.0.1.5, Реактор 36/36, Оружейка, Биржа, лотерея 6/6, каталог 611 вещей и .CT (+20). (Windows, Steam Deck, патч steam 27316719).</description>
+      <pubDate>Wed, 16 Dec 2026 22:16:44 GMT</pubDate>
+    </item>
     <item>
       <title>Path of Exile 2 v1.0.1</title>
       <link>https://neoru-droid.com/poe2/</link>
@@ -159,13 +166,6 @@
       <link>https://neoru-droid.com/games/valheim/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/valheim/</guid>
       <description>Рунный Щит Вальгаллы и обратимая таблица .CT (+20) под 1.0.32 (Deep North): компас Вегвизир, русский спавнер 909 предметов и все 7 сил боссов. (Windows, Steam Deck, патч steam 27032906).</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Probably Stolen v1.1</title>
-      <link>https://neoru-droid.com/games/probably-stolen/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/probably-stolen/</guid>
-      <description>«Терминал Скупщика»: X-Ray визор сделок, верстак, каталог 611 вещей и 35 апгрейдов Wild. Плюс таблица .CT (+18) и сейв. (Windows, Steam Deck, патч steam 27316719).</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

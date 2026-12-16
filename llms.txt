@@ -6,7 +6,7 @@
 - [RU Catalog Home](https://neoru-droid.com/): All 63 games (translations, mod menus, .CT tables, saves)
 - [Русификаторы для игр Steam](https://neoru-droid.com/rusifikatory/): 18 games
 - [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 58 games
-- [Флагманы каталога](https://neoru-droid.com/flagmany/): 10 games
+- [Флагманы каталога](https://neoru-droid.com/flagmany/): 11 games
 - [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 57 games
 - [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 35 games
 - [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 61 games
@@ -15,7 +15,7 @@
 - [Гайд по установке, Steam Deck и откату](https://neoru-droid.com/kak-ustanovit/)
 - [EN Catalog Home](https://neoru-droid.com/en/): All 39 English-supported mod menus & .CT tables
 - [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 38 games
-- [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 10 games
+- [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 11 games
 - [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 37 games
 - [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 21 games
 - [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 37 games
@@ -51,7 +51,7 @@
 - [Dumpster Gang (v1.0.2)](https://neoru-droid.com/games/dumpster-gang/): Планшет-досье Поли: шкала тревоги Ловца, невидимка, соло-сила переноски, гардероб шляп, таблица .CT (+10) и сейв «Свободный старт».
 - [Hollow Knight: Silksong (v1.0.2)](https://neoru-droid.com/games/hollow-knight-silksong/): «Скрижаль Ткача» под Sea of Sorrow: Шёлковый якорь, мини-HUD, 11 Знаков и 70 инструментов без скамейки, Атлас, .CT (+18, v1.1) и сейв Акта 1.
 - [Cult of the Lamb (v1.0)](https://neoru-droid.com/games/cult-of-the-lamb/): «Книга Культа»: расклад Таро с Колесом Ритуалов, обе ветки Доктрин, призыв Епископов, чертежи, заморозка дня, арсенал с иконками, .CT и сейв.
-- [Probably Stolen (v1.1)](https://neoru-droid.com/games/probably-stolen/): «Терминал Скупщика»: X-Ray визор сделок, верстак, каталог 611 вещей и 35 апгрейдов Wild. Плюс таблица .CT (+18) и сейв.
+- [Probably Stolen (v1.1)](https://neoru-droid.com/games/probably-stolen/): «Реестр Скупщика» v2.0: кожаная книга с X-Ray визором, станки 1.0.1.5, Реактор 36/36, Оружейка, Биржа, лотерея 6/6, каталог 611 вещей и .CT (+20).
 - [Thief: The Dark Project Remastered (v1.7.5)](https://neoru-droid.com/games/thief-remastered/): Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.4, озвучка WebCool/Dark Fate, мод-меню и .CT.
 - [Mewgenics (v1.0.1)](https://neoru-droid.com/games/mewgenics/): «Лаборатория доктора Бини» и таблица Cheat Engine: спавн секретных котов, бессмертие, ваншот, колбы расчёта инбридинга и Реаниматор.
 - [Graveyard Keeper 2 (v1.1)](https://neoru-droid.com/games/graveyard-keeper-2/): «Фолиант Хранителя»: магнит лута и сфер, быстрый сон, Гримуар алхимии с фильтром рун, слоты бэкапа сейвов и режим песочницы.
@@ -116,7 +116,7 @@
 - [Dumpster Gang (v1.0.2)](https://neoru-droid.com/en/games/dumpster-gang/): Polie's Heist Board: live Catcher attention dial, stealth, solo heavy carry, 6-hat wardrobe, .CT table (+10), and Free Start save.
 - [Hollow Knight: Silksong (v1.0.2)](https://neoru-droid.com/en/games/hollow-knight-silksong/): Weaver's Tablet for Sea of Sorrow: Silk Anchor, Boss Mini-HUD, 11 Crests & 70 Tools, Bellways + Bay Atlas, +18 .CT v1.1, and Act 1 Save.
 - [Cult of the Lamb (v1.0)](https://neoru-droid.com/en/games/cult-of-the-lamb/): Cult Codex Tarot Spread & Ritual Wheel: dual Doctrines, Bishop summoner, blueprints, freeze day, 250+ item arsenal, .CT table, and Day-1 Save.
-- [Probably Stolen (v1.1)](https://neoru-droid.com/en/games/probably-stolen/): Pawn Terminal: live deal X-Ray visor, item workbench, 611-item catalog, and 35 Wild upgrades, plus Cheat Engine table (+18) and save.
+- [Probably Stolen (v1.1)](https://neoru-droid.com/en/games/probably-stolen/): Pawn Ledger v2.0: leather-bound folio with live X-Ray visor, Ruined Machines 1.0.1.5, Reactor 36/36, Gunsmith Lab, Exchange, 6/6 lottery, 611-item catalog, and +20 .CT.
 - [Thief: The Dark Project Remastered (v1.7.5)](https://neoru-droid.com/en/games/thief-remastered/): Garrett's Stash in-game mod menu (+24 tools) and standalone Cheat Engine .CT table (+17) with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons.
 - [Mewgenics (v1.0.1)](https://neoru-droid.com/en/games/mewgenics/): Dr. Beanies' Live Lab overlay and Cheat Engine table: God Mode, one-hit kill, secret strays, 3-Vat inbreeding forecast, and Reanimator.
 - [Graveyard Keeper 2 (v1.1)](https://neoru-droid.com/en/games/graveyard-keeper-2/): Keeper's Folio overlay: loot and tech orb magnet, fast sleep, Alchemy Grimoire with rune filters, save backup slots, and opt-in sandbox.
