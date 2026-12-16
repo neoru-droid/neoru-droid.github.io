@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-15T23:30:13Z",
+  "generated_at": "2026-12-16T00:59:14Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -547,7 +547,7 @@
     "thief-remastered": {
       "title": "Thief: The Dark Project Remastered",
       "version": "1.7.5",
-      "updated_at": "2026-12-14",
+      "updated_at": "2026-12-16",
       "steam_build": "27330325",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/thief-remastered/",
@@ -607,11 +607,11 @@
     "zombies-arent-real": {
       "title": "Zombies Aren't Real",
       "version": "2.3",
-      "updated_at": "2026-12-12",
+      "updated_at": "2026-12-16",
       "steam_build": "0.46.6 (27320262)",
-      "has_en": false,
+      "has_en": true,
       "ru_url": "https://neoru-droid.com/games/zombies-arent-real/",
-      "en_url": "",
+      "en_url": "https://neoru-droid.com/en/games/zombies-arent-real/",
       "github_url": "https://github.com/neoru-droid/zombies-arent-real-ru"
     }
   }

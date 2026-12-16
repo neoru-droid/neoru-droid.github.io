@@ -13,12 +13,12 @@
 - [Мод-меню и русификаторы для macOS](https://neoru-droid.com/macos/): 8 games
 - [Обновления и фиксы под патчи Steam](https://neoru-droid.com/obnovleniya/)
 - [Гайд по установке, Steam Deck и откату](https://neoru-droid.com/kak-ustanovit/)
-- [EN Catalog Home](https://neoru-droid.com/en/): All 36 English-supported mod menus & .CT tables
-- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 36 games
+- [EN Catalog Home](https://neoru-droid.com/en/): All 37 English-supported mod menus & .CT tables
+- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 37 games
 - [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 10 games
-- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 35 games
+- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 36 games
 - [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 21 games
-- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 35 games
+- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 36 games
 - [macOS Game Trainers & Mod Menus](https://neoru-droid.com/en/macos/): 2 games
 - [Latest Releases & Updates (EN)](https://neoru-droid.com/en/updates/)
 - [Install & Rollback Guide (EN)](https://neoru-droid.com/en/install-guide/)
@@ -84,7 +84,7 @@
 - [Playrooms (v1.1)](https://neoru-droid.com/games/playrooms/): Интерфейс Playrooms95, реплики скрепки Балли, письма и телетекст на русском. Отдельно доступны мод-меню и таблица .CT.
 - [Deleted Wiki: Clean Up the Lost Files (v1.1)](https://neoru-droid.com/games/deleted-wiki/): Каталог, форум, скрипты, реплики вИИрона и умный поиск е/ё на русском. Отдельно доступны мод-меню и таблица .CT.
 - [Frontier Tale (v1.6)](https://neoru-droid.com/games/frontier-tale/): Сюжетные диалоги, предметы, рецепты, задания, мини-карта и редактор карт на русском под патч 2.2.1.
-- [Zombies Aren't Real (v2.3)](https://neoru-droid.com/games/zombies-arent-real/): Кампания, редактор мутаторов и кооператив до 4 игроков на русском под патч 0.46.6. Отдельно доступны «Штабной терминал Обороны» и таблица .CT.
+- [Zombies Aren't Real (v2.3)](https://neoru-droid.com/games/zombies-arent-real/): Перевод кампании и кооператива под 0.46.6. Мод-меню v3.0 «Бортовой планшет AC-130» [EN/RU] (13 городов, пожары, осада, 5 пресетов) и .CT v3.0.
 - [We March as One (v1.3)](https://neoru-droid.com/games/we-march-as-one/): Кампания, древо навыков и достижения на русском с кириллическими шрифтами. Отдельно доступны мод-меню на золото и славу и таблица .CT.
 - [Grim Trials (v1.1)](https://neoru-droid.com/games/grim-trials/): Сюжет Академии, навыки, благословения, снаряжение, гримуар, кат-сцены и достижения на русском с родными кириллическими шрифтами.
 - [Broken Reality (v1.1)](https://neoru-droid.com/games/broken-reality/): Диалоги всех локаций, задания журнала, 3D-реплики, браузер, терминалы и имена персонажей на русском без правки файлов игры.
@@ -126,3 +126,4 @@
 - [Grand Theft Auto VI (v3.1.1)](https://neoru-droid.com/en/games/gta-6/): Suite for 30+ GTA VI PC forks (Vodka / Americas Launcher, LarpCity / Neo, Clancy, Darner, VIctory, Mandy): Mod Menu v3.1.1 (290+ vehicles, Gravity Gun, flood, 733 zones, UAC fix), Chaos Mod v3.0 (68 effects), Launcher, and .CT (+22).
 - [Slotbound (v1.2)](https://neoru-droid.com/en/games/slotbound/): Slot Mechanism mod menu: free spins, invincible base, unit rarity, and forge upgrades, plus a Cheat Engine .CT table and starter save.
 - [No Asteroids (v1.8)](https://neoru-droid.com/en/games/no-asteroids/): SX-19 Onboard Terminal: infinite O2 and jetpack, unlimited cargo, ship gun battery, drones, and upgrades, plus a .CT table and starter save.
+- [Zombies Aren't Real (v2.3)](https://neoru-droid.com/en/games/zombies-arent-real/): Bilingual [RU | EN] AC-130 Slate mod menu v3.0 (Steam 0.46.6): 13 cities unlocked, disaster physics, siege mode, 5 presets, and free CE 7.4+ .CT.
