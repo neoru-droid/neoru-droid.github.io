@@ -5,8 +5,15 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:01:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:38:14 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Path of Exile 2 v1.0</title>
+      <link>https://neoru-droid.com/poe2/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/poe2/</guid>
+      <description>«Гримуар Изгнанника» (RU / EN): Read-Only оверлей и веб-планировщик билдов с деревом на 4 916 узлов, трекером Актов 1-6, оценкой Ctrl+C и экспортом .build. (Windows, патч steam 1.0).</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Defilade v1.0</title>
       <link>https://neoru-droid.com/games/defilade/</link>

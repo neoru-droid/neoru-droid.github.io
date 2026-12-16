@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-16T03:01:10Z",
+  "generated_at": "2026-12-16T04:38:14Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -383,6 +383,16 @@
       "ru_url": "https://neoru-droid.com/games/orion-blue/",
       "en_url": "https://neoru-droid.com/en/games/orion-blue/",
       "github_url": "https://github.com/neoru-droid/orion-blue-mod-ru"
+    },
+    "path-of-exile-2": {
+      "title": "Path of Exile 2",
+      "version": "1.0",
+      "updated_at": "2026-12-16",
+      "steam_build": "1.0",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.com/poe2/",
+      "en_url": "https://neoru-droid.com/en/poe2/",
+      "github_url": "https://github.com/neoru-droid/poe2-copilot"
     },
     "pc-store-together": {
       "title": "PC Store Together",

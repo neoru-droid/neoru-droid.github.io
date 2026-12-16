@@ -93,6 +93,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/install-guide/"/>
   </url>
   <url>
+    <loc>https://neoru-droid.com/poe2/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/poe2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/poe2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/poe2/"/>
+  </url>
+  <url>
     <loc>https://neoru-droid.com/games/defilade/</loc>
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/defilade/"/>
@@ -416,6 +423,13 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/sohraneniya/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/saves/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/saves/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/poe2/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/poe2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/poe2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/poe2/"/>
   </url>
   <url>
     <loc>https://neoru-droid.com/en/games/defilade/</loc>
