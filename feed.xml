@@ -5,7 +5,7 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:43:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:56:24 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Path of Exile 2 v1.0.1</title>
@@ -43,6 +43,13 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Grand Theft Auto VI v3.2</title>
+      <link>https://neoru-droid.com/games/gta-6/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/gta-6/</guid>
+      <description>Набор для 50+ форков GTA VI: Мод-меню v3.2 (банк Vodka, трекер, авиация, ADS NoSpread, перезарядка), Chaos Mod v3.0 (68 эффектов), лаунчер и .CT (+22). (Windows, сборка 1.0.2.1 (vodka v0.7.6 / vodka-rdna / larpcity v1.4 / neo / mandy v2.0 / nerr 5.3 / clancy / darner / 50+ форков)).</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Zombies Aren't Real v2.3</title>
       <link>https://neoru-droid.com/games/zombies-arent-real/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/zombies-arent-real/</guid>
@@ -75,13 +82,6 @@
       <link>https://neoru-droid.com/games/final-fantasy-resonance/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/final-fantasy-resonance/</guid>
       <description>Полный русификатор (текст, шрифты и 13 текстур обучения), мод-меню «Кристальная Скрижаль Резонанса» (+22), .CT (+14) и 2 стартовых сейва. (Windows, Steam Deck, патч steam 1.0.1.0).</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Grand Theft Auto VI v3.1.1</title>
-      <link>https://neoru-droid.com/games/gta-6/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/gta-6/</guid>
-      <description>Набор для 30+ форков GTA VI: VCPD MDT v3.1.1 (290+ авто, Грави-пушка, потоп, 733 зоны, фикс UAC), Chaos Mod v3.0 (68 эффектов), лаунчер и .CT (+22). (Windows, сборка 1.0.2.1 (darner v2026.12.12.03 / vodka v0.7.0 / clancy v1.8.3 / larpcity v1.3.1 / neo / kozaku / mandy / 30+ форков)).</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

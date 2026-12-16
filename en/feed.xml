@@ -5,7 +5,7 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:43:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:56:24 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Path of Exile 2 v1.0.1</title>
@@ -43,6 +43,13 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Grand Theft Auto VI v3.2</title>
+      <link>https://neoru-droid.com/en/games/gta-6/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/gta-6/</guid>
+      <description>Suite for 50+ GTA VI PC forks (Vodka v0.7.6 / Vodka-RDNA, LarpCity v1.4 / Neo, Mandy v2.0, Nerr 5.3, Clancy, Darner, VIBox, Mothercore): Mod Menu v3.2 (native bank, tracker removal, aviation spawn, ADS NoSpread, reload ammo), Chaos Mod v3.0, Launcher, and .CT (+22).</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Zombies Aren't Real v2.3</title>
       <link>https://neoru-droid.com/en/games/zombies-arent-real/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/zombies-arent-real/</guid>
@@ -75,13 +82,6 @@
       <link>https://neoru-droid.com/en/games/final-fantasy-resonance/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/final-fantasy-resonance/</guid>
       <description>Resonance Crystal Tablet mod-menu (+22, battle dock, live EN/RU), Cheat Engine tables (+14), 2 Chapter 1 starter saves, and Russian patch.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Grand Theft Auto VI v3.1.1</title>
-      <link>https://neoru-droid.com/en/games/gta-6/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/gta-6/</guid>
-      <description>Suite for 30+ GTA VI PC forks (Vodka / Americas Launcher, LarpCity / Neo, Clancy, Darner, VIctory, Mandy): Mod Menu v3.1.1 (290+ vehicles, Gravity Gun, flood, 733 zones, UAC fix), Chaos Mod v3.0 (68 effects), Launcher, and .CT (+22).</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
