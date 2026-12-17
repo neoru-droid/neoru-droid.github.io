@@ -164,4 +164,8 @@ html.poe2-embedded .poe2-grimoire-stage .btn-primary {
   .poe2-faq-grid {
     grid-template-columns: minmax(0, 1fr);
   }
+  html.poe2-embedded .canvas-dock {
+    border-radius: 4px;
+    box-shadow: none;
+  }
 }

@@ -26,6 +26,10 @@
 - [EN RSS Feed](https://neoru-droid.com/en/feed.xml)
 - [Versions JSON](https://neoru-droid.com/versions.json)
 
+## Path of Exile 2 (Exile's Grimoire)
+- [Path of Exile 2 (RU): Гримуар Изгнанника (v1.0.1)](https://neoru-droid.com/poe2/): «Гримуар Изгнанника» (RU / EN): Read-Only оверлей и веб-планировщик билдов с деревом на 4 916 узлов, трекером Актов 1-6, оценкой Ctrl+C и экспортом .build.
+- [Path of Exile 2 (EN): Exile's Grimoire (v1.0.1)](https://neoru-droid.com/en/poe2/): Exile's Grimoire (EN / RU): free Read-Only overlay & web planner with 10 starter builds, 4,916-node passive tree, Acts 1-6 tracker, Ctrl+C appraiser, and .build export.
+
 ## Games (RU)
 - [Path of Exile 2 (v1.0.1)](https://neoru-droid.com/poe2/): «Гримуар Изгнанника» (RU / EN): Read-Only оверлей и веб-планировщик билдов с деревом на 4 916 узлов, трекером Актов 1-6, оценкой Ctrl+C и экспортом .build.
 - [Defilade (v1.1)](https://neoru-droid.com/games/defilade/): Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT.
