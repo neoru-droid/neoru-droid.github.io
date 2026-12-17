@@ -5,7 +5,7 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:45:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:47:17 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Defilade v1.1</title>
@@ -19,6 +19,13 @@
       <link>https://neoru-droid.com/games/probably-stolen/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/probably-stolen/</guid>
       <description>«Реестр Скупщика» v2.0: кожаная книга с X-Ray визором, станки 1.0.1.5, Реактор 36/36, Оружейка, Биржа, лотерея 6/6, каталог 611 вещей и .CT (+20). (Windows, Steam Deck, патч steam 27316719).</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Warhammer 40,000: Dawn of War IV v2.4</title>
+      <link>https://neoru-droid.com/games/dawn-of-war-4/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/dawn-of-war-4/</guid>
+      <description>«Когитатор» v3.0: 4 авто-темы фракций, Кодекс с 74 портретами, Кузница отряда, Арсенал стратагем, герои x99, глушение врагов и бесплатная .CT v3.0. (Windows, Steam Deck, патч steam 27288060).</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -166,13 +173,6 @@
       <link>https://neoru-droid.com/games/valheim/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/valheim/</guid>
       <description>Рунный Щит Вальгаллы и обратимая таблица .CT (+20) под 1.0.32 (Deep North): компас Вегвизир, русский спавнер 909 предметов и все 7 сил боссов. (Windows, Steam Deck, патч steam 27032906).</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Warhammer 40,000: Dawn of War IV v2.4</title>
-      <link>https://neoru-droid.com/games/dawn-of-war-4/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/dawn-of-war-4/</guid>
-      <description>Когитатор Империума и Обелиск Некронов: бессмертие отрядов, спавн подкреплений, тактическая камера, режим «ИИ против ИИ» и таблица .CT. (Windows, Steam Deck, патч steam 27288060).</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-17T00:45:51Z",
+  "generated_at": "2026-12-17T01:47:17Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -97,7 +97,7 @@
     "dawn-of-war-4": {
       "title": "Warhammer 40,000: Dawn of War IV",
       "version": "2.4",
-      "updated_at": "2026-12-12",
+      "updated_at": "2026-12-17",
       "steam_build": "27288060",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/dawn-of-war-4/",
