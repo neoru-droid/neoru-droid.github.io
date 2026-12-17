@@ -93,6 +93,118 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/install-guide/"/>
   </url>
   <url>
+    <loc>https://neoru-droid.com/guides/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/guides/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/guides/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/guides/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/security/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/security/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/security/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/security/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/security/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/security/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/guides/steam-deck-proton/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/guides/steam-deck-proton/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/guides/steam-deck-proton/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/guides/steam-deck-proton/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/guides/steam-deck-proton/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/guides/steam-deck-proton/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/guides/steam-deck-proton/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/guides/steam-deck-proton/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/guides/skyrim-without-skse/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/guides/skyrim-without-skse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/guides/skyrim-without-skse/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/guides/skyrim-without-skse/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/guides/skyrim-without-skse/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/guides/skyrim-without-skse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/guides/skyrim-without-skse/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/guides/skyrim-without-skse/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/guides/witcher-3-without-script-merger/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/guides/witcher-3-without-script-merger/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/guides/witcher-3-without-script-merger/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/guides/witcher-3-without-script-merger/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/guides/witcher-3-without-script-merger/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/guides/witcher-3-without-script-merger/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/guides/witcher-3-without-script-merger/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/guides/witcher-3-without-script-merger/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/guides/poe2-read-only-overlay/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/guides/poe2-read-only-overlay/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/guides/poe2-read-only-overlay/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/guides/poe2-read-only-overlay/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/guides/poe2-read-only-overlay/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/guides/poe2-read-only-overlay/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/guides/poe2-read-only-overlay/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/guides/poe2-read-only-overlay/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/guides/tainted-grail-item-spawner/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/guides/tainted-grail-item-spawner/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/guides/tainted-grail-item-spawner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/guides/tainted-grail-item-spawner/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/guides/tainted-grail-item-spawner/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/guides/tainted-grail-item-spawner/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/guides/tainted-grail-item-spawner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/guides/tainted-grail-item-spawner/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/guides/gta-6-forks-bridge/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/guides/gta-6-forks-bridge/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/guides/gta-6-forks-bridge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/guides/gta-6-forks-bridge/"/>
+  </url>
+  <url>
+    <loc>https://neoru-droid.com/en/guides/gta-6-forks-bridge/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/guides/gta-6-forks-bridge/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/guides/gta-6-forks-bridge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/guides/gta-6-forks-bridge/"/>
+  </url>
+  <url>
     <loc>https://neoru-droid.com/poe2/</loc>
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/poe2/"/>

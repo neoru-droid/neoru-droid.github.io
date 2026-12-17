@@ -30,6 +30,26 @@
 - [Path of Exile 2 (RU): Гримуар Изгнанника (v1.0.1)](https://neoru-droid.com/poe2/): «Гримуар Изгнанника» (RU / EN): Read-Only оверлей и веб-планировщик билдов с деревом на 4 916 узлов, трекером Актов 1-6, оценкой Ctrl+C и экспортом .build.
 - [Path of Exile 2 (EN): Exile's Grimoire (v1.0.1)](https://neoru-droid.com/en/poe2/): Exile's Grimoire (EN / RU): free Read-Only overlay & web planner with 10 starter builds, 4,916-node passive tree, Acts 1-6 tracker, Ctrl+C appraiser, and .build export.
 
+## Technical Guides & Security (RU)
+- [Гайды по модам, Steam Deck и .CT](https://neoru-droid.com/guides/)
+- [Безопасность, VirusTotal и SHA-256](https://neoru-droid.com/security/)
+- [Мод-меню и .CT на Steam Deck через Proton](https://neoru-droid.com/guides/steam-deck-proton/)
+- [Skyrim SE 1.7.104 без SKSE и Address Library](https://neoru-droid.com/guides/skyrim-without-skse/)
+- [Ведьмак 3 Remastered (v5.02 DX12) без Script Merger](https://neoru-droid.com/guides/witcher-3-without-script-merger/)
+- [Path of Exile 2: Read-Only оверлей и импорт PoB2 в .build](https://neoru-droid.com/guides/poe2-read-only-overlay/)
+- [Tainted Grail: спавнер 3 000+ предметов и .CT под Sarras DLC](https://neoru-droid.com/guides/tainted-grail-item-spawner/)
+- [GTA 6 на ПК-форках: установка моста xinput1_4.dll и фиксы](https://neoru-droid.com/guides/gta-6-forks-bridge/)
+
+## Technical Guides & Security (EN)
+- [PC & Steam Deck Mod Menu, .CT & Overlay Guides](https://neoru-droid.com/en/guides/)
+- [Security, VirusTotal & Proxy DLL Architecture](https://neoru-droid.com/en/security/)
+- [Steam Deck Mod Menus & .CT Tables via Proton](https://neoru-droid.com/en/guides/steam-deck-proton/)
+- [Skyrim SE 1.7.104 Mod Menu Without SKSE64](https://neoru-droid.com/en/guides/skyrim-without-skse/)
+- [The Witcher 3 Remastered (v5.02 DX12) Without Script Merger](https://neoru-droid.com/en/guides/witcher-3-without-script-merger/)
+- [Path of Exile 2 Read-Only Overlay & PoB2 to .build Guide](https://neoru-droid.com/en/guides/poe2-read-only-overlay/)
+- [Tainted Grail: Fall of Avalon Item Spawner & .CT Guide](https://neoru-droid.com/en/guides/tainted-grail-item-spawner/)
+- [GTA 6 PC Forks: xinput1_4.dll Bridge & Setup Guide](https://neoru-droid.com/en/guides/gta-6-forks-bridge/)
+
 ## Games (RU)
 - [Path of Exile 2 (v1.0.1)](https://neoru-droid.com/poe2/): «Гримуар Изгнанника» (RU / EN): Read-Only оверлей и веб-планировщик билдов с деревом на 4 916 узлов, трекером Актов 1-6, оценкой Ctrl+C и экспортом .build.
 - [Defilade (v1.1)](https://neoru-droid.com/games/defilade/): Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT.
