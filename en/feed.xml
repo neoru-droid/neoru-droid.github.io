@@ -5,27 +5,27 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:16:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:45:51 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Defilade v1.1</title>
+      <link>https://neoru-droid.com/en/games/defilade/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/defilade/</guid>
+      <description>Bilingual (EN / RU) HQ Console mod menu for Defilade with a 36-unit battlefield spawner, drop radar, free camera presets, combat toggles, and free standalone .CT tables. Early Access v1.0 on Boosty until Dec 30, 10:20 UTC.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Probably Stolen v1.1</title>
       <link>https://neoru-droid.com/en/games/probably-stolen/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/probably-stolen/</guid>
       <description>Pawn Ledger v2.0: leather-bound folio with live X-Ray visor, Ruined Machines 1.0.1.5, Reactor 36/36, Gunsmith Lab, Exchange, 6/6 lottery, 611-item catalog, and +20 .CT. Early Access v2.0 on Boosty until Jan 16, 11:15 UTC.</description>
-      <pubDate>Wed, 16 Dec 2026 22:16:44 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Path of Exile 2 v1.0.1</title>
       <link>https://neoru-droid.com/en/poe2/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/poe2/</guid>
       <description>Exile's Grimoire (EN / RU): free Read-Only overlay &amp; web planner with 10 starter builds, 4,916-node passive tree, Acts 1-6 tracker, Ctrl+C appraiser, and .build export.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Defilade v1.0.1</title>
-      <link>https://neoru-droid.com/en/games/defilade/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/defilade/</guid>
-      <description>Bilingual (EN / RU) HQ Console mod menu for Defilade with a 36-unit battlefield spawner, drop radar, free camera presets, combat toggles, and free standalone .CT tables. Early Access v1.0 on Boosty until Dec 30, 10:20 UTC.</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

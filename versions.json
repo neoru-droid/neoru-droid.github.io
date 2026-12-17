@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-16T22:16:44Z",
+  "generated_at": "2026-12-17T00:45:51Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -106,9 +106,9 @@
     },
     "defilade": {
       "title": "Defilade",
-      "version": "1.0.1",
-      "updated_at": "2026-12-16",
-      "steam_build": "Early Access v0.1.241 (27426062)",
+      "version": "1.1",
+      "updated_at": "2026-12-17",
+      "steam_build": "Early Access v0.1.246 (27451993)",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/defilade/",
       "en_url": "https://neoru-droid.com/en/games/defilade/",

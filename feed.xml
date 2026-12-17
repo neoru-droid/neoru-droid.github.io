@@ -5,27 +5,27 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:16:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:45:51 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Defilade v1.1</title>
+      <link>https://neoru-droid.com/games/defilade/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/defilade/</guid>
+      <description>Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT. (Windows, Steam Deck, патч steam early access v0.1.246 (27451993)).</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Probably Stolen v1.1</title>
       <link>https://neoru-droid.com/games/probably-stolen/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/probably-stolen/</guid>
       <description>«Реестр Скупщика» v2.0: кожаная книга с X-Ray визором, станки 1.0.1.5, Реактор 36/36, Оружейка, Биржа, лотерея 6/6, каталог 611 вещей и .CT (+20). (Windows, Steam Deck, патч steam 27316719).</description>
-      <pubDate>Wed, 16 Dec 2026 22:16:44 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Path of Exile 2 v1.0.1</title>
       <link>https://neoru-droid.com/poe2/</link>
       <guid isPermaLink="true">https://neoru-droid.com/poe2/</guid>
       <description>«Гримуар Изгнанника» (RU / EN): Read-Only оверлей и веб-планировщик билдов с деревом на 4 916 узлов, трекером Актов 1-6, оценкой Ctrl+C и экспортом .build. (Windows, патч steam 1.0).</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Defilade v1.0.1</title>
-      <link>https://neoru-droid.com/games/defilade/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/defilade/</guid>
-      <description>Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT. (Windows, Steam Deck, патч steam early access v0.1.241 (27426062)).</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
