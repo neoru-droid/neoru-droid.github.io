@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-17T07:34:10Z",
+  "generated_at": "2026-12-18T00:30:50Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -36,9 +36,9 @@
     },
     "am-i-nima": {
       "title": "Am I Nima",
-      "version": "1.12",
-      "updated_at": "2026-12-14",
-      "steam_build": "1.0.19 (27303027)",
+      "version": "1.13",
+      "updated_at": "2026-12-18",
+      "steam_build": "1.0.24 (27469930)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/am-i-nima/",
       "en_url": "",
@@ -106,9 +106,9 @@
     },
     "defilade": {
       "title": "Defilade",
-      "version": "1.1",
-      "updated_at": "2026-12-17",
-      "steam_build": "Early Access v0.1.246 (27451993)",
+      "version": "1.2",
+      "updated_at": "2026-12-18",
+      "steam_build": "Early Access v0.1.249 (27483321)",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/defilade/",
       "en_url": "https://neoru-droid.com/en/games/defilade/",

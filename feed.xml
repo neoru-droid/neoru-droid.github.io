@@ -5,14 +5,21 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:34:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:30:50 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Defilade v1.1</title>
+      <title>Defilade v1.2</title>
       <link>https://neoru-droid.com/games/defilade/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/defilade/</guid>
-      <description>Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT. (Windows, Steam Deck, патч steam early access v0.1.246 (27451993)).</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT. (Windows, Steam Deck, патч steam early access v0.1.249 (27483321)).</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Am I Nima v1.13</title>
+      <link>https://neoru-droid.com/games/am-i-nima/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/am-i-nima/</guid>
+      <description>Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение. (Windows, Steam Deck, патч steam 1.0.24 (27469930)).</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Probably Stolen v1.1</title>
@@ -110,13 +117,6 @@
       <link>https://neoru-droid.com/games/abyssal-lapidary/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/abyssal-lapidary/</guid>
       <description>«Саквояж огранщика», обратимая таблица .CT и сейв «Богатый старт» (250 000 монет) под v1.0.4. (Windows, Steam Deck, патч steam v1.0.4).</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Am I Nima v1.12</title>
-      <link>https://neoru-droid.com/games/am-i-nima/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/am-i-nima/</guid>
-      <description>Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение. (Windows, Steam Deck, патч steam 1.0.19 (27303027)).</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

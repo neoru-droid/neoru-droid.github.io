@@ -52,7 +52,7 @@
 
 ## Games (RU)
 - [Path of Exile 2 (v1.0.1)](https://neoru-droid.com/poe2/): «Гримуар Изгнанника» (RU / EN): Read-Only оверлей и веб-планировщик билдов с деревом на 4 916 узлов, трекером Актов 1-6, оценкой Ctrl+C и экспортом .build.
-- [Defilade (v1.1)](https://neoru-droid.com/games/defilade/): Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT.
+- [Defilade (v1.2)](https://neoru-droid.com/games/defilade/): Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT.
 - [The Witcher 3: Wild Hunt - Remastered (v1.0)](https://neoru-droid.com/games/witcher-3-remastered/): «Кодекс Волка» (RU/EN) под The Witcher 3 Remastered v5.02 DX12 без Script Merger: спавнер на 4 095 предметов, телепорты, 10 погод, бэкап сейвов и .CT (+11).
 - [The Elder Scrolls V: Skyrim Special Edition (v1.0)](https://neoru-droid.com/games/skyrim-se/): «Скрижаль Стены Слов» (RU/EN) под Skyrim SE 1.7.104 без SKSE: живой спавнер из памяти, 14 телепортов, погода, 18 навыков, Save Vault и .CT (+15).
 - [Gothic 1 Remake (v1.0)](https://neoru-droid.com/games/gothic-1-remake/): Панель «Скрижаль» (RU/EN): живые шкалы HP/MP, 47 предметов с поиском, 24-часовой циферблат Миненталя, точка возврата, бэкап сейвов и таблица .CT (+11).
@@ -89,7 +89,7 @@
 - [9 Kings (v1.3)](https://neoru-droid.com/games/9-kings/): «Стол Короля»: Архитектор поля 5x5, Конструктор руки, бесплатные рероллы, множители армии и указы. Плюс таблица .CT и стартовый сейв.
 - [Grand Theft Auto VI (v3.2)](https://neoru-droid.com/games/gta-6/): Набор для 50+ форков GTA VI: Мод-меню v3.2 (банк Vodka, трекер, авиация, ADS NoSpread, перезарядка), Chaos Mod v3.0 (68 эффектов), лаунчер и .CT (+22).
 - [Dungeonbound (v1.1)](https://neoru-droid.com/games/dungeonbound/): «Гримуар Подземелий» для соло-режима: бессмертие, враги с 1 ОЗ, золото, легендарный комплект и открытие героев. Плюс таблица .CT и сохранение.
-- [Am I Nima (v1.12)](https://neoru-droid.com/games/am-i-nima/): Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение.
+- [Am I Nima (v1.13)](https://neoru-droid.com/games/am-i-nima/): Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение.
 - [Never Sort By Color (v1.1)](https://neoru-droid.com/games/never-sort-by-color/): «Органайзер ящиков»: автосортировка деталей, навыки без отката, сборка MOC и укладка ящиков. Плюс таблица .CT и стартовое сохранение.
 - [Can 'Em All (v1.1)](https://neoru-droid.com/games/can-em-all/): «Пульт цеха»: автосбор в фарш-машины, джекпот слота, сияющие банки, пауза смены и всё оружие. Плюс таблица .CT и стартовое сохранение.
 - [Find The Needle (v1.1)](https://neoru-droid.com/games/find-the-needle/): «Пульт ангара»: 3D-сканер игл сквозь стог, телепорт, раскопка воронки, все технологии и полёт. Плюс таблица .CT и стартовое сохранение.
@@ -117,7 +117,7 @@
 
 ## Games (EN)
 - [Path of Exile 2 (v1.0.1)](https://neoru-droid.com/en/poe2/): Exile's Grimoire (EN / RU): free Read-Only overlay & web planner with 10 starter builds, 4,916-node passive tree, Acts 1-6 tracker, Ctrl+C appraiser, and .build export.
-- [Defilade (v1.1)](https://neoru-droid.com/en/games/defilade/): Bilingual (EN / RU) HQ Console mod menu for Defilade with a 36-unit battlefield spawner, drop radar, free camera presets, combat toggles, and free standalone .CT tables.
+- [Defilade (v1.2)](https://neoru-droid.com/en/games/defilade/): Bilingual (EN / RU) HQ Console mod menu for Defilade with a 36-unit battlefield spawner, drop radar, free camera presets, combat toggles, and free standalone .CT tables.
 - [The Witcher 3: Wild Hunt - Remastered (v1.0)](https://neoru-droid.com/en/games/witcher-3-remastered/): Wolf Codex mod menu (EN/RU) for The Witcher 3 Remastered v5.02 DX12 with no Script Merger: 4,095-item live spawner, teleports, 10 weathers, save backup, and free .CT (+11).
 - [The Elder Scrolls V: Skyrim Special Edition (v1.0)](https://neoru-droid.com/en/games/skyrim-se/): Word Wall Tablet mod menu (EN/RU) for Skyrim SE 1.7.104 with no SKSE: live 4,096+ memory spawner, 14 teleports, weather, 18 skills, Save Vault, and free .CT (+15).
 - [Gothic 1 Remake (v1.0)](https://neoru-droid.com/en/games/gothic-1-remake/): Colony Tablet mod menu (EN/RU): live HP/MP bars, 47-item spawner with search, 24h Colony Dial, bookmark and camp runes, save backup, and free .CT (+11).
