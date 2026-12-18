@@ -5,7 +5,7 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:27:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:44:18 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Drink the Ocean v1.0</title>
@@ -33,6 +33,13 @@
       <link>https://neoru-droid.com/games/dawn-of-war-4/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/dawn-of-war-4/</guid>
       <description>«Когитатор» v3.0: 4 авто-темы фракций, Кодекс с 74 портретами, Кузница отряда, Арсенал стратагем, герои x99, глушение врагов и бесплатная .CT v3.0. (Windows, Steam Deck, патч steam 27447005).</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Grand Theft Auto VI v3.3</title>
+      <link>https://neoru-droid.com/games/gta-6/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/gta-6/</guid>
+      <description>Набор для 50+ форков GTA VI: Мод-меню v3.3 (NoClip в интерьерах, Kelvaroq, ADS 1P/3P, банк Vodka), Chaos Mod v3.0, лаунчер и .CT (+22). (Windows, сборка 1.0.2.1 (vodka v0.7.7 / vodka-rdna / larpcity v1.4-rc.2 / neo / kelvaroq v0.2.0 / clancy v1.9.8 / darner v2026.12.16.03 / mandy v2.0 / nerr 5.3 / 50+ форков)).</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -75,13 +82,6 @@
       <link>https://neoru-droid.com/games/hollow-knight-silksong/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/hollow-knight-silksong/</guid>
       <description>«Скрижаль Ткача» под Sea of Sorrow: Шёлковый якорь, мини-HUD, 11 Знаков и 70 инструментов без скамейки, Атлас, .CT (+18, v1.1) и сейв Акта 1. (Windows, Steam Deck, патч steam 27374781).</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Grand Theft Auto VI v3.2</title>
-      <link>https://neoru-droid.com/games/gta-6/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/gta-6/</guid>
-      <description>Набор для 50+ форков GTA VI: Мод-меню v3.2 (банк Vodka, трекер, авиация, ADS NoSpread, перезарядка), Chaos Mod v3.0 (68 эффектов), лаунчер и .CT (+22). (Windows, сборка 1.0.2.1 (vodka v0.7.6 / vodka-rdna / larpcity v1.4 / neo / mandy v2.0 / nerr 5.3 / clancy / darner / 50+ форков)).</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

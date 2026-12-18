@@ -5,7 +5,7 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:27:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:44:19 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Drink the Ocean v1.0</title>
@@ -33,6 +33,13 @@
       <link>https://neoru-droid.com/en/games/dawn-of-war-4/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/dawn-of-war-4/</guid>
       <description>Cogitator v3.0: 4 native faction themes, 1-click 74-portrait Full Codex, Squad Forge, Stratagem Arsenal, Hero Cap x99, Enemy Jammer &amp; free .CT v3.0. Early Access v3.0 on Boosty until Jan 17, 10:17 UTC.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Grand Theft Auto VI v3.3</title>
+      <link>https://neoru-droid.com/en/games/gta-6/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/gta-6/</guid>
+      <description>Suite for 50+ GTA VI PC forks (Vodka v0.7.7 / Vodka-RDNA, LarpCity v1.4-rc.2 / Neo, Kelvaroq v0.2.0, Clancy v1.9.8, Darner, Mandy v2.0, Nerr 5.3): Mod Menu v3.3 (60Hz NoClip in interiors, Kelvaroq support, 1P/3P ADS NoSpread, native bank, aviation), Chaos Mod v3.0, Launcher, and .CT (+22).</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -68,13 +75,6 @@
       <link>https://neoru-droid.com/en/games/hollow-knight-silksong/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/hollow-knight-silksong/</guid>
       <description>Weaver's Tablet for Sea of Sorrow: Silk Anchor, Boss Mini-HUD, 11 Crests &amp; 70 Tools, Bellways + Bay Atlas, +18 .CT v1.1, and Act 1 Save. Early Access v2.0 on Boosty until Jan 15, 13:59 UTC.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Grand Theft Auto VI v3.2</title>
-      <link>https://neoru-droid.com/en/games/gta-6/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/gta-6/</guid>
-      <description>Suite for 50+ GTA VI PC forks (Vodka v0.7.6 / Vodka-RDNA, LarpCity v1.4 / Neo, Mandy v2.0, Nerr 5.3, Clancy, Darner, VIBox, Mothercore): Mod Menu v3.2 (native bank, tracker removal, aviation spawn, ADS NoSpread, reload ammo), Chaos Mod v3.0, Launcher, and .CT (+22).</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
