@@ -3,22 +3,22 @@
 > Single-player PC & Steam Deck Russian translations, in-game mod menus (RU | EN), reversible Cheat Engine (.CT) tables, and starter saves by neoru-droid.
 
 ## Main Hubs
-- [RU Catalog Home](https://neoru-droid.com/): All 63 games (translations, mod menus, .CT tables, saves)
+- [RU Catalog Home](https://neoru-droid.com/): All 64 games (translations, mod menus, .CT tables, saves)
 - [Русификаторы для игр Steam](https://neoru-droid.com/rusifikatory/): 18 games
-- [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 58 games
+- [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 59 games
 - [Флагманы каталога](https://neoru-droid.com/flagmany/): 12 games
-- [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 57 games
+- [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 58 games
 - [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 35 games
-- [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 61 games
+- [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 62 games
 - [Мод-меню и русификаторы для macOS](https://neoru-droid.com/macos/): 9 games
 - [Обновления и фиксы под патчи Steam](https://neoru-droid.com/obnovleniya/)
 - [Гайд по установке, Steam Deck и откату](https://neoru-droid.com/kak-ustanovit/)
-- [EN Catalog Home](https://neoru-droid.com/en/): All 39 English-supported mod menus & .CT tables
-- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 38 games
+- [EN Catalog Home](https://neoru-droid.com/en/): All 40 English-supported mod menus & .CT tables
+- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 39 games
 - [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 12 games
-- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 37 games
+- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 38 games
 - [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 21 games
-- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 37 games
+- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 38 games
 - [macOS Game Trainers & Mod Menus](https://neoru-droid.com/en/macos/): 3 games
 - [Latest Releases & Updates (EN)](https://neoru-droid.com/en/updates/)
 - [Install & Rollback Guide (EN)](https://neoru-droid.com/en/install-guide/)
@@ -51,6 +51,7 @@
 - [GTA 6 PC Forks: xinput1_4.dll Bridge & Setup Guide](https://neoru-droid.com/en/guides/gta-6-forks-bridge/)
 
 ## Games (RU)
+- [Drink the Ocean (v1.0)](https://neoru-droid.com/games/drink-the-ocean/): Встроенное мод-меню «Пульт океана» (RU / EN) для Drink the Ocean v0.5.6: океан, кошелёк, слитки, флот, 5 бустов, телепорты к артефактам и .CT.
 - [Path of Exile 2 (v1.0.1)](https://neoru-droid.com/poe2/): «Гримуар Изгнанника» (RU / EN): Read-Only оверлей и веб-планировщик билдов с деревом на 4 916 узлов, трекером Актов 1-6, оценкой Ctrl+C и экспортом .build.
 - [Defilade (v1.2)](https://neoru-droid.com/games/defilade/): Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT.
 - [The Witcher 3: Wild Hunt - Remastered (v1.0)](https://neoru-droid.com/games/witcher-3-remastered/): «Кодекс Волка» (RU/EN) под The Witcher 3 Remastered v5.02 DX12 без Script Merger: спавнер на 4 095 предметов, телепорты, 10 погод, бэкап сейвов и .CT (+11).
@@ -116,6 +117,7 @@
 - [Broken Reality (v1.1)](https://neoru-droid.com/games/broken-reality/): Диалоги всех локаций, задания журнала, 3D-реплики, браузер, терминалы и имена персонажей на русском без правки файлов игры.
 
 ## Games (EN)
+- [Drink the Ocean (v1.0)](https://neoru-droid.com/en/games/drink-the-ocean/): Bilingual Ocean Console mod menu (EN / RU) for Drink the Ocean v0.5.6: ocean level, wallet, gold bars, fleet, 5 boosts, artifact teleports, and .CT.
 - [Path of Exile 2 (v1.0.1)](https://neoru-droid.com/en/poe2/): Exile's Grimoire (EN / RU): free Read-Only overlay & web planner with 10 starter builds, 4,916-node passive tree, Acts 1-6 tracker, Ctrl+C appraiser, and .build export.
 - [Defilade (v1.2)](https://neoru-droid.com/en/games/defilade/): Bilingual (EN / RU) HQ Console mod menu for Defilade with a 36-unit battlefield spawner, drop radar, free camera presets, combat toggles, and free standalone .CT tables.
 - [The Witcher 3: Wild Hunt - Remastered (v1.0)](https://neoru-droid.com/en/games/witcher-3-remastered/): Wolf Codex mod menu (EN/RU) for The Witcher 3 Remastered v5.02 DX12 with no Script Merger: 4,095-item live spawner, teleports, 10 weathers, save backup, and free .CT (+11).

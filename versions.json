@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-18T02:22:51Z",
+  "generated_at": "2026-12-18T03:27:25Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -143,6 +143,16 @@
       "ru_url": "https://neoru-droid.com/games/dirt-town/",
       "en_url": "https://neoru-droid.com/en/games/dirt-town/",
       "github_url": "https://github.com/neoru-droid/dirt-town-mod-ru"
+    },
+    "drink-the-ocean": {
+      "title": "Drink the Ocean",
+      "version": "1.0",
+      "updated_at": "2026-12-18",
+      "steam_build": "v0.5.6 (Godot 4.7.2)",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.com/games/drink-the-ocean/",
+      "en_url": "https://neoru-droid.com/en/games/drink-the-ocean/",
+      "github_url": "https://github.com/neoru-droid/drink-the-ocean-mod-ru"
     },
     "drunken-goddess-reflux": {
       "title": "Drunken Goddess Reflux",
