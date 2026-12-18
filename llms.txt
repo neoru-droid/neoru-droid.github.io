@@ -10,7 +10,7 @@
 - [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 57 games
 - [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 35 games
 - [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 61 games
-- [Мод-меню и русификаторы для macOS](https://neoru-droid.com/macos/): 8 games
+- [Мод-меню и русификаторы для macOS](https://neoru-droid.com/macos/): 9 games
 - [Обновления и фиксы под патчи Steam](https://neoru-droid.com/obnovleniya/)
 - [Гайд по установке, Steam Deck и откату](https://neoru-droid.com/kak-ustanovit/)
 - [EN Catalog Home](https://neoru-droid.com/en/): All 39 English-supported mod menus & .CT tables
@@ -19,7 +19,7 @@
 - [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 37 games
 - [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 21 games
 - [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 37 games
-- [macOS Game Trainers & Mod Menus](https://neoru-droid.com/en/macos/): 2 games
+- [macOS Game Trainers & Mod Menus](https://neoru-droid.com/en/macos/): 3 games
 - [Latest Releases & Updates (EN)](https://neoru-droid.com/en/updates/)
 - [Install & Rollback Guide (EN)](https://neoru-droid.com/en/install-guide/)
 - [RU RSS Feed](https://neoru-droid.com/feed.xml)
