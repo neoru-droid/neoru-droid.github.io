@@ -5,13 +5,20 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:02:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:22:51 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Defilade v1.2</title>
       <link>https://neoru-droid.com/games/defilade/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/defilade/</guid>
       <description>Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT. (Windows, Steam Deck, macOS, патч steam early access v0.1.249 (27483321)).</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Thief: The Dark Project Remastered v1.7.5</title>
+      <link>https://neoru-droid.com/games/thief-remastered/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/thief-remastered/</guid>
+      <description>Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.4, озвучка WebCool/Dark Fate, мод-меню и .CT. (Windows, Steam Deck, патч steam 27330325).</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -22,7 +29,7 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Am I Nima v1.13</title>
+      <title>Am I Nima v1.14</title>
       <link>https://neoru-droid.com/games/am-i-nima/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/am-i-nima/</guid>
       <description>Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение. (Windows, Steam Deck, патч steam 1.0.24 (27469930)).</description>
@@ -61,13 +68,6 @@
       <link>https://neoru-droid.com/games/hollow-knight-silksong/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/hollow-knight-silksong/</guid>
       <description>«Скрижаль Ткача» под Sea of Sorrow: Шёлковый якорь, мини-HUD, 11 Знаков и 70 инструментов без скамейки, Атлас, .CT (+18, v1.1) и сейв Акта 1. (Windows, Steam Deck, патч steam 27374781).</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Thief: The Dark Project Remastered v1.7.5</title>
-      <link>https://neoru-droid.com/games/thief-remastered/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/thief-remastered/</guid>
-      <description>Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.4, озвучка WebCool/Dark Fate, мод-меню и .CT. (Windows, Steam Deck, патч steam 27330325).</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

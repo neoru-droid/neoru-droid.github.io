@@ -5,13 +5,20 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:02:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:22:51 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Defilade v1.2</title>
       <link>https://neoru-droid.com/en/games/defilade/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/defilade/</guid>
       <description>Bilingual (EN / RU) HQ Console mod menu for Defilade with a 36-unit battlefield spawner, drop radar, free camera presets, combat toggles, and free standalone .CT tables. Early Access v1.0 on Boosty until Dec 30, 10:20 UTC.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Thief: The Dark Project Remastered v1.7.5</title>
+      <link>https://neoru-droid.com/en/games/thief-remastered/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/thief-remastered/</guid>
+      <description>Garrett's Stash in-game mod menu (+24 tools) and standalone Cheat Engine .CT table (+17) with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -54,13 +61,6 @@
       <link>https://neoru-droid.com/en/games/hollow-knight-silksong/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/hollow-knight-silksong/</guid>
       <description>Weaver's Tablet for Sea of Sorrow: Silk Anchor, Boss Mini-HUD, 11 Crests &amp; 70 Tools, Bellways + Bay Atlas, +18 .CT v1.1, and Act 1 Save. Early Access v2.0 on Boosty until Jan 15, 13:59 UTC.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Thief: The Dark Project Remastered v1.7.5</title>
-      <link>https://neoru-droid.com/en/games/thief-remastered/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/thief-remastered/</guid>
-      <description>Garrett's Stash in-game mod menu (+24 tools) and standalone Cheat Engine .CT table (+17) with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons.</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
