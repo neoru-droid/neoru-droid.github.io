@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<defs>
+ <radialGradient id="sky" cx="70%" cy="37%" r="70%"><stop stop-color="#f6b24a"/><stop offset=".45" stop-color="#bc5326"/><stop offset="1" stop-color="#40162a"/></radialGradient>
+ <linearGradient id="lid" x2="0.5" y2="1"><stop stop-color="#fffdec"/><stop offset="1" stop-color="#fecb7f"/></linearGradient>
+ <g id="dice" stroke="#572336" stroke-width="8" stroke-linejoin="round">
+ <path fill="url(#lid)" d="m0 0 109-47L212 2 105 53Z"/>
+ <path fill="#ef9355" d="M0 0l105 53v118L0 116Z"/>
+ <path fill="#aa3b35" d="M105 53 212 2v115l-107 54Z"/>
+ <g fill="#4a1b29" stroke="none"><ellipse cx="106" cy="3" rx="22" ry="12"/>
+ <g transform="skewY(26)"><circle cx="27" cy="30" r="13"/><circle cx="78" cy="87" r="13"/><circle cx="52" cy="58" r="12"/></g>
+ <g transform="translate(106 53) skewY(-26)"><circle cx="27" cy="29" r="12"/><circle cx="80" cy="29" r="12"/><circle cx="27" cy="89" r="12"/><circle cx="80" cy="89" r="12"/><circle cx="53" cy="59" r="12"/></g></g></g>
+ <path id="star" d="M0-22 5-5 20 0 5 5 0 23-5 5-21 0-5-5Z" fill="#fff49e"/>
+</defs>
+<path fill="url(#sky)" d="M0 0h800v450H0z"/>
+<path fill="#ffdb78" opacity=".23" d="m515 202 285-140v41zm0 0L393 0h52zm0 0L658 0h45zm0 0L800 302v57zm0 0L0 21v88zm0 0L20 450h144z"/>
+<use href="#dice" transform="translate(350 58) rotate(23) scale(.67)"/>
+<use href="#dice" transform="translate(445 176) rotate(-17) scale(1.2)"/>
+<use href="#dice" transform="translate(684 132) rotate(38) scale(.55)"/>
+<use href="#star" x="416" y="215"/><use href="#star" x="559" y="44"/><use href="#star" x="731" y="307"/>
+</svg>

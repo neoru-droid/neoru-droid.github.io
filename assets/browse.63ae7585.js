@@ -1,0 +1,157 @@
+
+(()=>{
+"use strict";
+const bar=document.querySelector('[data-browse="1"]');
+if(!bar)return;
+const get=s=>bar.querySelector(s), en=document.documentElement.lang.startsWith("en");
+const kind=get("#browse-kind"),platform=get("#browse-platform"),sort=get("#sort-select");
+const reset=get(".browse-reset"),count=get("#results-count"),query=get("#search-input");
+if(!kind||!platform||!sort||!count||!reset||!query||!document.getElementById("reset-filters"))return;
+const params=new URLSearchParams(location.search);
+const keys={mod:"hasMod",ru:"hasRu",ct:"hasCt",save:"hasSave",enui:"hasEnUi"};
+const choose=(node,value)=>{
+  node.value=Array.from(node.options).some(o=>o.value===value)?value:"";
+};
+const active=()=>Boolean(kind.value||platform.value);
+const cards=[...document.querySelectorAll("article[data-slug]")];
+// Exact titles and slugs take precedence over accidental matches across words in descriptions.
+const compact=s=>(s||"").toLowerCase().replace(/[^a-z0-9а-яё]/g,"");
+const names=new Map();
+for(const c of cards)for(const text of [c.dataset.slug,c.dataset.title]){
+  const key=compact(text);
+  if(!key)continue;
+  if(!names.has(key))names.set(key,new Set());
+  names.get(key).add(c.dataset.slug);
+}
+const exact=term=>names.get(compact(term));
+function match(d,term){
+  const ids=exact(term);
+  return ids?ids.has(d.slug):globalThis.__ns(d.search||d.title||"",term);
+}
+function skip(d){
+  return (kind.value&&d[keys[kind.value]]!=="1")||
+    (platform.value&&!(d.systems||"").split(" ").includes(platform.value));
+}
+let toggle;
+function enableCompactFilters(){
+  toggle=document.createElement("button");
+  toggle.className="browse-options";
+  toggle.type="button";
+  toggle.setAttribute("aria-controls","browse-kind browse-platform sort-select");
+  const expand=open=>toggle.setAttribute("aria-expanded",String(open));
+  expand(active()||sort.value!==sort.dataset.defaultSort);
+  toggle.onclick=()=>expand(toggle.getAttribute("aria-expanded")!=="true");
+  kind.before(toggle);
+  bar.addEventListener("keydown",event=>{
+    if(event.key!=="Escape"||!toggle.offsetWidth||toggle.getAttribute("aria-expanded")!=="true"||
+       ![toggle,kind,platform,sort].includes(event.target))return;
+    event.preventDefault();
+    expand(false);
+    toggle.focus({preventScroll:true});
+  });
+}
+function init(access,refresh){
+  if(Object.hasOwn(keys,access)){
+    choose(kind,access);
+    if(kind.value)access="all";
+  }else choose(kind,params.get("kind")||(params.get("type")==="save"?"save":""));
+  choose(platform,params.get("platform"));
+  for(const node of [kind,platform]){
+    node.hidden=node.options.length<2;
+    node.onchange=refresh;
+  }
+  for(const b of bar.querySelectorAll(".filter-row [data-filter]")){
+    if(Object.hasOwn(keys,b.dataset.filter))b.hidden=true;
+  }
+  const saved=get('[data-filter="saved"]');
+  if(access==="saved"&&(!saved||saved.hidden))access="all";
+  reset.onclick=()=>{document.getElementById("reset-filters")?.click();query.focus({preventScroll:true})};
+  query.placeholder=en?"Search games":"Найти игру";
+  const actions=document.querySelector("#empty-state .empty-actions");
+  if(actions){
+    recover=document.createElement("button");
+    recover.type="button";recover.hidden=true;recover.className="browse-recover";
+    recover.onclick=()=>{
+      kind.value=platform.value="";
+      get('[data-filter="all"]').click();
+      query.focus({preventScroll:true});
+    };
+    actions.prepend(recover);
+  }
+  query.addEventListener("keydown",event=>{
+    if(event.isComposing||!query.value.trim()||!["Enter","ArrowDown"].includes(event.key))return;
+    const link=document.querySelector("#games-grid article[data-slug]:not([hidden]) .card-title-link");
+    if(!link)return;
+    event.preventDefault();
+    link.focus({preventScroll:true});
+    link.closest("article").scrollIntoView({block:"center"});
+  });
+  for(const c of cards){
+    const foot=c.querySelector(".card-open-foot>span");
+    if(!foot||c.dataset.sched||c.dataset.pending)continue;
+    if(c.dataset.ea==="0"&&c.querySelector(".open-label")){
+      foot.textContent=en?"Files & installation":"Файлы и установка";
+    }else if(c.dataset.ea==="1"){
+      const price=foot.textContent.split(" · ").find(t=>/[₽$€]/.test(t));
+      const phase=en?"Early access":"Ранний доступ";
+      const dated=c.querySelector(".ea-clock")?.textContent.toLowerCase().includes(phase.toLowerCase());
+      foot.textContent=price&&dated?price:phase+(price?" · "+price:"");
+    }
+  }
+  document.addEventListener("ea-expired",()=>queueMicrotask(()=>refresh(0)));
+  bar.classList.add("browse-ready");
+  return access;
+}
+let recover;
+function sync(n,home){
+  // The home controller restores sort.value after init(), just before its first sync().
+  if(!toggle)enableCompactFilters();
+  const choices=[kind,platform,sort].filter(s=>s===sort?s.value!==s.dataset.defaultSort:!!s.value);
+  const label=en?"Filters":"Фильтры";
+  toggle.textContent=label+(choices.length?" · "+choices.length:"");
+  toggle.setAttribute("aria-label",[label,...choices.map(s=>s.selectedOptions[0].textContent)].join(", "));
+  toggle.classList.toggle("selected",!!choices.length);
+  sort.classList.toggle("selected",sort.value!==sort.dataset.defaultSort);
+  sort.title=sort.selectedOptions[0]?.textContent||"";
+  if(sort.value!==sort.dataset.defaultSort)count.dataset.order=sort.title;
+  else delete count.dataset.order;
+  bar.classList.toggle("has-results",!home);
+  for(const node of [kind,platform])node.classList.toggle("selected",!!node.value);
+  reset.hidden=home;
+  count.hidden=home;
+  const results=document.getElementById("main-content");
+  if(results)results.classList.toggle("filtered",!home);
+  const term=query.value.trim();
+  const freeTitle=document.querySelector("#free-shelf-title");
+  if(home&&freeTitle&&document.querySelector("#games-grid [data-pending],#games-grid [data-sched]")){
+    const title=freeTitle.firstChild;
+    if(title?.nodeType===3)title.nodeValue=en?"More games ":"Другие игры ";
+  }
+  const matches=term?cards.filter(({dataset:d})=>match(d,term)):cards;
+  if(recover){
+    recover.hidden=!!n||!term||!matches.length;
+    const hint=document.querySelector("#empty-state .empty-sub");
+    if(hint){
+      if(!hint.dataset.original)hint.dataset.original=hint.textContent;
+      hint.textContent=recover.hidden?hint.dataset.original:(en?
+        "There are matches in the catalogue. Your filters hide them.":"В каталоге есть совпадения. Их скрывают выбранные фильтры.");
+    }
+    if(!recover.hidden)recover.textContent=(en?"Show matches without filters":"Показать без фильтров")+" · "+matches.length;
+  }
+  for(const b of bar.querySelectorAll("button[data-filter]")){
+    if(b.hidden)continue;
+    const value=b.dataset.filter;
+    if(!["free","ea","all","saved"].includes(value))continue;
+    const elem=b.querySelector(".chip-count");
+    if(!elem)continue;
+    const total=matches.filter(({dataset:d})=>!skip(d)&&(value==="all"||
+      (value==="free"?d.ea==="0"&&!d.pending&&!d.sched:d[value]==="1"))).length;
+    elem.textContent=String(total);
+  }
+}
+function url(p){
+  if(kind.value)p.set(p.has("type")?"kind":"type",kind.value);
+  if(platform.value)p.set("platform",platform.value);
+}
+globalThis.neoruBrowse={active,skip,match,init,sync,url,reset(){kind.value=platform.value=""}};
+})();
