@@ -5,13 +5,34 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 04:31:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:52:02 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Defilade v1.3</title>
+      <link>https://neoru-droid.com/en/games/defilade/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/defilade/</guid>
+      <description>Bilingual (EN / RU) HQ Console mod menu for Defilade with a 36-unit battlefield spawner, drop radar, free camera presets, combat toggles, and free standalone .CT tables. Early Access v1.0.1 on Boosty until Dec 30, 10:20 UTC.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>10 Million Pixels v1.0</title>
       <link>https://neoru-droid.com/en/games/10-million-pixels/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/10-million-pixels/</guid>
       <description>Find the Golden Pixel with sonar and protect it from hits. In the Ball Lab you can adjust the damage each ball deals.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Attack on Titan 3 / A.O.T. 3 v1.0</title>
+      <link>https://neoru-droid.com/en/games/attack-on-titan-3/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/attack-on-titan-3/</guid>
+      <description>Survey Corps Field Folio Mod Menu v1.3.1 and reversible 38-option .CT table v1.8 for Attack on Titan 3 / A.O.T. 3 (Steam build 26917873). Early Access v1.3.1 on Boosty until Jan 12, 06:07 UTC.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tainted Grail: The Fall of Avalon v1.0</title>
+      <link>https://neoru-droid.com/en/games/tainted-grail-foa/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/tainted-grail-foa/</guid>
+      <description>Avalon Chronicle field tome and reversible 46-option .CT table for build 26288436: Wyrdness Astrolabe, 3,000+ item spawner &amp; Sarras DLC. Early Access v1.0 on Boosty until Jan 10, 15:00 UTC.</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -33,13 +54,6 @@
       <link>https://neoru-droid.com/en/games/drink-the-ocean/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/drink-the-ocean/</guid>
       <description>Adjust the water level, manage your fleet and jump to artifacts with the Ocean Console. A free Cheat Engine table is also available. Early Access v1.0 on Boosty until Jan 2, 10:01 UTC.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Defilade v1.2</title>
-      <link>https://neoru-droid.com/en/games/defilade/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/defilade/</guid>
-      <description>Choose from 36 unit types in the HQ Console. Deploy each as an ally, an enemy or a rebel. Early Access v1.0 on Boosty until Dec 30, 10:20 UTC.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -68,13 +82,6 @@
       <link>https://neoru-droid.com/en/poe2/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/poe2/</guid>
       <description>Choose one of 10 starter builds or import your own from PoB2. Exile’s Grimoire lets you plan passives and appraise items.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Attack on Titan 3 / A.O.T. 3 v1.0</title>
-      <link>https://neoru-droid.com/en/games/attack-on-titan-3/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/attack-on-titan-3/</guid>
-      <description>Set separate camera distances for battle and camp. Zoom out to keep more fighters in view during combat. Early Access v1.3.1 on Boosty until Jan 12, 06:07 UTC.</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -151,7 +158,7 @@
       <title>Professor Layton and the New World of Steam v1.0.1</title>
       <link>https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/</guid>
-      <description>Try a puzzle again without losing picarats. Press F4 to turn off the penalty, or get a hint without spending a coin. Early Access v1.0 on Boosty until Dec 21, 06:15 UTC.</description>
+      <description>Try a puzzle again without losing picarats. Press F4 to turn off the penalty, or get a hint without spending a coin.</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://neoru-droid.com/en/games/valheim/</guid>
       <description>Set a tailwind before you sail. The Vegvisir compass also lets you change the weather, set the time of day and reveal the map. Early Access v1.0 on Boosty until Jan 11, 08:15 UTC.</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tainted Grail: The Fall of Avalon v1.0</title>
-      <link>https://neoru-droid.com/en/games/tainted-grail-foa/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/tainted-grail-foa/</guid>
-      <description>Open your stash on the road and search over 3,000 items by name. The catalog includes equipment from the Sarras expansion. Early Access v1.0 on Boosty until Jan 10, 15:00 UTC.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Schedule I v1.0</title>

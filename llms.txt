@@ -53,7 +53,7 @@
 ## Games (RU)
 - [Drink the Ocean (v1.0)](https://neoru-droid.com/games/drink-the-ocean/): В «Пульте океана» можно менять уровень воды, управлять флотом и переноситься к артефактам. Отдельная таблица Cheat Engine доступна бесплатно.
 - [Path of Exile 2 (v1.0.1)](https://neoru-droid.com/poe2/): Начните с одного из 10 готовых билдов или импортируйте свой из PoB2. «Гримуар Изгнанника» покажет дерево пассивных навыков и поможет оценить вещи.
-- [Defilade (v1.2)](https://neoru-droid.com/games/defilade/): Включите русский язык в настройках, чтобы читать досье и радиосообщения. Отдельный мод позволяет выбрать сторону для каждого из 36 типов бойцов.
+- [Defilade (v1.3)](https://neoru-droid.com/games/defilade/): Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT.
 - [The Witcher 3: Wild Hunt - Remastered (v1.0)](https://neoru-droid.com/games/witcher-3-remastered/): В «Кодексе Волка» можно найти вещь по названию, собрать комплект и перенестись в одну из 17 точек. Для установки не нужен Script Merger.
 - [The Elder Scrolls V: Skyrim Special Edition (v1.0)](https://neoru-droid.com/games/skyrim-se/): Найдите снаряжение из игры, дополнений и модов по названию на русском или английском. Выберите количество и добавьте вещи в инвентарь без SKSE.
 - [Gothic 1 Remake (v1.0)](https://neoru-droid.com/games/gothic-1-remake/): Сохраните точку возврата перед вылазкой. В «Скрижали» можно перевести часы Миненталя, найти нужный предмет и сделать копию сохранения.
@@ -61,11 +61,11 @@
 - [Hades II (v1.0)](https://neoru-droid.com/games/hades-2/): Выберите награду за следующей дверью и сочетайте дары 12 богов. В «Гримуаре Гекаты» можно сделать резервную копию сохранения.
 - [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/games/drunken-goddess-reflux/): Рентген показывает содержимое всех трёх рюмок, даже когда они под столом. Перед выбором можно подменить напиток.
 - [10 Million Pixels (v1.0)](https://neoru-droid.com/games/10-million-pixels/): Перевёл игру на русский. Отдельный мод «Оптиметр» помогает найти Золотой пиксель по сигналу сонара и защитить его от ударов шаров.
-- [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/games/attack-on-titan-3/): Перевёл кампанию, диалоги и обучение. В планшете Разведкорпуса можно отдельно настроить камеру для сражений и лагеря.
+- [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/games/attack-on-titan-3/): Полный русификатор текста v1.0, «Полевой планшет Разведкорпуса» v1.3.1 и обратимая таблица .CT v1.8 с 38 функциями для Attack on Titan 3.
 - [R.E.P.O. (v1.0)](https://neoru-droid.com/games/repo/): Радар отмечает ценности, монстров и точки сбора. Подойдите к тележке и включите магнит, чтобы подтянуть к ней добычу.
 - [Moon Sweepers (v1.0.1)](https://neoru-droid.com/games/moon-sweepers/): Во втором слоте сохранения уже есть 500 000 долларов. Сохранение и таблица Cheat Engine бесплатны. Мод-меню пока проходит проверку.
 - [Valheim (v1.0)](https://neoru-droid.com/games/valheim/): Перед отплытием задайте направление ветра и погоду. Компас Вегвизир также позволяет менять время суток и открывать всю карту.
-- [Tainted Grail: The Fall of Avalon (v1.0)](https://neoru-droid.com/games/tainted-grail-foa/): Откройте личный сундук в пути. В «Хронике Авалона» есть поиск по названию среди 3 000 с лишним предметов, в том числе из дополнения «Саррас».
+- [Tainted Grail: The Fall of Avalon (v1.0)](https://neoru-droid.com/games/tainted-grail-foa/): Походный фолиант «Хроника Авалона» и таблица .CT с 46 функциями под билд 26288436: Диск Вирднесса, спавнер 3 000+ предметов и DLC Саррас.
 - [Professor Layton and the New World of Steam (v1.0.1)](https://neoru-droid.com/games/professor-layton-new-world-of-steam/): Перевёл диалоги, дневник и загадки. Если решение не даётся, можно взять подсказку без монет или нажать F4, чтобы сохранить пикараты при ошибке.
 - [Schedule I (v1.0)](https://neoru-droid.com/games/schedule-i/): На карте Хайленд-Пойнта можно перемещаться между шестью районами. В меню также есть режим скрытности и бесплатные покупки.
 - [Abyssal Lapidary (v1.0.4)](https://neoru-droid.com/games/abyssal-lapidary/): «Саквояж огранщика» v1.0.4, обратимая таблица .CT v1.2 и сейв «Богатый старт» (250 000 монет) под v1.0.7.
@@ -119,7 +119,7 @@
 ## Games (EN)
 - [Drink the Ocean (v1.0)](https://neoru-droid.com/en/games/drink-the-ocean/): Adjust the water level, manage your fleet and jump to artifacts with the Ocean Console. A free Cheat Engine table is also available.
 - [Path of Exile 2 (v1.0.1)](https://neoru-droid.com/en/poe2/): Choose one of 10 starter builds or import your own from PoB2. Exile’s Grimoire lets you plan passives and appraise items.
-- [Defilade (v1.2)](https://neoru-droid.com/en/games/defilade/): Choose from 36 unit types in the HQ Console. Deploy each as an ally, an enemy or a rebel.
+- [Defilade (v1.3)](https://neoru-droid.com/en/games/defilade/): Bilingual (EN / RU) HQ Console mod menu for Defilade with a 36-unit battlefield spawner, drop radar, free camera presets, combat toggles, and free standalone .CT tables.
 - [The Witcher 3: Wild Hunt - Remastered (v1.0)](https://neoru-droid.com/en/games/witcher-3-remastered/): Search 4,095 items by name in the Wolf Codex and equip a full set. Teleport to any of 17 locations. No Script Merger required.
 - [The Elder Scrolls V: Skyrim Special Edition (v1.0)](https://neoru-droid.com/en/games/skyrim-se/): Search the base game, expansions and installed mods for equipment. Pick a quantity and add it to your inventory without SKSE.
 - [Gothic 1 Remake (v1.0)](https://neoru-droid.com/en/games/gothic-1-remake/): Mark a return point before exploring the Colony. Use the tablet to set the time of day, search for items and back up your save.
@@ -127,11 +127,11 @@
 - [Hades II (v1.0)](https://neoru-droid.com/en/games/hades-2/): Choose the next chamber’s reward and combine boons from 12 Olympians. Back up your save before trying a new build.
 - [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/en/games/drunken-goddess-reflux/): See what’s in each of the three glasses while they’re under the table. Swap a drink before you make your choice.
 - [10 Million Pixels (v1.0)](https://neoru-droid.com/en/games/10-million-pixels/): Find the Golden Pixel with sonar and protect it from hits. In the Ball Lab you can adjust the damage each ball deals.
-- [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/en/games/attack-on-titan-3/): Set separate camera distances for battle and camp. Zoom out to keep more fighters in view during combat.
+- [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/en/games/attack-on-titan-3/): Survey Corps Field Folio Mod Menu v1.3.1 and reversible 38-option .CT table v1.8 for Attack on Titan 3 / A.O.T. 3 (Steam build 26917873).
 - [R.E.P.O. (v1.0)](https://neoru-droid.com/en/games/repo/): Locate valuables, monsters and collection points on the radar. Turn on the magnet to pull loot toward the cart.
 - [Moon Sweepers (v1.0.1)](https://neoru-droid.com/en/games/moon-sweepers/): Load slot 2 to start with $500,000. The save and Cheat Engine table are free. The mod menu is still under review.
 - [Valheim (v1.0)](https://neoru-droid.com/en/games/valheim/): Set a tailwind before you sail. The Vegvisir compass also lets you change the weather, set the time of day and reveal the map.
-- [Tainted Grail: The Fall of Avalon (v1.0)](https://neoru-droid.com/en/games/tainted-grail-foa/): Open your stash on the road and search over 3,000 items by name. The catalog includes equipment from the Sarras expansion.
+- [Tainted Grail: The Fall of Avalon (v1.0)](https://neoru-droid.com/en/games/tainted-grail-foa/): Avalon Chronicle field tome and reversible 46-option .CT table for build 26288436: Wyrdness Astrolabe, 3,000+ item spawner & Sarras DLC.
 - [Professor Layton and the New World of Steam (v1.0.1)](https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/): Try a puzzle again without losing picarats. Press F4 to turn off the penalty, or get a hint without spending a coin.
 - [Schedule I (v1.0)](https://neoru-droid.com/en/games/schedule-i/): Teleport to any of the six districts in Hyland Point. You can also turn on stealth and make purchases free.
 - [Abyssal Lapidary (v1.0.4)](https://neoru-droid.com/en/games/abyssal-lapidary/): Lapidary's Coffer overlay v1.0.4, reversible .CT table v1.2, and Day-1 Rich Start save (250,000 coins) for v1.0.7.

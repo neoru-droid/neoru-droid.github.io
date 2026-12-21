@@ -5,13 +5,34 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 21 Dec 2026 04:31:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:52:02 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Defilade v1.3</title>
+      <link>https://neoru-droid.com/games/defilade/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/defilade/</guid>
+      <description>Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT. (Windows, Steam Deck, macOS, патч steam early access v0.1.256 (27538875)).</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>10 Million Pixels v1.0</title>
       <link>https://neoru-droid.com/games/10-million-pixels/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/10-million-pixels/</guid>
       <description>Перевёл игру на русский. Отдельный мод «Оптиметр» помогает найти Золотой пиксель по сигналу сонара и защитить его от ударов шаров. (Windows, Steam Deck, патч steam hotfix 1.0.1 (27298438)).</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Attack on Titan 3 / A.O.T. 3 v1.0</title>
+      <link>https://neoru-droid.com/games/attack-on-titan-3/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/attack-on-titan-3/</guid>
+      <description>Полный русификатор текста v1.0, «Полевой планшет Разведкорпуса» v1.3.1 и обратимая таблица .CT v1.8 с 38 функциями для Attack on Titan 3. (Windows, Steam Deck, патч steam 26917873).</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tainted Grail: The Fall of Avalon v1.0</title>
+      <link>https://neoru-droid.com/games/tainted-grail-foa/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/tainted-grail-foa/</guid>
+      <description>Походный фолиант «Хроника Авалона» и таблица .CT с 46 функциями под билд 26288436: Диск Вирднесса, спавнер 3 000+ предметов и DLC Саррас. (Windows, Steam Deck, патч steam 27372592).</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -33,13 +54,6 @@
       <link>https://neoru-droid.com/games/drink-the-ocean/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/drink-the-ocean/</guid>
       <description>В «Пульте океана» можно менять уровень воды, управлять флотом и переноситься к артефактам. Отдельная таблица Cheat Engine доступна бесплатно. (Windows, Steam Deck, патч steam v0.5.6 (godot 4.7.2)).</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Defilade v1.2</title>
-      <link>https://neoru-droid.com/games/defilade/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/defilade/</guid>
-      <description>Включите русский язык в настройках, чтобы читать досье и радиосообщения. Отдельный мод позволяет выбрать сторону для каждого из 36 типов бойцов. (Windows, Steam Deck, macOS, патч steam early access v0.1.249 (27483321)).</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -75,13 +89,6 @@
       <link>https://neoru-droid.com/poe2/</link>
       <guid isPermaLink="true">https://neoru-droid.com/poe2/</guid>
       <description>Начните с одного из 10 готовых билдов или импортируйте свой из PoB2. «Гримуар Изгнанника» покажет дерево пассивных навыков и поможет оценить вещи. (Windows, патч steam 1.0).</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Attack on Titan 3 / A.O.T. 3 v1.0</title>
-      <link>https://neoru-droid.com/games/attack-on-titan-3/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/attack-on-titan-3/</guid>
-      <description>Перевёл кампанию, диалоги и обучение. В планшете Разведкорпуса можно отдельно настроить камеру для сражений и лагеря. (Windows, Steam Deck, патч steam 26917873).</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -181,13 +188,6 @@
       <guid isPermaLink="true">https://neoru-droid.com/games/valheim/</guid>
       <description>Перед отплытием задайте направление ветра и погоду. Компас Вегвизир также позволяет менять время суток и открывать всю карту. (Windows, Steam Deck, патч steam 27032906).</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tainted Grail: The Fall of Avalon v1.0</title>
-      <link>https://neoru-droid.com/games/tainted-grail-foa/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/tainted-grail-foa/</guid>
-      <description>Откройте личный сундук в пути. В «Хронике Авалона» есть поиск по названию среди 3 000 с лишним предметов, в том числе из дополнения «Саррас». (Windows, Steam Deck, патч steam 26288436).</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Schedule I v1.0</title>
