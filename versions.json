@@ -1,13 +1,13 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-20T14:03:40Z",
+  "generated_at": "2026-12-21T04:31:07Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
     "10-million-pixels": {
       "title": "10 Million Pixels",
       "version": "1.0",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-21",
       "steam_build": "Hotfix 1.0.1 (27298438)",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/10-million-pixels/",
@@ -26,9 +26,9 @@
     },
     "abyssal-lapidary": {
       "title": "Abyssal Lapidary",
-      "version": "1.0.2",
-      "updated_at": "2026-12-14",
-      "steam_build": "v1.0.4",
+      "version": "1.0.4",
+      "updated_at": "2026-12-21",
+      "steam_build": "27480323",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/abyssal-lapidary/",
       "en_url": "https://neoru-droid.com/en/games/abyssal-lapidary/",

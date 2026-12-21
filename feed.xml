@@ -5,454 +5,454 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:03:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:31:07 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>10 Million Pixels v1.0</title>
+      <link>https://neoru-droid.com/games/10-million-pixels/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/10-million-pixels/</guid>
+      <description>Перевёл игру на русский. Отдельный мод «Оптиметр» помогает найти Золотой пиксель по сигналу сонара и защитить его от ударов шаров. (Windows, Steam Deck, патч steam hotfix 1.0.1 (27298438)).</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Abyssal Lapidary v1.0.4</title>
+      <link>https://neoru-droid.com/games/abyssal-lapidary/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/abyssal-lapidary/</guid>
+      <description>«Саквояж огранщика» v1.0.4, обратимая таблица .CT v1.2 и сейв «Богатый старт» (250 000 монет) под v1.0.7. (Windows, Steam Deck, патч steam 27480323).</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Grand Theft Auto VI v3.4</title>
       <link>https://neoru-droid.com/games/gta-6/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/gta-6/</guid>
-      <description>Набор GTA VI v3.4: Vice Graphite UI, радар Леониды, масштаб 100-175%, FullSuite 1-клик, обновление v2.0-v3.3, Chaos Mod v3.4, Suite Hub и .CT с 22 функциями. (Windows, сборка 1.0.2.1 (vodka v0.8.1 / vodka-rdna / larpcity v1.4-rc.2 / neo / kelvaroq v0.3.1-test.46 / clancy v1.10.0 / darner v2026.12.18.02 / mandy v2.0 / nerr 5.3 / 50+ форков)).</description>
+      <description>Бесплатный набор для фанатских сборок GTA VI на ПК. На радаре видна Леонида, а в гараже можно выбрать одну из 290 моделей и включить полёт. (Windows, сборка 1.0.2.1 (vodka v0.8.1 / vodka-rdna / larpcity v1.4-rc.2 / neo / kelvaroq v0.3.1-test.46 / clancy v1.10.0 / darner v2026.12.18.02 / mandy v2.0 / nerr 5.3 / 50+ форков)).</description>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Drink the Ocean v1.0</title>
       <link>https://neoru-droid.com/games/drink-the-ocean/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/drink-the-ocean/</guid>
-      <description>Встроенное мод-меню «Пульт океана» (RU / EN) для Drink the Ocean v0.5.6: океан, кошелёк, слитки, флот, 5 бустов, телепорты к артефактам и .CT. (Windows, Steam Deck, патч steam v0.5.6 (godot 4.7.2)).</description>
+      <description>В «Пульте океана» можно менять уровень воды, управлять флотом и переноситься к артефактам. Отдельная таблица Cheat Engine доступна бесплатно. (Windows, Steam Deck, патч steam v0.5.6 (godot 4.7.2)).</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Defilade v1.2</title>
       <link>https://neoru-droid.com/games/defilade/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/defilade/</guid>
-      <description>Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT. (Windows, Steam Deck, macOS, патч steam early access v0.1.249 (27483321)).</description>
+      <description>Включите русский язык в настройках, чтобы читать досье и радиосообщения. Отдельный мод позволяет выбрать сторону для каждого из 36 типов бойцов. (Windows, Steam Deck, macOS, патч steam early access v0.1.249 (27483321)).</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Thief: The Dark Project Remastered v1.7.5</title>
       <link>https://neoru-droid.com/games/thief-remastered/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/thief-remastered/</guid>
-      <description>Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.4, озвучка WebCool/Dark Fate, мод-меню и .CT. (Windows, Steam Deck, патч steam 27330325).</description>
+      <description>Для Thief Gold можно выбрать перевод DarkFate или neoru-droid. На русском доступны и кампании «Тусклое зеркало», «Хранилище» и The Black Parade. (Windows, Steam Deck, патч steam 27330325).</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Warhammer 40,000: Dawn of War IV v2.4</title>
       <link>https://neoru-droid.com/games/dawn-of-war-4/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/dawn-of-war-4/</guid>
-      <description>В «Когитаторе» можно вызвать подкрепление, пополнить ресурсы и замедлить одиночный бой. (Windows, Steam Deck, патч steam 27447005).</description>
+      <description>В одиночном бою можно замедлить время и вызвать подкрепление. В версии 3.0 «Когитатора» дальность огня увеличивается до двух раз. (Windows, Steam Deck, патч steam 27447005).</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Am I Nima v1.14</title>
       <link>https://neoru-droid.com/games/am-i-nima/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/am-i-nima/</guid>
-      <description>Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение. (Windows, Steam Deck, патч steam 1.0.24 (27469930)).</description>
+      <description>На русском можно прочитать дневник Нимы, вывески и надписи на кодовом замке. Мод «Тетрадь Нимы» устанавливается отдельно. (Windows, Steam Deck, патч steam 1.0.24 (27469930)).</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Probably Stolen v1.1</title>
       <link>https://neoru-droid.com/games/probably-stolen/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/probably-stolen/</guid>
-      <description>Нажмите F2 у прилавка. Визор покажет, сколько у клиента денег и каковы шансы договориться о более высокой цене. (Windows, Steam Deck, патч steam 27316719).</description>
+      <description>Нажмите F2 у прилавка. Визор версии 2.0 покажет бюджет клиента, цену вещи и шанс продать её дороже. Он же предупредит о контрольной закупке. (Windows, Steam Deck, патч steam 27316719).</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Path of Exile 2 v1.0.1</title>
       <link>https://neoru-droid.com/poe2/</link>
       <guid isPermaLink="true">https://neoru-droid.com/poe2/</guid>
-      <description>«Гримуар Изгнанника» (RU / EN): Read-Only оверлей и веб-планировщик билдов с деревом на 4 916 узлов, трекером Актов 1-6, оценкой Ctrl+C и экспортом .build. (Windows, патч steam 1.0).</description>
+      <description>Начните с одного из 10 готовых билдов или импортируйте свой из PoB2. «Гримуар Изгнанника» покажет дерево пассивных навыков и поможет оценить вещи. (Windows, патч steam 1.0).</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Attack on Titan 3 / A.O.T. 3 v1.0</title>
       <link>https://neoru-droid.com/games/attack-on-titan-3/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/attack-on-titan-3/</guid>
-      <description>Полный русификатор текста v1.0, «Полевой планшет Разведкорпуса» v1.3.1 и обратимая таблица .CT v1.7 с 38 функциями для Attack on Titan 3. (Windows, Steam Deck, патч steam 26917873).</description>
+      <description>Перевёл кампанию, диалоги и обучение. В планшете Разведкорпуса можно отдельно настроить камеру для сражений и лагеря. (Windows, Steam Deck, патч steam 26917873).</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Moon Sweepers v1.0.1</title>
       <link>https://neoru-droid.com/games/moon-sweepers/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/moon-sweepers/</guid>
-      <description>Бесплатно доступны таблица Cheat Engine и сохранение. Мод-меню проходит проверку. (Windows, Steam Deck, патч steam 27085255).</description>
+      <description>Во втором слоте сохранения уже есть 500 000 долларов. Сохранение и таблица Cheat Engine бесплатны. Мод-меню пока проходит проверку. (Windows, Steam Deck, патч steam 27085255).</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Hollow Knight: Silksong v1.0.2</title>
       <link>https://neoru-droid.com/games/hollow-knight-silksong/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/hollow-knight-silksong/</guid>
-      <description>Поставьте Шёлковый якорь перед боем с боссом. После неудачной попытки можно вернуться к якорю и сразу попробовать ещё раз. (Windows, Steam Deck, патч steam 27374781).</description>
+      <description>Поставьте Шёлковый якорь перед боем с боссом. Можно сохранить до трёх точек возврата, следить за здоровьем босса и считать попадания. (Windows, Steam Deck, патч steam 27374781).</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Zombies Aren't Real v2.3</title>
       <link>https://neoru-droid.com/games/zombies-arent-real/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/zombies-arent-real/</guid>
-      <description>Перевод кампании и кооператива под 0.46.6. Мод-меню v3.0 «Бортовой планшет AC-130» [EN/RU] (13 городов, пожары, осада, 5 пресетов) и .CT v3.0. (Windows, Steam Deck, патч steam 0.46.6 (27320262)).</description>
+      <description>Перевёл кампанию, кооператив и редактор карт. В версии 3.0 планшета AC-130 можно выбрать город, начать осаду и отметить очаги пожаров на карте. (Windows, Steam Deck, патч steam 0.46.6 (27320262)).</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>The Witcher 3: Wild Hunt - Remastered v1.0</title>
       <link>https://neoru-droid.com/games/witcher-3-remastered/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/witcher-3-remastered/</guid>
-      <description>«Кодекс Волка» (RU/EN) для The Witcher 3 Remastered 5.02 DX12 без Script Merger: выдача 4 095 предметов, телепорты, 10 погод, бэкап сейвов и .CT с 11 функциями. (Windows, Steam Deck, патч steam 26940956).</description>
+      <description>В «Кодексе Волка» можно найти вещь по названию, собрать комплект и перенестись в одну из 17 точек. Для установки не нужен Script Merger. (Windows, Steam Deck, патч steam 26940956).</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>The Elder Scrolls V: Skyrim Special Edition v1.0</title>
       <link>https://neoru-droid.com/games/skyrim-se/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/skyrim-se/</guid>
-      <description>«Скрижаль Стены Слов» (RU/EN) под Skyrim SE 1.7.104 без SKSE: живой спавнер из памяти, 14 телепортов, погода, 18 навыков, Save Vault и .CT с 15 функциями. (Windows, Steam Deck, патч steam 24914197).</description>
+      <description>Найдите снаряжение из игры, дополнений и модов по названию на русском или английском. Выберите количество и добавьте вещи в инвентарь без SKSE. (Windows, Steam Deck, патч steam 24914197).</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Gothic 1 Remake v1.0</title>
       <link>https://neoru-droid.com/games/gothic-1-remake/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/gothic-1-remake/</guid>
-      <description>Панель «Скрижаль» (RU/EN): живые шкалы HP/MP, 47 предметов с поиском, 24-часовой циферблат Миненталя, точка возврата, бэкап сейвов и таблица .CT с 11 функциями. (Windows, Steam Deck, патч steam 26394867).</description>
+      <description>Сохраните точку возврата перед вылазкой. В «Скрижали» можно перевести часы Миненталя, найти нужный предмет и сделать копию сохранения. (Windows, Steam Deck, патч steam 26394867).</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>FINAL FANTASY RESONANCE v1.0</title>
       <link>https://neoru-droid.com/games/final-fantasy-resonance/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/final-fantasy-resonance/</guid>
-      <description>Полный русификатор (текст, шрифты и 13 текстур обучения), мод-меню «Кристальная Скрижаль Резонанса» с 22 функциями, .CT с 14 функциями и 2 стартовых сейва. (Windows, Steam Deck, патч steam 1.0.1.0).</description>
+      <description>Перевёл текст игры и 13 обучающих изображений. Нажмите F2, чтобы открыть боевую панель и вылечить весь отряд, не выходя из боя. (Windows, Steam Deck, патч steam 1.0.1.0).</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Abyssal Lapidary v1.0.2</title>
-      <link>https://neoru-droid.com/games/abyssal-lapidary/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/abyssal-lapidary/</guid>
-      <description>«Саквояж огранщика», обратимая таблица .CT и сейв «Богатый старт» (250 000 монет) под v1.0.4. (Windows, Steam Deck, патч steam v1.0.4).</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Heroes of Might and Magic: Olden Era v1.0</title>
       <link>https://neoru-droid.com/games/homm-olden-era/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/homm-olden-era/</guid>
-      <description>Кодекс Полководца (RU/EN): 8 ресурсов, конструктор 7 слотов армии (155 юнитов), 320 артефактов, 24 сета, магия, законы, таблица .CT с 18 функциями и сейв Храма. (Windows, Steam Deck, патч steam 26640613).</description>
+      <description>Для армии из семи отрядов доступны 155 типов существ. Выберите герою снаряжение из 320 артефактов или возьмите один из 24 готовых наборов. (Windows, Steam Deck, патч steam 26640613).</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Hades II v1.0</title>
       <link>https://neoru-droid.com/games/hades-2/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/hades-2/</guid>
-      <description>«Гримуар Гекаты» для Hades II 1.0: призыв даров 12 богов, выбор награды следующей двери, Арканы, Аспекты, бэкап сейва и таблица .CT с 15 функциями. (Windows, Steam Deck, патч steam 25481925).</description>
+      <description>Выберите награду за следующей дверью и сочетайте дары 12 богов. В «Гримуаре Гекаты» можно сделать резервную копию сохранения. (Windows, Steam Deck, патч steam 25481925).</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Drunken Goddess Reflux v1.0</title>
       <link>https://neoru-droid.com/games/drunken-goddess-reflux/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/drunken-goddess-reflux/</guid>
-      <description>Поднос богини и бесплатная таблица .CT с 11 функциями: рентген 3 рюмок под столом, подмена напитков, градус и ключи. (Windows, Steam Deck, патч steam ver.1.0.0).</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>10 Million Pixels v1.0</title>
-      <link>https://neoru-droid.com/games/10-million-pixels/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/10-million-pixels/</guid>
-      <description>Перевёл игру на русский и собрал отдельное мод-меню «Оптиметр 10MP» (RU / EN): сонар, защита Золотого пикселя, лаборатория шаров, .CT и сейвы. (Windows, Steam Deck, патч steam hotfix 1.0.1 (27298438)).</description>
+      <description>Рентген показывает содержимое всех трёх рюмок, даже когда они под столом. Перед выбором можно подменить напиток. (Windows, Steam Deck, патч steam ver.1.0.0).</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Professor Layton and the New World of Steam v1.0.1</title>
       <link>https://neoru-droid.com/games/professor-layton-new-world-of-steam/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/professor-layton-new-world-of-steam/</guid>
-      <description>Перевёл игру на русский и собрал мод-меню «Полевой саквояж Профессора» (RU / EN): загадки по F6, подсказки за 0 монет, хронометр, .CT и сейв. (Windows, Steam Deck, патч steam ver. 1.01 (ue 5.8)).</description>
+      <description>Перевёл диалоги, дневник и загадки. Если решение не даётся, можно взять подсказку без монет или нажать F4, чтобы сохранить пикараты при ошибке. (Windows, Steam Deck, патч steam ver. 1.01 (ue 5.8)).</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Dumpster Gang v1.0.2</title>
       <link>https://neoru-droid.com/games/dumpster-gang/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/dumpster-gang/</guid>
-      <description>Планшет-досье Поли: шкала тревоги Ловца, невидимка, соло-сила переноски, гардероб шляп, таблица .CT с 10 функциями и сейв «Свободный старт». (Windows, Steam Deck, патч steam 27058657).</description>
+      <description>Следите за шкалой тревоги, чтобы вовремя скрыться от Ловца. В одиночной игре можно переносить тяжёлую добычу без напарника. (Windows, Steam Deck, патч steam 27058657).</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>R.E.P.O. v1.0</title>
       <link>https://neoru-droid.com/games/repo/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/repo/</guid>
-      <description>Терминал Налоговика и таблица .CT с 17 функциями под v0.5.4: живой радар Т.Л.Ж.К., 3D-сканер, спавнер с 3D-иконками, магнит ценностей и 13 апгрейдов. (Windows, Steam Deck, патч steam 26893562).</description>
+      <description>Радар отмечает ценности, монстров и точки сбора. Подойдите к тележке и включите магнит, чтобы подтянуть к ней добычу. (Windows, Steam Deck, патч steam 26893562).</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Valheim v1.0</title>
       <link>https://neoru-droid.com/games/valheim/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/valheim/</guid>
-      <description>Рунный Щит Вальгаллы и обратимая таблица .CT с 20 функциями под 1.0.32 (Deep North): компас Вегвизир, русский спавнер 909 предметов и все 7 сил боссов. (Windows, Steam Deck, патч steam 27032906).</description>
+      <description>Перед отплытием задайте направление ветра и погоду. Компас Вегвизир также позволяет менять время суток и открывать всю карту. (Windows, Steam Deck, патч steam 27032906).</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Tainted Grail: The Fall of Avalon v1.0</title>
       <link>https://neoru-droid.com/games/tainted-grail-foa/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/tainted-grail-foa/</guid>
-      <description>Походный фолиант «Хроника Авалона» и таблица .CT с 46 функциями под билд 26288436: Диск Вирднесса, спавнер 3 000+ предметов и DLC Саррас. (Windows, Steam Deck, патч steam 26288436).</description>
+      <description>Откройте личный сундук в пути. В «Хронике Авалона» есть поиск по названию среди 3 000 с лишним предметов, в том числе из дополнения «Саррас». (Windows, Steam Deck, патч steam 26288436).</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Schedule I v1.0</title>
       <link>https://neoru-droid.com/games/schedule-i/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/schedule-i/</guid>
-      <description>«Кейс Хайленд-Лаб» и обратимая таблица .CT с 16 функциями под v0.4.7f12: покупки $0, стелс, рост x60 и лаба. (Windows, Steam Deck, патч steam v0.4.7f12).</description>
+      <description>На карте Хайленд-Пойнта можно перемещаться между шестью районами. В меню также есть режим скрытности и бесплатные покупки. (Windows, Steam Deck, патч steam v0.4.7f12).</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Slotbound v1.2</title>
       <link>https://neoru-droid.com/games/slotbound/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/slotbound/</guid>
-      <description>Панель «Механизм слота»: бесплатные спины, бессмертная база, редкость юнитов и улучшения кузни. Плюс таблица .CT и стартовое сохранение. (Windows, Steam Deck, патч steam 1.0.4 (1) (27012123)).</description>
+      <description>Испытайте разные составы отряда с бесплатными вращениями и улучшениями кузни. Пока мод включён, результаты не попадают в таблицу лидеров. (Windows, Steam Deck, патч steam 1.0.4 (1) (27012123)).</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Lost Bitcoin v1.0</title>
       <link>https://neoru-droid.com/games/lost-bitcoin/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/lost-bitcoin/</guid>
-      <description>Радар покажет, где искать флешку с биткоином и как глубоко она зарыта. Сверните меню, чтобы следить за направлением во время поиска. (Windows, Steam Deck, патч steam 27190244).</description>
+      <description>Радар показывает, в какую сторону идти и на какой глубине искать флешку. Отметьте до трёх мест, чтобы позже вернуться за сейфом или золотым ломом. (Windows, Steam Deck, патч steam 27190244).</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Mewgenics v1.0.1</title>
       <link>https://neoru-droid.com/games/mewgenics/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/mewgenics/</guid>
-      <description>«Лаборатория доктора Бини» и таблица Cheat Engine: спавн секретных котов, бессмертие, ваншот, колбы расчёта инбридинга и Реаниматор. (Windows, Steam Deck, патч steam 25143593).</description>
+      <description>Сравните родство трёх пар котов в лаборатории доктора Бини. Из того же меню можно вызвать секретных котов или оживить питомца. (Windows, Steam Deck, патч steam 25143593).</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Rekindled: Cozy Tavern Life v1.2</title>
       <link>https://neoru-droid.com/games/rekindled/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/rekindled/</guid>
-      <description>Интерфейс, книга таверны и диалоги на русском с кириллическими шрифтами. Отдельно доступны «Книга трактирщика», .CT и сохранение. (Windows, Steam Deck, патч steam 26897379).</description>
+      <description>Перевёл диалоги, интерфейс и записи в книге таверны. Отдельно доступны «Книга трактирщика» и таблица Cheat Engine. (Windows, Steam Deck, патч steam 26897379).</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Melvor Idle 2: A RuneScape Adventure v1.0</title>
       <link>https://neoru-droid.com/games/melvor-idle-2/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/melvor-idle-2/</guid>
-      <description>Полный русский перевод игры, внутриигровое мод-меню «Рунная Шкатулка Мастера» с 22 функциями, таблица .CT с 16 функциями и 2 сохранения под 0.11.7-alpha. (Windows, Steam Deck, патч steam 0.11.7-alpha (27079290)).</description>
+      <description>Перевёл игру на русский. В «Рунной шкатулке» можно настроить скорость боя и набор опыта по отдельности, а также сравнить прогресс в 25 навыках. (Windows, Steam Deck, патч steam 0.11.7-alpha (27079290)).</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Dirt Town v1.0</title>
       <link>https://neoru-droid.com/games/dirt-town/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/dirt-town/</guid>
-      <description>Выберите одну из 23 машин и сравните тягу на одном и том же подъёме. В «Пульте прораба» можно менять погоду и следить за тягой в кН. (Windows, Steam Deck, патч steam 27140130).</description>
+      <description>Выберите машину по фотографии и сравните тягу на одном склоне в разную погоду. Если машина перевернётся, нажмите F4, чтобы поставить её на колёса. (Windows, Steam Deck, патч steam 27140130).</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Cult of the Lamb v1.0</title>
       <link>https://neoru-droid.com/games/cult-of-the-lamb/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/cult-of-the-lamb/</guid>
-      <description>«Книга Культа»: расклад Таро с Колесом Ритуалов, обе ветки Доктрин, призыв Епископов, чертежи, заморозка дня, арсенал с иконками, .CT и сейв. (Windows, Steam Deck, патч steam 27132732).</description>
+      <description>Сочетайте доктрины из обеих веток. В «Книге Культа» можно остановить ход дня и выбрать обряд на колесе ритуалов. (Windows, Steam Deck, патч steam 27132732).</description>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>No Asteroids v1.8</title>
       <link>https://neoru-droid.com/games/no-asteroids/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/no-asteroids/</guid>
-      <description>Бортовой терминал SX-19: кислород, джетпак, безлимитный трюм, батарея орудий корабля, дроны и апгрейды. Плюс таблица .CT и сохранение. (Windows, Steam Deck, macOS, патч steam 1.0.16 (27228976)).</description>
+      <description>Бортовой терминал SX-19 снимает ограничения на кислород, топливо для ранца и вместимость трюма. Можно дольше добывать ресурсы вдали от корабля. (Windows, Steam Deck, macOS, патч steam 1.0.16 (27228976)).</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Warhammer Survivors v1.3</title>
       <link>https://neoru-droid.com/games/warhammer-survivors/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/warhammer-survivors/</guid>
-      <description>Когитатор Оружейной для 40K и AoS: граф эволюций, ДПС-метр, выдача пушек и карт Таро, боевые режимы и краски. Плюс таблица .CT и сейв. (Windows, Steam Deck, патч steam 60192660478431275).</description>
+      <description>Схема эволюций поможет выбрать следующее оружие. Сравните урон в секунду на волне врагов в режимах 40K и Age of Sigmar. (Windows, Steam Deck, патч steam 60192660478431275).</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>The Magus Circle v1.2</title>
       <link>https://neoru-droid.com/games/the-magus-circle/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/the-magus-circle/</guid>
-      <description>Диалоги, заклинания, реликвии и достижения на русском с пиксельными шрифтами. Отдельно доступны гримуар мод-меню и таблица .CT. (Windows, Steam Deck, macOS, патч steam 26344172).</description>
+      <description>Перевёл сюжет, заклинания, свойства реликвий и достижения. В отдельном гримуаре можно включить бессмертие и пополнить запас маны. (Windows, Steam Deck, macOS, патч steam 26344172).</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Orion Blue v1.1</title>
       <link>https://neoru-droid.com/games/orion-blue/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/orion-blue/</guid>
-      <description>«Бортовой журнал Ориона»: рыбалка без обрыва, каталог предметов и рыб, шпаргалка подарков для жителей и открытие флота. Плюс .CT и сейв. (Windows, Steam Deck, патч steam 27062545).</description>
+      <description>В «Бортовом журнале Ориона» можно защитить леску от обрыва, ускорить катер и узнать, какой подарок понравится жителю. (Windows, Steam Deck, патч steam 27062545).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SULFUR v1.2</title>
       <link>https://neoru-droid.com/games/sulfur/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/sulfur/</guid>
-      <description>«Книга Прихода» для SULFUR 1.0: страховка лута при смерти, книга рецептов Кулинарии, Мастерская масел, каталог предметов, биомы, .CT и сейв. (Windows, Steam Deck, патч steam 26756522).</description>
+      <description>Мастерская позволяет снять масло с оружия и сменить калибр. Перед вылазкой застрахуйте добычу, чтобы не потерять её при гибели. (Windows, Steam Deck, патч steam 26756522).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Rage in Peace v1.1</title>
       <link>https://neoru-droid.com/games/rage-in-peace/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/rage-in-peace/</guid>
-      <description>Сюжет, досье Тимми, карта глав, субтитры и меню на русском, плюс перерисованные логотип Т.Р.А.Г.И.К. и штамп ПОГИБ. (Windows, Steam Deck, патч steam v1.0 (steam / gog)).</description>
+      <description>Перевёл диалоги, субтитры, досье Тимми и карту глав. Заново нарисовал логотип Т.Р.А.Г.И.К. и штамп «ПОГИБ» на русском. (Windows, Steam Deck, патч steam v1.0 (steam / gog)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>9 Kings v1.3</title>
       <link>https://neoru-droid.com/games/9-kings/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/9-kings/</guid>
-      <description>«Стол Короля»: Архитектор поля 5x5, Конструктор руки, бесплатные рероллы, множители армии и указы. Плюс таблица .CT и стартовый сейв. (Windows, Steam Deck, патч steam 26957174).</description>
+      <description>Переставляйте клетки на поле 5 × 5 и следите за силой армии. В «Столе Короля» можно собрать новую руку и бесплатно сменить предложенные карты. (Windows, Steam Deck, патч steam 26957174).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Dungeonbound v1.1</title>
       <link>https://neoru-droid.com/games/dungeonbound/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/dungeonbound/</guid>
-      <description>«Гримуар Подземелий» для соло-режима: бессмертие, враги с 1 ОЗ, золото, легендарный комплект и открытие героев. Плюс таблица .CT и сохранение. (Windows, Steam Deck, macOS, патч steam 1.0.18 (26970256)).</description>
+      <description>В одиночной игре «Гримуар Подземелий» открывает героев и легендарную экипировку. Для тренировки можно включить бессмертие. (Windows, Steam Deck, macOS, патч steam 1.0.18 (26970256)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Never Sort By Color v1.1</title>
       <link>https://neoru-droid.com/games/never-sort-by-color/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/never-sort-by-color/</guid>
-      <description>«Органайзер ящиков»: автосортировка деталей, навыки без отката, сборка MOC и укладка ящиков. Плюс таблица .CT и стартовое сохранение. (Windows, Steam Deck, macOS, патч steam 1.0.8491 (26979838)).</description>
+      <description>«Органайзер ящиков» берёт на себя сортировку деталей и укладку. Между волнами можно заняться сборкой моделей и использовать навыки без перезарядки. (Windows, Steam Deck, macOS, патч steam 1.0.8491 (26979838)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Can 'Em All v1.1</title>
       <link>https://neoru-droid.com/games/can-em-all/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/can-em-all/</guid>
-      <description>«Пульт цеха»: автосбор в фарш-машины, джекпот слота, сияющие банки, пауза смены и всё оружие. Плюс таблица .CT и стартовое сохранение. (Windows, Steam Deck, патч steam 2026-10-31 (26762380)).</description>
+      <description>Остановите таймер смены и включите автосбор сырья для фарш-машин. В «Пульте цеха» можно открыть всё оружие и получить сияющие банки. (Windows, Steam Deck, патч steam 2026-10-31 (26762380)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Find The Needle v1.1</title>
       <link>https://neoru-droid.com/games/find-the-needle/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/find-the-needle/</guid>
-      <description>«Пульт ангара»: 3D-сканер игл сквозь стог, телепорт, раскопка воронки, все технологии и полёт. Плюс таблица .CT и стартовое сохранение. (Windows, Steam Deck, патч steam ea v18.6 (26825799)).</description>
+      <description>Сканер показывает расстояние до каждой из 24 игл в стоге. Можно перенестись к выбранной метке и начать раскопки рядом с ней. (Windows, Steam Deck, патч steam ea v18.6 (26825799)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Sandustry v1.1</title>
       <link>https://neoru-droid.com/games/sandustry/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/sandustry/</guid>
-      <description>«Пульт фабрики»: ресурсы, энергия сети, бесплатные технологии, все постройки и снаряжение. Плюс таблица .CT и стартовое сохранение. (Windows, Steam Deck, macOS, патч steam 0.6.0 (26751478)).</description>
+      <description>Проверьте новую производственную линию. «Пульт фабрики» открывает постройки, отменяет плату за исследования и добавляет энергию в сеть. (Windows, Steam Deck, macOS, патч steam 0.6.0 (26751478)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Reshine v1.1</title>
       <link>https://neoru-droid.com/games/reshine/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/reshine/</guid>
-      <description>«Картотека реставратора»: разборка, очистка и электролиз в 1 клик, подсветка грязи и открытие каталога. Плюс таблица .CT и сохранение. (Windows, Steam Deck, патч steam 5173 (26976401)).</description>
+      <description>Подсветка покажет, где осталась грязь. В «Картотеке реставратора» выберите предмет и запустите разборку, очистку или электролиз. (Windows, Steam Deck, патч steam 5173 (26976401)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>PC Store Together v1.1</title>
       <link>https://neoru-droid.com/games/pc-store-together/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/pc-store-together/</guid>
-      <description>Панель StoreOS: деньги и репутация, все навыки ремонта, мгновенная чистка ПК от пыли и вирусов, охлаждение. Плюс .CT и сохранение. (Windows, Steam Deck, патч steam 26903133).</description>
+      <description>В StoreOS можно открыть все навыки ремонта, очистить компьютер клиента от пыли и вирусов и настроить охлаждение. (Windows, Steam Deck, патч steam 26903133).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Ski-E-O! Ski Resort Tycoon v1.1</title>
       <link>https://neoru-droid.com/games/ski-e-o/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/ski-e-o/</guid>
-      <description>Стартовый бюджет, заморозка счёта, репутация курорта, бесплатные снегопушки, быстрая камера и ускорение симуляции. Плюс .CT и сейв. (Windows, Steam Deck, патч steam cl7848 (26843479)).</description>
+      <description>Проверьте, где лучше поставить снегопушки. На время эксперимента можно отключить плату за них и зафиксировать сумму на счёте курорта. (Windows, Steam Deck, патч steam cl7848 (26843479)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Dice Hoarder v1.1</title>
       <link>https://neoru-droid.com/games/dice-hoarder/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/dice-hoarder/</guid>
-      <description>Прокачка всех навыков, бесконечная выносливость, дальний захват, автокрафт и автосортировка. Плюс таблица .CT и сохранение. (Windows, Steam Deck, патч steam 1.0 (26832478)).</description>
+      <description>Дальний захват помогает собирать кубики без лишних пробежек. В меню можно включить сортировку находок и прокачать все восемь навыков. (Windows, Steam Deck, патч steam 1.0 (26832478)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SHRED A BILLION v1.1</title>
       <link>https://neoru-droid.com/games/shred-a-billion/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/shred-a-billion/</guid>
-      <description>Деньги и слитки, очки навыков, все инструменты со старта, магнит купюр, полёт и ускорение игры. Плюс таблица .CT и сохранение. (Windows, Steam Deck, патч steam 1.0.23 (26910091)).</description>
+      <description>Магнит собирает купюры на ходу. Можно открыть все инструменты в начале игры и получить скидку 95% на улучшения. (Windows, Steam Deck, патч steam 1.0.23 (26910091)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>One More Lawn v1.1</title>
       <link>https://neoru-droid.com/games/one-more-lawn/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/one-more-lawn/</guid>
-      <description>Ускоренная косилка, широкая дека, бесконечное топливо, мгновенный покос участка, деньги и смена погоды. Плюс таблица .CT. (Windows, Steam Deck, патч steam 1.0.3 (26952109)).</description>
+      <description>Увеличьте ширину покоса до 4,4 м и скорость косилки в 2,5 раза. Чтобы не прерываться на заправку, отключите расход топлива. (Windows, Steam Deck, патч steam 1.0.3 (26952109)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>How They Built the Pyramids v2.1</title>
       <link>https://neoru-droid.com/games/how-they-built-the-pyramids/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/how-they-built-the-pyramids/</guid>
-      <description>«Скрижаль Зодчего»: достройка ярусов, Золотой кирпич, казна, ушабти, быстрая сушка и конвейеры, телепорты, таблица .CT и сохранение. (Windows, Steam Deck, патч steam 0.43.0 (26807962)).</description>
+      <description>«Скрижаль Зодчего» ускоряет сушку кирпичей и движение конвейеров. Если ярус уже почти готов, его можно достроить сразу. (Windows, Steam Deck, патч steam 0.43.0 (26807962)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Booster Pack Heroes v1.1</title>
       <link>https://neoru-droid.com/games/booster-pack-heroes/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/booster-pack-heroes/</guid>
-      <description>Запас всех валют, неуязвимая башня, урон курсора, гарантированные фольгированные и гигантские карты в бустерах. Плюс .CT и сейв. (Windows, Steam Deck, macOS, патч steam 1.0.30d (26793681)).</description>
+      <description>Защитите башню и пополните запас монет. В настройках бустеров можно гарантировать выпадение фольгированных и гигантских карт. (Windows, Steam Deck, macOS, патч steam 1.0.30d (26793681)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Here Comes the Horde v1.2</title>
       <link>https://neoru-droid.com/games/here-comes-the-horde/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/here-comes-the-horde/</guid>
-      <description>Неуязвимая стена, быстрый призыв отрядов, бесплатная стройка, множители золота и душ и таланты за 1 душу. Плюс таблица .CT. (Windows, Steam Deck, патч steam 1.2.0 (26864614)).</description>
+      <description>Укрепите стену перед волной и ускорьте призыв бойцов. В меню можно убрать плату за стройку и снизить цену каждого таланта до одной души. (Windows, Steam Deck, патч steam 1.2.0 (26864614)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Playrooms v1.1</title>
       <link>https://neoru-droid.com/games/playrooms/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/playrooms/</guid>
-      <description>Интерфейс Playrooms95, реплики скрепки Балли, письма и телетекст на русском. Отдельно доступны мод-меню и таблица .CT. (Windows, Steam Deck, патч steam 1.0.2 (26787924 / 26705387)).</description>
+      <description>Скрепка Балли даёт подсказки на русском. Перевёл также письма, телетекст, описания навыков и интерфейс Playrooms95. (Windows, Steam Deck, патч steam 1.0.2 (26787924 / 26705387)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Deleted Wiki: Clean Up the Lost Files v1.1</title>
       <link>https://neoru-droid.com/games/deleted-wiki/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/deleted-wiki/</guid>
-      <description>Каталог, форум, скрипты, реплики вИИрона и умный поиск е/ё на русском. Отдельно доступны мод-меню и таблица .CT. (Windows, Steam Deck, macOS, патч steam 1.0.24 (26304123)).</description>
+      <description>Перевёл статьи, форум и диалоги. В поиске можно набрать «е» вместо «ё» и всё равно найти нужную статью. (Windows, Steam Deck, macOS, патч steam 1.0.24 (26304123)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Frontier Tale v1.6</title>
       <link>https://neoru-droid.com/games/frontier-tale/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/frontier-tale/</guid>
-      <description>Сюжетные диалоги, предметы, рецепты, задания, мини-карта и редактор карт на русском под патч 2.2.1. (Windows, Steam Deck, патч steam 2.2.1 (26968919)).</description>
+      <description>В версии 2.2.1 можно читать задания, разбирать рецепты и создавать карты на русском. Перевёл также названия предметов и подписи на мини-карте. (Windows, Steam Deck, патч steam 2.2.1 (26968919)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>We March as One v1.3</title>
       <link>https://neoru-droid.com/games/we-march-as-one/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/we-march-as-one/</guid>
-      <description>Кампания, древо навыков и достижения на русском с кириллическими шрифтами. Отдельно доступны мод-меню на золото и славу и таблица .CT. (Windows, Steam Deck, патч steam 26651298).</description>
+      <description>Перевёл кампанию и древо навыков. В отдельном меню можно добавить золото и славу. (Windows, Steam Deck, патч steam 26651298).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Grim Trials v1.1</title>
       <link>https://neoru-droid.com/games/grim-trials/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/grim-trials/</guid>
-      <description>Сюжет Академии, навыки, благословения, снаряжение, гримуар, кат-сцены и достижения на русском с родными кириллическими шрифтами. (Windows, Steam Deck, патч steam v1.0.20260820 (steam)).</description>
+      <description>В Академии можно пройти сюжет на русском и разобраться в свойствах каждого благословения. Для кириллицы использовал шрифты игры. (Windows, Steam Deck, патч steam v1.0.20260820 (steam)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Broken Reality v1.1</title>
       <link>https://neoru-droid.com/games/broken-reality/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/broken-reality/</guid>
-      <description>Диалоги всех локаций, задания журнала, 3D-реплики, браузер, терминалы и имена персонажей на русском без правки файлов игры. (Windows, Steam Deck, патч steam v1.0 (steam)).</description>
+      <description>Внутриигровые сайты, сообщения на терминалах и реплики прохожих теперь можно читать по-русски. Перевёл и журнал заданий. (Windows, Steam Deck, патч steam v1.0 (steam)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Graveyard Keeper 2 v1.1</title>
       <link>https://neoru-droid.com/games/graveyard-keeper-2/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/graveyard-keeper-2/</guid>
-      <description>«Фолиант Хранителя»: магнит лута и сфер, быстрый сон, Гримуар алхимии с фильтром рун, слоты бэкапа сейвов и режим песочницы. (Windows, Steam Deck, патч steam 1.012.9).</description>
+      <description>Выберите руны, чтобы найти алхимический рецепт. По пути в мастерскую магнит подберёт добычу и сферы технологий. (Windows, Steam Deck, патч steam 1.012.9).</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>GrimKeep v1.1</title>
       <link>https://neoru-droid.com/games/grimkeep/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/grimkeep/</guid>
-      <description>«Чаша Костей»: редактор граней кубиков, расчёт комбо атаки и защиты, пресеты чаши и справочник предметов. Плюс таблица .CT и сохранение. (Windows, Steam Deck, патч steam 27062720).</description>
+      <description>В «Чаше Костей» можно менять грани отдельных кубиков. Сравните атаку и защиту нескольких комбинаций до того, как сделаете ход. (Windows, Steam Deck, патч steam 27062720).</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Transport Fever 3 v1.1</title>
       <link>https://neoru-droid.com/games/transport-fever-3/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/transport-fever-3/</guid>
-      <description>Lua-моды «Пульт диспетчера», «Конструктор карты» и «Все эпохи (1850-2050)» для Windows, Steam Deck и macOS, плюс таблица .CT. (Windows, Steam Deck, macOS, патч steam 26643808).</description>
+      <description>Сравните затраты на несколько вариантов маршрута. «Пульт диспетчера» позволяет разово пополнить казну или строить бесплатно. (Windows, Steam Deck, macOS, патч steam 26643808).</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>

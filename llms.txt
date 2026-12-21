@@ -27,8 +27,8 @@
 - [Versions JSON](https://neoru-droid.com/versions.json)
 
 ## Path of Exile 2 (Exile's Grimoire)
-- [Path of Exile 2 (RU): Гримуар Изгнанника (v1.0.1)](https://neoru-droid.com/poe2/): «Гримуар Изгнанника» (RU / EN): Read-Only оверлей и веб-планировщик билдов с деревом на 4 916 узлов, трекером Актов 1-6, оценкой Ctrl+C и экспортом .build.
-- [Path of Exile 2 (EN): Exile's Grimoire (v1.0.1)](https://neoru-droid.com/en/poe2/): Exile's Grimoire (EN / RU): free Read-Only overlay & web planner with 10 starter builds, 4,916-node passive tree, Acts 1-6 tracker, Ctrl+C appraiser, and .build export.
+- [Path of Exile 2 (RU): Гримуар Изгнанника (v1.0.1)](https://neoru-droid.com/poe2/): Начните с одного из 10 готовых билдов или импортируйте свой из PoB2. «Гримуар Изгнанника» покажет дерево пассивных навыков и поможет оценить вещи.
+- [Path of Exile 2 (EN): Exile's Grimoire (v1.0.1)](https://neoru-droid.com/en/poe2/): Choose one of 10 starter builds or import your own from PoB2. Exile’s Grimoire lets you plan passives and appraise items.
 
 ## Technical Guides & Security (RU)
 - [Гайды по модам, Steam Deck и .CT](https://neoru-droid.com/guides/)
@@ -51,109 +51,109 @@
 - [GTA 6 PC Forks: xinput1_4.dll Bridge & Setup Guide](https://neoru-droid.com/en/guides/gta-6-forks-bridge/)
 
 ## Games (RU)
-- [Drink the Ocean (v1.0)](https://neoru-droid.com/games/drink-the-ocean/): Встроенное мод-меню «Пульт океана» (RU / EN) для Drink the Ocean v0.5.6: океан, кошелёк, слитки, флот, 5 бустов, телепорты к артефактам и .CT.
-- [Path of Exile 2 (v1.0.1)](https://neoru-droid.com/poe2/): «Гримуар Изгнанника» (RU / EN): Read-Only оверлей и веб-планировщик билдов с деревом на 4 916 узлов, трекером Актов 1-6, оценкой Ctrl+C и экспортом .build.
-- [Defilade (v1.2)](https://neoru-droid.com/games/defilade/): Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT.
-- [The Witcher 3: Wild Hunt - Remastered (v1.0)](https://neoru-droid.com/games/witcher-3-remastered/): «Кодекс Волка» (RU/EN) для The Witcher 3 Remastered 5.02 DX12 без Script Merger: выдача 4 095 предметов, телепорты, 10 погод, бэкап сейвов и .CT с 11 функциями.
-- [The Elder Scrolls V: Skyrim Special Edition (v1.0)](https://neoru-droid.com/games/skyrim-se/): «Скрижаль Стены Слов» (RU/EN) под Skyrim SE 1.7.104 без SKSE: живой спавнер из памяти, 14 телепортов, погода, 18 навыков, Save Vault и .CT с 15 функциями.
-- [Gothic 1 Remake (v1.0)](https://neoru-droid.com/games/gothic-1-remake/): Панель «Скрижаль» (RU/EN): живые шкалы HP/MP, 47 предметов с поиском, 24-часовой циферблат Миненталя, точка возврата, бэкап сейвов и таблица .CT с 11 функциями.
-- [Heroes of Might and Magic: Olden Era (v1.0)](https://neoru-droid.com/games/homm-olden-era/): Кодекс Полководца (RU/EN): 8 ресурсов, конструктор 7 слотов армии (155 юнитов), 320 артефактов, 24 сета, магия, законы, таблица .CT с 18 функциями и сейв Храма.
-- [Hades II (v1.0)](https://neoru-droid.com/games/hades-2/): «Гримуар Гекаты» для Hades II 1.0: призыв даров 12 богов, выбор награды следующей двери, Арканы, Аспекты, бэкап сейва и таблица .CT с 15 функциями.
-- [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/games/drunken-goddess-reflux/): Поднос богини и бесплатная таблица .CT с 11 функциями: рентген 3 рюмок под столом, подмена напитков, градус и ключи.
-- [10 Million Pixels (v1.0)](https://neoru-droid.com/games/10-million-pixels/): Перевёл игру на русский и собрал отдельное мод-меню «Оптиметр 10MP» (RU / EN): сонар, защита Золотого пикселя, лаборатория шаров, .CT и сейвы.
-- [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/games/attack-on-titan-3/): Полный русификатор текста v1.0, «Полевой планшет Разведкорпуса» v1.3.1 и обратимая таблица .CT v1.7 с 38 функциями для Attack on Titan 3.
-- [R.E.P.O. (v1.0)](https://neoru-droid.com/games/repo/): Терминал Налоговика и таблица .CT с 17 функциями под v0.5.4: живой радар Т.Л.Ж.К., 3D-сканер, спавнер с 3D-иконками, магнит ценностей и 13 апгрейдов.
-- [Moon Sweepers (v1.0.1)](https://neoru-droid.com/games/moon-sweepers/): Бесплатно доступны таблица Cheat Engine и сохранение. Мод-меню проходит проверку.
-- [Valheim (v1.0)](https://neoru-droid.com/games/valheim/): Рунный Щит Вальгаллы и обратимая таблица .CT с 20 функциями под 1.0.32 (Deep North): компас Вегвизир, русский спавнер 909 предметов и все 7 сил боссов.
-- [Tainted Grail: The Fall of Avalon (v1.0)](https://neoru-droid.com/games/tainted-grail-foa/): Походный фолиант «Хроника Авалона» и таблица .CT с 46 функциями под билд 26288436: Диск Вирднесса, спавнер 3 000+ предметов и DLC Саррас.
-- [Professor Layton and the New World of Steam (v1.0.1)](https://neoru-droid.com/games/professor-layton-new-world-of-steam/): Перевёл игру на русский и собрал мод-меню «Полевой саквояж Профессора» (RU / EN): загадки по F6, подсказки за 0 монет, хронометр, .CT и сейв.
-- [Schedule I (v1.0)](https://neoru-droid.com/games/schedule-i/): «Кейс Хайленд-Лаб» и обратимая таблица .CT с 16 функциями под v0.4.7f12: покупки $0, стелс, рост x60 и лаба.
-- [Abyssal Lapidary (v1.0.2)](https://neoru-droid.com/games/abyssal-lapidary/): «Саквояж огранщика», обратимая таблица .CT и сейв «Богатый старт» (250 000 монет) под v1.0.4.
-- [FINAL FANTASY RESONANCE (v1.0)](https://neoru-droid.com/games/final-fantasy-resonance/): Полный русификатор (текст, шрифты и 13 текстур обучения), мод-меню «Кристальная Скрижаль Резонанса» с 22 функциями, .CT с 14 функциями и 2 стартовых сейва.
-- [Lost Bitcoin (v1.0)](https://neoru-droid.com/games/lost-bitcoin/): Радар покажет, где искать флешку с биткоином и как глубоко она зарыта. Сверните меню, чтобы следить за направлением во время поиска.
-- [Melvor Idle 2: A RuneScape Adventure (v1.0)](https://neoru-droid.com/games/melvor-idle-2/): Полный русский перевод игры, внутриигровое мод-меню «Рунная Шкатулка Мастера» с 22 функциями, таблица .CT с 16 функциями и 2 сохранения под 0.11.7-alpha.
-- [Dirt Town (v1.0)](https://neoru-droid.com/games/dirt-town/): Выберите одну из 23 машин и сравните тягу на одном и том же подъёме. В «Пульте прораба» можно менять погоду и следить за тягой в кН.
-- [Dumpster Gang (v1.0.2)](https://neoru-droid.com/games/dumpster-gang/): Планшет-досье Поли: шкала тревоги Ловца, невидимка, соло-сила переноски, гардероб шляп, таблица .CT с 10 функциями и сейв «Свободный старт».
-- [Hollow Knight: Silksong (v1.0.2)](https://neoru-droid.com/games/hollow-knight-silksong/): Поставьте Шёлковый якорь перед боем с боссом. После неудачной попытки можно вернуться к якорю и сразу попробовать ещё раз.
-- [Cult of the Lamb (v1.0)](https://neoru-droid.com/games/cult-of-the-lamb/): «Книга Культа»: расклад Таро с Колесом Ритуалов, обе ветки Доктрин, призыв Епископов, чертежи, заморозка дня, арсенал с иконками, .CT и сейв.
-- [Probably Stolen (v1.1)](https://neoru-droid.com/games/probably-stolen/): Нажмите F2 у прилавка. Визор покажет, сколько у клиента денег и каковы шансы договориться о более высокой цене.
-- [Thief: The Dark Project Remastered (v1.7.5)](https://neoru-droid.com/games/thief-remastered/): Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.4, озвучка WebCool/Dark Fate, мод-меню и .CT.
-- [Mewgenics (v1.0.1)](https://neoru-droid.com/games/mewgenics/): «Лаборатория доктора Бини» и таблица Cheat Engine: спавн секретных котов, бессмертие, ваншот, колбы расчёта инбридинга и Реаниматор.
-- [Graveyard Keeper 2 (v1.1)](https://neoru-droid.com/games/graveyard-keeper-2/): «Фолиант Хранителя»: магнит лута и сфер, быстрый сон, Гримуар алхимии с фильтром рун, слоты бэкапа сейвов и режим песочницы.
-- [Orion Blue (v1.1)](https://neoru-droid.com/games/orion-blue/): «Бортовой журнал Ориона»: рыбалка без обрыва, каталог предметов и рыб, шпаргалка подарков для жителей и открытие флота. Плюс .CT и сейв.
-- [GrimKeep (v1.1)](https://neoru-droid.com/games/grimkeep/): «Чаша Костей»: редактор граней кубиков, расчёт комбо атаки и защиты, пресеты чаши и справочник предметов. Плюс таблица .CT и сохранение.
-- [SULFUR (v1.2)](https://neoru-droid.com/games/sulfur/): «Книга Прихода» для SULFUR 1.0: страховка лута при смерти, книга рецептов Кулинарии, Мастерская масел, каталог предметов, биомы, .CT и сейв.
-- [Warhammer 40,000: Dawn of War IV (v2.4)](https://neoru-droid.com/games/dawn-of-war-4/): В «Когитаторе» можно вызвать подкрепление, пополнить ресурсы и замедлить одиночный бой.
-- [Warhammer Survivors (v1.3)](https://neoru-droid.com/games/warhammer-survivors/): Когитатор Оружейной для 40K и AoS: граф эволюций, ДПС-метр, выдача пушек и карт Таро, боевые режимы и краски. Плюс таблица .CT и сейв.
-- [Rage in Peace (v1.1)](https://neoru-droid.com/games/rage-in-peace/): Сюжет, досье Тимми, карта глав, субтитры и меню на русском, плюс перерисованные логотип Т.Р.А.Г.И.К. и штамп ПОГИБ.
-- [Transport Fever 3 (v1.1)](https://neoru-droid.com/games/transport-fever-3/): Lua-моды «Пульт диспетчера», «Конструктор карты» и «Все эпохи (1850-2050)» для Windows, Steam Deck и macOS, плюс таблица .CT.
-- [9 Kings (v1.3)](https://neoru-droid.com/games/9-kings/): «Стол Короля»: Архитектор поля 5x5, Конструктор руки, бесплатные рероллы, множители армии и указы. Плюс таблица .CT и стартовый сейв.
-- [Grand Theft Auto VI (v3.4)](https://neoru-droid.com/games/gta-6/): Набор GTA VI v3.4: Vice Graphite UI, радар Леониды, масштаб 100-175%, FullSuite 1-клик, обновление v2.0-v3.3, Chaos Mod v3.4, Suite Hub и .CT с 22 функциями.
-- [Dungeonbound (v1.1)](https://neoru-droid.com/games/dungeonbound/): «Гримуар Подземелий» для соло-режима: бессмертие, враги с 1 ОЗ, золото, легендарный комплект и открытие героев. Плюс таблица .CT и сохранение.
-- [Am I Nima (v1.14)](https://neoru-droid.com/games/am-i-nima/): Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение.
-- [Never Sort By Color (v1.1)](https://neoru-droid.com/games/never-sort-by-color/): «Органайзер ящиков»: автосортировка деталей, навыки без отката, сборка MOC и укладка ящиков. Плюс таблица .CT и стартовое сохранение.
-- [Can 'Em All (v1.1)](https://neoru-droid.com/games/can-em-all/): «Пульт цеха»: автосбор в фарш-машины, джекпот слота, сияющие банки, пауза смены и всё оружие. Плюс таблица .CT и стартовое сохранение.
-- [Find The Needle (v1.1)](https://neoru-droid.com/games/find-the-needle/): «Пульт ангара»: 3D-сканер игл сквозь стог, телепорт, раскопка воронки, все технологии и полёт. Плюс таблица .CT и стартовое сохранение.
-- [Sandustry (v1.1)](https://neoru-droid.com/games/sandustry/): «Пульт фабрики»: ресурсы, энергия сети, бесплатные технологии, все постройки и снаряжение. Плюс таблица .CT и стартовое сохранение.
-- [Reshine (v1.1)](https://neoru-droid.com/games/reshine/): «Картотека реставратора»: разборка, очистка и электролиз в 1 клик, подсветка грязи и открытие каталога. Плюс таблица .CT и сохранение.
-- [Rekindled: Cozy Tavern Life (v1.2)](https://neoru-droid.com/games/rekindled/): Интерфейс, книга таверны и диалоги на русском с кириллическими шрифтами. Отдельно доступны «Книга трактирщика», .CT и сохранение.
-- [Slotbound (v1.2)](https://neoru-droid.com/games/slotbound/): Панель «Механизм слота»: бесплатные спины, бессмертная база, редкость юнитов и улучшения кузни. Плюс таблица .CT и стартовое сохранение.
-- [No Asteroids (v1.8)](https://neoru-droid.com/games/no-asteroids/): Бортовой терминал SX-19: кислород, джетпак, безлимитный трюм, батарея орудий корабля, дроны и апгрейды. Плюс таблица .CT и сохранение.
-- [PC Store Together (v1.1)](https://neoru-droid.com/games/pc-store-together/): Панель StoreOS: деньги и репутация, все навыки ремонта, мгновенная чистка ПК от пыли и вирусов, охлаждение. Плюс .CT и сохранение.
-- [The Magus Circle (v1.2)](https://neoru-droid.com/games/the-magus-circle/): Диалоги, заклинания, реликвии и достижения на русском с пиксельными шрифтами. Отдельно доступны гримуар мод-меню и таблица .CT.
-- [Ski-E-O! Ski Resort Tycoon (v1.1)](https://neoru-droid.com/games/ski-e-o/): Стартовый бюджет, заморозка счёта, репутация курорта, бесплатные снегопушки, быстрая камера и ускорение симуляции. Плюс .CT и сейв.
-- [Dice Hoarder (v1.1)](https://neoru-droid.com/games/dice-hoarder/): Прокачка всех навыков, бесконечная выносливость, дальний захват, автокрафт и автосортировка. Плюс таблица .CT и сохранение.
-- [SHRED A BILLION (v1.1)](https://neoru-droid.com/games/shred-a-billion/): Деньги и слитки, очки навыков, все инструменты со старта, магнит купюр, полёт и ускорение игры. Плюс таблица .CT и сохранение.
-- [One More Lawn (v1.1)](https://neoru-droid.com/games/one-more-lawn/): Ускоренная косилка, широкая дека, бесконечное топливо, мгновенный покос участка, деньги и смена погоды. Плюс таблица .CT.
-- [How They Built the Pyramids (v2.1)](https://neoru-droid.com/games/how-they-built-the-pyramids/): «Скрижаль Зодчего»: достройка ярусов, Золотой кирпич, казна, ушабти, быстрая сушка и конвейеры, телепорты, таблица .CT и сохранение.
-- [Booster Pack Heroes (v1.1)](https://neoru-droid.com/games/booster-pack-heroes/): Запас всех валют, неуязвимая башня, урон курсора, гарантированные фольгированные и гигантские карты в бустерах. Плюс .CT и сейв.
-- [Here Comes the Horde (v1.2)](https://neoru-droid.com/games/here-comes-the-horde/): Неуязвимая стена, быстрый призыв отрядов, бесплатная стройка, множители золота и душ и таланты за 1 душу. Плюс таблица .CT.
-- [Playrooms (v1.1)](https://neoru-droid.com/games/playrooms/): Интерфейс Playrooms95, реплики скрепки Балли, письма и телетекст на русском. Отдельно доступны мод-меню и таблица .CT.
-- [Deleted Wiki: Clean Up the Lost Files (v1.1)](https://neoru-droid.com/games/deleted-wiki/): Каталог, форум, скрипты, реплики вИИрона и умный поиск е/ё на русском. Отдельно доступны мод-меню и таблица .CT.
-- [Frontier Tale (v1.6)](https://neoru-droid.com/games/frontier-tale/): Сюжетные диалоги, предметы, рецепты, задания, мини-карта и редактор карт на русском под патч 2.2.1.
-- [Zombies Aren't Real (v2.3)](https://neoru-droid.com/games/zombies-arent-real/): Перевод кампании и кооператива под 0.46.6. Мод-меню v3.0 «Бортовой планшет AC-130» [EN/RU] (13 городов, пожары, осада, 5 пресетов) и .CT v3.0.
-- [We March as One (v1.3)](https://neoru-droid.com/games/we-march-as-one/): Кампания, древо навыков и достижения на русском с кириллическими шрифтами. Отдельно доступны мод-меню на золото и славу и таблица .CT.
-- [Grim Trials (v1.1)](https://neoru-droid.com/games/grim-trials/): Сюжет Академии, навыки, благословения, снаряжение, гримуар, кат-сцены и достижения на русском с родными кириллическими шрифтами.
-- [Broken Reality (v1.1)](https://neoru-droid.com/games/broken-reality/): Диалоги всех локаций, задания журнала, 3D-реплики, браузер, терминалы и имена персонажей на русском без правки файлов игры.
+- [Drink the Ocean (v1.0)](https://neoru-droid.com/games/drink-the-ocean/): В «Пульте океана» можно менять уровень воды, управлять флотом и переноситься к артефактам. Отдельная таблица Cheat Engine доступна бесплатно.
+- [Path of Exile 2 (v1.0.1)](https://neoru-droid.com/poe2/): Начните с одного из 10 готовых билдов или импортируйте свой из PoB2. «Гримуар Изгнанника» покажет дерево пассивных навыков и поможет оценить вещи.
+- [Defilade (v1.2)](https://neoru-droid.com/games/defilade/): Включите русский язык в настройках, чтобы читать досье и радиосообщения. Отдельный мод позволяет выбрать сторону для каждого из 36 типов бойцов.
+- [The Witcher 3: Wild Hunt - Remastered (v1.0)](https://neoru-droid.com/games/witcher-3-remastered/): В «Кодексе Волка» можно найти вещь по названию, собрать комплект и перенестись в одну из 17 точек. Для установки не нужен Script Merger.
+- [The Elder Scrolls V: Skyrim Special Edition (v1.0)](https://neoru-droid.com/games/skyrim-se/): Найдите снаряжение из игры, дополнений и модов по названию на русском или английском. Выберите количество и добавьте вещи в инвентарь без SKSE.
+- [Gothic 1 Remake (v1.0)](https://neoru-droid.com/games/gothic-1-remake/): Сохраните точку возврата перед вылазкой. В «Скрижали» можно перевести часы Миненталя, найти нужный предмет и сделать копию сохранения.
+- [Heroes of Might and Magic: Olden Era (v1.0)](https://neoru-droid.com/games/homm-olden-era/): Для армии из семи отрядов доступны 155 типов существ. Выберите герою снаряжение из 320 артефактов или возьмите один из 24 готовых наборов.
+- [Hades II (v1.0)](https://neoru-droid.com/games/hades-2/): Выберите награду за следующей дверью и сочетайте дары 12 богов. В «Гримуаре Гекаты» можно сделать резервную копию сохранения.
+- [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/games/drunken-goddess-reflux/): Рентген показывает содержимое всех трёх рюмок, даже когда они под столом. Перед выбором можно подменить напиток.
+- [10 Million Pixels (v1.0)](https://neoru-droid.com/games/10-million-pixels/): Перевёл игру на русский. Отдельный мод «Оптиметр» помогает найти Золотой пиксель по сигналу сонара и защитить его от ударов шаров.
+- [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/games/attack-on-titan-3/): Перевёл кампанию, диалоги и обучение. В планшете Разведкорпуса можно отдельно настроить камеру для сражений и лагеря.
+- [R.E.P.O. (v1.0)](https://neoru-droid.com/games/repo/): Радар отмечает ценности, монстров и точки сбора. Подойдите к тележке и включите магнит, чтобы подтянуть к ней добычу.
+- [Moon Sweepers (v1.0.1)](https://neoru-droid.com/games/moon-sweepers/): Во втором слоте сохранения уже есть 500 000 долларов. Сохранение и таблица Cheat Engine бесплатны. Мод-меню пока проходит проверку.
+- [Valheim (v1.0)](https://neoru-droid.com/games/valheim/): Перед отплытием задайте направление ветра и погоду. Компас Вегвизир также позволяет менять время суток и открывать всю карту.
+- [Tainted Grail: The Fall of Avalon (v1.0)](https://neoru-droid.com/games/tainted-grail-foa/): Откройте личный сундук в пути. В «Хронике Авалона» есть поиск по названию среди 3 000 с лишним предметов, в том числе из дополнения «Саррас».
+- [Professor Layton and the New World of Steam (v1.0.1)](https://neoru-droid.com/games/professor-layton-new-world-of-steam/): Перевёл диалоги, дневник и загадки. Если решение не даётся, можно взять подсказку без монет или нажать F4, чтобы сохранить пикараты при ошибке.
+- [Schedule I (v1.0)](https://neoru-droid.com/games/schedule-i/): На карте Хайленд-Пойнта можно перемещаться между шестью районами. В меню также есть режим скрытности и бесплатные покупки.
+- [Abyssal Lapidary (v1.0.4)](https://neoru-droid.com/games/abyssal-lapidary/): «Саквояж огранщика» v1.0.4, обратимая таблица .CT v1.2 и сейв «Богатый старт» (250 000 монет) под v1.0.7.
+- [FINAL FANTASY RESONANCE (v1.0)](https://neoru-droid.com/games/final-fantasy-resonance/): Перевёл текст игры и 13 обучающих изображений. Нажмите F2, чтобы открыть боевую панель и вылечить весь отряд, не выходя из боя.
+- [Lost Bitcoin (v1.0)](https://neoru-droid.com/games/lost-bitcoin/): Радар показывает, в какую сторону идти и на какой глубине искать флешку. Отметьте до трёх мест, чтобы позже вернуться за сейфом или золотым ломом.
+- [Melvor Idle 2: A RuneScape Adventure (v1.0)](https://neoru-droid.com/games/melvor-idle-2/): Перевёл игру на русский. В «Рунной шкатулке» можно настроить скорость боя и набор опыта по отдельности, а также сравнить прогресс в 25 навыках.
+- [Dirt Town (v1.0)](https://neoru-droid.com/games/dirt-town/): Выберите машину по фотографии и сравните тягу на одном склоне в разную погоду. Если машина перевернётся, нажмите F4, чтобы поставить её на колёса.
+- [Dumpster Gang (v1.0.2)](https://neoru-droid.com/games/dumpster-gang/): Следите за шкалой тревоги, чтобы вовремя скрыться от Ловца. В одиночной игре можно переносить тяжёлую добычу без напарника.
+- [Hollow Knight: Silksong (v1.0.2)](https://neoru-droid.com/games/hollow-knight-silksong/): Поставьте Шёлковый якорь перед боем с боссом. Можно сохранить до трёх точек возврата, следить за здоровьем босса и считать попадания.
+- [Cult of the Lamb (v1.0)](https://neoru-droid.com/games/cult-of-the-lamb/): Сочетайте доктрины из обеих веток. В «Книге Культа» можно остановить ход дня и выбрать обряд на колесе ритуалов.
+- [Probably Stolen (v1.1)](https://neoru-droid.com/games/probably-stolen/): Нажмите F2 у прилавка. Визор версии 2.0 покажет бюджет клиента, цену вещи и шанс продать её дороже. Он же предупредит о контрольной закупке.
+- [Thief: The Dark Project Remastered (v1.7.5)](https://neoru-droid.com/games/thief-remastered/): Для Thief Gold можно выбрать перевод DarkFate или neoru-droid. На русском доступны и кампании «Тусклое зеркало», «Хранилище» и The Black Parade.
+- [Mewgenics (v1.0.1)](https://neoru-droid.com/games/mewgenics/): Сравните родство трёх пар котов в лаборатории доктора Бини. Из того же меню можно вызвать секретных котов или оживить питомца.
+- [Graveyard Keeper 2 (v1.1)](https://neoru-droid.com/games/graveyard-keeper-2/): Выберите руны, чтобы найти алхимический рецепт. По пути в мастерскую магнит подберёт добычу и сферы технологий.
+- [Orion Blue (v1.1)](https://neoru-droid.com/games/orion-blue/): В «Бортовом журнале Ориона» можно защитить леску от обрыва, ускорить катер и узнать, какой подарок понравится жителю.
+- [GrimKeep (v1.1)](https://neoru-droid.com/games/grimkeep/): В «Чаше Костей» можно менять грани отдельных кубиков. Сравните атаку и защиту нескольких комбинаций до того, как сделаете ход.
+- [SULFUR (v1.2)](https://neoru-droid.com/games/sulfur/): Мастерская позволяет снять масло с оружия и сменить калибр. Перед вылазкой застрахуйте добычу, чтобы не потерять её при гибели.
+- [Warhammer 40,000: Dawn of War IV (v2.4)](https://neoru-droid.com/games/dawn-of-war-4/): В одиночном бою можно замедлить время и вызвать подкрепление. В версии 3.0 «Когитатора» дальность огня увеличивается до двух раз.
+- [Warhammer Survivors (v1.3)](https://neoru-droid.com/games/warhammer-survivors/): Схема эволюций поможет выбрать следующее оружие. Сравните урон в секунду на волне врагов в режимах 40K и Age of Sigmar.
+- [Rage in Peace (v1.1)](https://neoru-droid.com/games/rage-in-peace/): Перевёл диалоги, субтитры, досье Тимми и карту глав. Заново нарисовал логотип Т.Р.А.Г.И.К. и штамп «ПОГИБ» на русском.
+- [Transport Fever 3 (v1.1)](https://neoru-droid.com/games/transport-fever-3/): Сравните затраты на несколько вариантов маршрута. «Пульт диспетчера» позволяет разово пополнить казну или строить бесплатно.
+- [9 Kings (v1.3)](https://neoru-droid.com/games/9-kings/): Переставляйте клетки на поле 5 × 5 и следите за силой армии. В «Столе Короля» можно собрать новую руку и бесплатно сменить предложенные карты.
+- [Grand Theft Auto VI (v3.4)](https://neoru-droid.com/games/gta-6/): Бесплатный набор для фанатских сборок GTA VI на ПК. На радаре видна Леонида, а в гараже можно выбрать одну из 290 моделей и включить полёт.
+- [Dungeonbound (v1.1)](https://neoru-droid.com/games/dungeonbound/): В одиночной игре «Гримуар Подземелий» открывает героев и легендарную экипировку. Для тренировки можно включить бессмертие.
+- [Am I Nima (v1.14)](https://neoru-droid.com/games/am-i-nima/): На русском можно прочитать дневник Нимы, вывески и надписи на кодовом замке. Мод «Тетрадь Нимы» устанавливается отдельно.
+- [Never Sort By Color (v1.1)](https://neoru-droid.com/games/never-sort-by-color/): «Органайзер ящиков» берёт на себя сортировку деталей и укладку. Между волнами можно заняться сборкой моделей и использовать навыки без перезарядки.
+- [Can 'Em All (v1.1)](https://neoru-droid.com/games/can-em-all/): Остановите таймер смены и включите автосбор сырья для фарш-машин. В «Пульте цеха» можно открыть всё оружие и получить сияющие банки.
+- [Find The Needle (v1.1)](https://neoru-droid.com/games/find-the-needle/): Сканер показывает расстояние до каждой из 24 игл в стоге. Можно перенестись к выбранной метке и начать раскопки рядом с ней.
+- [Sandustry (v1.1)](https://neoru-droid.com/games/sandustry/): Проверьте новую производственную линию. «Пульт фабрики» открывает постройки, отменяет плату за исследования и добавляет энергию в сеть.
+- [Reshine (v1.1)](https://neoru-droid.com/games/reshine/): Подсветка покажет, где осталась грязь. В «Картотеке реставратора» выберите предмет и запустите разборку, очистку или электролиз.
+- [Rekindled: Cozy Tavern Life (v1.2)](https://neoru-droid.com/games/rekindled/): Перевёл диалоги, интерфейс и записи в книге таверны. Отдельно доступны «Книга трактирщика» и таблица Cheat Engine.
+- [Slotbound (v1.2)](https://neoru-droid.com/games/slotbound/): Испытайте разные составы отряда с бесплатными вращениями и улучшениями кузни. Пока мод включён, результаты не попадают в таблицу лидеров.
+- [No Asteroids (v1.8)](https://neoru-droid.com/games/no-asteroids/): Бортовой терминал SX-19 снимает ограничения на кислород, топливо для ранца и вместимость трюма. Можно дольше добывать ресурсы вдали от корабля.
+- [PC Store Together (v1.1)](https://neoru-droid.com/games/pc-store-together/): В StoreOS можно открыть все навыки ремонта, очистить компьютер клиента от пыли и вирусов и настроить охлаждение.
+- [The Magus Circle (v1.2)](https://neoru-droid.com/games/the-magus-circle/): Перевёл сюжет, заклинания, свойства реликвий и достижения. В отдельном гримуаре можно включить бессмертие и пополнить запас маны.
+- [Ski-E-O! Ski Resort Tycoon (v1.1)](https://neoru-droid.com/games/ski-e-o/): Проверьте, где лучше поставить снегопушки. На время эксперимента можно отключить плату за них и зафиксировать сумму на счёте курорта.
+- [Dice Hoarder (v1.1)](https://neoru-droid.com/games/dice-hoarder/): Дальний захват помогает собирать кубики без лишних пробежек. В меню можно включить сортировку находок и прокачать все восемь навыков.
+- [SHRED A BILLION (v1.1)](https://neoru-droid.com/games/shred-a-billion/): Магнит собирает купюры на ходу. Можно открыть все инструменты в начале игры и получить скидку 95% на улучшения.
+- [One More Lawn (v1.1)](https://neoru-droid.com/games/one-more-lawn/): Увеличьте ширину покоса до 4,4 м и скорость косилки в 2,5 раза. Чтобы не прерываться на заправку, отключите расход топлива.
+- [How They Built the Pyramids (v2.1)](https://neoru-droid.com/games/how-they-built-the-pyramids/): «Скрижаль Зодчего» ускоряет сушку кирпичей и движение конвейеров. Если ярус уже почти готов, его можно достроить сразу.
+- [Booster Pack Heroes (v1.1)](https://neoru-droid.com/games/booster-pack-heroes/): Защитите башню и пополните запас монет. В настройках бустеров можно гарантировать выпадение фольгированных и гигантских карт.
+- [Here Comes the Horde (v1.2)](https://neoru-droid.com/games/here-comes-the-horde/): Укрепите стену перед волной и ускорьте призыв бойцов. В меню можно убрать плату за стройку и снизить цену каждого таланта до одной души.
+- [Playrooms (v1.1)](https://neoru-droid.com/games/playrooms/): Скрепка Балли даёт подсказки на русском. Перевёл также письма, телетекст, описания навыков и интерфейс Playrooms95.
+- [Deleted Wiki: Clean Up the Lost Files (v1.1)](https://neoru-droid.com/games/deleted-wiki/): Перевёл статьи, форум и диалоги. В поиске можно набрать «е» вместо «ё» и всё равно найти нужную статью.
+- [Frontier Tale (v1.6)](https://neoru-droid.com/games/frontier-tale/): В версии 2.2.1 можно читать задания, разбирать рецепты и создавать карты на русском. Перевёл также названия предметов и подписи на мини-карте.
+- [Zombies Aren't Real (v2.3)](https://neoru-droid.com/games/zombies-arent-real/): Перевёл кампанию, кооператив и редактор карт. В версии 3.0 планшета AC-130 можно выбрать город, начать осаду и отметить очаги пожаров на карте.
+- [We March as One (v1.3)](https://neoru-droid.com/games/we-march-as-one/): Перевёл кампанию и древо навыков. В отдельном меню можно добавить золото и славу.
+- [Grim Trials (v1.1)](https://neoru-droid.com/games/grim-trials/): В Академии можно пройти сюжет на русском и разобраться в свойствах каждого благословения. Для кириллицы использовал шрифты игры.
+- [Broken Reality (v1.1)](https://neoru-droid.com/games/broken-reality/): Внутриигровые сайты, сообщения на терминалах и реплики прохожих теперь можно читать по-русски. Перевёл и журнал заданий.
 
 ## Games (EN)
-- [Drink the Ocean (v1.0)](https://neoru-droid.com/en/games/drink-the-ocean/): Bilingual Ocean Console mod menu (EN / RU) for Drink the Ocean v0.5.6: ocean level, wallet, gold bars, fleet, 5 boosts, artifact teleports, and .CT.
-- [Path of Exile 2 (v1.0.1)](https://neoru-droid.com/en/poe2/): Exile's Grimoire (EN / RU): free Read-Only overlay & web planner with 10 starter builds, 4,916-node passive tree, Acts 1-6 tracker, Ctrl+C appraiser, and .build export.
-- [Defilade (v1.2)](https://neoru-droid.com/en/games/defilade/): Bilingual (EN / RU) HQ Console mod menu for Defilade with a 36-unit battlefield spawner, drop radar, free camera presets, combat toggles, and free standalone .CT tables.
-- [The Witcher 3: Wild Hunt - Remastered (v1.0)](https://neoru-droid.com/en/games/witcher-3-remastered/): Wolf Codex mod menu (EN/RU) for The Witcher 3 Remastered v5.02 DX12 with no Script Merger: 4,095-item live spawner, teleports, 10 weathers, save backup, and free 11-option .CT table.
-- [The Elder Scrolls V: Skyrim Special Edition (v1.0)](https://neoru-droid.com/en/games/skyrim-se/): Word Wall Tablet mod menu (EN/RU) for Skyrim SE 1.7.104 with no SKSE: live 4,096+ memory spawner, 14 teleports, weather, 18 skills, Save Vault, and free 15-option .CT table.
-- [Gothic 1 Remake (v1.0)](https://neoru-droid.com/en/games/gothic-1-remake/): Colony Tablet mod menu (EN/RU): live HP/MP bars, 47-item spawner with search, 24h Colony Dial, bookmark and camp runes, save backup, and free 11-option .CT table.
-- [Heroes of Might and Magic: Olden Era (v1.0)](https://neoru-droid.com/en/games/homm-olden-era/): Commander's Codex mod menu (RU/EN): 8 resources, 7-slot army builder (155 units), 320 artifacts, 24 sets, magic, laws, reversible 18-option .CT table, and Temple save.
-- [Hades II (v1.0)](https://neoru-droid.com/en/games/hades-2/): Hecate's Grimoire mod-menu (Circle of 12 Olympus gods, boon forge, Next Door Reward director, Chronos scale, Arcana, Aspects) and 15-option .CT table for 1.0.
-- [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/en/games/drunken-goddess-reflux/): Goddess Bar Tray mod-menu and free 11-option .CT table: live 3-glass X-Ray strip, drink swap, alcohol/TP control & keys.
-- [10 Million Pixels (v1.0)](https://neoru-droid.com/en/games/10-million-pixels/): Bilingual (EN / RU) right-dock 10MP Optimeter mod menu with Pixel Sonar, Golden Pixel guard, Ball Lab, free .CT tables, and Slot 2 + Slot 3 saves.
-- [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/en/games/attack-on-titan-3/): Survey Corps Field Folio Mod Menu v1.3.1 and reversible 38-option .CT table v1.7 for Attack on Titan 3 / A.O.T. 3 (Steam build 26917873).
-- [R.E.P.O. (v1.0)](https://neoru-droid.com/en/games/repo/): Taxman Collector Terminal mod menu and reversible 17-option .CT table for v0.5.4: C.A.R.T. radar, 3D ESP, 3D-icon spawner, loot magnet & 13 upgrades.
-- [Moon Sweepers (v1.0.1)](https://neoru-droid.com/en/games/moon-sweepers/): The Cheat Engine table and save are free to download. The mod menu is still under review.
-- [Valheim (v1.0)](https://neoru-droid.com/en/games/valheim/): Runic Shield of Valhalla mod menu and reversible 20-option .CT table for 1.0.32 (Deep North): Vegvisir compass, 909-item spawner & all 7 boss powers.
-- [Tainted Grail: The Fall of Avalon (v1.0)](https://neoru-droid.com/en/games/tainted-grail-foa/): Avalon Chronicle field tome and reversible 46-option .CT table for build 26288436: Wyrdness Astrolabe, 3,000+ item spawner & Sarras DLC.
-- [Professor Layton and the New World of Steam (v1.0.1)](https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/): Bilingual (EN / RU) Professor's Field Satchel in-game mod menu (Insert), reversible Cheat Engine .CT table, and portable 500-Coin Starter Save for UE 5.8.
-- [Schedule I (v1.0)](https://neoru-droid.com/en/games/schedule-i/): Hyland Lab Stash Case and reversible 16-option .CT table for v0.4.7f12: $0 shops, stealth, 60x grow & instant lab.
-- [Abyssal Lapidary (v1.0.2)](https://neoru-droid.com/en/games/abyssal-lapidary/): Lapidary's Coffer overlay, reversible .CT table, and Day-1 Rich Start save (250,000 coins) for v1.0.4.
-- [FINAL FANTASY RESONANCE (v1.0)](https://neoru-droid.com/en/games/final-fantasy-resonance/): Resonance Crystal Tablet mod-menu (+22, battle dock, live EN/RU), 14-option Cheat Engine tables, 2 Chapter 1 starter saves, and Russian patch.
-- [Lost Bitcoin (v1.0)](https://neoru-droid.com/en/games/lost-bitcoin/): Find the Bitcoin USB drive by direction and depth. Keep the mini radar in view while you dig.
-- [Melvor Idle 2: A RuneScape Adventure (v1.0)](https://neoru-droid.com/en/games/melvor-idle-2/): Change combat speed and XP gain separately, compare skill progress and look up drops in a catalog of 1,810 items.
-- [Dirt Town (v1.0)](https://neoru-droid.com/en/games/dirt-town/): Choose from 23 vehicles and test them on the same hill. Change the weather and watch the pulling force in kN as you climb.
-- [Dumpster Gang (v1.0.2)](https://neoru-droid.com/en/games/dumpster-gang/): Polie's Heist Board: live Catcher attention dial, stealth, solo heavy carry, 6-hat wardrobe, 10-option .CT table, and Free Start save.
-- [Hollow Knight: Silksong (v1.0.2)](https://neoru-droid.com/en/games/hollow-knight-silksong/): Set a Silk Anchor before a boss fight. If an attempt goes wrong, warp back to your anchor and try again.
-- [Cult of the Lamb (v1.0)](https://neoru-droid.com/en/games/cult-of-the-lamb/): Cult Codex Tarot Spread & Ritual Wheel: dual Doctrines, Bishop summoner, blueprints, freeze day, 250+ item arsenal, .CT table, and Day-1 Save.
-- [Probably Stolen (v1.1)](https://neoru-droid.com/en/games/probably-stolen/): Press F2 at the counter to see how much the customer can spend and how likely they are to accept a higher price.
-- [Thief: The Dark Project Remastered (v1.7.5)](https://neoru-droid.com/en/games/thief-remastered/): Garrett's Stash in-game mod menu (+24 tools) and standalone 17-option Cheat Engine .CT table with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons.
-- [Mewgenics (v1.0.1)](https://neoru-droid.com/en/games/mewgenics/): Dr. Beanies' Live Lab overlay and Cheat Engine table: God Mode, one-hit kill, secret strays, 3-Vat inbreeding forecast, and Reanimator.
-- [Graveyard Keeper 2 (v1.1)](https://neoru-droid.com/en/games/graveyard-keeper-2/): Find an alchemy recipe from its runes, collect tech orbs as you walk and check the next day on the calendar.
-- [Orion Blue (v1.1)](https://neoru-droid.com/en/games/orion-blue/): Keep the fishing line from snapping, change your boat speed and check which gifts each villager likes.
-- [GrimKeep (v1.1)](https://neoru-droid.com/en/games/grimkeep/): Compare attack and defense rolls, set individual dice and try a different combination before committing to a turn.
-- [SULFUR (v1.2)](https://neoru-droid.com/en/games/sulfur/): Remove oil from a weapon, try a different caliber or keep your loot when a run ends in death.
-- [Warhammer 40,000: Dawn of War IV (v2.4)](https://neoru-droid.com/en/games/dawn-of-war-4/): Use the Cogitator to call in reinforcements, refill resources and slow down single-player battles.
-- [Warhammer Survivors (v1.3)](https://neoru-droid.com/en/games/warhammer-survivors/): Plan a weapon evolution, test it against a wave and check how much damage it deals per second.
-- [Transport Fever 3 (v1.1)](https://neoru-droid.com/en/games/transport-fever-3/): Build a test route without construction costs or give your company a one-time grant and keep the normal running costs.
-- [9 Kings (v1.3)](https://neoru-droid.com/en/games/9-kings/): Move two tiles on the board, build a hand from the card catalog and compare how different layouts affect your army.
-- [Grand Theft Auto VI (v3.4)](https://neoru-droid.com/en/games/gta-6/): GTA VI v3.4 suite for 50+ PC forks: Vice Graphite UI, Leonida radar, 100-175% scale, FullSuite 1-click setup, Chaos Mod v3.4, Suite Hub & 22-option .CT table.
-- [Slotbound (v1.2)](https://neoru-droid.com/en/games/slotbound/): Try out unit combinations with free spins and rerolls. The mod disables leaderboard submissions.
-- [No Asteroids (v1.8)](https://neoru-droid.com/en/games/no-asteroids/): SX-19 Onboard Terminal: infinite O2 and jetpack, unlimited cargo, ship gun battery, drones, and upgrades, plus a .CT table and starter save.
-- [Zombies Aren't Real (v2.3)](https://neoru-droid.com/en/games/zombies-arent-real/): English and Russian AC-130 Slate mod menu v3.0 (Steam 0.46.6): 13 cities unlocked, disaster physics, siege mode, 5 presets, and free CE 7.4+ .CT.
+- [Drink the Ocean (v1.0)](https://neoru-droid.com/en/games/drink-the-ocean/): Adjust the water level, manage your fleet and jump to artifacts with the Ocean Console. A free Cheat Engine table is also available.
+- [Path of Exile 2 (v1.0.1)](https://neoru-droid.com/en/poe2/): Choose one of 10 starter builds or import your own from PoB2. Exile’s Grimoire lets you plan passives and appraise items.
+- [Defilade (v1.2)](https://neoru-droid.com/en/games/defilade/): Choose from 36 unit types in the HQ Console. Deploy each as an ally, an enemy or a rebel.
+- [The Witcher 3: Wild Hunt - Remastered (v1.0)](https://neoru-droid.com/en/games/witcher-3-remastered/): Search 4,095 items by name in the Wolf Codex and equip a full set. Teleport to any of 17 locations. No Script Merger required.
+- [The Elder Scrolls V: Skyrim Special Edition (v1.0)](https://neoru-droid.com/en/games/skyrim-se/): Search the base game, expansions and installed mods for equipment. Pick a quantity and add it to your inventory without SKSE.
+- [Gothic 1 Remake (v1.0)](https://neoru-droid.com/en/games/gothic-1-remake/): Mark a return point before exploring the Colony. Use the tablet to set the time of day, search for items and back up your save.
+- [Heroes of Might and Magic: Olden Era (v1.0)](https://neoru-droid.com/en/games/homm-olden-era/): Fill seven army slots from 155 unit types. Equip your hero with one of 24 sets or choose individual pieces from 320 artifacts.
+- [Hades II (v1.0)](https://neoru-droid.com/en/games/hades-2/): Choose the next chamber’s reward and combine boons from 12 Olympians. Back up your save before trying a new build.
+- [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/en/games/drunken-goddess-reflux/): See what’s in each of the three glasses while they’re under the table. Swap a drink before you make your choice.
+- [10 Million Pixels (v1.0)](https://neoru-droid.com/en/games/10-million-pixels/): Find the Golden Pixel with sonar and protect it from hits. In the Ball Lab you can adjust the damage each ball deals.
+- [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/en/games/attack-on-titan-3/): Set separate camera distances for battle and camp. Zoom out to keep more fighters in view during combat.
+- [R.E.P.O. (v1.0)](https://neoru-droid.com/en/games/repo/): Locate valuables, monsters and collection points on the radar. Turn on the magnet to pull loot toward the cart.
+- [Moon Sweepers (v1.0.1)](https://neoru-droid.com/en/games/moon-sweepers/): Load slot 2 to start with $500,000. The save and Cheat Engine table are free. The mod menu is still under review.
+- [Valheim (v1.0)](https://neoru-droid.com/en/games/valheim/): Set a tailwind before you sail. The Vegvisir compass also lets you change the weather, set the time of day and reveal the map.
+- [Tainted Grail: The Fall of Avalon (v1.0)](https://neoru-droid.com/en/games/tainted-grail-foa/): Open your stash on the road and search over 3,000 items by name. The catalog includes equipment from the Sarras expansion.
+- [Professor Layton and the New World of Steam (v1.0.1)](https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/): Try a puzzle again without losing picarats. Press F4 to turn off the penalty, or get a hint without spending a coin.
+- [Schedule I (v1.0)](https://neoru-droid.com/en/games/schedule-i/): Teleport to any of the six districts in Hyland Point. You can also turn on stealth and make purchases free.
+- [Abyssal Lapidary (v1.0.4)](https://neoru-droid.com/en/games/abyssal-lapidary/): Lapidary's Coffer overlay v1.0.4, reversible .CT table v1.2, and Day-1 Rich Start save (250,000 coins) for v1.0.7.
+- [FINAL FANTASY RESONANCE (v1.0)](https://neoru-droid.com/en/games/final-fantasy-resonance/): Press F2 to open the battle panel and heal the entire party. Two starter saves are included.
+- [Lost Bitcoin (v1.0)](https://neoru-droid.com/en/games/lost-bitcoin/): Use the radar to find the USB drive and see how deep to dig. Save up to three waypoints for safes or gold scrap.
+- [Melvor Idle 2: A RuneScape Adventure (v1.0)](https://neoru-droid.com/en/games/melvor-idle-2/): Adjust combat speed and XP gain separately. Compare progress across 25 skills and check drops in a catalog of 1,810 items.
+- [Dirt Town (v1.0)](https://neoru-droid.com/en/games/dirt-town/): Compare the pulling force of 23 vehicles on the same hill in different weather. Press F4 to put an overturned truck back on its wheels.
+- [Dumpster Gang (v1.0.2)](https://neoru-droid.com/en/games/dumpster-gang/): Watch the Catcher’s alert meter to time your escape. A solo carry option lets you move heavy loot without a teammate.
+- [Hollow Knight: Silksong (v1.0.2)](https://neoru-droid.com/en/games/hollow-knight-silksong/): Save up to three Silk Anchors to retry a boss without the walk back. Track the boss’s health, fight time and hit count.
+- [Cult of the Lamb (v1.0)](https://neoru-droid.com/en/games/cult-of-the-lamb/): Combine both branches of a doctrine in the Cult Codex. Pause the day and choose a ritual from the wheel.
+- [Probably Stolen (v1.1)](https://neoru-droid.com/en/games/probably-stolen/): Press F2 at the counter in version 2.0 to check the customer’s budget. See what the item is worth and your odds of a better deal.
+- [Thief: The Dark Project Remastered (v1.7.5)](https://neoru-droid.com/en/games/thief-remastered/): Slip past a patrol in Ghost mode. You can also quiet Garrett’s footsteps and refill his quiver with water arrows.
+- [Mewgenics (v1.0.1)](https://neoru-droid.com/en/games/mewgenics/): Compare potential breeding pairs in the three lab vats. You can also summon secret cats or bring a cat back to life.
+- [Graveyard Keeper 2 (v1.1)](https://neoru-droid.com/en/games/graveyard-keeper-2/): Filter alchemy recipes by rune and collect loot and tech orbs as you walk. The calendar shows what’s coming up tomorrow.
+- [Orion Blue (v1.1)](https://neoru-droid.com/en/games/orion-blue/): Keep your line from snapping as you reel in a fish. Speed up your boat and check each villager’s favorite gifts.
+- [GrimKeep (v1.1)](https://neoru-droid.com/en/games/grimkeep/): Set each die face and compare attack and defense before you commit to a turn. Save a combination in the Dice Bowl for later.
+- [SULFUR (v1.2)](https://neoru-droid.com/en/games/sulfur/): Remove a weapon oil, switch calibers and insure your loot before heading out. The Parish Book also includes a recipe guide.
+- [Warhammer 40,000: Dawn of War IV (v2.4)](https://neoru-droid.com/en/games/dawn-of-war-4/): Slow down a single-player battle and call in reinforcements. Cogitator 3.0 also lets you double your firing range.
+- [Warhammer Survivors (v1.3)](https://neoru-droid.com/en/games/warhammer-survivors/): Plan a weapon evolution and compare damage per second. Try it against a wave in either 40K or Age of Sigmar.
+- [Transport Fever 3 (v1.1)](https://neoru-droid.com/en/games/transport-fever-3/): Try a new route with a one-time treasury grant and normal running costs. You can also build for free and adjust your fleet.
+- [9 Kings (v1.3)](https://neoru-droid.com/en/games/9-kings/): Swap tiles on a 5 × 5 board and watch your army’s strength change. Build a hand from the card catalog and reroll for free.
+- [Grand Theft Auto VI (v3.4)](https://neoru-droid.com/en/games/gta-6/): A free toolkit for supported fan-made GTA VI builds on PC. Track your position in Leonida, choose from 290 vehicles and take one flying.
+- [Slotbound (v1.2)](https://neoru-droid.com/en/games/slotbound/): Try different units with free spins, change their rarity and unlock forge upgrades. The mod disables leaderboard submissions.
+- [No Asteroids (v1.8)](https://neoru-droid.com/en/games/no-asteroids/): The SX-19 terminal lets you mine with unlimited oxygen. You can also remove the limits on jetpack fuel and cargo space.
+- [Zombies Aren't Real (v2.3)](https://neoru-droid.com/en/games/zombies-arent-real/): Use the AC-130 Slate in version 3.0 to set up a siege in any of 13 cities. Choose a preset or start fires on the map.
