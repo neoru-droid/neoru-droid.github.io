@@ -5,8 +5,15 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:41:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:39:25 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Gothic 1 Remake v1.0.1</title>
+      <link>https://neoru-droid.com/en/games/gothic-1-remake/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/gothic-1-remake/</guid>
+      <description>Colony Tablet mod menu (EN/RU): live HP/MP bars, 47-item spawner with search, 24h Colony Dial, bookmark and camp runes, save backup, and free 11-option .CT table. Early Access v1.0.1 on Boosty until Jan 14, 06:30 UTC.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Moon Sweepers v1.0.3</title>
       <link>https://neoru-droid.com/en/games/moon-sweepers/</link>
@@ -25,7 +32,7 @@
       <title>10 Million Pixels v1.0</title>
       <link>https://neoru-droid.com/en/games/10-million-pixels/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/10-million-pixels/</guid>
-      <description>Find the Golden Pixel with sonar and protect it from hits. In the Ball Lab you can adjust the damage each ball deals.</description>
+      <description>Bilingual (EN / RU) right-dock 10MP Optimeter mod menu with Pixel Sonar, Golden Pixel guard, Ball Lab, free .CT tables, and Slot 2 + Slot 3 saves.</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -40,6 +47,13 @@
       <link>https://neoru-droid.com/en/games/tainted-grail-foa/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/tainted-grail-foa/</guid>
       <description>Avalon Chronicle field tome and reversible 46-option .CT table for build 26288436: Wyrdness Astrolabe, 3,000+ item spawner &amp; Sarras DLC. Early Access v1.0 on Boosty until Jan 10, 15:00 UTC.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Professor Layton and the New World of Steam v1.0.1</title>
+      <link>https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/</guid>
+      <description>Bilingual (EN / RU) Professor's Field Satchel in-game mod menu (Insert), reversible Cheat Engine .CT table, and portable 500-Coin Starter Save for UE 5.8.</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -120,13 +134,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Gothic 1 Remake v1.0</title>
-      <link>https://neoru-droid.com/en/games/gothic-1-remake/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/gothic-1-remake/</guid>
-      <description>Mark a return point before exploring the Colony. Use the tablet to set the time of day, search for items and back up your save. Early Access v1.0 on Boosty until Jan 14, 06:30 UTC.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>FINAL FANTASY RESONANCE v1.0</title>
       <link>https://neoru-droid.com/en/games/final-fantasy-resonance/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/final-fantasy-resonance/</guid>
@@ -152,13 +159,6 @@
       <link>https://neoru-droid.com/en/games/drunken-goddess-reflux/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/drunken-goddess-reflux/</guid>
       <description>See what’s in each of the three glasses while they’re under the table. Swap a drink before you make your choice.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Professor Layton and the New World of Steam v1.0.1</title>
-      <link>https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/</guid>
-      <description>Try a puzzle again without losing picarats. Press F4 to turn off the penalty, or get a hint without spending a coin.</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

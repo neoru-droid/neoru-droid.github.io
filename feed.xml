@@ -5,8 +5,15 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:41:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:39:25 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Gothic 1 Remake v1.0.1</title>
+      <link>https://neoru-droid.com/games/gothic-1-remake/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/gothic-1-remake/</guid>
+      <description>Панель «Скрижаль» (RU/EN): живые шкалы HP/MP, 47 предметов с поиском, 24-часовой циферблат Миненталя, точка возврата, бэкап сейвов и таблица .CT с 11 функциями. (Windows, Steam Deck, патч steam 26394867).</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Moon Sweepers v1.0.3</title>
       <link>https://neoru-droid.com/games/moon-sweepers/</link>
@@ -25,7 +32,7 @@
       <title>10 Million Pixels v1.0</title>
       <link>https://neoru-droid.com/games/10-million-pixels/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/10-million-pixels/</guid>
-      <description>Перевёл игру на русский. Отдельный мод «Оптиметр» помогает найти Золотой пиксель по сигналу сонара и защитить его от ударов шаров. (Windows, Steam Deck, патч steam hotfix 1.0.1 (27298438)).</description>
+      <description>Перевёл игру на русский и собрал отдельное мод-меню «Оптиметр 10MP» (RU / EN): сонар, защита Золотого пикселя, лаборатория шаров, .CT и сейвы. (Windows, Steam Deck, патч steam hotfix 1.0.1 (27298438)).</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -43,10 +50,24 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Professor Layton and the New World of Steam v1.0.1</title>
+      <link>https://neoru-droid.com/games/professor-layton-new-world-of-steam/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/professor-layton-new-world-of-steam/</guid>
+      <description>Перевёл игру на русский и собрал мод-меню «Полевой саквояж Профессора» (RU / EN): загадки по F6, подсказки за 0 монет, хронометр, .CT и сейв. (Windows, Steam Deck, патч steam ver. 1.01 (build 27450458, ue 5.8)).</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Abyssal Lapidary v1.0.4</title>
       <link>https://neoru-droid.com/games/abyssal-lapidary/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/abyssal-lapidary/</guid>
       <description>«Саквояж огранщика» v1.0.4, обратимая таблица .CT v1.2 и сейв «Богатый старт» (250 000 монет) под v1.0.7. (Windows, Steam Deck, патч steam 27480323).</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Playrooms v1.2</title>
+      <link>https://neoru-droid.com/games/playrooms/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/playrooms/</guid>
+      <description>Полный перевод Playrooms 1.0.9 (2 396 строк), включая зимнее событие в молле, адвент-календарь, реплики Балли и телетекст. Отдельно мод-меню и таблица .CT. (Windows, Steam Deck, патч steam 1.0.9 (27546953)).</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -127,13 +148,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Gothic 1 Remake v1.0</title>
-      <link>https://neoru-droid.com/games/gothic-1-remake/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/gothic-1-remake/</guid>
-      <description>Сохраните точку возврата перед вылазкой. В «Скрижали» можно перевести часы Миненталя, найти нужный предмет и сделать копию сохранения. (Windows, Steam Deck, патч steam 26394867).</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>FINAL FANTASY RESONANCE v1.0</title>
       <link>https://neoru-droid.com/games/final-fantasy-resonance/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/final-fantasy-resonance/</guid>
@@ -159,13 +173,6 @@
       <link>https://neoru-droid.com/games/drunken-goddess-reflux/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/drunken-goddess-reflux/</guid>
       <description>Рентген показывает содержимое всех трёх рюмок, даже когда они под столом. Перед выбором можно подменить напиток. (Windows, Steam Deck, патч steam ver.1.0.0).</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Professor Layton and the New World of Steam v1.0.1</title>
-      <link>https://neoru-droid.com/games/professor-layton-new-world-of-steam/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/professor-layton-new-world-of-steam/</guid>
-      <description>Перевёл диалоги, дневник и загадки. Если решение не даётся, можно взять подсказку без монет или нажать F4, чтобы сохранить пикараты при ошибке. (Windows, Steam Deck, патч steam ver. 1.01 (ue 5.8)).</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -390,13 +397,6 @@
       <link>https://neoru-droid.com/games/here-comes-the-horde/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/here-comes-the-horde/</guid>
       <description>Укрепите стену перед волной и ускорьте призыв бойцов. В меню можно убрать плату за стройку и снизить цену каждого таланта до одной души. (Windows, Steam Deck, патч steam 1.2.0 (26864614)).</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Playrooms v1.1</title>
-      <link>https://neoru-droid.com/games/playrooms/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/playrooms/</guid>
-      <description>Скрепка Балли даёт подсказки на русском. Перевёл также письма, телетекст, описания навыков и интерфейс Playrooms95. (Windows, Steam Deck, патч steam 1.0.2 (26787924 / 26705387)).</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
