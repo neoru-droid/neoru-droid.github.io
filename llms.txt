@@ -77,14 +77,14 @@
 - [Hollow Knight: Silksong (v1.0.2)](https://neoru-droid.com/games/hollow-knight-silksong/): Поставьте Шёлковый якорь перед боем с боссом. Можно сохранить до трёх точек возврата, следить за здоровьем босса и считать попадания.
 - [Cult of the Lamb (v1.0)](https://neoru-droid.com/games/cult-of-the-lamb/): Сочетайте доктрины из обеих веток. В «Книге Культа» можно остановить ход дня и выбрать обряд на колесе ритуалов.
 - [Probably Stolen (v1.1)](https://neoru-droid.com/games/probably-stolen/): Нажмите F2 у прилавка. Визор версии 2.0 покажет бюджет клиента, цену вещи и шанс продать её дороже. Он же предупредит о контрольной закупке.
-- [Thief: The Dark Project Remastered (v1.7.5)](https://neoru-droid.com/games/thief-remastered/): Для Thief Gold можно выбрать перевод DarkFate или neoru-droid. На русском доступны и кампании «Тусклое зеркало», «Хранилище» и The Black Parade.
+- [Thief: The Dark Project Remastered (v1.7.5)](https://neoru-droid.com/games/thief-remastered/): Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.4, озвучка WebCool/Dark Fate, мод-меню и .CT.
 - [Mewgenics (v1.0.1)](https://neoru-droid.com/games/mewgenics/): Сравните родство трёх пар котов в лаборатории доктора Бини. Из того же меню можно вызвать секретных котов или оживить питомца.
-- [Graveyard Keeper 2 (v1.1)](https://neoru-droid.com/games/graveyard-keeper-2/): Выберите руны, чтобы найти алхимический рецепт. По пути в мастерскую магнит подберёт добычу и сферы технологий.
+- [Graveyard Keeper 2 (v1.1)](https://neoru-droid.com/games/graveyard-keeper-2/): «Фолиант Хранителя»: магнит лута и сфер, быстрый сон, Гримуар алхимии с фильтром рун, слоты бэкапа сейвов и режим песочницы.
 - [Orion Blue (v1.1)](https://neoru-droid.com/games/orion-blue/): В «Бортовом журнале Ориона» можно защитить леску от обрыва, ускорить катер и узнать, какой подарок понравится жителю.
 - [GrimKeep (v1.1)](https://neoru-droid.com/games/grimkeep/): В «Чаше Костей» можно менять грани отдельных кубиков. Сравните атаку и защиту нескольких комбинаций до того, как сделаете ход.
 - [SULFUR (v1.2)](https://neoru-droid.com/games/sulfur/): Мастерская позволяет снять масло с оружия и сменить калибр. Перед вылазкой застрахуйте добычу, чтобы не потерять её при гибели.
 - [Warhammer 40,000: Dawn of War IV (v2.4)](https://neoru-droid.com/games/dawn-of-war-4/): В одиночном бою можно замедлить время и вызвать подкрепление. В версии 3.0 «Когитатора» дальность огня увеличивается до двух раз.
-- [Warhammer Survivors (v1.3)](https://neoru-droid.com/games/warhammer-survivors/): Схема эволюций поможет выбрать следующее оружие. Сравните урон в секунду на волне врагов в режимах 40K и Age of Sigmar.
+- [Warhammer Survivors (v1.3)](https://neoru-droid.com/games/warhammer-survivors/): Когитатор Оружейной для 40K и AoS: граф эволюций, ДПС-метр, выдача пушек и карт Таро, боевые режимы и краски. Плюс таблица .CT и сейв.
 - [Rage in Peace (v1.1)](https://neoru-droid.com/games/rage-in-peace/): Перевёл диалоги, субтитры, досье Тимми и карту глав. Заново нарисовал логотип Т.Р.А.Г.И.К. и штамп «ПОГИБ» на русском.
 - [Transport Fever 3 (v1.1)](https://neoru-droid.com/games/transport-fever-3/): Сравните затраты на несколько вариантов маршрута. «Пульт диспетчера» позволяет разово пополнить казну или строить бесплатно.
 - [9 Kings (v1.3)](https://neoru-droid.com/games/9-kings/): Переставляйте клетки на поле 5 × 5 и следите за силой армии. В «Столе Короля» можно собрать новую руку и бесплатно сменить предложенные карты.
@@ -98,7 +98,7 @@
 - [Reshine (v1.1)](https://neoru-droid.com/games/reshine/): Подсветка покажет, где осталась грязь. В «Картотеке реставратора» выберите предмет и запустите разборку, очистку или электролиз.
 - [Rekindled: Cozy Tavern Life (v1.2)](https://neoru-droid.com/games/rekindled/): Перевёл диалоги, интерфейс и записи в книге таверны. Отдельно доступны «Книга трактирщика» и таблица Cheat Engine.
 - [Slotbound (v1.2)](https://neoru-droid.com/games/slotbound/): Испытайте разные составы отряда с бесплатными вращениями и улучшениями кузни. Пока мод включён, результаты не попадают в таблицу лидеров.
-- [No Asteroids (v1.8)](https://neoru-droid.com/games/no-asteroids/): Бортовой терминал SX-19 снимает ограничения на кислород, топливо для ранца и вместимость трюма. Можно дольше добывать ресурсы вдали от корабля.
+- [No Asteroids (v1.8)](https://neoru-droid.com/games/no-asteroids/): Бортовой терминал SX-19: кислород, джетпак, безлимитный трюм, батарея орудий корабля, дроны и апгрейды. Плюс таблица .CT и сохранение.
 - [PC Store Together (v1.1)](https://neoru-droid.com/games/pc-store-together/): В StoreOS можно открыть все навыки ремонта, очистить компьютер клиента от пыли и вирусов и настроить охлаждение.
 - [The Magus Circle (v1.2)](https://neoru-droid.com/games/the-magus-circle/): Перевёл сюжет, заклинания, свойства реликвий и достижения. В отдельном гримуаре можно включить бессмертие и пополнить запас маны.
 - [Ski-E-O! Ski Resort Tycoon (v1.1)](https://neoru-droid.com/games/ski-e-o/): Проверьте, где лучше поставить снегопушки. На время эксперимента можно отключить плату за них и зафиксировать сумму на счёте курорта.
@@ -143,17 +143,17 @@
 - [Hollow Knight: Silksong (v1.0.2)](https://neoru-droid.com/en/games/hollow-knight-silksong/): Save up to three Silk Anchors to retry a boss without the walk back. Track the boss’s health, fight time and hit count.
 - [Cult of the Lamb (v1.0)](https://neoru-droid.com/en/games/cult-of-the-lamb/): Combine both branches of a doctrine in the Cult Codex. Pause the day and choose a ritual from the wheel.
 - [Probably Stolen (v1.1)](https://neoru-droid.com/en/games/probably-stolen/): Press F2 at the counter in version 2.0 to check the customer’s budget. See what the item is worth and your odds of a better deal.
-- [Thief: The Dark Project Remastered (v1.7.5)](https://neoru-droid.com/en/games/thief-remastered/): Slip past a patrol in Ghost mode. You can also quiet Garrett’s footsteps and refill his quiver with water arrows.
+- [Thief: The Dark Project Remastered (v1.7.5)](https://neoru-droid.com/en/games/thief-remastered/): Garrett's Stash in-game mod menu (+24 tools) and standalone 17-option Cheat Engine .CT table with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons.
 - [Mewgenics (v1.0.1)](https://neoru-droid.com/en/games/mewgenics/): Compare potential breeding pairs in the three lab vats. You can also summon secret cats or bring a cat back to life.
-- [Graveyard Keeper 2 (v1.1)](https://neoru-droid.com/en/games/graveyard-keeper-2/): Filter alchemy recipes by rune and collect loot and tech orbs as you walk. The calendar shows what’s coming up tomorrow.
+- [Graveyard Keeper 2 (v1.1)](https://neoru-droid.com/en/games/graveyard-keeper-2/): Find an alchemy recipe from its runes, collect tech orbs as you walk and check the next day on the calendar.
 - [Orion Blue (v1.1)](https://neoru-droid.com/en/games/orion-blue/): Keep your line from snapping as you reel in a fish. Speed up your boat and check each villager’s favorite gifts.
 - [GrimKeep (v1.1)](https://neoru-droid.com/en/games/grimkeep/): Set each die face and compare attack and defense before you commit to a turn. Save a combination in the Dice Bowl for later.
 - [SULFUR (v1.2)](https://neoru-droid.com/en/games/sulfur/): Remove a weapon oil, switch calibers and insure your loot before heading out. The Parish Book also includes a recipe guide.
 - [Warhammer 40,000: Dawn of War IV (v2.4)](https://neoru-droid.com/en/games/dawn-of-war-4/): Slow down a single-player battle and call in reinforcements. Cogitator 3.0 also lets you double your firing range.
-- [Warhammer Survivors (v1.3)](https://neoru-droid.com/en/games/warhammer-survivors/): Plan a weapon evolution and compare damage per second. Try it against a wave in either 40K or Age of Sigmar.
+- [Warhammer Survivors (v1.3)](https://neoru-droid.com/en/games/warhammer-survivors/): Plan a weapon evolution, test it against a wave and check how much damage it deals per second.
 - [Transport Fever 3 (v1.1)](https://neoru-droid.com/en/games/transport-fever-3/): Try a new route with a one-time treasury grant and normal running costs. You can also build for free and adjust your fleet.
 - [9 Kings (v1.3)](https://neoru-droid.com/en/games/9-kings/): Swap tiles on a 5 × 5 board and watch your army’s strength change. Build a hand from the card catalog and reroll for free.
 - [Grand Theft Auto VI (v3.4)](https://neoru-droid.com/en/games/gta-6/): A free toolkit for supported fan-made GTA VI builds on PC. Track your position in Leonida, choose from 290 vehicles and take one flying.
 - [Slotbound (v1.2)](https://neoru-droid.com/en/games/slotbound/): Try different units with free spins, change their rarity and unlock forge upgrades. The mod disables leaderboard submissions.
-- [No Asteroids (v1.8)](https://neoru-droid.com/en/games/no-asteroids/): The SX-19 terminal lets you mine with unlimited oxygen. You can also remove the limits on jetpack fuel and cargo space.
+- [No Asteroids (v1.8)](https://neoru-droid.com/en/games/no-asteroids/): SX-19 Onboard Terminal: infinite O2 and jetpack, unlimited cargo, ship gun battery, drones, and upgrades, plus a .CT table and starter save.
 - [Zombies Aren't Real (v2.3)](https://neoru-droid.com/en/games/zombies-arent-real/): Use the AC-130 Slate in version 3.0 to set up a siege in any of 13 cities. Choose a preset or start fires on the map.

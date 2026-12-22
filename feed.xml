@@ -5,7 +5,7 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:39:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:40:50 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Gothic 1 Remake v1.0.1</title>
@@ -88,7 +88,7 @@
       <title>Thief: The Dark Project Remastered v1.7.5</title>
       <link>https://neoru-droid.com/games/thief-remastered/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/thief-remastered/</guid>
-      <description>Для Thief Gold можно выбрать перевод DarkFate или neoru-droid. На русском доступны и кампании «Тусклое зеркало», «Хранилище» и The Black Parade. (Windows, Steam Deck, патч steam 27330325).</description>
+      <description>Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.4, озвучка WebCool/Dark Fate, мод-меню и .CT. (Windows, Steam Deck, патч steam 27330325).</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -256,14 +256,14 @@
       <title>No Asteroids v1.8</title>
       <link>https://neoru-droid.com/games/no-asteroids/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/no-asteroids/</guid>
-      <description>Бортовой терминал SX-19 снимает ограничения на кислород, топливо для ранца и вместимость трюма. Можно дольше добывать ресурсы вдали от корабля. (Windows, Steam Deck, macOS, патч steam 1.0.16 (27228976)).</description>
+      <description>Бортовой терминал SX-19: кислород, джетпак, безлимитный трюм, батарея орудий корабля, дроны и апгрейды. Плюс таблица .CT и сохранение. (Windows, Steam Deck, macOS, патч steam 1.0.16 (27228976)).</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Warhammer Survivors v1.3</title>
       <link>https://neoru-droid.com/games/warhammer-survivors/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/warhammer-survivors/</guid>
-      <description>Схема эволюций поможет выбрать следующее оружие. Сравните урон в секунду на волне врагов в режимах 40K и Age of Sigmar. (Windows, Steam Deck, патч steam 60192660478431275).</description>
+      <description>Когитатор Оружейной для 40K и AoS: граф эволюций, ДПС-метр, выдача пушек и карт Таро, боевые режимы и краски. Плюс таблица .CT и сейв. (Windows, Steam Deck, патч steam 60192660478431275).</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -438,7 +438,7 @@
       <title>Graveyard Keeper 2 v1.1</title>
       <link>https://neoru-droid.com/games/graveyard-keeper-2/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/graveyard-keeper-2/</guid>
-      <description>Выберите руны, чтобы найти алхимический рецепт. По пути в мастерскую магнит подберёт добычу и сферы технологий. (Windows, Steam Deck, патч steam 1.012.9).</description>
+      <description>«Фолиант Хранителя»: магнит лута и сфер, быстрый сон, Гримуар алхимии с фильтром рун, слоты бэкапа сейвов и режим песочницы. (Windows, Steam Deck, патч steam 1.012.9).</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
