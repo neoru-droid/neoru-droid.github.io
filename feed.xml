@@ -5,13 +5,20 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:40:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:46:09 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Gothic 1 Remake v1.0.1</title>
       <link>https://neoru-droid.com/games/gothic-1-remake/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/gothic-1-remake/</guid>
       <description>Панель «Скрижаль» (RU/EN): живые шкалы HP/MP, 47 предметов с поиском, 24-часовой циферблат Миненталя, точка возврата, бэкап сейвов и таблица .CT с 11 функциями. (Windows, Steam Deck, патч steam 26394867).</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Drunken Goddess Reflux v1.0</title>
+      <link>https://neoru-droid.com/games/drunken-goddess-reflux/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/drunken-goddess-reflux/</guid>
+      <description>Поднос богини и бесплатная таблица .CT с 13 функциями: рентген 3 рюмок под столом, подмена напитков, градус и ключи. (Windows, Steam Deck, патч steam ver.1.0.2).</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -166,13 +173,6 @@
       <link>https://neoru-droid.com/games/hades-2/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/hades-2/</guid>
       <description>Выберите награду за следующей дверью и сочетайте дары 12 богов. В «Гримуаре Гекаты» можно сделать резервную копию сохранения. (Windows, Steam Deck, патч steam 25481925).</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Drunken Goddess Reflux v1.0</title>
-      <link>https://neoru-droid.com/games/drunken-goddess-reflux/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/drunken-goddess-reflux/</guid>
-      <description>Рентген показывает содержимое всех трёх рюмок, даже когда они под столом. Перед выбором можно подменить напиток. (Windows, Steam Deck, патч steam ver.1.0.0).</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

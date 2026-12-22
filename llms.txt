@@ -59,7 +59,7 @@
 - [Gothic 1 Remake (v1.0.1)](https://neoru-droid.com/games/gothic-1-remake/): Панель «Скрижаль» (RU/EN): живые шкалы HP/MP, 47 предметов с поиском, 24-часовой циферблат Миненталя, точка возврата, бэкап сейвов и таблица .CT с 11 функциями.
 - [Heroes of Might and Magic: Olden Era (v1.0)](https://neoru-droid.com/games/homm-olden-era/): Для армии из семи отрядов доступны 155 типов существ. Выберите герою снаряжение из 320 артефактов или возьмите один из 24 готовых наборов.
 - [Hades II (v1.0)](https://neoru-droid.com/games/hades-2/): Выберите награду за следующей дверью и сочетайте дары 12 богов. В «Гримуаре Гекаты» можно сделать резервную копию сохранения.
-- [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/games/drunken-goddess-reflux/): Рентген показывает содержимое всех трёх рюмок, даже когда они под столом. Перед выбором можно подменить напиток.
+- [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/games/drunken-goddess-reflux/): Поднос богини и бесплатная таблица .CT с 13 функциями: рентген 3 рюмок под столом, подмена напитков, градус и ключи.
 - [10 Million Pixels (v1.0)](https://neoru-droid.com/games/10-million-pixels/): Перевёл игру на русский и собрал отдельное мод-меню «Оптиметр 10MP» (RU / EN): сонар, защита Золотого пикселя, лаборатория шаров, .CT и сейвы.
 - [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/games/attack-on-titan-3/): Полный русификатор текста v1.0, «Полевой планшет Разведкорпуса» v1.3.1 и обратимая таблица .CT v1.8 с 38 функциями для Attack on Titan 3.
 - [R.E.P.O. (v1.0)](https://neoru-droid.com/games/repo/): Радар отмечает ценности, монстров и точки сбора. Подойдите к тележке и включите магнит, чтобы подтянуть к ней добычу.
@@ -125,7 +125,7 @@
 - [Gothic 1 Remake (v1.0.1)](https://neoru-droid.com/en/games/gothic-1-remake/): Colony Tablet mod menu (EN/RU): live HP/MP bars, 47-item spawner with search, 24h Colony Dial, bookmark and camp runes, save backup, and free 11-option .CT table.
 - [Heroes of Might and Magic: Olden Era (v1.0)](https://neoru-droid.com/en/games/homm-olden-era/): Fill seven army slots from 155 unit types. Equip your hero with one of 24 sets or choose individual pieces from 320 artifacts.
 - [Hades II (v1.0)](https://neoru-droid.com/en/games/hades-2/): Choose the next chamber’s reward and combine boons from 12 Olympians. Back up your save before trying a new build.
-- [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/en/games/drunken-goddess-reflux/): See what’s in each of the three glasses while they’re under the table. Swap a drink before you make your choice.
+- [Drunken Goddess Reflux (v1.0)](https://neoru-droid.com/en/games/drunken-goddess-reflux/): Goddess Bar Tray mod-menu and free 13-option .CT table: live 3-glass X-Ray strip, drink swap, alcohol/TP control & keys.
 - [10 Million Pixels (v1.0)](https://neoru-droid.com/en/games/10-million-pixels/): Bilingual (EN / RU) right-dock 10MP Optimeter mod menu with Pixel Sonar, Golden Pixel guard, Ball Lab, free .CT tables, and Slot 2 + Slot 3 saves.
 - [Attack on Titan 3 / A.O.T. 3 (v1.0)](https://neoru-droid.com/en/games/attack-on-titan-3/): Survey Corps Field Folio Mod Menu v1.3.1 and reversible 38-option .CT table v1.8 for Attack on Titan 3 / A.O.T. 3 (Steam build 26917873).
 - [R.E.P.O. (v1.0)](https://neoru-droid.com/en/games/repo/): Locate valuables, monsters and collection points on the radar. Turn on the magnet to pull loot toward the cart.
