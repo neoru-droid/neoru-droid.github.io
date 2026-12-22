@@ -5,7 +5,7 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:46:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:03:36 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Gothic 1 Remake v1.0.1</title>
@@ -26,6 +26,13 @@
       <link>https://neoru-droid.com/games/moon-sweepers/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/moon-sweepers/</guid>
       <description>Полевой журнал LSD для лунных смен: орбитальная зачистка, казна, щётка, роверы, рой роботов, таблица .CT и сейв на $500 000. (Windows, Steam Deck, патч steam 27529147).</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>FINAL FANTASY RESONANCE v1.0.1</title>
+      <link>https://neoru-droid.com/games/final-fantasy-resonance/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/final-fantasy-resonance/</guid>
+      <description>Полный русификатор (текст, шрифты и 13 текстур обучения), мод-меню «Кристальная Скрижаль Резонанса» с 22 функциями, .CT с 14 функциями и 2 стартовых сейва. (Windows, Steam Deck, патч steam 1.0.1.0).</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -152,13 +159,6 @@
       <link>https://neoru-droid.com/games/skyrim-se/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/skyrim-se/</guid>
       <description>Найдите снаряжение из игры, дополнений и модов по названию на русском или английском. Выберите количество и добавьте вещи в инвентарь без SKSE. (Windows, Steam Deck, патч steam 24914197).</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>FINAL FANTASY RESONANCE v1.0</title>
-      <link>https://neoru-droid.com/games/final-fantasy-resonance/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/final-fantasy-resonance/</guid>
-      <description>Перевёл текст игры и 13 обучающих изображений. Нажмите F2, чтобы открыть боевую панель и вылечить весь отряд, не выходя из боя. (Windows, Steam Deck, патч steam 1.0.1.0).</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

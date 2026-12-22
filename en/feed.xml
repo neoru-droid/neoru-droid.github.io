@@ -5,7 +5,7 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:46:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:03:36 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Gothic 1 Remake v1.0.1</title>
@@ -26,6 +26,13 @@
       <link>https://neoru-droid.com/en/games/moon-sweepers/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/moon-sweepers/</guid>
       <description>LSD Field Journal overlay: orbital sector sweep, team wallet, brush, rovers, robot fleet turbo, .CT table, and $500K starter save.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>FINAL FANTASY RESONANCE v1.0.1</title>
+      <link>https://neoru-droid.com/en/games/final-fantasy-resonance/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/final-fantasy-resonance/</guid>
+      <description>Resonance Crystal Tablet mod-menu (+22, battle dock, live EN/RU), 14-option Cheat Engine tables, 2 Chapter 1 starter saves, and Russian patch.</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -138,13 +145,6 @@
       <link>https://neoru-droid.com/en/games/skyrim-se/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/skyrim-se/</guid>
       <description>Search the base game, expansions and installed mods for equipment. Pick a quantity and add it to your inventory without SKSE. Early Access v1.0 on Boosty until Jan 14, 09:01 UTC.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>FINAL FANTASY RESONANCE v1.0</title>
-      <link>https://neoru-droid.com/en/games/final-fantasy-resonance/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/final-fantasy-resonance/</guid>
-      <description>Press F2 to open the battle panel and heal the entire party. Two starter saves are included.</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

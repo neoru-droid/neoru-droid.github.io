@@ -69,7 +69,7 @@
 - [Professor Layton and the New World of Steam (v1.0.1)](https://neoru-droid.com/games/professor-layton-new-world-of-steam/): Перевёл игру на русский и собрал мод-меню «Полевой саквояж Профессора» (RU / EN): загадки по F6, подсказки за 0 монет, хронометр, .CT и сейв.
 - [Schedule I (v1.0)](https://neoru-droid.com/games/schedule-i/): На карте Хайленд-Пойнта можно перемещаться между шестью районами. В меню также есть режим скрытности и бесплатные покупки.
 - [Abyssal Lapidary (v1.0.4)](https://neoru-droid.com/games/abyssal-lapidary/): «Саквояж огранщика» v1.0.4, обратимая таблица .CT v1.2 и сейв «Богатый старт» (250 000 монет) под v1.0.7.
-- [FINAL FANTASY RESONANCE (v1.0)](https://neoru-droid.com/games/final-fantasy-resonance/): Перевёл текст игры и 13 обучающих изображений. Нажмите F2, чтобы открыть боевую панель и вылечить весь отряд, не выходя из боя.
+- [FINAL FANTASY RESONANCE (v1.0.1)](https://neoru-droid.com/games/final-fantasy-resonance/): Полный русификатор (текст, шрифты и 13 текстур обучения), мод-меню «Кристальная Скрижаль Резонанса» с 22 функциями, .CT с 14 функциями и 2 стартовых сейва.
 - [Lost Bitcoin (v1.0)](https://neoru-droid.com/games/lost-bitcoin/): Радар показывает, в какую сторону идти и на какой глубине искать флешку. Отметьте до трёх мест, чтобы позже вернуться за сейфом или золотым ломом.
 - [Melvor Idle 2: A RuneScape Adventure (v1.0)](https://neoru-droid.com/games/melvor-idle-2/): Перевёл игру на русский. В «Рунной шкатулке» можно настроить скорость боя и набор опыта по отдельности, а также сравнить прогресс в 25 навыках.
 - [Dirt Town (v1.0)](https://neoru-droid.com/games/dirt-town/): Выберите машину по фотографии и сравните тягу на одном склоне в разную погоду. Если машина перевернётся, нажмите F4, чтобы поставить её на колёса.
@@ -135,7 +135,7 @@
 - [Professor Layton and the New World of Steam (v1.0.1)](https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/): Bilingual (EN / RU) Professor's Field Satchel in-game mod menu (Insert), reversible Cheat Engine .CT table, and portable 500-Coin Starter Save for UE 5.8.
 - [Schedule I (v1.0)](https://neoru-droid.com/en/games/schedule-i/): Teleport to any of the six districts in Hyland Point. You can also turn on stealth and make purchases free.
 - [Abyssal Lapidary (v1.0.4)](https://neoru-droid.com/en/games/abyssal-lapidary/): Lapidary's Coffer overlay v1.0.4, reversible .CT table v1.2, and Day-1 Rich Start save (250,000 coins) for v1.0.7.
-- [FINAL FANTASY RESONANCE (v1.0)](https://neoru-droid.com/en/games/final-fantasy-resonance/): Press F2 to open the battle panel and heal the entire party. Two starter saves are included.
+- [FINAL FANTASY RESONANCE (v1.0.1)](https://neoru-droid.com/en/games/final-fantasy-resonance/): Resonance Crystal Tablet mod-menu (+22, battle dock, live EN/RU), 14-option Cheat Engine tables, 2 Chapter 1 starter saves, and Russian patch.
 - [Lost Bitcoin (v1.0)](https://neoru-droid.com/en/games/lost-bitcoin/): Use the radar to find the USB drive and see how deep to dig. Save up to three waypoints for safes or gold scrap.
 - [Melvor Idle 2: A RuneScape Adventure (v1.0)](https://neoru-droid.com/en/games/melvor-idle-2/): Adjust combat speed and XP gain separately. Compare progress across 25 skills and check drops in a catalog of 1,810 items.
 - [Dirt Town (v1.0)](https://neoru-droid.com/en/games/dirt-town/): Compare the pulling force of 23 vehicles on the same hill in different weather. Press F4 to put an overturned truck back on its wheels.
