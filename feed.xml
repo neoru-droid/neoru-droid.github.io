@@ -5,7 +5,7 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:03:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:12:44 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Gothic 1 Remake v1.0.1</title>
@@ -33,6 +33,13 @@
       <link>https://neoru-droid.com/games/final-fantasy-resonance/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/final-fantasy-resonance/</guid>
       <description>Полный русификатор (текст, шрифты и 13 текстур обучения), мод-меню «Кристальная Скрижаль Резонанса» с 22 функциями, .CT с 14 функциями и 2 стартовых сейва. (Windows, Steam Deck, патч steam 1.0.1.0).</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Grand Theft Auto VI v3.5</title>
+      <link>https://neoru-droid.com/games/gta-6/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/gta-6/</guid>
+      <description>Набор GTA VI v3.5: 1-клик мост (mods\, winmm.dll, chain-load), ярлык запуска, покупки за 1 $, проверка сейвов SARC, ползунок Грудь, Chaos Mod v3.5. (Windows, сборка 1.0.2.1 (vodka v0.8.1 / v0.9.0-rc.4 / larpcity v1.3.1 / v1.4-rc.2 / neo / kelvaroq v0.3.1-test.46 / clancy v1.11.0 / darner / mandy v2.0 / nerr 5.3 / 50+ форков)).</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -83,13 +90,6 @@
       <guid isPermaLink="true">https://neoru-droid.com/games/playrooms/</guid>
       <description>Полный перевод Playrooms 1.0.9 (2 396 строк), включая зимнее событие в молле, адвент-календарь, реплики Балли и телетекст. Отдельно мод-меню и таблица .CT. (Windows, Steam Deck, патч steam 1.0.9 (27546953)).</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Grand Theft Auto VI v3.4</title>
-      <link>https://neoru-droid.com/games/gta-6/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/gta-6/</guid>
-      <description>Бесплатный набор для фанатских сборок GTA VI на ПК. На радаре видна Леонида, а в гараже можно выбрать одну из 290 моделей и включить полёт. (Windows, сборка 1.0.2.1 (vodka v0.8.1 / vodka-rdna / larpcity v1.4-rc.2 / neo / kelvaroq v0.3.1-test.46 / clancy v1.10.0 / darner v2026.12.18.02 / mandy v2.0 / nerr 5.3 / 50+ форков)).</description>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Drink the Ocean v1.0</title>

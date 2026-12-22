@@ -5,7 +5,7 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:03:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:12:44 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Gothic 1 Remake v1.0.1</title>
@@ -33,6 +33,13 @@
       <link>https://neoru-droid.com/en/games/final-fantasy-resonance/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/final-fantasy-resonance/</guid>
       <description>Resonance Crystal Tablet mod-menu (+22, battle dock, live EN/RU), 14-option Cheat Engine tables, 2 Chapter 1 starter saves, and Russian patch.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Grand Theft Auto VI v3.5</title>
+      <link>https://neoru-droid.com/en/games/gta-6/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/gta-6/</guid>
+      <description>GTA VI v3.5 suite for 50+ PC forks: 1-click bridge (mods\, winmm.dll, chain-load), launch shortcut, $1 Shopping, SARC check, Bust slider &amp; Chaos Mod.</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -76,13 +83,6 @@
       <guid isPermaLink="true">https://neoru-droid.com/en/games/abyssal-lapidary/</guid>
       <description>Lapidary's Coffer overlay v1.0.4, reversible .CT table v1.2, and Day-1 Rich Start save (250,000 coins) for v1.0.7.</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Grand Theft Auto VI v3.4</title>
-      <link>https://neoru-droid.com/en/games/gta-6/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/gta-6/</guid>
-      <description>A free toolkit for supported fan-made GTA VI builds on PC. Track your position in Leonida, choose from 290 vehicles and take one flying.</description>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Drink the Ocean v1.0</title>

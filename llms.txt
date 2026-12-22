@@ -88,7 +88,7 @@
 - [Rage in Peace (v1.1)](https://neoru-droid.com/games/rage-in-peace/): Перевёл диалоги, субтитры, досье Тимми и карту глав. Заново нарисовал логотип Т.Р.А.Г.И.К. и штамп «ПОГИБ» на русском.
 - [Transport Fever 3 (v1.1)](https://neoru-droid.com/games/transport-fever-3/): Сравните затраты на несколько вариантов маршрута. «Пульт диспетчера» позволяет разово пополнить казну или строить бесплатно.
 - [9 Kings (v1.3)](https://neoru-droid.com/games/9-kings/): Переставляйте клетки на поле 5 × 5 и следите за силой армии. В «Столе Короля» можно собрать новую руку и бесплатно сменить предложенные карты.
-- [Grand Theft Auto VI (v3.4)](https://neoru-droid.com/games/gta-6/): Бесплатный набор для фанатских сборок GTA VI на ПК. На радаре видна Леонида, а в гараже можно выбрать одну из 290 моделей и включить полёт.
+- [Grand Theft Auto VI (v3.5)](https://neoru-droid.com/games/gta-6/): Набор GTA VI v3.5: 1-клик мост (mods\, winmm.dll, chain-load), ярлык запуска, покупки за 1 $, проверка сейвов SARC, ползунок Грудь, Chaos Mod v3.5.
 - [Dungeonbound (v1.1)](https://neoru-droid.com/games/dungeonbound/): В одиночной игре «Гримуар Подземелий» открывает героев и легендарную экипировку. Для тренировки можно включить бессмертие.
 - [Am I Nima (v1.14)](https://neoru-droid.com/games/am-i-nima/): На русском можно прочитать дневник Нимы, вывески и надписи на кодовом замке. Мод «Тетрадь Нимы» устанавливается отдельно.
 - [Never Sort By Color (v1.1)](https://neoru-droid.com/games/never-sort-by-color/): «Органайзер ящиков» берёт на себя сортировку деталей и укладку. Между волнами можно заняться сборкой моделей и использовать навыки без перезарядки.
@@ -153,7 +153,7 @@
 - [Warhammer Survivors (v1.3)](https://neoru-droid.com/en/games/warhammer-survivors/): Plan a weapon evolution, test it against a wave and check how much damage it deals per second.
 - [Transport Fever 3 (v1.1)](https://neoru-droid.com/en/games/transport-fever-3/): Try a new route with a one-time treasury grant and normal running costs. You can also build for free and adjust your fleet.
 - [9 Kings (v1.3)](https://neoru-droid.com/en/games/9-kings/): Swap tiles on a 5 × 5 board and watch your army’s strength change. Build a hand from the card catalog and reroll for free.
-- [Grand Theft Auto VI (v3.4)](https://neoru-droid.com/en/games/gta-6/): A free toolkit for supported fan-made GTA VI builds on PC. Track your position in Leonida, choose from 290 vehicles and take one flying.
+- [Grand Theft Auto VI (v3.5)](https://neoru-droid.com/en/games/gta-6/): GTA VI v3.5 suite for 50+ PC forks: 1-click bridge (mods\, winmm.dll, chain-load), launch shortcut, $1 Shopping, SARC check, Bust slider & Chaos Mod.
 - [Slotbound (v1.2)](https://neoru-droid.com/en/games/slotbound/): Try different units with free spins, change their rarity and unlock forge upgrades. The mod disables leaderboard submissions.
 - [No Asteroids (v1.8)](https://neoru-droid.com/en/games/no-asteroids/): SX-19 Onboard Terminal: infinite O2 and jetpack, unlimited cargo, ship gun battery, drones, and upgrades, plus a .CT table and starter save.
 - [Zombies Aren't Real (v2.3)](https://neoru-droid.com/en/games/zombies-arent-real/): Use the AC-130 Slate in version 3.0 to set up a siege in any of 13 cities. Choose a preset or start fires on the map.
