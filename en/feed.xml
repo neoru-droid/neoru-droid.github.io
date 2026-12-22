@@ -5,8 +5,15 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:52:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:41:00 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Moon Sweepers v1.0.3</title>
+      <link>https://neoru-droid.com/en/games/moon-sweepers/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/moon-sweepers/</guid>
+      <description>LSD Field Journal overlay: orbital sector sweep, team wallet, brush, rovers, robot fleet turbo, .CT table, and $500K starter save.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Defilade v1.3</title>
       <link>https://neoru-droid.com/en/games/defilade/</link>
@@ -82,13 +89,6 @@
       <link>https://neoru-droid.com/en/poe2/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/poe2/</guid>
       <description>Choose one of 10 starter builds or import your own from PoB2. Exile’s Grimoire lets you plan passives and appraise items.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Moon Sweepers v1.0.1</title>
-      <link>https://neoru-droid.com/en/games/moon-sweepers/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/moon-sweepers/</guid>
-      <description>Load slot 2 to start with $500,000. The save and Cheat Engine table are free. The mod menu is still under review.</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

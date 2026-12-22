@@ -5,8 +5,15 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:52:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:41:00 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Moon Sweepers v1.0.3</title>
+      <link>https://neoru-droid.com/games/moon-sweepers/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/moon-sweepers/</guid>
+      <description>Полевой журнал LSD для лунных смен: орбитальная зачистка, казна, щётка, роверы, рой роботов, таблица .CT и сейв на $500 000. (Windows, Steam Deck, патч steam 27529147).</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Defilade v1.3</title>
       <link>https://neoru-droid.com/games/defilade/</link>
@@ -89,13 +96,6 @@
       <link>https://neoru-droid.com/poe2/</link>
       <guid isPermaLink="true">https://neoru-droid.com/poe2/</guid>
       <description>Начните с одного из 10 готовых билдов или импортируйте свой из PoB2. «Гримуар Изгнанника» покажет дерево пассивных навыков и поможет оценить вещи. (Windows, патч steam 1.0).</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Moon Sweepers v1.0.1</title>
-      <link>https://neoru-droid.com/games/moon-sweepers/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/moon-sweepers/</guid>
-      <description>Во втором слоте сохранения уже есть 500 000 долларов. Сохранение и таблица Cheat Engine бесплатны. Мод-меню пока проходит проверку. (Windows, Steam Deck, патч steam 27085255).</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
