@@ -77,7 +77,7 @@
 - [Hollow Knight: Silksong (v1.0.2)](https://neoru-droid.com/games/hollow-knight-silksong/): Поставьте Шёлковый якорь перед боем с боссом. Можно сохранить до трёх точек возврата, следить за здоровьем босса и считать попадания.
 - [Cult of the Lamb (v1.0)](https://neoru-droid.com/games/cult-of-the-lamb/): Сочетайте доктрины из обеих веток. В «Книге Культа» можно остановить ход дня и выбрать обряд на колесе ритуалов.
 - [Probably Stolen (v1.1)](https://neoru-droid.com/games/probably-stolen/): Нажмите F2 у прилавка. Визор версии 2.0 покажет бюджет клиента, цену вещи и шанс продать её дороже. Он же предупредит о контрольной закупке.
-- [Thief: The Dark Project Remastered (v1.7.5)](https://neoru-droid.com/games/thief-remastered/): Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.4, озвучка WebCool/Dark Fate, мод-меню и .CT.
+- [Thief: The Dark Project Remastered (v1.7.6)](https://neoru-droid.com/games/thief-remastered/): Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.5, озвучка WebCool/Dark Fate, мод-меню и .CT.
 - [Mewgenics (v1.0.1)](https://neoru-droid.com/games/mewgenics/): Сравните родство трёх пар котов в лаборатории доктора Бини. Из того же меню можно вызвать секретных котов или оживить питомца.
 - [Graveyard Keeper 2 (v1.1)](https://neoru-droid.com/games/graveyard-keeper-2/): «Фолиант Хранителя»: магнит лута и сфер, быстрый сон, Гримуар алхимии с фильтром рун, слоты бэкапа сейвов и режим песочницы.
 - [Orion Blue (v1.1)](https://neoru-droid.com/games/orion-blue/): В «Бортовом журнале Ориона» можно защитить леску от обрыва, ускорить катер и узнать, какой подарок понравится жителю.
@@ -143,7 +143,7 @@
 - [Hollow Knight: Silksong (v1.0.2)](https://neoru-droid.com/en/games/hollow-knight-silksong/): Save up to three Silk Anchors to retry a boss without the walk back. Track the boss’s health, fight time and hit count.
 - [Cult of the Lamb (v1.0)](https://neoru-droid.com/en/games/cult-of-the-lamb/): Combine both branches of a doctrine in the Cult Codex. Pause the day and choose a ritual from the wheel.
 - [Probably Stolen (v1.1)](https://neoru-droid.com/en/games/probably-stolen/): Press F2 at the counter in version 2.0 to check the customer’s budget. See what the item is worth and your odds of a better deal.
-- [Thief: The Dark Project Remastered (v1.7.5)](https://neoru-droid.com/en/games/thief-remastered/): Garrett's Stash in-game mod menu (+24 tools) and standalone 17-option Cheat Engine .CT table with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons.
+- [Thief: The Dark Project Remastered (v1.7.6)](https://neoru-droid.com/en/games/thief-remastered/): Garrett's Stash in-game mod menu (+24 tools) and standalone 17-option Cheat Engine .CT table with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons.
 - [Mewgenics (v1.0.1)](https://neoru-droid.com/en/games/mewgenics/): Compare potential breeding pairs in the three lab vats. You can also summon secret cats or bring a cat back to life.
 - [Graveyard Keeper 2 (v1.1)](https://neoru-droid.com/en/games/graveyard-keeper-2/): Find an alchemy recipe from its runes, collect tech orbs as you walk and check the next day on the calendar.
 - [Orion Blue (v1.1)](https://neoru-droid.com/en/games/orion-blue/): Keep your line from snapping as you reel in a fish. Speed up your boat and check each villager’s favorite gifts.

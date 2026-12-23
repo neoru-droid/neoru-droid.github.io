@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-23T07:43:07Z",
+  "generated_at": "2026-12-23T12:20:31Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -576,8 +576,8 @@
     },
     "thief-remastered": {
       "title": "Thief: The Dark Project Remastered",
-      "version": "1.7.5",
-      "updated_at": "2026-12-18",
+      "version": "1.7.6",
+      "updated_at": "2026-12-23",
       "steam_build": "27330325",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/thief-remastered/",
