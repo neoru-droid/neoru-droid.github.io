@@ -8,18 +8,18 @@
 - [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 59 games
 - [Флагманы каталога](https://neoru-droid.com/flagmany/): 12 games
 - [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 58 games
-- [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 35 games
+- [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 34 games
 - [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 62 games
-- [Мод-меню и русификаторы для macOS](https://neoru-droid.com/macos/): 9 games
+- [Мод-меню и русификаторы для macOS](https://neoru-droid.com/macos/): 8 games
 - [Обновления и фиксы под патчи Steam](https://neoru-droid.com/obnovleniya/)
 - [Гайд по установке, Steam Deck и откату](https://neoru-droid.com/kak-ustanovit/)
 - [EN Catalog Home](https://neoru-droid.com/en/): All 40 English-supported mod menus & .CT tables
 - [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 39 games
 - [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 12 games
 - [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 38 games
-- [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 21 games
+- [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 20 games
 - [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 38 games
-- [macOS Game Trainers & Mod Menus](https://neoru-droid.com/en/macos/): 3 games
+- [macOS Game Trainers & Mod Menus](https://neoru-droid.com/en/macos/): 2 games
 - [Latest Releases & Updates (EN)](https://neoru-droid.com/en/updates/)
 - [Install & Rollback Guide (EN)](https://neoru-droid.com/en/install-guide/)
 - [RU RSS Feed](https://neoru-droid.com/feed.xml)
@@ -69,7 +69,7 @@
 - [Professor Layton and the New World of Steam (v1.0.1)](https://neoru-droid.com/games/professor-layton-new-world-of-steam/): Перевёл игру на русский и собрал мод-меню «Полевой саквояж Профессора» (RU / EN): загадки по F6, подсказки за 0 монет, хронометр, .CT и сейв.
 - [Schedule I (v1.0)](https://neoru-droid.com/games/schedule-i/): На карте Хайленд-Пойнта можно перемещаться между шестью районами. В меню также есть режим скрытности и бесплатные покупки.
 - [Abyssal Lapidary (v1.0.4)](https://neoru-droid.com/games/abyssal-lapidary/): «Саквояж огранщика» v1.0.4, обратимая таблица .CT v1.2 и сейв «Богатый старт» (250 000 монет) под v1.0.7.
-- [FINAL FANTASY RESONANCE (v1.0.1)](https://neoru-droid.com/games/final-fantasy-resonance/): Полный русификатор (текст, шрифты и 13 текстур обучения), мод-меню «Кристальная Скрижаль Резонанса» с 22 функциями, .CT с 14 функциями и 2 стартовых сейва.
+- [FINAL FANTASY RESONANCE (v1.0.1)](https://neoru-droid.com/games/final-fantasy-resonance/): Полный русификатор v1.0.1 (под патч 1.0.2), мод-меню v1.0.2 (+22, без фризов), .CT v1.1 с 14 функциями и 2 стартовых сейва.
 - [Lost Bitcoin (v1.0)](https://neoru-droid.com/games/lost-bitcoin/): Радар показывает, в какую сторону идти и на какой глубине искать флешку. Отметьте до трёх мест, чтобы позже вернуться за сейфом или золотым ломом.
 - [Melvor Idle 2: A RuneScape Adventure (v1.0)](https://neoru-droid.com/games/melvor-idle-2/): Перевёл игру на русский. В «Рунной шкатулке» можно настроить скорость боя и набор опыта по отдельности, а также сравнить прогресс в 25 навыках.
 - [Dirt Town (v1.0)](https://neoru-droid.com/games/dirt-town/): Выберите машину по фотографии и сравните тягу на одном склоне в разную погоду. Если машина перевернётся, нажмите F4, чтобы поставить её на колёса.
@@ -98,7 +98,7 @@
 - [Reshine (v1.1)](https://neoru-droid.com/games/reshine/): Подсветка покажет, где осталась грязь. В «Картотеке реставратора» выберите предмет и запустите разборку, очистку или электролиз.
 - [Rekindled: Cozy Tavern Life (v1.2)](https://neoru-droid.com/games/rekindled/): Перевёл диалоги, интерфейс и записи в книге таверны. Отдельно доступны «Книга трактирщика» и таблица Cheat Engine.
 - [Slotbound (v1.2)](https://neoru-droid.com/games/slotbound/): Испытайте разные составы отряда с бесплатными вращениями и улучшениями кузни. Пока мод включён, результаты не попадают в таблицу лидеров.
-- [No Asteroids (v1.8)](https://neoru-droid.com/games/no-asteroids/): Бортовой терминал SX-19: кислород, джетпак, безлимитный трюм, батарея орудий корабля, дроны и апгрейды. Плюс таблица .CT и сохранение.
+- [No Asteroids (v2.0)](https://neoru-droid.com/games/no-asteroids/): Бортовой терминал SX-19 v2.0 (Unity IL2CPP): кислород, джетпак, трюм, бур, батарея орудий, дроны и апгрейды. Плюс классические таблицы .CT v2.0 (RU и EN).
 - [PC Store Together (v1.1)](https://neoru-droid.com/games/pc-store-together/): В StoreOS можно открыть все навыки ремонта, очистить компьютер клиента от пыли и вирусов и настроить охлаждение.
 - [The Magus Circle (v1.2)](https://neoru-droid.com/games/the-magus-circle/): Перевёл сюжет, заклинания, свойства реликвий и достижения. В отдельном гримуаре можно включить бессмертие и пополнить запас маны.
 - [Ski-E-O! Ski Resort Tycoon (v1.1)](https://neoru-droid.com/games/ski-e-o/): Проверьте, где лучше поставить снегопушки. На время эксперимента можно отключить плату за них и зафиксировать сумму на счёте курорта.
@@ -135,7 +135,7 @@
 - [Professor Layton and the New World of Steam (v1.0.1)](https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/): Bilingual (EN / RU) Professor's Field Satchel in-game mod menu (Insert), reversible Cheat Engine .CT table, and portable 500-Coin Starter Save for UE 5.8.
 - [Schedule I (v1.0)](https://neoru-droid.com/en/games/schedule-i/): Teleport to any of the six districts in Hyland Point. You can also turn on stealth and make purchases free.
 - [Abyssal Lapidary (v1.0.4)](https://neoru-droid.com/en/games/abyssal-lapidary/): Lapidary's Coffer overlay v1.0.4, reversible .CT table v1.2, and Day-1 Rich Start save (250,000 coins) for v1.0.7.
-- [FINAL FANTASY RESONANCE (v1.0.1)](https://neoru-droid.com/en/games/final-fantasy-resonance/): Resonance Crystal Tablet mod-menu (+22, battle dock, live EN/RU), 14-option Cheat Engine tables, 2 Chapter 1 starter saves, and Russian patch.
+- [FINAL FANTASY RESONANCE (v1.0.1)](https://neoru-droid.com/en/games/final-fantasy-resonance/): Resonance Crystal Tablet mod-menu v1.0.2 (+22, F2 dock, zero-stutter idle, clean EN build), .CT v1.1 (+14), 2 starter saves, and RU patch.
 - [Lost Bitcoin (v1.0)](https://neoru-droid.com/en/games/lost-bitcoin/): Use the radar to find the USB drive and see how deep to dig. Save up to three waypoints for safes or gold scrap.
 - [Melvor Idle 2: A RuneScape Adventure (v1.0)](https://neoru-droid.com/en/games/melvor-idle-2/): Adjust combat speed and XP gain separately. Compare progress across 25 skills and check drops in a catalog of 1,810 items.
 - [Dirt Town (v1.0)](https://neoru-droid.com/en/games/dirt-town/): Compare the pulling force of 23 vehicles on the same hill in different weather. Press F4 to put an overturned truck back on its wheels.
@@ -155,5 +155,5 @@
 - [9 Kings (v1.3)](https://neoru-droid.com/en/games/9-kings/): Swap tiles on a 5 × 5 board and watch your army’s strength change. Build a hand from the card catalog and reroll for free.
 - [Grand Theft Auto VI (v3.5)](https://neoru-droid.com/en/games/gta-6/): GTA VI v3.5 suite for 50+ PC forks: 1-click bridge (mods\, winmm.dll, chain-load), launch shortcut, $1 Shopping, SARC check, Bust slider & Chaos Mod.
 - [Slotbound (v1.2)](https://neoru-droid.com/en/games/slotbound/): Try different units with free spins, change their rarity and unlock forge upgrades. The mod disables leaderboard submissions.
-- [No Asteroids (v1.8)](https://neoru-droid.com/en/games/no-asteroids/): SX-19 Onboard Terminal: infinite O2 and jetpack, unlimited cargo, ship gun battery, drones, and upgrades, plus a .CT table and starter save.
+- [No Asteroids (v2.0)](https://neoru-droid.com/en/games/no-asteroids/): SX-19 Onboard Terminal v2.0 (Unity IL2CPP): infinite O2 and jetpack, unlimited cargo, drill tuning, ship gun battery, drones, and upgrades, plus classic .CT v2.0 tables.
 - [Zombies Aren't Real (v2.3)](https://neoru-droid.com/en/games/zombies-arent-real/): Use the AC-130 Slate in version 3.0 to set up a siege in any of 13 cities. Choose a preset or start fires on the map.
