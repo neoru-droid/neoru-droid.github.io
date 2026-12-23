@@ -5,7 +5,7 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:35:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:43:07 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Professor Layton and the New World of Steam v1.0.2</title>
@@ -26,6 +26,13 @@
       <link>https://neoru-droid.com/games/am-i-nima/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/am-i-nima/</guid>
       <description>Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение. (Windows, Steam Deck, патч steam 1.0.24 (27469930)).</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>No Asteroids v2.0</title>
+      <link>https://neoru-droid.com/games/no-asteroids/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/no-asteroids/</guid>
+      <description>Бортовой терминал SX-19: кислород, джетпак, безлимитный трюм, батарея орудий корабля, дроны и апгрейды. Плюс классические таблицы .CT (RU и EN). (Windows, Steam Deck, патч steam 1.1.2 (27577713)).</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -251,13 +258,6 @@
       <guid isPermaLink="true">https://neoru-droid.com/games/cult-of-the-lamb/</guid>
       <description>Сочетайте доктрины из обеих веток. В «Книге Культа» можно остановить ход дня и выбрать обряд на колесе ритуалов. (Windows, Steam Deck, патч steam 27132732).</description>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>No Asteroids v1.8</title>
-      <link>https://neoru-droid.com/games/no-asteroids/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/no-asteroids/</guid>
-      <description>Бортовой терминал SX-19: кислород, джетпак, безлимитный трюм, батарея орудий корабля, дроны и апгрейды. Плюс таблица .CT и сохранение. (Windows, Steam Deck, macOS, патч steam 1.0.16 (27228976)).</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Warhammer Survivors v1.3</title>
