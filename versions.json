@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-23T05:30:20Z",
+  "generated_at": "2026-12-23T05:34:37Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -436,8 +436,8 @@
     },
     "professor-layton-new-world-of-steam": {
       "title": "Professor Layton and the New World of Steam",
-      "version": "1.0.1",
-      "updated_at": "2026-12-21",
+      "version": "1.0.2",
+      "updated_at": "2026-12-23",
       "steam_build": "Ver. 1.01 (Build 27450458, UE 5.8)",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/professor-layton-new-world-of-steam/",

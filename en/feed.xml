@@ -5,8 +5,15 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:30:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:34:37 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Professor Layton and the New World of Steam v1.0.2</title>
+      <link>https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/</guid>
+      <description>Bilingual (EN / RU) Professor's Field Satchel in-game mod menu (Insert), reversible Cheat Engine .CT table, and portable 500-Coin Starter Save for UE 5.8.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>FINAL FANTASY RESONANCE v1.0.1</title>
       <link>https://neoru-droid.com/en/games/final-fantasy-resonance/</link>
@@ -68,13 +75,6 @@
       <link>https://neoru-droid.com/en/games/tainted-grail-foa/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/tainted-grail-foa/</guid>
       <description>Avalon Chronicle field tome and reversible 46-option .CT table for build 26288436: Wyrdness Astrolabe, 3,000+ item spawner &amp; Sarras DLC. Early Access v1.0 on Boosty until Jan 10, 15:00 UTC.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Professor Layton and the New World of Steam v1.0.1</title>
-      <link>https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/</guid>
-      <description>Bilingual (EN / RU) Professor's Field Satchel in-game mod menu (Insert), reversible Cheat Engine .CT table, and portable 500-Coin Starter Save for UE 5.8.</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
