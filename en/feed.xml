@@ -5,20 +5,13 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 04:39:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:30:20 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>FINAL FANTASY RESONANCE v1.0.1</title>
       <link>https://neoru-droid.com/en/games/final-fantasy-resonance/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/final-fantasy-resonance/</guid>
       <description>Resonance Crystal Tablet mod-menu v1.0.2 (+22, F2 dock, zero-stutter idle, clean EN build), .CT v1.1 (+14), 2 starter saves, and RU patch.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>No Asteroids v2.0</title>
-      <link>https://neoru-droid.com/en/games/no-asteroids/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/no-asteroids/</guid>
-      <description>SX-19 Onboard Terminal v2.0 (Unity IL2CPP): infinite O2 and jetpack, unlimited cargo, drill tuning, ship gun battery, drones, and upgrades, plus classic .CT v2.0 tables.</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -237,6 +230,13 @@
       <guid isPermaLink="true">https://neoru-droid.com/en/games/cult-of-the-lamb/</guid>
       <description>Combine both branches of a doctrine in the Cult Codex. Pause the day and choose a ritual from the wheel.</description>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>No Asteroids v1.8</title>
+      <link>https://neoru-droid.com/en/games/no-asteroids/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/no-asteroids/</guid>
+      <description>SX-19 Onboard Terminal: infinite O2 and jetpack, unlimited cargo, ship gun battery, drones, and upgrades, plus a .CT table and starter save.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Warhammer Survivors v1.3</title>

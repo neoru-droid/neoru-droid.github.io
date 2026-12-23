@@ -5,7 +5,7 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 23 Dec 2026 04:39:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:30:20 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>FINAL FANTASY RESONANCE v1.0.1</title>
@@ -15,10 +15,10 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>No Asteroids v2.0</title>
-      <link>https://neoru-droid.com/games/no-asteroids/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/no-asteroids/</guid>
-      <description>Бортовой терминал SX-19 v2.0 (Unity IL2CPP): кислород, джетпак, трюм, бур, батарея орудий, дроны и апгрейды. Плюс классические таблицы .CT v2.0 (RU и EN). (Windows, Steam Deck, патч steam v1.1.2 (27577713)).</description>
+      <title>Am I Nima v1.15</title>
+      <link>https://neoru-droid.com/games/am-i-nima/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/am-i-nima/</guid>
+      <description>Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение. (Windows, Steam Deck, патч steam 1.0.24 (27469930)).</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -117,13 +117,6 @@
       <link>https://neoru-droid.com/games/dawn-of-war-4/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/dawn-of-war-4/</guid>
       <description>В одиночном бою можно замедлить время и вызвать подкрепление. В версии 3.0 «Когитатора» дальность огня увеличивается до двух раз. (Windows, Steam Deck, патч steam 27447005).</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Am I Nima v1.14</title>
-      <link>https://neoru-droid.com/games/am-i-nima/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/am-i-nima/</guid>
-      <description>На русском можно прочитать дневник Нимы, вывески и надписи на кодовом замке. Мод «Тетрадь Нимы» устанавливается отдельно. (Windows, Steam Deck, патч steam 1.0.24 (27469930)).</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -258,6 +251,13 @@
       <guid isPermaLink="true">https://neoru-droid.com/games/cult-of-the-lamb/</guid>
       <description>Сочетайте доктрины из обеих веток. В «Книге Культа» можно остановить ход дня и выбрать обряд на колесе ритуалов. (Windows, Steam Deck, патч steam 27132732).</description>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>No Asteroids v1.8</title>
+      <link>https://neoru-droid.com/games/no-asteroids/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/no-asteroids/</guid>
+      <description>Бортовой терминал SX-19: кислород, джетпак, безлимитный трюм, батарея орудий корабля, дроны и апгрейды. Плюс таблица .CT и сохранение. (Windows, Steam Deck, macOS, патч steam 1.0.16 (27228976)).</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Warhammer Survivors v1.3</title>
