@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-24T01:14:37Z",
+  "generated_at": "2026-12-24T03:10:16Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -466,8 +466,8 @@
     },
     "repo": {
       "title": "R.E.P.O.",
-      "version": "1.0",
-      "updated_at": "2026-12-12",
+      "version": "1.0.1",
+      "updated_at": "2026-12-24",
       "steam_build": "26893562",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/repo/",

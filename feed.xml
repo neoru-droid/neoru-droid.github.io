@@ -5,13 +5,20 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:14:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:10:16 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>ReStory: Chill Electronics Repairs v1.0</title>
       <link>https://neoru-droid.com/games/restory/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/restory/</guid>
       <description>Блокнот-квитанция на клипборде (RU / EN) и бесплатные таблицы .CT (10 безопасных опций): автоотвёртка x20, рейтинг 5.0, иены, пауза времени и погода. (Windows, Steam Deck, патч steam 1.0.050r (buildid 27629546)).</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>R.E.P.O. v1.0.1</title>
+      <link>https://neoru-droid.com/games/repo/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/repo/</guid>
+      <description>Терминал Налоговика и таблица .CT с 17 функциями под v0.5.4: живой радар Т.Л.Ж.К., 3D-сканер, спавнер с 3D-иконками, магнит ценностей и 13 апгрейдов. (Windows, Steam Deck, патч steam 26893562).</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -195,13 +202,6 @@
       <guid isPermaLink="true">https://neoru-droid.com/games/dumpster-gang/</guid>
       <description>Следите за шкалой тревоги, чтобы вовремя скрыться от Ловца. В одиночной игре можно переносить тяжёлую добычу без напарника. (Windows, Steam Deck, патч steam 27058657).</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>R.E.P.O. v1.0</title>
-      <link>https://neoru-droid.com/games/repo/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/repo/</guid>
-      <description>Радар отмечает ценности, монстров и точки сбора. Подойдите к тележке и включите магнит, чтобы подтянуть к ней добычу. (Windows, Steam Deck, патч steam 26893562).</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Valheim v1.0</title>
