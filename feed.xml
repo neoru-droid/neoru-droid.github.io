@@ -5,8 +5,15 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:20:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:14:37 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ReStory: Chill Electronics Repairs v1.0</title>
+      <link>https://neoru-droid.com/games/restory/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/restory/</guid>
+      <description>Блокнот-квитанция на клипборде (RU / EN) и бесплатные таблицы .CT (10 безопасных опций): автоотвёртка x20, рейтинг 5.0, иены, пауза времени и погода. (Windows, Steam Deck, патч steam 1.0.050r (buildid 27629546)).</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Professor Layton and the New World of Steam v1.0.2</title>
       <link>https://neoru-droid.com/games/professor-layton-new-world-of-steam/</link>

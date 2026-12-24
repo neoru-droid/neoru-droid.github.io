@@ -3,22 +3,22 @@
 > Single-player PC & Steam Deck Russian translations, in-game mod menus (RU | EN), reversible Cheat Engine (.CT) tables, and starter saves by neoru-droid.
 
 ## Main Hubs
-- [RU Catalog Home](https://neoru-droid.com/): All 64 games (translations, mod menus, .CT tables, saves)
+- [RU Catalog Home](https://neoru-droid.com/): All 65 games (translations, mod menus, .CT tables, saves)
 - [Русификаторы для игр Steam](https://neoru-droid.com/rusifikatory/): 18 games
-- [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 59 games
+- [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 60 games
 - [Флагманы каталога](https://neoru-droid.com/flagmany/): 12 games
-- [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 58 games
+- [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 59 games
 - [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 34 games
-- [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 62 games
+- [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 63 games
 - [Мод-меню и русификаторы для macOS](https://neoru-droid.com/macos/): 8 games
 - [Обновления и фиксы под патчи Steam](https://neoru-droid.com/obnovleniya/)
 - [Гайд по установке, Steam Deck и откату](https://neoru-droid.com/kak-ustanovit/)
-- [EN Catalog Home](https://neoru-droid.com/en/): All 40 English-supported mod menus & .CT tables
-- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 39 games
+- [EN Catalog Home](https://neoru-droid.com/en/): All 41 English-supported mod menus & .CT tables
+- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 40 games
 - [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 12 games
-- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 38 games
+- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 39 games
 - [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 20 games
-- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 38 games
+- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 39 games
 - [macOS Game Trainers & Mod Menus](https://neoru-droid.com/en/macos/): 2 games
 - [Latest Releases & Updates (EN)](https://neoru-droid.com/en/updates/)
 - [Install & Rollback Guide (EN)](https://neoru-droid.com/en/install-guide/)
@@ -51,6 +51,7 @@
 - [GTA 6 PC Forks: xinput1_4.dll Bridge & Setup Guide](https://neoru-droid.com/en/guides/gta-6-forks-bridge/)
 
 ## Games (RU)
+- [ReStory: Chill Electronics Repairs (v1.0)](https://neoru-droid.com/games/restory/): Блокнот-квитанция на клипборде (RU / EN) и бесплатные таблицы .CT (10 безопасных опций): автоотвёртка x20, рейтинг 5.0, иены, пауза времени и погода.
 - [Drink the Ocean (v1.0)](https://neoru-droid.com/games/drink-the-ocean/): В «Пульте океана» можно менять уровень воды, управлять флотом и переноситься к артефактам. Отдельная таблица Cheat Engine доступна бесплатно.
 - [Path of Exile 2 (v1.0.1)](https://neoru-droid.com/poe2/): Начните с одного из 10 готовых билдов или импортируйте свой из PoB2. «Гримуар Изгнанника» покажет дерево пассивных навыков и поможет оценить вещи.
 - [Defilade (v1.3)](https://neoru-droid.com/games/defilade/): Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT.
@@ -117,6 +118,7 @@
 - [Broken Reality (v1.1)](https://neoru-droid.com/games/broken-reality/): Внутриигровые сайты, сообщения на терминалах и реплики прохожих теперь можно читать по-русски. Перевёл и журнал заданий.
 
 ## Games (EN)
+- [ReStory: Chill Electronics Repairs (v1.0)](https://neoru-droid.com/en/games/restory/): Clipboard work order mod menu (EN / RU) and free classic .CT tables (10 safe field-based entries): 20x screwdriver, rating 5.0, yen floor, day pause and weather.
 - [Drink the Ocean (v1.0)](https://neoru-droid.com/en/games/drink-the-ocean/): Adjust the water level, manage your fleet and jump to artifacts with the Ocean Console. A free Cheat Engine table is also available.
 - [Path of Exile 2 (v1.0.1)](https://neoru-droid.com/en/poe2/): Choose one of 10 starter builds or import your own from PoB2. Exile’s Grimoire lets you plan passives and appraise items.
 - [Defilade (v1.3)](https://neoru-droid.com/en/games/defilade/): Bilingual (EN / RU) HQ Console mod menu for Defilade with a 36-unit battlefield spawner, drop radar, free camera presets, combat toggles, and free standalone .CT tables.

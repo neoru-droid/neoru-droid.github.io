@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-23T12:20:31Z",
+  "generated_at": "2026-12-24T01:14:37Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -483,6 +483,16 @@
       "ru_url": "https://neoru-droid.com/games/reshine/",
       "en_url": "",
       "github_url": "https://github.com/neoru-droid/reshine-mod-ru"
+    },
+    "restory": {
+      "title": "ReStory: Chill Electronics Repairs",
+      "version": "1.0",
+      "updated_at": "2026-12-24",
+      "steam_build": "1.0.050r (BuildID 27629546)",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.com/games/restory/",
+      "en_url": "https://neoru-droid.com/en/games/restory/",
+      "github_url": "https://github.com/neoru-droid/restory-mod-ru"
     },
     "sandustry": {
       "title": "Sandustry",
