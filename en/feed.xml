@@ -5,7 +5,7 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 03:10:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:55:27 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>ReStory: Chill Electronics Repairs v1.0</title>
@@ -19,6 +19,13 @@
       <link>https://neoru-droid.com/en/games/repo/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/repo/</guid>
       <description>Taxman Collector Terminal mod menu and reversible 17-option .CT table for v0.5.4: C.A.R.T. radar, 3D ESP, 3D-icon spawner, loot magnet &amp; 13 upgrades.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tainted Grail: The Fall of Avalon v1.0</title>
+      <link>https://neoru-droid.com/en/games/tainted-grail-foa/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/tainted-grail-foa/</guid>
+      <description>Avalon Chronicle field tome and reversible 46-option .CT table for build 26288436: Wyrdness Astrolabe, 3,000+ item spawner &amp; Sarras DLC. Early Access v1.0 on Boosty until Jan 10, 15:00 UTC.</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -96,13 +103,6 @@
       <link>https://neoru-droid.com/en/games/attack-on-titan-3/</link>
       <guid isPermaLink="true">https://neoru-droid.com/en/games/attack-on-titan-3/</guid>
       <description>Survey Corps Field Folio Mod Menu v1.3.1 and reversible 38-option .CT table v1.8 for Attack on Titan 3 / A.O.T. 3 (Steam build 26917873). Early Access v1.3.1 on Boosty until Jan 12, 06:07 UTC.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tainted Grail: The Fall of Avalon v1.0</title>
-      <link>https://neoru-droid.com/en/games/tainted-grail-foa/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/en/games/tainted-grail-foa/</guid>
-      <description>Avalon Chronicle field tome and reversible 46-option .CT table for build 26288436: Wyrdness Astrolabe, 3,000+ item spawner &amp; Sarras DLC. Early Access v1.0 on Boosty until Jan 10, 15:00 UTC.</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

@@ -5,7 +5,7 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Thu, 24 Dec 2026 03:10:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:55:26 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>ReStory: Chill Electronics Repairs v1.0</title>
@@ -19,6 +19,20 @@
       <link>https://neoru-droid.com/games/repo/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/repo/</guid>
       <description>Терминал Налоговика и таблица .CT с 17 функциями под v0.5.4: живой радар Т.Л.Ж.К., 3D-сканер, спавнер с 3D-иконками, магнит ценностей и 13 апгрейдов. (Windows, Steam Deck, патч steam 26893562).</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tainted Grail: The Fall of Avalon v1.0</title>
+      <link>https://neoru-droid.com/games/tainted-grail-foa/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/tainted-grail-foa/</guid>
+      <description>Походный фолиант «Хроника Авалона» и таблица .CT с 46 функциями под билд 26288436: Диск Вирднесса, спавнер 3 000+ предметов и DLC Саррас. (Windows, Steam Deck, патч steam 27372592).</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Am I Nima v1.16</title>
+      <link>https://neoru-droid.com/games/am-i-nima/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/games/am-i-nima/</guid>
+      <description>Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение. (Windows, Steam Deck, патч steam 1.0.24 (27469930)).</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -40,13 +54,6 @@
       <link>https://neoru-droid.com/games/thief-remastered/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/thief-remastered/</guid>
       <description>Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.5, озвучка WebCool/Dark Fate, мод-меню и .CT. (Windows, Steam Deck, патч steam 27330325).</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Am I Nima v1.15</title>
-      <link>https://neoru-droid.com/games/am-i-nima/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/am-i-nima/</guid>
-      <description>Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение. (Windows, Steam Deck, патч steam 1.0.24 (27469930)).</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -103,13 +110,6 @@
       <link>https://neoru-droid.com/games/attack-on-titan-3/</link>
       <guid isPermaLink="true">https://neoru-droid.com/games/attack-on-titan-3/</guid>
       <description>Полный русификатор текста v1.0, «Полевой планшет Разведкорпуса» v1.3.1 и обратимая таблица .CT v1.8 с 38 функциями для Attack on Titan 3. (Windows, Steam Deck, патч steam 26917873).</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tainted Grail: The Fall of Avalon v1.0</title>
-      <link>https://neoru-droid.com/games/tainted-grail-foa/</link>
-      <guid isPermaLink="true">https://neoru-droid.com/games/tainted-grail-foa/</guid>
-      <description>Походный фолиант «Хроника Авалона» и таблица .CT с 46 функциями под билд 26288436: Диск Вирднесса, спавнер 3 000+ предметов и DLC Саррас. (Windows, Steam Deck, патч steam 27372592).</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-24T03:10:16Z",
+  "generated_at": "2026-12-24T06:55:27Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -36,8 +36,8 @@
     },
     "am-i-nima": {
       "title": "Am I Nima",
-      "version": "1.15",
-      "updated_at": "2026-12-23",
+      "version": "1.16",
+      "updated_at": "2026-12-24",
       "steam_build": "1.0.24 (27469930)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/am-i-nima/",
@@ -567,7 +567,7 @@
     "tainted-grail-foa": {
       "title": "Tainted Grail: The Fall of Avalon",
       "version": "1.0",
-      "updated_at": "2026-12-21",
+      "updated_at": "2026-12-24",
       "steam_build": "27372592",
       "has_en": true,
       "ru_url": "https://neoru-droid.com/games/tainted-grail-foa/",
