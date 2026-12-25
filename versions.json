@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-25T04:04:51Z",
+  "generated_at": "2026-12-25T06:15:18Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -353,6 +353,16 @@
       "ru_url": "https://neoru-droid.com/games/melvor-idle-2/",
       "en_url": "https://neoru-droid.com/en/games/melvor-idle-2/",
       "github_url": "https://github.com/neoru-droid/melvor-idle-2-ru"
+    },
+    "menace": {
+      "title": "MENACE",
+      "version": "1.0",
+      "updated_at": "2026-12-25",
+      "steam_build": "27438690",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.com/games/menace/",
+      "en_url": "https://neoru-droid.com/en/games/menace/",
+      "github_url": "https://github.com/neoru-droid/menace-mod-ru"
     },
     "mewgenics": {
       "title": "Mewgenics",

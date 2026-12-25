@@ -205,6 +205,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/guides/gta-6-forks-bridge/"/>
   </url>
   <url>
+    <loc>https://neoru-droid.com/games/menace/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/menace/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/menace/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/games/menace/"/>
+  </url>
+  <url>
     <loc>https://neoru-droid.com/games/cairn/</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/cairn/"/>
@@ -283,7 +290,7 @@
   </url>
   <url>
     <loc>https://neoru-droid.com/games/hades-2/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/hades-2/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/hades-2/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/games/hades-2/"/>
@@ -458,7 +465,7 @@
   </url>
   <url>
     <loc>https://neoru-droid.com/games/dawn-of-war-4/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/dawn-of-war-4/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/dawn-of-war-4/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/games/dawn-of-war-4/"/>
@@ -572,6 +579,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/saves/"/>
   </url>
   <url>
+    <loc>https://neoru-droid.com/en/games/menace/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/menace/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/menace/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/games/menace/"/>
+  </url>
+  <url>
     <loc>https://neoru-droid.com/en/games/cairn/</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/cairn/"/>
@@ -594,14 +608,14 @@
   </url>
   <url>
     <loc>https://neoru-droid.com/en/games/restory/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/restory/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/restory/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/games/restory/"/>
   </url>
   <url>
     <loc>https://neoru-droid.com/en/games/drink-the-ocean/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/drink-the-ocean/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/drink-the-ocean/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/games/drink-the-ocean/"/>
@@ -678,7 +692,7 @@
   </url>
   <url>
     <loc>https://neoru-droid.com/en/games/repo/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://neoru-droid.com/games/repo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://neoru-droid.com/en/games/repo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoru-droid.com/en/games/repo/"/>
