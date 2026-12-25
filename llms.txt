@@ -39,6 +39,11 @@
 - [Path of Exile 2: Read-Only оверлей и импорт PoB2 в .build](https://neoru-droid.com/guides/poe2-read-only-overlay/)
 - [Tainted Grail: спавнер 3 000+ предметов и .CT под Sarras DLC](https://neoru-droid.com/guides/tainted-grail-item-spawner/)
 - [GTA 6 на ПК-форках: установка моста xinput1_4.dll и фиксы](https://neoru-droid.com/guides/gta-6-forks-bridge/)
+- [Hades II: призыв даров богов, реликвии и мод-меню без загрузчиков](https://neoru-droid.com/guides/hades-2-boons-mod-menu/)
+- [Hollow Knight: Silksong: мод-меню, таблица .CT, предметы и бусины](https://neoru-droid.com/guides/hollow-knight-silksong-mod-menu/)
+- [MENACE: штаб отряда, мостик TCRN Impetus, Чёрный рынок и .CT](https://neoru-droid.com/guides/menace-mod-menu-ct/)
+- [Как пользоваться таблицами Cheat Engine (.CT) для новичков](https://neoru-droid.com/guides/cheat-engine-ct-guide/)
+- [Почему не запускается proxy DLL мод-меню и как проверить файл на VirusTotal](https://neoru-droid.com/guides/proxy-dll-troubleshooting-virustotal/)
 
 ## Technical Guides & Security (EN)
 - [PC & Steam Deck Mod Menu, .CT & Overlay Guides](https://neoru-droid.com/en/guides/)
@@ -49,6 +54,11 @@
 - [Path of Exile 2 Read-Only Overlay & PoB2 to .build Guide](https://neoru-droid.com/en/guides/poe2-read-only-overlay/)
 - [Tainted Grail: Fall of Avalon Item Spawner & .CT Guide](https://neoru-droid.com/en/guides/tainted-grail-item-spawner/)
 - [GTA 6 PC Forks: xinput1_4.dll Bridge & Setup Guide](https://neoru-droid.com/en/guides/gta-6-forks-bridge/)
+- [Hades II: Boon Spawner, Keepsakes & Mod Menu Without Loaders](https://neoru-droid.com/en/guides/hades-2-boons-mod-menu/)
+- [Hollow Knight: Silksong: Mod Menu, .CT Table, Items & Rosaries](https://neoru-droid.com/en/guides/hollow-knight-silksong-mod-menu/)
+- [MENACE: Squad HQ, TCRN Impetus Bridge, Black Market & .CT](https://neoru-droid.com/en/guides/menace-mod-menu-ct/)
+- [How to Use Cheat Engine (.CT) Tables on Windows & Steam Deck](https://neoru-droid.com/en/guides/cheat-engine-ct-guide/)
+- [Why Proxy DLL Mod Menus Fail to Launch & How to Verify on VirusTotal](https://neoru-droid.com/en/guides/proxy-dll-troubleshooting-virustotal/)
 
 ## Games (RU)
 - [MENACE (v1.0)](https://neoru-droid.com/games/menace/): RU/EN мод-меню для MENACE (штаб отряда с возвратом хода, мостик крейсера TCRN Impetus и 328 предметов Чёрного рынка) и бесплатная классическая таблица .CT.
