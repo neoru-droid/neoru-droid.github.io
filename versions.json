@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-25T03:28:53Z",
+  "generated_at": "2026-12-25T04:04:51Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -73,6 +73,16 @@
       "ru_url": "https://neoru-droid.com/games/broken-reality/",
       "en_url": "",
       "github_url": "https://github.com/neoru-droid/broken-reality-ru"
+    },
+    "cairn": {
+      "title": "Cairn",
+      "version": "1.0",
+      "updated_at": "2026-12-25",
+      "steam_build": "26891570",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.com/games/cairn/",
+      "en_url": "https://neoru-droid.com/en/games/cairn/",
+      "github_url": "https://github.com/neoru-droid/cairn-mod-ru"
     },
     "can-em-all": {
       "title": "Can 'Em All",

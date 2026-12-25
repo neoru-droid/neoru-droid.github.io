@@ -3,22 +3,22 @@
 > Single-player PC & Steam Deck Russian translations, in-game mod menus (RU | EN), reversible Cheat Engine (.CT) tables, and starter saves by neoru-droid.
 
 ## Main Hubs
-- [RU Catalog Home](https://neoru-droid.com/): All 67 games (translations, mod menus, .CT tables, saves)
+- [RU Catalog Home](https://neoru-droid.com/): All 68 games (translations, mod menus, .CT tables, saves)
 - [Русификаторы для игр Steam](https://neoru-droid.com/rusifikatory/): 18 games
-- [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 62 games
+- [Трейнеры и мод-меню для игр Steam](https://neoru-droid.com/treynery/): 63 games
 - [Флагманы каталога](https://neoru-droid.com/flagmany/): 12 games
-- [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 61 games
+- [Таблицы Cheat Engine (.CT) на русском](https://neoru-droid.com/tablicy-cheat-engine/): 62 games
 - [Стартовые сохранения для игр Steam](https://neoru-droid.com/sohraneniya/): 34 games
-- [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 65 games
+- [Мод-меню и русификаторы для Steam Deck](https://neoru-droid.com/steam-deck/): 66 games
 - [Мод-меню и русификаторы для macOS](https://neoru-droid.com/macos/): 8 games
 - [Обновления и фиксы под патчи Steam](https://neoru-droid.com/obnovleniya/)
 - [Гайд по установке, Steam Deck и откату](https://neoru-droid.com/kak-ustanovit/)
-- [EN Catalog Home](https://neoru-droid.com/en/): All 43 English-supported mod menus & .CT tables
-- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 42 games
+- [EN Catalog Home](https://neoru-droid.com/en/): All 44 English-supported mod menus & .CT tables
+- [PC Game Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/trainers/): 43 games
 - [Flagship Mod Menus & Overlays](https://neoru-droid.com/en/flagships/): 12 games
-- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 41 games
+- [Reversible Cheat Engine (.CT) Tables](https://neoru-droid.com/en/cheat-tables/): 42 games
 - [Starter Saves for Single-Player Games](https://neoru-droid.com/en/saves/): 20 games
-- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 41 games
+- [Steam Deck Trainers, Mod Menus & .CT Tables](https://neoru-droid.com/en/steam-deck/): 42 games
 - [macOS Game Trainers & Mod Menus](https://neoru-droid.com/en/macos/): 2 games
 - [Latest Releases & Updates (EN)](https://neoru-droid.com/en/updates/)
 - [Install & Rollback Guide (EN)](https://neoru-droid.com/en/install-guide/)
@@ -51,6 +51,7 @@
 - [GTA 6 PC Forks: xinput1_4.dll Bridge & Setup Guide](https://neoru-droid.com/en/guides/gta-6-forks-bridge/)
 
 ## Games (RU)
+- [Cairn (v1.0)](https://neoru-droid.com/games/cairn/): Двуязычное RU/EN мод-меню для Cairn (ромб 4 конечностей, альтиметр, авто-шлямбур без QTE, защита палатки, +5 припасы) и бесплатная таблица .CT.
 - [Quarantine Zone: The Last Check (v1.0)](https://neoru-droid.com/games/quarantine-zone-the-last-check/): RU/EN визор КПП для Quarantine Zone (вердикт, 73 симптома, авто-зачёт улик, казна и ресурсы базы) и бесплатная классическая таблица .CT.
 - [Megabonk (v1.0)](https://neoru-droid.com/games/megabonk/): Нативное RU/EN мод-меню для Megabonk (живой спавнер на 161 позицию, 11 мировых пикапов, рероллы, сундук, множители) и бесплатная классическая таблица .CT.
 - [ReStory: Chill Electronics Repairs (v1.0)](https://neoru-droid.com/games/restory/): Блокнот-квитанция на клипборде (RU / EN) и бесплатные таблицы .CT (10 безопасных опций): автоотвёртка x20, рейтинг 5.0, иены, пауза времени и погода.
@@ -120,6 +121,7 @@
 - [Broken Reality (v1.1)](https://neoru-droid.com/games/broken-reality/): Внутриигровые сайты, сообщения на терминалах и реплики прохожих теперь можно читать по-русски. Перевёл и журнал заданий.
 
 ## Games (EN)
+- [Cairn (v1.0)](https://neoru-droid.com/en/games/cairn/): Bilingual EN/RU mod menu for Cairn (4-limb diamond, corner altimeter, QTE-free auto piton, tent guard, +5 refills) and free classic .CT table.
 - [Quarantine Zone: The Last Check (v1.0)](https://neoru-droid.com/en/games/quarantine-zone-the-last-check/): RU/EN CP Visor for Quarantine Zone (live verdict, 73 symptoms, auto-clues, base cash and supplies) plus a free classic .CT table.
 - [Megabonk (v1.0)](https://neoru-droid.com/en/games/megabonk/): Native-style EN/RU mod menu for Megabonk (live 161-item spawner, 11 world pickups, rerolls, chest open, multipliers) and free classic .CT table.
 - [ReStory: Chill Electronics Repairs (v1.0)](https://neoru-droid.com/en/games/restory/): Clipboard work order mod menu (EN / RU) and free classic .CT tables (10 safe field-based entries): 20x screwdriver, rating 5.0, yen floor, day pause and weather.
