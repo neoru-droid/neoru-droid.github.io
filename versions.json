@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-24T06:55:27Z",
+  "generated_at": "2026-12-25T01:41:50Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -323,6 +323,16 @@
       "ru_url": "https://neoru-droid.com/games/lost-bitcoin/",
       "en_url": "https://neoru-droid.com/en/games/lost-bitcoin/",
       "github_url": "https://github.com/neoru-droid/lost-bitcoin-mod-ru"
+    },
+    "megabonk": {
+      "title": "Megabonk",
+      "version": "1.0",
+      "updated_at": "2026-12-25",
+      "steam_build": "21750826",
+      "has_en": true,
+      "ru_url": "https://neoru-droid.com/games/megabonk/",
+      "en_url": "https://neoru-droid.com/en/games/megabonk/",
+      "github_url": "https://github.com/neoru-droid/megabonk-mod-ru"
     },
     "melvor-idle-2": {
       "title": "Melvor Idle 2: A RuneScape Adventure",

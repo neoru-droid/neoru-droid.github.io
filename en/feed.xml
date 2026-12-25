@@ -5,8 +5,15 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:55:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:41:50 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Megabonk v1.0</title>
+      <link>https://neoru-droid.com/en/games/megabonk/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/games/megabonk/</guid>
+      <description>Native-style EN/RU mod menu for Megabonk (live 161-item spawner, 11 world pickups, rerolls, chest open, multipliers) and free classic .CT table. Early Access v1.0 on Boosty until Jan 8, 06:07 UTC.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>ReStory: Chill Electronics Repairs v1.0</title>
       <link>https://neoru-droid.com/en/games/restory/</link>
