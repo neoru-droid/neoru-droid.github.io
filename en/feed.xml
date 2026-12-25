@@ -5,8 +5,43 @@
     <link>https://neoru-droid.com/en/</link>
     <description>English/Russian mod menus (14/30-day Boosty Early Access on new releases), free Cheat Engine .CT tables, and starter saves for single-player PC games.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:11:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:30:24 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hades II: Boon Spawner, Keepsakes &amp; Mod Menu Without Loaders</title>
+      <link>https://neoru-droid.com/en/guides/hades-2-boons-mod-menu/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/guides/hades-2-boons-mod-menu/</guid>
+      <description>Summon all 12 Olympian god orbs, grant any of 272 boons up to Heroic/Legendary/Duo, back up Profile1.sav, or use the free .CT (+15) table in Hades II 1.0.</description>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hollow Knight: Silksong: Mod Menu, .CT Table, Items &amp; Rosaries</title>
+      <link>https://neoru-droid.com/en/guides/hollow-knight-silksong-mod-menu/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/guides/hollow-knight-silksong-mod-menu/</guid>
+      <description>How to run Weaver's Tablet in Silksong (free v1.0.2 and v2.0 EA) alongside BepInEx, spawn items and Rosaries, use .CT v1.1 (+18), and back up user1.dat.</description>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>MENACE: Squad HQ, TCRN Impetus Bridge, Black Market &amp; .CT</title>
+      <link>https://neoru-droid.com/en/guides/menace-mod-menu-ct/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/guides/menace-mod-menu-ct/</guid>
+      <description>Guide to MENACE v1.0 (Unity IL2CPP, build 27438690): tactical squad HQ with return turn, TCRN Impetus bridge, 328 Black Market items, and free .CT table.</description>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Use Cheat Engine (.CT) Tables on Windows &amp; Steam Deck</title>
+      <link>https://neoru-droid.com/en/guides/cheat-engine-ct-guide/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/guides/cheat-engine-ct-guide/</guid>
+      <description>Beginner .CT guide for Cheat Engine 7.4+ on Windows and Steam Deck: pick the right .exe, enable parent scripts, fix AOB errors, and roll back cleanly.</description>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Why Proxy DLL Mod Menus Fail to Launch &amp; How to Verify on VirusTotal</title>
+      <link>https://neoru-droid.com/en/guides/proxy-dll-troubleshooting-virustotal/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/guides/proxy-dll-troubleshooting-virustotal/</guid>
+      <description>Fix proxy DLL mod menu launch issues (version.dll, xinput1_4.dll, winmm.dll, winhttp.dll): wrong folder, Defender quarantine, SHA-256 checks, and VirusTotal 0/N.</description>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>MENACE v1.0</title>
       <link>https://neoru-droid.com/en/games/menace/</link>
@@ -153,6 +188,48 @@
       <guid isPermaLink="true">https://neoru-droid.com/en/games/dawn-of-war-4/</guid>
       <description>Slow down a single-player battle and call in reinforcements. Cogitator 3.0 also lets you double your firing range. Early Access v3.0 on Boosty until Jan 17, 10:17 UTC.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Steam Deck Mod Menus &amp; .CT Tables via Proton</title>
+      <link>https://neoru-droid.com/en/guides/steam-deck-proton/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/guides/steam-deck-proton/</guid>
+      <description>Run proxy DLL mod menus and .CT tables on Steam Deck (SteamOS / Proton) with WINEDLLOVERRIDES, L3+R3 controller bindings, and clean rollback.</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Skyrim SE 1.7.104 Mod Menu Without SKSE64</title>
+      <link>https://neoru-droid.com/en/guides/skyrim-without-skse/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/guides/skyrim-without-skse/</guid>
+      <description>How Word Wall Tablet runs a 4,096+ form live memory spawner, 14 Hold teleports, and Save Vault on Skyrim SE v1.7.104.0 with no SKSE64 or Address Library.</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Witcher 3 Remastered (v5.02 DX12) Without Script Merger</title>
+      <link>https://neoru-droid.com/en/guides/witcher-3-without-script-merger/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/guides/witcher-3-without-script-merger/</guid>
+      <description>How Wolf Codex mod menu runs on The Witcher 3 Remastered v5.02 DX12 without Script Merger or REDkit: 4,095-item spawner, teleports, Backups_Neoru, and .CT.</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Path of Exile 2 Read-Only Overlay &amp; PoB2 to .build Guide</title>
+      <link>https://neoru-droid.com/en/guides/poe2-read-only-overlay/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/guides/poe2-read-only-overlay/</guid>
+      <description>How Exile's Grimoire stays 100% GGG ToS safe (Read-Only Client.txt + Ctrl+C), converts Path of Building 2 codes into native .build files, and pairs with Exiled Exchange 2.</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tainted Grail: Fall of Avalon Item Spawner &amp; .CT Guide</title>
+      <link>https://neoru-droid.com/en/guides/tainted-grail-item-spawner/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/guides/tainted-grail-item-spawner/</guid>
+      <description>Guide to the 3,000+ ItemTemplate spawner, Wyrdness Astrolabe, Sarras DLC trees, and free .CT (+46) for Tainted Grail: The Fall of Avalon (build 26288436).</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>GTA 6 PC Forks: xinput1_4.dll Bridge &amp; Setup Guide</title>
+      <link>https://neoru-droid.com/en/guides/gta-6-forks-bridge/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/en/guides/gta-6-forks-bridge/</guid>
+      <description>How to install xinput1_4.dll / GTA6Bridge.dll for 50+ GTA 6 PC forks (Vodka v0.7.6, LarpCity v1.4, Neo, Nerr 5.3, Clancy, Darner) and fix UAC / fullscreen issues.</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Probably Stolen v1.1</title>

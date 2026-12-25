@@ -5,8 +5,43 @@
     <link>https://neoru-droid.com/</link>
     <description>Русификаторы со шрифтами, трейнеры (мод-меню), таблицы Cheat Engine и сохранения от neoru-droid для одиночных игр Steam на Windows, Steam Deck и macOS.</description>
     <language>ru</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:11:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:30:24 GMT</lastBuildDate>
     <atom:link href="https://neoru-droid.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hades II: призыв даров богов, реликвии и мод-меню без загрузчиков</title>
+      <link>https://neoru-droid.com/guides/hades-2-boons-mod-menu/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/guides/hades-2-boons-mod-menu/</guid>
+      <description>Как призвать сферы 12 богов Олимпа, выдать любой из 272 даров до Героической и Двойной редкости и запустить Гримуар Гекаты или .CT (+15) в Hades II 1.0.</description>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hollow Knight: Silksong: мод-меню, таблица .CT, предметы и бусины</title>
+      <link>https://neoru-droid.com/guides/hollow-knight-silksong-mod-menu/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/guides/hollow-knight-silksong-mod-menu/</guid>
+      <description>Гайд по «Скрижали Ткача» для Silksong (v1.0.2 бесплатно и v2.0 EA): совместимость с BepInEx, каталог 177 предметов, бусины, таблица .CT v1.1 (+18) и сейв Акта 1.</description>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>MENACE: штаб отряда, мостик TCRN Impetus, Чёрный рынок и .CT</title>
+      <link>https://neoru-droid.com/guides/menace-mod-menu-ct/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/guides/menace-mod-menu-ct/</guid>
+      <description>Гайд по MENACE v1.0 (Unity IL2CPP, билд 27438690): штаб отряда с возвратом хода, мостик крейсера TCRN Impetus, 328 предметов Чёрного рынка и бесплатная .CT.</description>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Как пользоваться таблицами Cheat Engine (.CT) для новичков</title>
+      <link>https://neoru-droid.com/guides/cheat-engine-ct-guide/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/guides/cheat-engine-ct-guide/</guid>
+      <description>Пошаговая инструкция по запуску таблиц .CT в Cheat Engine 7.4+ на Windows и Steam Deck: правильный выбор процесса .exe, активация скриптов, AOB-ошибки и откат.</description>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Почему не запускается proxy DLL мод-меню и как проверить файл на VirusTotal</title>
+      <link>https://neoru-droid.com/guides/proxy-dll-troubleshooting-virustotal/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/guides/proxy-dll-troubleshooting-virustotal/</guid>
+      <description>Почему не работает прокси-DLL мод-меню (version.dll, xinput1_4.dll, winmm.dll, winhttp.dll): порядок загрузки, карантин Windows Defender, SHA-256 и VirusTotal.</description>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>MENACE v1.0</title>
       <link>https://neoru-droid.com/games/menace/</link>
@@ -167,6 +202,48 @@
       <guid isPermaLink="true">https://neoru-droid.com/games/dawn-of-war-4/</guid>
       <description>В одиночном бою можно замедлить время и вызвать подкрепление. В версии 3.0 «Когитатора» дальность огня увеличивается до двух раз. (Windows, Steam Deck, патч steam 27447005).</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Мод-меню и .CT на Steam Deck через Proton</title>
+      <link>https://neoru-droid.com/guides/steam-deck-proton/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/guides/steam-deck-proton/</guid>
+      <description>Как запустить DLL-мод-меню и таблицы Cheat Engine (.CT) на Steam Deck через WINEDLLOVERRIDES, настроить F1 / L3+R3 и чисто откатить файлы.</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Skyrim SE 1.7.104 без SKSE и Address Library</title>
+      <link>https://neoru-droid.com/guides/skyrim-without-skse/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/guides/skyrim-without-skse/</guid>
+      <description>Как пользоваться живым спавнером 4 096+ форм, телепортами и Save Vault в Skyrim SE v1.7.104.0 без установки SKSE64 и Address Library.</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ведьмак 3 Remastered (v5.02 DX12) без Script Merger</title>
+      <link>https://neoru-droid.com/guides/witcher-3-without-script-merger/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/guides/witcher-3-without-script-merger/</guid>
+      <description>Автономное мод-меню «Кодекс Волка» для The Witcher 3 Remastered v5.02 DX12 без Script Merger и REDkit: 4 095 предметов, телепорты и бэкап сейвов.</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Path of Exile 2: Read-Only оверлей и импорт PoB2 в .build</title>
+      <link>https://neoru-droid.com/guides/poe2-read-only-overlay/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/guides/poe2-read-only-overlay/</guid>
+      <description>Почему Read-Only оверлей «Гримуар Изгнанника» безопасен по правилам GGG, как импортировать Path of Building 2 в .build и работать рядом с Exiled Exchange 2.</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tainted Grail: спавнер 3 000+ предметов и .CT под Sarras DLC</title>
+      <link>https://neoru-droid.com/guides/tainted-grail-item-spawner/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/guides/tainted-grail-item-spawner/</guid>
+      <description>Гайд по спавнеру 3 000+ предметов, Астролябии Вирднесса, веткам дополнения Саррас и таблице .CT (+46) для Tainted Grail: Fall of Avalon (билд 26288436).</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>GTA 6 на ПК-форках: установка моста xinput1_4.dll и фиксы</title>
+      <link>https://neoru-droid.com/guides/gta-6-forks-bridge/</link>
+      <guid isPermaLink="true">https://neoru-droid.com/guides/gta-6-forks-bridge/</guid>
+      <description>Как установить мост xinput1_4.dll / GTA6Bridge.dll для форков GTA 6 (Vodka, LarpCity, LarpCity Neo, Nerr 5.3, Clancy, Darner) и решить проблемы UAC / IL.</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Probably Stolen v1.1</title>
