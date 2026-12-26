@@ -1,6 +1,6 @@
 {
   "schema": "NEORU_VERSIONS_V1",
-  "generated_at": "2026-12-25T14:30:24Z",
+  "generated_at": "2026-12-26T02:19:35Z",
   "site_url": "https://neoru-droid.com/",
   "telegram_url": "https://t.me/neoru_droid",
   "games": {
@@ -36,8 +36,8 @@
     },
     "am-i-nima": {
       "title": "Am I Nima",
-      "version": "1.16",
-      "updated_at": "2026-12-24",
+      "version": "1.17",
+      "updated_at": "2026-12-26",
       "steam_build": "1.0.24 (27469930)",
       "has_en": false,
       "ru_url": "https://neoru-droid.com/games/am-i-nima/",
